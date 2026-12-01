@@ -247,16 +247,18 @@ function locateParagraph(number){
  if(!splitScreen.matches)switchPane('text',true);locateTarget=number;locatedParagraphs=[number];readerScroll=null;readerAnchor={number,offset:12};applyLessonLayout();
  requestAnimationFrame(()=>scrollReaderTo(number));announce('已定位原文'+paragraphName(readingArticle(current.q),number)+'。');
 }
+let includeReferencePages=false;
 let exportMeta={name:'',className:'',number:'',includePassages:false};
 const answerKeyMode=()=>current.answers===true&&teacherMode();
 const exportHTML=()=>answerKeyMode()?window.ReadingCoachExamExport.answerKeyHTML(exportModel(),{date:exportDate()}):window.ReadingCoachExamExport.paperHTML(exportModel(),{...exportMeta,date:exportDate()},R.sourceHTML);
 const exportModel=()=>window.ReadingCoachExamExport.build(D,current.scope,state.questions,S,{teacher:teacherMode()});
 function exportDate(){return new Intl.DateTimeFormat('zh-HK',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+function referencePrintSettings(){return '<label class="export-options"><input type="checkbox" data-reference-pages '+(includeReferencePages?'checked':'')+'>列印時附上原稿及會議簡報影像（頁數較多，含全部手寫樣本）</label>';}
 function exportPage(){
  const m=exportModel(),back=current.p?'#article/'+current.p.id+'/questions':'#year/'+current.year;
  if(current.answers){
   if(!teacherMode())return '<div class="empty-page"><h1>答案表只供老師模式使用</h1><p>請先返回首頁，以教師通行碼登入。</p><a class="button secondary" href="#home">返回首頁</a></div>';
-  return '<div class="exam-export-page"><section class="export-toolbar export-no-print"><h1>匯出整份答案表</h1><p>按原題號及分題順序列出本年份已收錄的全部'+m.questions.length+'題、共'+m.total+'分，包含參考答案、滿分例答及評分準則。毋須先作答。</p><p>選擇「列印／儲存 PDF」，即可列印或在列印視窗選擇「另存為 PDF」。建議關閉瀏覽器的頁首及頁尾。</p><button class="button primary" type="button" data-export-print>列印／儲存 PDF</button> <a class="button secondary" href="'+back+'">返回年份目錄</a><p id="export-status" role="status"></p></section><div class="exam-preview" aria-label="答案表預覽">'+exportHTML()+'</div></div>';
+  return '<div class="exam-export-page"><section class="export-toolbar export-no-print"><h1>匯出整份答案表</h1><p>按原題號及分題順序列出本年份已收錄的全部'+m.questions.length+'題、共'+m.total+'分，包含參考答案及評分準則。2026年另已收錄定稿全部分數的原例、原評語及完整作答方向，並附原稿與會議簡報影像。毋須先作答。</p><p>選擇「列印／儲存 PDF」，即可列印或在列印視窗選擇「另存為 PDF」。建議關閉瀏覽器的頁首及頁尾。</p>'+window.ReadingCoachExamExport.referenceDownloads(m.questions)+(window.ReadingCoachExamExport.fullReferenceAvailable(m.questions)?referencePrintSettings():'')+'<button class="button primary" type="button" data-export-print>列印／儲存 PDF</button> <a class="button secondary" href="'+back+'">返回年份目錄</a><p id="export-status" role="status"></p></section><div class="exam-preview" aria-label="答案表預覽">'+exportHTML()+'</div></div>';
  }
  const settings='<div class="export-fields">'+[['name','姓名',40],['className','班別',20],['number','學號',12]].map(([key,label,max])=>'<label>'+label+'<input type="text" data-export-meta="'+key+'" maxlength="'+max+'" value="'+E(exportMeta[key])+'" autocomplete="off"></label>').join('')+'</div><label class="export-options"><input type="checkbox" data-export-passages '+(exportMeta.includePassages?'checked':'')+'>附上閱讀原文及原卷註釋</label>';
  return '<div class="exam-export-page"><div class="export-no-print">'+crumb([{href:'#year/'+current.year,text:current.year+'年'},{text:'導出試卷'}])+'<section class="export-toolbar"><h1>導出'+(current.p?'本篇':'本年份')+'試卷</h1><p>共'+m.questions.length+'題、'+m.total+'分。逐個分題檢查是否已作答，毋須完成示例評分練習。</p>'+(m.ready?(m.teacher&&m.missing.length?'<p class="context-note">教師模式：已略過漏答限制，可直接導出。尚有'+m.missing.length+'個分題未作答，會在試卷中標示。</p>':'')+settings+'<p>按下按鈕後，在列印視窗選擇「另存為 PDF」或印表機。版面已設為 A4 直向；建議關閉瀏覽器的頁首及頁尾。</p><button class="button primary" type="button" data-export-print>列印／儲存 PDF</button>':'<p>尚有'+new Set(m.missing.map(r=>r.qid)).size+'題、'+m.missing.length+'個分題未作答，完成後即可導出。</p>')+' <a class="button secondary" href="'+back+'">返回'+(current.p?'本篇題目':'年份目錄')+'</a><p id="export-status" role="status"></p></section></div>'+(m.ready?'<div class="exam-preview" aria-label="試卷預覽">'+exportHTML()+'</div>':'<section class="export-missing" aria-labelledby="export-missing-title"><h2 id="export-missing-title">未作答的分題</h2><ul>'+m.missing.map(r=>'<li><a href="#lesson/'+r.qid+'" data-export-missing="'+E(r.key)+'">第'+r.number+'題：'+E(r.label)+'</a></li>').join('')+'</ul></section>')+'</div>';
@@ -270,15 +272,16 @@ main.addEventListener('click',async event=>{
  const button=event.target.closest('[data-export-print]');if(!button||current.view!=='export'||button.disabled)return;
  if(current.answers&&!teacherMode()||!exportModel().ready){render();return;}
  clearTimeout(persistTimer);persist();button.disabled=true;
- try{if(document.fonts?.ready)await document.fonts.ready;if(current.view==='export'&&(!current.answers||teacherMode())&&exportModel().ready){const layout=window.ReadingCoachExamExport.prepareTables(main);if(layout.oversized.length){main.querySelector('#export-status').textContent='表格超出 A4 可列印範圍，請重新載入後再試。';return;}window.print();}}
+ try{if(document.fonts?.ready)await document.fonts.ready;if(current.view==='export'&&(!current.answers||teacherMode())&&exportModel().ready){const layout=window.ReadingCoachExamExport.prepareTables(main);if(layout.oversized.length){main.querySelector('#export-status').textContent='表格超出 A4 可列印範圍，請重新載入後再試。';return;}if(answerKeyMode()){prepareReferencePrint();if(includeReferencePages)await Promise.all([...main.querySelectorAll('.reference-original-pages[open] img')].map(img=>{img.loading='eager';return img.decode().catch(()=>{throw new Error('原稿影像載入未完成');});}));}window.print();}}
  catch{const status=main.querySelector('#export-status');if(status)status.textContent='無法開啟列印視窗。請使用瀏覽器的「列印」功能，或在支援列印的瀏覽器開啟本頁。';}
- finally{button.disabled=false;}
+ finally{button.disabled=false;restoreReferencePrint();}
 });
 main.addEventListener('input',event=>{
  const key=event.target.dataset.exportMeta;if(current.view!=='export'||!['name','className','number'].includes(key))return;
  exportMeta[key]=event.target.value;const label=main.querySelector('[data-exam-meta="'+key+'"]');if(label)label.textContent=exportMeta[key]||'';
 });
 main.addEventListener('change',event=>{
+ if(event.target.hasAttribute('data-reference-pages')){includeReferencePages=event.target.checked;return;}
  if(current.view!=='export'||!event.target.hasAttribute('data-export-passages'))return;
  exportMeta.includePassages=event.target.checked;main.querySelector('.exam-preview').innerHTML=window.ReadingCoachExamExport.paperHTML(exportModel(),{...exportMeta,date:exportDate()},R.sourceHTML);window.ReadingCoachExamExport.prepareTables(main);
 });
@@ -289,7 +292,10 @@ function render(){
  if(current.view!=='lesson'){shownLesson='';activeReadingId='';readerObserver?.disconnect();observedReader=null;}
  document.title=(current.view==='export'?current.year+(current.answers?'年答案表 · ':'年試卷作答紀錄 · '):current.view==='gate'?current.year+' 年解鎖 · ':current.q?'第'+current.q.number+'題 · ':current.p?current.p.title+' · ':'')+'閱讀教練';main.innerHTML=current.view==='export'?exportPage():current.view==='gate'?yearGate(current.year):current.view==='lesson'?lessonPage(current.q):current.view==='article'?articlePage(current.p):home(current.year);styleNativeActions();applyLessonLayout();window.scrollTo({top:0,behavior:'instant'});main.focus({preventScroll:true});if(current.view!=='export')animateContent(main.querySelector('.learning-stage')||main);else{window.ReadingCoachExamExport.prepareTables(main);document.fonts?.ready.then(()=>{if(current.view==='export')window.ReadingCoachExamExport.prepareTables(main);});}
 }
-window.addEventListener('beforeprint',()=>{if(current?.view==='export')window.ReadingCoachExamExport.prepareTables(main);});
+function prepareReferencePrint(){main.classList.toggle('print-reference-pages',includeReferencePages);for(const d of main.querySelectorAll('.reference-original-pages')){if(d.dataset.wasOpen===undefined)d.dataset.wasOpen=d.open?'true':'false';if(includeReferencePages)d.open=true;}}
+function restoreReferencePrint(){for(const d of main.querySelectorAll('.reference-original-pages'))if(d.dataset.wasOpen!==undefined){d.open=d.dataset.wasOpen==='true';delete d.dataset.wasOpen;}}
+window.addEventListener('afterprint',restoreReferencePrint);
+window.addEventListener('beforeprint',()=>{if(answerKeyMode())prepareReferencePrint();if(current?.view==='export')window.ReadingCoachExamExport.prepareTables(main);});
 function styleNativeActions(){main.querySelectorAll('.button').forEach(el=>el.classList.add('ui-button',el.classList.contains('primary')?'ui-button--default':el.classList.contains('text')?'ui-button--ghost':'ui-button--outline'));}
 document.addEventListener('click',e=>{
  const control=e.target.closest('[data-ui-action]');if(!control)return;

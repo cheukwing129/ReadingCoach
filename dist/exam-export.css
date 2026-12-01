@@ -82,3 +82,23 @@
 .teacher-answer-part h4{font-weight:700}
 .teacher-full-example{border-left:2px solid #999;padding-left:3mm}
 @media print{.teacher-key-question h3,.teacher-answer-part h4{break-after:avoid}.teacher-answer-part li{orphans:3;widows:3}}
+.teacher-complete-reference{margin-top:5mm;border-top:1px solid #aaa;padding-top:3mm}
+.reference-source-text,.reference-source-comment,.reference-source-table td,.reference-source-table th{white-space:pre-wrap;overflow-wrap:anywhere}
+.reference-source-text{margin:2mm 0;line-height:1.7}
+.reference-example{margin:4mm 0;padding:3mm;border:1px solid #d9d9d9;border-radius:3px}
+.reference-source-comment{font-size:.95em;color:#333}
+.reference-original-pages{margin:3mm 0;border:1px solid #d9d9d9;padding:3mm}
+.reference-original-pages summary{cursor:pointer;font-weight:700;line-height:1.6}
+.reference-original-page{margin:5mm 0;break-inside:avoid}
+.reference-original-page img{display:block;width:100%;height:auto;max-width:100%}
+.reference-original-page figcaption{font-size:10pt;margin-bottom:2mm}
+.reference-general{margin:4mm 0}
+@media print{
+ .reference-original-pages{display:none!important}
+ .print-reference-pages .reference-original-pages{display:block!important;border:0;padding:0}
+ .reference-original-page{break-inside:avoid;page-break-inside:avoid}
+ .reference-original-page img{max-height:235mm;width:auto;max-width:100%;margin:0 auto;object-fit:contain}
+ .reference-example{break-inside:avoid;page-break-inside:avoid}
+ .reference-source-table{break-inside:avoid;page-break-inside:avoid}
+ .reference-source-text{orphans:3;widows:3}
+}
