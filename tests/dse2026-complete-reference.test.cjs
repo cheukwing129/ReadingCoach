@@ -33,9 +33,9 @@ test('missing original low-score examples and different answers at the same scor
  assert.ok(X.completeReferenceHTML({id:'dse2026-q26'}).includes('財物掉出')); // Preserve the actual candidate answer; never silently rewrite it.
  assert.match(X.completeReferenceHTML({id:'dse2026-q26'}),/例答可能含考生誤述/);
 });
-test('full-reference Word download is only offered for audited 2026 and the actual DOCX exists',()=>{
+test('full-reference Word download is only offered for audited years and the actual DOCX exists',()=>{
  assert.match(X.referenceDownloads([{id:'dse2026-q9'}]),/2026-complete-marking-reference\.docx/);
- assert.equal(X.referenceDownloads([{id:'dse2025-q9'}]),'');assert.equal(X.referenceDownloads([]),'');
+ assert.equal(X.referenceDownloads([{id:'dse2023-q9'}]),'');assert.equal(X.referenceDownloads([]),'');
  const p=path.join(root,'dist/worksheets/2026-complete-marking-reference.docx');assert.ok(fs.statSync(p).size>20000);
  assert.equal(X.answerKeyHTML({teacher:false,questions:[{id:'dse2026-q9'}]}),'');
 });
