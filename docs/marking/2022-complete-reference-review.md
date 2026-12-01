@@ -77,3 +77,5 @@
 394項測試全部通過：16份原例各分數／編號、全部原文與原評語HTML保留、IR特定含義、論述單邊與邏輯關聯上限、近似例答分數差異、原客觀答案、合併表格、199頁補充文字、部分年度收錄範圍、沒有圖片／Word及既有年度回歸。git diff --check通過。未宣稱完成本批瀏覽器互動或列印版面驗證。
 
 生成本批：primary runtime Python scripts/build-2022-marking-batch3.py SOURCE_DIR（mark3.pdf、brief3.pdf、objective.pdf）。下一批第18–23題，來源第四組定稿PDF 1kDk2ssQ1lllUaRoql-_oj0Dy7-xMidO4、會議PDF 14VvgOOX2W1qAk5Toqqad1_el59Ibm2NF；先核對既有文言版本紀錄，繼續文字交付，Word排版延後。
+
+第三批已發布main f7a8ef50804560e9eae492ed6cbddf2819cf17b5；遠端tree 03c39e642ebb3d0c249d11e1c6d3894e13040886與本地驗證版一致。Cloudflare Pages check run 142662638404 completed／success（Deployed successfully）。正式網站首頁、2022參考庫JS及reference-text.txt的SHA-256均與本地一致；已完成第7–17題、52份長答、wordAvailable=false。下一批第18–23題文言。
