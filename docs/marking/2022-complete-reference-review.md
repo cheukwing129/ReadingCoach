@@ -32,3 +32,7 @@
 ## 接續位置
 
 已完成第7–10題。下一批第11–14題：第三組定稿第4–7頁含第11、12題；第二組第10–14頁含第14題；第13題客觀答案為錯誤、正確。來源沿用本批檔案，可直接續做。再下一批第15–17題，之後第18–23題；長答較多時合理縮小批次。不要重建空參考庫覆蓋本批文字。Word排版仍統一延後。
+
+## 發布驗收
+
+首批已發布main 2f26036e04213e28df86b3ebb70feebce24fb01a；遠端tree f9dba2f7af5e90af416e3700ed7653b0eecb2127與本地驗證版本一致。Cloudflare Pages check run 142654288879 completed／success（Deployed successfully）。正式網站首頁、2022完整參考庫JS與reference-text.txt三者SHA-256均與本地一致；正式資料為partial、已完成第7–10題、12份長答、wordAvailable=false。下一批第11–14題。
