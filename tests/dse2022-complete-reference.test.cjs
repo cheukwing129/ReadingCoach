@@ -1,0 +1,46 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const R=require('../dist/dse2022-marking-reference.js'),X=require('../dist/exam-export.js'),root=path.resolve(__dirname,'..'),c={window:{}};
+for(const f of ['dse2022-data.js','dse2022-classical-data.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'dist',f),'utf8'),c);
+const qs=JSON.parse(JSON.stringify([...c.window.COACH_DSE2022_DATA.questions,...c.window.COACH_DSE2022_CLASSICAL_DATA.questions]));
+const q=n=>qs.find(q=>q.number===n),norm=s=>String(s||'').replace(/[\uE000-\uF8FF]/g,'•').replace(/\s/g,'');
+test('2022 first batch preserves every Q10 final example and same-score alternatives',()=>{
+ assert.deepEqual(Object.keys(R.questions),[7,8,9,10].map(n=>'dse2022-q'+n));
+ const es=R.questions['dse2022-q10'].examples;assert.deepEqual(es.map(e=>e.score),[4,4,3,3,2,2,1,1,0,0,0,0]);assert.deepEqual(es.map(e=>e.index),Array.from({length:12},(_,i)=>i+1));
+ assert.deepEqual(R.questions['dse2022-q9'].objectiveAnswers,q(9).answerParts.map(p=>p.answer));
+ assert.match(R.questions['dse2022-q10'].notes.join(''),/2分亦可接受/);
+});
+test('2022 all five short-answer classification tables and original rules are retained',()=>{
+ const ts=n=>R.questions['dse2022-q'+n].blocks.filter(b=>b.kind==='table');
+ assert.equal(ts(7).length,3);assert.equal(ts(8).length,2);
+ const all=n=>norm(JSON.stringify(R.questions['dse2022-q'+n].blocks));
+ for(const t of ['既主觀又客觀','本題最多只扣1分','社會的價值觀','普世價值','更高更遠的標準'])assert.ok(all(7).includes(t),t);
+ for(const t of ['不是四個字','答案須為貶義詞','自信滿滿','阿諛奉承','過度依靠'])assert.ok(all(8).includes(t),t);
+ assert.ok(norm(R.generalPrinciples.join('')).includes('本組所有考題錯別字不扣分'));
+});
+test('2022 primary source paragraphs, merged tables, every answer and comment survive renderer',()=>{
+ for(const [id,r] of Object.entries(R.questions)){
+  const html=X.completeReferenceHTML({id}),plain=html.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
+  const ids=[...html.matchAll(/data-source-example="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,r.examples.length);assert.equal(new Set(ids).size,ids.length);
+  for(const b of r.blocks){const strings=b.kind==='paragraph'?[b.text]:b.examples?b.examples.flatMap(e=>[e.text,e.comment]):b.rows.flatMap(row=>row.map(c=>c.text));for(const s of strings)assert.ok(norm(plain).includes(norm(s)),id+' '+s.slice(0,20));}
+  assert.doesNotMatch(html,/<img/);
+ }
+});
+test('2022 supplementary comments preserve sample F flexibility and text-only delivery',()=>{
+ const pages=Object.values(R.questions).flatMap(r=>[...r.originalPages,...r.meetingPages,...r.teacherPages]);assert.equal(new Set(pages.map(p=>p.file+':'+p.page)).size,92);assert.ok(pages.every(p=>!p.image));
+ const f=R.questions['dse2022-q10'].meetingPages.find(p=>p.file==='brief2.pdf'&&p.page===43);assert.match(norm(f.text),/2分，也可接受/);
+ const supplement=R.questions['dse2022-q10'].meetingPages.filter(p=>p.file==='supplement2.pdf');assert.equal(supplement.length,18);
+ const txt=fs.readFileSync(path.join(root,'dist/marking/2022/reference-text.txt'),'utf8');assert.match(norm(txt),/完全沒有提及；最高仍可給2分/);
+ assert.equal(fs.readdirSync(path.join(root,'dist/marking/2022')).some(f=>/\.(webp|png|jpg)$/.test(f)),false);
+});
+test('2022 partial coverage and missing Word are accurate while prior years remain available',()=>{
+ assert.equal(X.hasReference(qs),true);assert.equal(X.fullReferenceAvailable(qs),false);assert.equal(X.fullReferenceAvailable(qs.filter(q=>q.number<=10)),true);
+ assert.equal(X.referenceDownloads(qs),'');assert.equal(X.referenceDownloads([q(10)]),'');assert.equal(X.completeReferenceHTML(q(11)),'');
+ const html=X.answerKeyHTML({teacher:true,questions:qs,total:56,scope:{kind:'year'}});assert.match(html,/第7、8、9、10題已核對/);assert.match(html,/第11、12、13、14、15、16、17、18、19、20、21、22、23題仍使用原有學習參考/);assert.match(html,/Word 排版稍後統一處理/);assert.equal((html.match(/data-complete-reference=/g)||[]).length,4);
+ assert.equal(X.hasReferenceImages(qs),false);assert.equal(X.hasReferenceImages([{id:'dse2023-q10',year:2023}]),false);assert.equal(X.hasReferenceImages([{id:'dse2024-q9',year:2024}]),true);
+ for(const y of [2024,2025,2026])assert.match(X.referenceDownloads([{id:'dse'+y+'-q9',year:y}]),new RegExp(y+'-complete-marking-reference\\.docx'));
+});
+test('2022 source provenance, content coverage and both public load orders are retained',()=>{
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2022-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[7,8,9,10]);assert.deepEqual(a.pendingQuestions,Array.from({length:13},(_,i)=>11+i));assert.equal(a.images,0);assert.equal(a.coverage.length,9);assert.ok(a.coverage.every(p=>p.bodyCJKMultisetMatches));
+ assert.ok(a.sources.every(s=>/^[a-f0-9]{64}$/.test(s.sha256)&&s.bytes>0));
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2022-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261201-2022-reference-batch1/);}
+});

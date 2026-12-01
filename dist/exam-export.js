@@ -1,10 +1,10 @@
 (function(root,factory){
- const api=factory(typeof module==='object'&&module.exports?require('./self-study-core.js'):root.SelfStudyCore,typeof module==='object'&&module.exports?require('./dse2026-marking-reference.js'):root.ReadingCoachMarking2026,typeof module==='object'&&module.exports?require('./dse2025-marking-reference.js'):root.ReadingCoachMarking2025,typeof module==='object'&&module.exports?require('./dse2024-marking-reference.js'):root.ReadingCoachMarking2024,typeof module==='object'&&module.exports?require('./dse2023-marking-reference.js'):root.ReadingCoachMarking2023);
+ const api=factory(typeof module==='object'&&module.exports?require('./self-study-core.js'):root.SelfStudyCore,typeof module==='object'&&module.exports?require('./dse2026-marking-reference.js'):root.ReadingCoachMarking2026,typeof module==='object'&&module.exports?require('./dse2025-marking-reference.js'):root.ReadingCoachMarking2025,typeof module==='object'&&module.exports?require('./dse2024-marking-reference.js'):root.ReadingCoachMarking2024,typeof module==='object'&&module.exports?require('./dse2023-marking-reference.js'):root.ReadingCoachMarking2023,typeof module==='object'&&module.exports?require('./dse2022-marking-reference.js'):root.ReadingCoachMarking2022);
  if(typeof module==='object'&&module.exports)module.exports=api;else root.ReadingCoachExamExport=api;
-})(typeof window!=='undefined'?window:globalThis,function(C,FULL,FULL25,FULL24,FULL23){
+})(typeof window!=='undefined'?window:globalThis,function(C,FULL,FULL25,FULL24,FULL23,FULL22){
 'use strict';
 const E=C.escapeHTML;
-const REFERENCES=[FULL,FULL25,FULL24,FULL23];
+const REFERENCES=[FULL,FULL25,FULL24,FULL23,FULL22];
 function questionsFor(data,scope){
  return data.questions.filter(q=>scope.kind==='year'?q.year===scope.year:scope.kind==='article'&&q.exerciseId===scope.id).sort((a,b)=>a.number-b.number);
 }
@@ -84,6 +84,7 @@ function sourceText(t){return E(String(t||'').replace(/[\uE000-\uF8FF]/g,'•'))
 function referenceData(questions){return questions.length?REFERENCES.find(ref=>questions.every(q=>ref?.questions?.[q.id])):null;}
 function availableReferenceData(questions){return REFERENCES.find(ref=>questions.length&&questions.every(q=>q.year===undefined||q.year===ref?.year)&&questions.some(q=>ref?.questions?.[q.id]));}
 function hasReference(questions){return Boolean(availableReferenceData(questions));}
+function hasReferenceImages(questions){const ref=availableReferenceData(questions);return Boolean(ref&&(questions.some(q=>['originalPages','meetingPages','teacherPages'].some(k=>ref.questions[q.id]?.[k]?.some(p=>p.image)))||ref.teacherGeneralPages?.some(p=>p.image)));}
 function referenceCoverageHTML(questions){
  const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
  const completed=questions.filter(q=>ref.questions[q.id]).map(q=>q.number),pending=questions.filter(q=>!ref.questions[q.id]).map(q=>q.number);
@@ -131,5 +132,5 @@ function prepareTables(host){
  }
  return{moved,oversized};
 }
-return{questionsFor,answered,missing,assessment,build,paperHTML,referenceHTML,answerKeyHTML,completeReferenceHTML,fullReferenceAvailable,hasReference,referenceDownloads,solidBlanks,prepareTables};
+return{questionsFor,answered,missing,assessment,build,paperHTML,referenceHTML,answerKeyHTML,completeReferenceHTML,fullReferenceAvailable,hasReference,hasReferenceImages,referenceDownloads,solidBlanks,prepareTables};
 });

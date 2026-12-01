@@ -1,0 +1,545 @@
+{
+  "year": 2022,
+  "verifiedAt": "2026-12-01",
+  "status": "partial",
+  "scope": "乙部第一篇第7至10題，共16分；第11至23題待後續批次",
+  "completedQuestions": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "pendingQuestions": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "sourceFormat": "text",
+  "wordAvailable": false,
+  "sources": [
+    {
+      "file": "mark2.pdf",
+      "fileId": "1TW68R6fshLDkGRHj3yHSv2jLg4yl9B-g",
+      "url": "https://drive.google.com/file/d/1TW68R6fshLDkGRHj3yHSv2jLg4yl9B-g/view",
+      "sha256": "2ca306525366cc76c33208ae617a59c7b6d38a997eb56d03a51264fd4f1b527a",
+      "bytes": 1077820,
+      "pages": 14
+    },
+    {
+      "file": "mark3.pdf",
+      "fileId": "1UlYfnmJKJwHygqNU-4EpXrxDcntT6NSO",
+      "url": "https://drive.google.com/file/d/1UlYfnmJKJwHygqNU-4EpXrxDcntT6NSO/view",
+      "sha256": "26d2b652a20185edf8ce21e60fb38a0655dd406ff98d7474179207532148a84d",
+      "bytes": 780649,
+      "pages": 13
+    },
+    {
+      "file": "brief2.pdf",
+      "fileId": "1hihuzE7sv5qLBqIurbFgUuYZb71rYfb4",
+      "url": "https://drive.google.com/file/d/1hihuzE7sv5qLBqIurbFgUuYZb71rYfb4/view",
+      "sha256": "76e2636a93ae42714cb6982e0d48ae4f69b32ea196b59e3fe1a09fa61e2c031b",
+      "bytes": 2390747,
+      "pages": 70
+    },
+    {
+      "file": "brief3.pdf",
+      "fileId": "19QxsUCJ1mgVkzP2bWaPhFjjRe-KzDz3j",
+      "url": "https://drive.google.com/file/d/19QxsUCJ1mgVkzP2bWaPhFjjRe-KzDz3j/view",
+      "sha256": "42db5c057321514ee3faa2b113d99c3f27b6865405f6d67df6026d305738490b",
+      "bytes": 3443854,
+      "pages": 92
+    },
+    {
+      "file": "supplement2.pdf",
+      "fileId": "1l098JBcXHZfmy_JCRvdIsGGuk3S5giiO",
+      "url": "https://drive.google.com/file/d/1l098JBcXHZfmy_JCRvdIsGGuk3S5giiO/view",
+      "sha256": "4d38696bc86575511270984cf228f585daf34d88107b41819c0f5864e42f4520",
+      "bytes": 1694381,
+      "pages": 41
+    },
+    {
+      "file": "objective.pdf",
+      "fileId": "1M84YonZIIhL_HzjOQ_Kv_b-Ww_f3Te8-",
+      "url": "https://drive.google.com/file/d/1M84YonZIIhL_HzjOQ_Kv_b-Ww_f3Te8-/view",
+      "sha256": "63b52b7f5fcaa5e15d928ae0be192b38ba6e79a83c9d34eab2db402b9a3fa702",
+      "bytes": 74422,
+      "pages": 1
+    },
+    {
+      "file": "qab.pdf",
+      "fileId": "1X08fv59jJiCVdvDcx9kbQ0dIdR6OGA5H",
+      "url": "https://drive.google.com/file/d/1X08fv59jJiCVdvDcx9kbQ0dIdR6OGA5H/view",
+      "sha256": "66d1f8613f75e2fb778095c0597ba90c7fc68e67adffd21ff7553bc8cd2b6b48",
+      "bytes": 1524139,
+      "pages": 10
+    }
+  ],
+  "questions": [
+    {
+      "question": 7,
+      "blocks": 39,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 8,
+      "blocks": 22,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 9,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 10,
+      "blocks": 53,
+      "examples": 12,
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "images": 0,
+  "imageManifest": [],
+  "convertedSourcePages": [
+    {
+      "file": "brief2.pdf",
+      "page": 2
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 3
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 4
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 5
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 6
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 7
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 8
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 9
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 10
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 11
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 12
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 13
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 14
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 15
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 16
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 17
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 18
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 19
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 20
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 21
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 22
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 23
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 24
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 25
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 26
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 27
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 28
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 29
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 30
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 31
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 32
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 33
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 34
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 35
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 36
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 37
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 38
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 39
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 40
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 41
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 42
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 43
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 2
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 3
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 4
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 5
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 6
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 7
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 8
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 9
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 10
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 11
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 12
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 13
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 14
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 15
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 16
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 17
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 18
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 19
+    },
+    {
+      "file": "objective.pdf",
+      "page": 1
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 2
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 3
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 4
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 5
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 6
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 7
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 8
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 9
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 10
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 11
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 12
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 13
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 14
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 15
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 16
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 17
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 18
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 19
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 20
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 21
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 22
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 23
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 24
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 25
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 26
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 27
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 28
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 29
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 30
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 31
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 32
+    }
+  ],
+  "coverage": [
+    {
+      "file": "mark2.pdf",
+      "page": 3,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 4,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 5,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 6,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 7,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 8,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 9,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 3,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 4,
+      "bodyCJKMultisetMatches": true
+    }
+  ]
+}
