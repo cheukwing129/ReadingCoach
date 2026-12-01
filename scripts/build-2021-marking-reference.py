@@ -8,9 +8,9 @@ import hashlib,json,sys
 import fitz
 ROOT=Path(__file__).resolve().parent.parent;SRC=Path(sys.argv[1]);T=max((ROOT/'docs/marking/transcripts').glob('2021-batch*.json'),key=lambda p:int(p.stem.split('batch')[-1]))
 d=json.loads(T.read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-ids={'mark2.pdf':'1BhDr5zFCBUMi3IWv4KhKIfyzJugJrgC1','mark3.pdf':'1bvQVW59IBHw3WlsIYGpW-F2BQFYvgl4z','objective.pdf':'19VZWsDkoIVM3UH5YPusPnc9SjNN1-TwD'}
+ids={'mark2.pdf':'1BhDr5zFCBUMi3IWv4KhKIfyzJugJrgC1','mark3.pdf':'1bvQVW59IBHw3WlsIYGpW-F2BQFYvgl4z','objective.pdf':'19VZWsDkoIVM3UH5YPusPnc9SjNN1-TwD','mark4.pdf':'1vn4LilqFokvCnR_FdrxD-8gWAYXHKn_u'}
 d['sources']=[{'file':name,'fileId':id,'url':f'https://drive.google.com/file/d/{id}/view','sha256':sha(SRC/name),'bytes':(SRC/name).stat().st_size,'pages':len(fitz.open(SRC/name))} for name,id in ids.items()]
-d['generalPrinciples'].insert(0,'以下為第三組一般原則，本批適用第10(ii)、第14及第16題；第9題另按第二組的專題規則評閱，本題不扣冗餘答案分；第11題亦依第二組專題規則獨立評閱。')
+d['generalPrinciples'].insert(0,'以下為第三組一般原則，本批適用第10(ii)、第14及第16題；第9題另按第二組的專題規則評閱，本題不扣冗餘答案分；第11題亦依第二組專題規則獨立評閱；第四組第19題一般原則另隨題收錄。')
 assert [e['score'] for e in d['questions']['dse2021-q10']['examples']]==[3,3,2,2,2,1,1,0,0]
 assert sum(len(r['examples']) for r in d['questions'].values())==d['verification']['numberedLongExamples']
 assert sum(b['kind']=='table' for b in d['questions']['dse2021-q9']['blocks'])==4
