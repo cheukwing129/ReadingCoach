@@ -59,3 +59,5 @@
 393項測試全部通過，涵蓋24份新增長答各分數與編號、兩組短答分類、全部原文／評語的HTML保留、合併表格、原題客觀答案、給分上限、163頁轉換文字、部分年度範圍、無圖片／Word及既有年度回歸。git diff --check通過，第7–10題逐題JSON對照基準完全一致。未宣稱完成瀏覽器互動或列印版面驗證。
 
 重建本批：primary runtime Python scripts/build-2022-marking-batch2.py SOURCE_DIR，在既有首批上續接。下一批第15–17題：第15題A；第16題原客觀答案依序暗喻、暗喻、三者皆非、借喻；第17題用第三組定稿第8–13頁及簡報第56–91頁。再下一批第18–23題。先核對遠端版本，避免覆蓋其他工作；Word排版仍統一延後。
+
+第二批已發布main 564d43175caaef52e4d92f043bbed53356f869e6；遠端tree 25bb2d2cf5477f0c8fe3132fdecae5a446518d80與本地驗證版一致。Cloudflare Pages check run 142657677862 completed／success（Deployed successfully）。正式網站首頁、2022參考庫JS及reference-text.txt的SHA-256均與本地一致；正式資料已完成第7–14題、36份長答、wordAvailable=false。下一批第15–17題。
