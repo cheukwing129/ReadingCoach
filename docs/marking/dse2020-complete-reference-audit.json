@@ -1,0 +1,157 @@
+{
+  "year": 2020,
+  "verifiedAt": "2026-12-02",
+  "scope": "乙部第8至10題，共17分；第11至23題待後續批次",
+  "status": "partial",
+  "sourceFormat": "text",
+  "wordAvailable": false,
+  "completedQuestions": [
+    8,
+    9,
+    10
+  ],
+  "pendingQuestions": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "sources": [
+    {
+      "file": "final2.pdf",
+      "fileId": "1p5CCSmwkS6dN3Smd6tq6xmMXZFZNsEzv",
+      "url": "https://drive.google.com/file/d/1p5CCSmwkS6dN3Smd6tq6xmMXZFZNsEzv/view",
+      "sha256": "c8f77e47e051464052d5cef8d971d670e355284fc0b7da8b3a45d2fdb92f1cf6",
+      "bytes": 941307,
+      "pages": 16
+    },
+    {
+      "file": "objective.pdf",
+      "fileId": "1rV5JAsiclKADHy9CoRF02mvSAEn29OIZ",
+      "url": "https://drive.google.com/file/d/1rV5JAsiclKADHy9CoRF02mvSAEn29OIZ/view",
+      "sha256": "a2155faacc47da56bb56acc1a34df9e0db053faa1a27818c3c587d4a32d53569",
+      "bytes": 79531,
+      "pages": 1
+    }
+  ],
+  "verification": {
+    "method": "Native PDF text/table extraction, independent body CJK multiset comparison and visual page review",
+    "sourceTextLayer": true,
+    "visuallyReviewedPages": [
+      {
+        "file": "final2.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "numberedLongExamples": 28,
+    "sourceContinuationPreserved": true
+  },
+  "transcript": {
+    "path": "docs/marking/transcripts/2020-batch1.json",
+    "sha256": "c7899ce4926c5de854ecac109caeaa86a4c6898e6658fae3e99410e5a42494b5"
+  },
+  "coverage": [
+    {
+      "file": "final2.pdf",
+      "page": 2,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final2.pdf",
+      "page": 3,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final2.pdf",
+      "page": 4,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final2.pdf",
+      "page": 5,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final2.pdf",
+      "page": 6,
+      "yMin": 30,
+      "yMax": 348.015625,
+      "bodyCJKMultisetMatches": true
+    }
+  ],
+  "images": 0,
+  "imageManifest": [],
+  "questions": [
+    {
+      "question": 8,
+      "blocks": 33,
+      "examples": 18,
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "question": 9,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 10,
+      "blocks": 14,
+      "examples": 10,
+      "scores": [
+        4,
+        4,
+        3,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

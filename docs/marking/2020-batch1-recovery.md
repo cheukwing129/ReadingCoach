@@ -1,5 +1,7 @@
 # 2020首批評分參考：執行環境中斷恢復點
 
+本文件保留中斷時的原始紀錄；後續恢復、驗證與發布狀態以2020-complete-reference-review.md為準。
+
 2026-12-02；基準main 351fd82f8a0253855ad0fbcdeaadb89f0aab551d。執行環境在準備提交時失去連線，exec-server recovery timed out，隨後狀態unavailable。2020網站修改尚未提交或發布；不要對外宣稱已上線。此文件透過GitHub連線獨立保存恢復資訊，不改網站程式。
 
 ## 已完成及驗證
