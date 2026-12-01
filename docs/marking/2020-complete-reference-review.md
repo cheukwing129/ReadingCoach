@@ -34,3 +34,10 @@
 ## 中斷後恢復驗證（2026-12-02）
 
 環境恢復後未提交檔案全部仍在；保留所有改動，自遠端快進納入恢復紀錄4ba754acc91f792586c09caf8ed65f646eda5d84。重新執行411項測試全部通過，git diff --check通過，兩份原稿SHA-256與audit完全一致。沒有重做或覆蓋已核對轉錄，學生題目及既有年份參考庫未改動。
+
+
+## 首批發布驗收
+
+已發布main 9d4f153f066677d984e41a256ebff66bed93ee4d；tree 70432e7e81a31a9fb8e61adefbd2c83a2d4e5a21與本地已驗證版本一致。Cloudflare Pages check 143003954454 completed/success。正式首頁、標準版本20261202-2020-reference-batch1的2020參考庫JS、reference-text.txt、exam-export.js及self-study-app.js均已下載，SHA-256全部與本地一致。
+
+首頁SHA-256 114cac1202b9fb216f71fcf4ec9d50222c85b2e0d74515e578061b8a912db217；參考庫3682d43fecbd8c07c7a10680d0975ee59998dede116f2e0e16d09588bb0ea223；純文字6db9e0810a7ad800a3c11a8d1d57e70b79261bf9132358ed9778b30ad0402e84。411項測試通過。上次中斷的第8–10題定稿17分已成功發布；第11–23題及獨立核卷樣本補充仍待後批，不當作全年度所有資料均完成。下一批第11–12題，Word排版延後。
