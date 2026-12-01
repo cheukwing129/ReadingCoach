@@ -47,3 +47,7 @@
 - Word：待答案收錄後統一處理，不列為每批必要交付。
 
 重建本批：primary runtime Python scripts/build-2023-marking-reference.py SOURCE_DIR。下一批需擴充本腳本並保留本批已核對內容；不得以空資料覆蓋本批成果。
+
+## 發布驗收
+
+本批已發布至main，提交354041cd81c5b66845cfff4f82b0919a91340858；遠端tree與本地已驗證版本一致。Cloudflare Pages check run 142556881625顯示completed／success及Deployed successfully。正式網站重新載入後，已確認2023首批參考庫及新版exam-export.js均使用20261201-2023-reference-batch1。沒有登入正式老師模式；逐題內容與答案表由383項本地測試驗證。
