@@ -86,7 +86,7 @@ function availableReferenceData(questions){return REFERENCES.find(ref=>questions
 function hasReference(questions){return Boolean(availableReferenceData(questions));}
 function hasReferenceImages(questions){const ref=availableReferenceData(questions);return Boolean(ref&&(questions.some(q=>['originalPages','meetingPages','teacherPages'].some(k=>ref.questions[q.id]?.[k]?.some(p=>p.image)))||ref.teacherGeneralPages?.some(p=>p.image)));}
 function referenceCoverageHTML(questions){
- const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
+ const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial'&&ref.verification?.handwrittenUncertainties)return '<p class="reference-version-note" data-reference-coverage>本年份評分參考均已逐頁核對；手寫補充例有'+ref.verification.handwrittenUncertainties+'處字跡待辨，已逐處標示。Word 排版稍後統一處理。</p>';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
  const completed=questions.filter(q=>ref.questions[q.id]).map(q=>q.number),pending=questions.filter(q=>!ref.questions[q.id]).map(q=>q.number);
  return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+'Word 排版稍後統一處理。</p>';
 }

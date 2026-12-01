@@ -1,8 +1,8 @@
 {
   "year": 2021,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至19題，共48分；第20至22題待後續批次",
-  "status": "partial",
+  "scope": "乙部第8至22題，共56分；手寫補充例兩處字跡待辨已明示",
+  "status": "complete",
   "sourceFormat": "text",
   "wordAvailable": false,
   "completedQuestions": [
@@ -17,13 +17,12 @@
     16,
     17,
     18,
-    19
-  ],
-  "pendingQuestions": [
+    19,
     20,
     21,
     22
   ],
+  "pendingQuestions": [],
   "sources": [
     {
       "file": "mark2.pdf",
@@ -56,6 +55,14 @@
       "sha256": "b6936c855f804c1687618dd58d00bd74c6dc45e97bdc615a65b3911d5982b500",
       "bytes": 701786,
       "pages": 12
+    },
+    {
+      "file": "q22extra.pdf",
+      "fileId": "16saUz42dNpxnpe65IAKpEpsbYpC-60hT",
+      "url": "https://drive.google.com/file/d/16saUz42dNpxnpe65IAKpEpsbYpC-60hT/view",
+      "sha256": "6202d2da7d327523fb68289901b555642495927d2e1d8f742536e11200640f9e",
+      "bytes": 46235,
+      "pages": 1
     }
   ],
   "verification": {
@@ -102,22 +109,40 @@
           2,
           3,
           4,
-          5
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "file": "q22extra.pdf",
+        "pages": [
+          1
         ]
       }
     ],
     "sourceTextLayer": false,
-    "numberedLongExamples": 61,
-    "shortClassificationTables": 5,
-    "shortNumberedEntries": 63,
+    "numberedLongExamples": 81,
+    "shortClassificationTables": 6,
+    "shortNumberedEntries": 71,
     "sourceUnderlinesPreservedAsMetadata": true,
     "cancelledLongExamples": 1,
-    "activeLongExamples": 60,
-    "handwrittenRenumberingPreservedAsMetadata": true
+    "activeLongExamples": 81,
+    "handwrittenRenumberingPreservedAsMetadata": true,
+    "handwrittenUncertainties": 2,
+    "coverageComplete": true,
+    "transcriptionUncertaintiesRemain": true,
+    "unnumberedSupplementExamples": 1,
+    "totalStoredLongExamples": 82
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2021-batch5.json",
-    "sha256": "644da0c9610c1a259943b17f1d7e9c2c3511163ac2563cc1a92e8b3fbf046094"
+    "path": "docs/marking/transcripts/2021-batch6.json",
+    "sha256": "e9a05a9d6b7496959bc9a84888ccd1853e3b15ef2662449b9b0d1e1d000fa4d5"
   },
   "images": 0,
   "imageManifest": [],
@@ -258,6 +283,47 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "question": 20,
+      "blocks": 14,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 21,
+      "blocks": 10,
+      "examples": 7,
+      "scores": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 22,
+      "blocks": 32,
+      "examples": 14,
+      "scores": [
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
       ]
     }
   ]
