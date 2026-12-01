@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至12題，共27分；第13至23題待後續批次",
+  "scope": "乙部第8至15題，共35分；第16至23題待後續批次",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -10,12 +10,12 @@
     9,
     10,
     11,
-    12
-  ],
-  "pendingQuestions": [
+    12,
     13,
     14,
-    15,
+    15
+  ],
+  "pendingQuestions": [
     16,
     17,
     18,
@@ -76,12 +76,12 @@
         ]
       }
     ],
-    "numberedLongExamples": 58,
+    "numberedLongExamples": 68,
     "sourceContinuationPreserved": true
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch3.json",
-    "sha256": "a5f494480c53be0ba3d006115d368a0e048c24b7024721516b9f6bd6a3673609"
+    "path": "docs/marking/transcripts/2020-batch4.json",
+    "sha256": "54756010de23e0ff2a69a071f45df00e173f28aba817ad71942e2192fe42a05b"
   },
   "coverage": [
     {
@@ -162,6 +162,14 @@
       "yMax": 185.50564575195312,
       "bodyCJKMultisetMatches": true,
       "batch": 3
+    },
+    {
+      "file": "final2.pdf",
+      "page": 6,
+      "yMin": 348.015625,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 4
     }
   ],
   "images": 0,
@@ -258,6 +266,35 @@
         0,
         0
       ]
+    },
+    {
+      "question": 13,
+      "blocks": 11,
+      "examples": 10,
+      "scores": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 14,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 15,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
     }
   ]
 }
