@@ -34,3 +34,7 @@
 完成第8–10題。下一批第11–12題：第二組第4–10頁含第11題短答分類、對比批評的原例與評語；第12題C依客觀答案。掃描本應繼續先OCR再逐頁校正，必要時保持較小批次。其後第13–16題第二篇，再第17–22題文言。原始資料位於Drive的2021/第二組與第三組；根資料夾1nCj8VIx7LN7ETqGo1IAzmUuLhT2vDcJK。Word延後、無原頁圖片。
 
 重建本批：primary runtime Python scripts/build-2021-marking-reference.py SOURCE_DIR，使用已覆核的版本化轉錄稿及mark2.pdf、mark3.pdf、objective.pdf。後續腳本須合併現有庫，不得重建空資料覆蓋已完成題目。
+
+## 發布驗收
+
+首批已發布main 44440d9dbe8901f24cbeae33d3ccb92495dd1a44；遠端tree 3db7005d398caadc6fdc158d3868b15a6c5b7499與本地已驗證版本一致。Cloudflare Pages check run 142678526476 completed／success（Deployed successfully）。正式網站首頁、2021參考庫JS及reference-text.txt的SHA-256均與本地一致；入口版本20261201-2021-reference-batch1。下一批第11–12題，按掃描本逐頁核對，Word排版仍延後。
