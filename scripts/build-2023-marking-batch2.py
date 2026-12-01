@@ -103,17 +103,14 @@ assert not(cjk(docx_text)-cjk(pdf_text))
 assert extra==cjk('試卷一閱讀能力評分參考第三組'*13+'品第答案舉隅說明'*3+'機密只限閱卷員使用'),extra
 images={}
 def image(name,n):
- key=name,n
- if key not in images:
-  p=docs[name][n-1]; dest=OUT/f'{Path(name).stem}-{n:03}.webp'
-  if not dest.exists():
-   pix=p.get_pixmap(matrix=fitz.Matrix(1400/p.rect.width,1400/p.rect.width),alpha=False)
-   im=Image.frombytes('RGB',(pix.width,pix.height),pix.samples);im.save(dest,format='WEBP',quality=80,method=6)
-  im=Image.open(dest)
-  images[key]={'file':name,'page':n,'image':'marking/2023/'+dest.name,'text':p.get_text(),
-   'sha256':sha(dest),'width':im.width,'height':im.height}
-  if name=='brief3.pdf':images[key].update(originalFile='brief3.pptx',slide=n)
- return images[key]
+    key=name,n
+    if key not in images:
+        images[key]={'file':name,'page':n,'text':docs[name][n-1].get_text()}
+        if name.startswith('brief'):
+            images[key].update(originalFile=Path(name).stem+'.pptx',slide=n)
+    return images[key]
+
+
 marks={14:range(2,4),15:range(4,6),18:range(6,11),19:range(11,15)}
 meetings={14:range(2,38),15:range(38,67),18:range(67,101),19:range(101,126)}
 teachers={15:[118],16:[117],18:range(81,93),19:range(93,101)}
@@ -142,9 +139,9 @@ audit_path=ROOT/'docs/marking/dse2023-complete-reference-audit.json'
 a=json.loads(audit_path.read_text())
 for k in ['scope','completedQuestions','pendingQuestions','sources','derivedSources']:a[k]=data[k]
 a['questions']=[{'question':int(k.split('-q')[1]),'group':r['group'],'blocks':len(r['blocks']),'examples':len(r['examples']),'scores':[e['score'] for e in r['examples']]} for k,r in data['questions'].items()]
-im={r['image']:r for r in a['imageManifest']}
-im.update({r['image']:{k:r[k] for k in ['file','page','image','sha256']} for r in images.values()})
-a['imageManifest']=list(im.values());a['images']=len(im)
+im={(r['file'],r['page']):r for r in a.get('convertedSourcePages',[])}
+im.update({(r['file'],r['page']):{'file':r['file'],'page':r['page']} for r in images.values()})
+a['imageManifest']=[];a['images']=0;a['sourceFormat']='text';a['convertedSourcePages']=list(im.values())
 a['contentCoverage']='All final PDF body CJK character multisets match extracted paragraphs and unique table cells, Q9–13 pages 2–11 and Q14–19 pages 2–14. Q14–19 DOCX XML text matches PDF excluding repeated page/table headers.'
 audit_path.write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'newExamples':20,'totalExamples':sum(len(r['examples']) for r in data['questions'].values()),'images':len(im)},ensure_ascii=False))

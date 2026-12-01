@@ -122,18 +122,12 @@ for n, scores in expected.items():
 images = {}
 
 
-def image(name, n):
-    key = name, n
+def image(name,n):
+    key=name,n
     if key not in images:
-        page = docs[name][n - 1]
-        dest = OUT / f'{Path(name).stem}-{n:03}.webp'
-        pix = page.get_pixmap(matrix=fitz.Matrix(1400 / page.rect.width, 1400 / page.rect.width), alpha=False)
-        im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
-        im.save(dest, format='WEBP', quality=80, method=6)
-        images[key] = {'file': name, 'page': n, 'image': 'marking/2023/' + dest.name,
-                       'text': page.get_text(), 'sha256': sha(dest), 'width': im.width, 'height': im.height}
-        if name == 'brief2.pdf':
-            images[key].update({'originalFile': 'brief2.pptx', 'slide': n})
+        images[key]={'file':name,'page':n,'text':docs[name][n-1].get_text()}
+        if name.startswith('brief'):
+            images[key].update(originalFile=Path(name).stem+'.pptx',slide=n)
     return images[key]
 
 
@@ -162,7 +156,7 @@ assert len(general) == 3, 'Preserve three complete principles, not PDF line frag
 data = {'year': 2023, 'verifiedAt': '2026-12-01', 'scope': '乙部第9至13題；第14至25題待後續批次',
         'status': 'partial', 'completedQuestions': list(range(9, 14)), 'pendingQuestions': list(range(14, 26)),
         'wordAvailable': False, 'generalPrinciples': general,
-        'questions': {f'dse2023-q{n}': r for n, r in refs.items()}, 'teacherGeneralPages': [], 'sources': sources,
+        'sourceFormat':'text', 'questions': {f'dse2023-q{n}': r for n, r in refs.items()}, 'teacherGeneralPages': [], 'sources': sources,
         'derivedSources': [{'file': 'brief2.pdf', 'from': 'brief2.pptx', 'method': 'LibreOffice PDF conversion; one page per slide',
                             'pages': 87, 'sha256': sha(SRC / 'brief2.pdf')}]}
 js = '(function(root){const data=' + json.dumps(data, ensure_ascii=False, separators=(',', ':'))
@@ -172,8 +166,10 @@ manifest = {k: data[k] for k in ['year', 'verifiedAt', 'scope', 'status', 'compl
                                 'wordAvailable', 'sources', 'derivedSources']}
 manifest['questions'] = [{'question': n, 'group': r['group'], 'blocks': len(r['blocks']),
                            'examples': len(r['examples']), 'scores': [e['score'] for e in r['examples']]} for n, r in refs.items()]
-manifest['images'] = len(images)
-manifest['imageManifest'] = [{k: r[k] for k in ['file', 'page', 'image', 'sha256']} for r in images.values()]
+manifest['sourceFormat'] = 'text'
+manifest['images'] = 0
+manifest['imageManifest'] = []
+manifest['convertedSourcePages'] = [{'file':r['file'],'page':r['page']} for r in images.values()]
 manifest['contentCoverage'] = 'All body CJK character multisets in final PDF pages 2–11 match extracted paragraphs and unique table cells.'
 (ROOT / 'docs/marking/dse2023-complete-reference-audit.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
 print(json.dumps({'questions': manifest['questions'], 'images': len(images)}, ensure_ascii=False))

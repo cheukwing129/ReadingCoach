@@ -77,6 +77,7 @@ function assetURL(path){
 }
 function sourcePagesHTML(pages,label){
  if(!pages?.length)return '';
+ if(pages.every(p=>!p.image))return '<details class="reference-source-text-pages"><summary>補充轉換文字（'+pages.length+'頁）</summary>'+pages.map(p=>'<section data-source-text-page="'+E(p.file)+':'+p.page+'"><h5>'+E(p.file)+' · 第'+p.page+'頁</h5><p class="reference-source-text">'+sourceText(p.text)+'</p></section>').join('')+'</details>';
  return '<details class="reference-original-pages"><summary>'+E(label)+'（'+pages.length+'頁）</summary><div>'+pages.map(p=>'<figure class="reference-original-page" data-source-page="'+E(p.file)+':'+p.page+'"><figcaption>'+E(p.file)+' · PDF 第'+p.page+'頁</figcaption><a href="'+E(assetURL(p.image))+'" target="_blank" rel="noopener"><img loading="lazy" src="'+E(assetURL(p.image))+'" width="'+p.width+'" height="'+p.height+'" alt="'+E(label)+'，'+E(p.file)+'，第'+p.page+'頁。包含原有答案、評語與分數。"></a></figure>').join('')+'</div></details>';
 }
 function sourceText(t){return E(String(t||'').replace(/[\uE000-\uF8FF]/g,'•'));}
@@ -95,7 +96,7 @@ function completeReferenceHTML(q){
   if(b.rows[0]?.[1]?.text==='答案舉隅')return '<div class="reference-all-examples">'+(b.examples||r.examples).map(e=>'<section class="reference-example" data-source-example="'+q.id+':'+(e.id||e.index)+'"><h4>原例 '+e.index+' · '+E(e.band.replace(/\n/g,''))+'</h4><p class="reference-source-text">'+sourceText(e.text)+'</p><p class="reference-source-comment"><strong>原評語</strong><br>'+sourceText(e.comment)+'</p></section>').join('')+'</div>';
   return '<div class="exam-table-block"><table class="exam-table reference-source-table"><tbody>'+b.rows.map((row,i)=>'<tr>'+row.map(c=>'<'+(i===0?'th':'td')+' colspan="'+c.colSpan+'" rowspan="'+c.rowSpan+'">'+sourceText(c.text)+'</'+(i===0?'th':'td')+'>').join('')+'</tr>').join('')+'</tbody></table></div>';
  }).join('');
- return '<section class="teacher-complete-reference" data-complete-reference="'+q.id+'"><h4>完整評分參考</h4>'+(r.notes||[]).map(t=>'<p class="reference-version-note">'+E(t)+'</p>').join('')+(r.blocks.length?'<p class="exam-limit">定稿原文及全部原例照錄，保留原有分數與評語。例答可能含考生誤述，並非每句均可當作正確解讀。</p>'+primary:'<p>本題為客觀題；答案見上方，原教師會議的題目、答案及說明見下方。</p>')+sourcePagesHTML(r.originalPages,'定稿原稿影像核對')+sourcePagesHTML(r.meetingPages,'閱卷員會議補充及手寫樣本')+sourcePagesHTML(r.teacherPages,'教師會議答案及考生表現')+'</section>';
+ return '<section class="teacher-complete-reference" data-complete-reference="'+q.id+'"><h4>完整評分參考</h4>'+(r.notes||[]).map(t=>'<p class="reference-version-note">'+E(t)+'</p>').join('')+(r.blocks.length?'<p class="exam-limit">定稿原文及全部原例照錄，保留原有分數與評語。例答可能含考生誤述，並非每句均可當作正確解讀。</p>'+primary:'<p>本題為客觀題；答案見上方，已轉換的補充說明見下方。</p>')+sourcePagesHTML(r.originalPages,'定稿原稿影像核對')+sourcePagesHTML(r.meetingPages,'閱卷員會議補充及手寫樣本')+sourcePagesHTML(r.teacherPages,'教師會議答案及考生表現')+'</section>';
 }
 function fullReferenceAvailable(questions){return Boolean(referenceData(questions));}
 function generalReferenceHTML(questions){const ref=referenceData(questions)||availableReferenceData(questions);return '<section class="reference-general"><h2>一般評分原則</h2><ul>'+ref.generalPrinciples.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul><p class="exam-limit">下列已核對的原文按題號排列。網頁的學習提示與解析屬教學說明，與定稿原文分開。</p></section>';}

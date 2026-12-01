@@ -43,16 +43,13 @@ test('2023 all source paragraphs, independent cells, examples and original comme
  assert.match(X.completeReferenceHTML(q(12)),/不宜給中上品/);
 });
 
-test('2023 retains all 278 original and meeting images, including handwriting and slide conversion provenance',()=>{
- const images=Object.values(R.questions).flatMap(r=>[...r.originalPages,...r.meetingPages,...r.teacherPages]);
- const unique=new Map(images.map(p=>[p.image,p]));assert.equal(unique.size,278);
- for(const p of unique.values()){
-  assert.match(p.image,/^marking\/2023\/[^/]+\.webp$/);
-  const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'dist',p.image))).digest('hex');
-  assert.equal(hash,p.sha256,p.image);
- }
- const slides=images.filter(p=>p.file==='brief2.pdf');assert.equal(slides.length,85);
- assert.ok(slides.every(p=>p.originalFile==='brief2.pptx'&&p.slide===p.page));
+test('2023 retains converted source text without original page images',()=>{
+ const pages=Object.values(R.questions).flatMap(r=>[...r.originalPages,...r.meetingPages,...r.teacherPages]);
+ assert.equal(new Set(pages.map(p=>p.file+':'+p.page)).size,278);
+ assert.ok(pages.every(p=>!p.image&&typeof p.text==='string'));
+ assert.equal(fs.readdirSync(path.join(root,'dist/marking/2023')).some(f=>f.endsWith('.webp')),false);
+ const html=X.completeReferenceHTML(q(18));assert.match(html,/補充轉換文字/);assert.doesNotMatch(html,/<img/);
+ assert.ok(fs.readFileSync(path.join(root,'dist/marking/2023/reference-text.txt'),'utf8').includes('生死'));
 });
 
 test('2023 partial year shows precise coverage, keeps later questions accessible and exposes no deferred Word link',()=>{
@@ -73,7 +70,7 @@ test('2023 reference loads before renderer in both public entries without modify
  for(const entry of ['index.html','dist/index.html']){
   const html=fs.readFileSync(path.join(root,entry),'utf8');
   assert.ok(html.indexOf('dse2023-marking-reference.js')<html.indexOf('exam-export.js'));
-  assert.match(html,/exam-export\.js\?v=20261201-2023-reference-batch2/);
+  assert.match(html,/exam-export\.js\?v=20261201-2023-text-only/);
  }
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2023-complete-reference-audit.json')));
  assert.deepEqual(manifest.completedQuestions,Array.from({length:11},(_,i)=>9+i));assert.deepEqual(manifest.pendingQuestions,Array.from({length:6},(_,i)=>20+i));
