@@ -2,7 +2,7 @@
   "year": 2022,
   "verifiedAt": "2026-12-01",
   "status": "partial",
-  "scope": "乙部第7至14題，共31分；第15至23題待後續批次",
+  "scope": "乙部第7至17題，共41分；第18至23題待後續批次",
   "completedQuestions": [
     7,
     8,
@@ -11,12 +11,12 @@
     11,
     12,
     13,
-    14
-  ],
-  "pendingQuestions": [
+    14,
     15,
     16,
-    17,
+    17
+  ],
+  "pendingQuestions": [
     18,
     19,
     20,
@@ -168,6 +168,41 @@
         1,
         1,
         1,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 15,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 16,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 17,
+      "blocks": 79,
+      "examples": 16,
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
         0,
         0
       ]
@@ -665,6 +700,150 @@
       "page": 55
     },
     {
+      "file": "brief3.pdf",
+      "page": 56
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 57
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 58
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 59
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 60
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 61
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 62
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 63
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 64
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 65
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 66
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 67
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 68
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 69
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 70
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 71
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 72
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 73
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 74
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 75
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 76
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 77
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 78
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 79
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 80
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 81
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 82
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 83
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 84
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 85
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 86
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 87
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 88
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 89
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 90
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 91
+    },
+    {
       "file": "objective.pdf",
       "page": 1
     },
@@ -923,5 +1102,38 @@
       "bodyCJKMultisetMatches": true
     }
   ],
-  "batch2Examples": 24
+  "batch2Examples": 24,
+  "batch3Coverage": [
+    {
+      "file": "mark3.pdf",
+      "page": 8,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 9,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 10,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 11,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 12,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 13,
+      "bodyCJKMultisetMatches": true
+    }
+  ],
+  "batch3Examples": 16
 }
