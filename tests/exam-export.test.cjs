@@ -75,3 +75,24 @@ test('generated blanks are continuous borders and never rewrite student answer t
  for(const year of [...new Set(D.questions.map(q=>q.year))]){const html=X.paperHTML(X.build(D,{kind:'year',year},{},S,{teacher:true}));assert.doesNotMatch(html.replace(/<[^>]*>/g,''),/＿|__/,String(year));}
  const scope={kind:'article',id:'dse2024-fansheng'},drafts=completed(X.questionsFor(D,scope));drafts['dse2024-q15'].answers.answer='學生__原樣保留＿';assert.ok(X.paperHTML(X.build(D,scope,drafts,S)).includes('學生__原樣保留＿'));
 });
+
+test('teacher answer keys include every question and part in numerical order without student drafts',()=>{
+ for(const year of [...new Set(D.questions.map(q=>q.year))]){
+  const scope={kind:'year',year},drafts=completed(X.questionsFor(D,scope)),before=JSON.stringify(drafts);
+  const first=drafts[Object.keys(drafts)[0]];first.answers[Object.keys(first.answers)[0]]='PRIVATE_STUDENT_DRAFT';
+  const seeded=JSON.stringify(drafts),m=X.build(D,scope,drafts,S,{teacher:true}),html=X.answerKeyHTML(m,{date:'2026/12/01'});
+  assert.deepEqual([...html.matchAll(/data-key-question="([^"]+)"/g)].map(m=>m[1]),m.questions.map(q=>q.id));
+  assert.equal((html.match(/data-reference-answer=/g)||[]).length,m.questions.reduce((n,q)=>n+q.answerParts.length,0));
+  assert.doesNotMatch(html,/PRIVATE_STUDENT_DRAFT|暫未收錄答案/);assert.equal(JSON.stringify(drafts),seeded);
+  assert.equal(X.answerKeyHTML(X.build(D,scope,{},S)), '');
+  assert.ok(before.length>0);
+ }
+});
+test('direct references preserve accepted answers, all full-mark viewpoints, bands and format limits',()=>{
+ const short=X.referenceHTML(q('dse2024-q17'));assert.match(short,/堅毅／堅韌/);assert.match(short,/兩字詞/);assert.match(short,/錯別字扣1分/);
+ const long=X.referenceHTML(q('dse2024-q15'));assert.match(long,/滿分例答（4分）/);assert.match(long,/經歷長期的困頓/);assert.match(long,/中上品/);
+ const multi=q('dse2015-q7'),part=multi.answerParts.find(p=>p.multiple),html=X.referenceHTML(multi);
+ for(const set of part.acceptedAnswers)for(const v of set)assert.ok(html.includes(v));
+ const unverified={...q('dse2024-q9'),answerParts:q('dse2024-q9').answerParts.map(p=>({...p,answerVerified:false}))};assert.match(X.referenceHTML(unverified),/尚未核實/);
+ const injected={...q('dse2024-q17'),official:[{key:'answer',answers:['<script>alert(1)</script>'],criteria:[]}]};assert.doesNotMatch(X.referenceHTML(injected),/<script>/);assert.match(X.referenceHTML(injected),/&lt;script&gt;/);
+});

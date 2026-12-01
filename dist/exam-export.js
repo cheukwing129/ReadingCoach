@@ -69,6 +69,20 @@ function paperHTML(model,meta={},sourceHTML){
  const originals=meta.includePassages?'<section class="exam-originals"><h2>閱讀篇章</h2>'+model.readingArticles.map(a=>'<article class="exam-passage"><h3>'+E(a.title)+'</h3><p>'+E(a.author)+'</p>'+(a.background?'<p>'+E(a.background)+'</p>':'')+(a.numberingNote?'<p class="exam-limit">'+E(a.numberingNote)+'</p>':'')+a.paragraphs.map(p=>'<div class="exam-paragraph">'+(p.label?'<h4>'+E(p.label)+'</h4>':'<span>('+p.number+')</span>')+'<p>'+rich(p.text,p.highlights,p.highlightRanges,sourceHTML)+'</p>'+(p.sourceLabel?'<p class="exam-limit">'+E(p.sourceLabel)+'</p>':'')+'</div>').join('')+(a.notes.length?'<aside><h4>原卷註釋</h4>'+a.notes.map(n=>'<p>'+E(n)+'</p>').join('')+'</aside>':'')+'</article>').join('')+'</section>':'';
  return '<article class="exam-paper"><header class="exam-paper-header"><p>閱讀教練 ReadingCoach</p><h1>'+E(title)+'</h1><p class="exam-identification"><span>姓名：<span class="exam-meta-field exam-name" data-exam-meta="name">'+E(name)+'</span></span><span>班別：<span class="exam-meta-field exam-class" data-exam-meta="className">'+E(className)+'</span></span><span>學號：<span class="exam-meta-field exam-number" data-exam-meta="number">'+E(number)+'</span></span></p><p>題目範圍：第'+model.questions.map(q=>q.number).join('、')+'題　共'+model.total+'分</p><p>導出日期：'+E(meta.date||'')+'</p><p class="exam-limit">依已收錄原題整理的作答紀錄。完整保留學生答案；自動批改小計不代表全卷成績。</p>'+ (model.teacher&&model.missing.length?'<p class="exam-limit">教師測試導出：本份含未作答分題，未作答部分不作自動評分。</p>':'')+'</header><div class="exam-totals"><p>'+summary+'</p><p>教師批改部分：<span class="exam-blank" aria-label="教師批改小計"></span>分　　全份總分：<span class="exam-blank" aria-label="全份總分"></span> / '+model.total+'分</p></div>'+originals+'<section class="exam-answers"><h2>題目及作答</h2>'+model.articles.map(a=>'<section class="exam-article"><h2>'+E(a.title)+'</h2>'+model.rows.filter(r=>r.q.exerciseId===a.id).map(r=>questionHTML(r,sourceHTML)).join('')+'</section>').join('')+'</section></article>';
 }
+function referenceHTML(q){
+ const list=items=>'<ul>'+items.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul>';
+ return q.answerParts.map(p=>{
+  const o=q.official.find(o=>o.key===p.key)||{},limit=C.answerLimit(p);
+  let answers=o.answers||[];
+  if(p.kind==='choice')answers=(p.acceptedAnswers?.length?p.acceptedAnswers:[C.choiceValues(p,p.answer)]).map(set=>set.map(v=>{const c=p.choices.find(c=>c.value===v);return c&&c.text!==v?v+' '+c.text:v;}).join('、'));
+  const examples=(o.examples||[]).filter(s=>s.score===p.marks);
+  return '<section class="teacher-answer-part" data-reference-answer="'+E(p.key)+'"><h4>'+E(p.label)+'（'+p.marks+'分）</h4>'+(limit?'<p class="exam-limit">'+E(limit.text)+'</p>':'')+(p.answerVerified===false?'<p class="context-note">客觀答案尚未核實，以下僅供參考。</p>':'')+(answers.length?'<p><strong>'+(p.kind==='choice'?'答案':'參考答案／可接受方向')+'</strong></p>'+list(answers):'')+examples.map(s=>'<div class="teacher-full-example"><p><strong>滿分例答（'+s.score+'分）</strong></p><p>'+E(s.text)+'</p></div>').join('')+((o.criteria||[]).length?'<p><strong>評分準則</strong></p>'+list(o.criteria):'')+((o.bands||[]).length?'<p><strong>評分等級</strong></p>'+list(o.bands.map(b=>b.score+'分'+(b.label?'（'+b.label+'）':'')+'：'+b.text)):'')+(!answers.length&&!examples.length&&!(o.criteria||[]).length?'<p>暫未收錄答案，請教師核對原卷。</p>':'')+'</section>';
+ }).join('');
+}
+function answerKeyHTML(model,meta={}){
+ if(!model.teacher||!model.questions.length)return '';
+ return '<article class="exam-paper exam-answer-key"><header class="exam-paper-header"><p>閱讀教練 ReadingCoach · 教師用</p><h1>'+model.questions[0].year+'年 DSE 中文閱讀 · 答案表</h1><p>已收錄題目：第'+model.questions.map(q=>q.number).join('、')+'題　共'+model.total+'分</p><p>導出日期：'+E(meta.date||'')+'</p><p class="exam-limit">依網站已收錄範圍，按原題號及分題順序列出。未收錄部分不在此表內；開放題可接受其他符合準則的答案。</p></header>'+model.questions.map(q=>'<section class="teacher-key-question" data-key-question="'+E(q.id)+'"><h3>第'+q.number+'題（'+q.marks+'分）</h3><p class="exam-prompt">'+E(q.prompt)+'</p>'+referenceHTML(q)+'</section>').join('')+'</article>';
+}
 function prepareTables(host){
  const maxHeight=254*96/25.4,oversized=[];let moved=0;
  for(const block of host.querySelectorAll('.exam-table-block')){
@@ -84,5 +98,5 @@ function prepareTables(host){
  }
  return{moved,oversized};
 }
-return{questionsFor,answered,missing,assessment,build,paperHTML,solidBlanks,prepareTables};
+return{questionsFor,answered,missing,assessment,build,paperHTML,referenceHTML,answerKeyHTML,solidBlanks,prepareTables};
 });

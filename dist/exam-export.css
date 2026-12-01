@@ -72,3 +72,13 @@
  .exam-originals+.exam-answers{break-before:page}.exam-passage+.exam-passage,.exam-article+.exam-article{break-before:page}
  .export-missing{border:1px solid black;background:white}
 }
+
+.teacher-direct-answers{margin:16px 0;padding:16px;border:1px solid #b9c9c0;border-radius:12px;background:#fff}
+.teacher-direct-answers>summary{cursor:pointer;font-weight:700;min-height:32px}
+.teacher-direct-answers .teacher-key-link{margin:12px 0}
+.teacher-answer-part{padding:2mm 0 3mm;border-bottom:.5pt solid #bbb;overflow-wrap:anywhere}
+.teacher-answer-part p,.teacher-answer-part li{white-space:pre-wrap}
+.teacher-answer-part ul{padding-left:1.5em}
+.teacher-answer-part h4{font-weight:700}
+.teacher-full-example{border-left:2px solid #999;padding-left:3mm}
+@media print{.teacher-key-question h3,.teacher-answer-part h4{break-after:avoid}.teacher-answer-part li{orphans:3;widows:3}}
