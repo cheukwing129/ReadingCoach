@@ -1,18 +1,18 @@
 {
   "year": 2021,
   "verifiedAt": "2026-12-01",
-  "scope": "乙部第8至10題，共17分；第11至22題待後續批次",
+  "scope": "乙部第8至12題，共25分；第13至22題待後續批次",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
   "completedQuestions": [
     8,
     9,
-    10
+    10,
+    11,
+    12
   ],
   "pendingQuestions": [
-    11,
-    12,
     13,
     14,
     15,
@@ -57,7 +57,14 @@
         "file": "mark2.pdf",
         "pages": [
           2,
-          3
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
         ]
       },
       {
@@ -71,14 +78,14 @@
       }
     ],
     "sourceTextLayer": false,
-    "numberedLongExamples": 9,
-    "shortClassificationTables": 4,
-    "shortNumberedEntries": 41,
+    "numberedLongExamples": 21,
+    "shortClassificationTables": 5,
+    "shortNumberedEntries": 63,
     "sourceUnderlinesPreservedAsMetadata": true
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2021-batch1.json",
-    "sha256": "9bcb765c51ac152890ee12238f8d01cc3b25236ccaabb11f24dec6a6b921d398"
+    "path": "docs/marking/transcripts/2021-batch2.json",
+    "sha256": "c7c22d7f358ccba8ac9894cb4aeec0e0bd914ceb23de2433322715e22330f577"
   },
   "images": 0,
   "imageManifest": [],
@@ -110,6 +117,31 @@
         0,
         0
       ]
+    },
+    {
+      "question": 11,
+      "blocks": 40,
+      "examples": 12,
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 12,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
     }
   ]
 }
