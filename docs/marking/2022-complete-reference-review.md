@@ -105,3 +105,5 @@
 重建：primary runtime Python scripts/build-2022-marking-batch4.py SOURCE_DIR（mark4.pdf、brief4.pdf、objective.pdf）；須在前三批既有成果上續接。純文字彙整dist/marking/2022/reference-text.txt已重建，Word排版延後，沒有不存在的Word下載。兩公開入口版本20261201-2022-complete-text。
 
 下一年2021：先檢查遠端與已有修改、盤點來源，再按篇章／合理題量分批核對，繼續只保留轉換文字與表格。2022不得重複標為未完成。
+
+第四批已發布main 94d8328f78e3bf880f3ddcedf117ae1231cb4344；遠端tree a53c5f6c99ac101d00883f000ac911de57d27968與本地驗證版一致。Cloudflare Pages check run 142667231007 completed／success（Deployed successfully）。正式網站首頁、2022參考庫JS及reference-text.txt的SHA-256均與本地一致，並再確認正式入口使用的20261201-2022-complete-text依賴URL已是新參考庫。資料status=complete、已完成第7–23題、81份書面原例、wordAvailable=false。下一年2021，繼續文字交付。
