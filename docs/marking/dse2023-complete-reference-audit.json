@@ -1,0 +1,859 @@
+{
+  "year": 2023,
+  "verifiedAt": "2026-12-01",
+  "scope": "乙部第9至13題；第14至25題待後續批次",
+  "status": "partial",
+  "completedQuestions": [
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "pendingQuestions": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "wordAvailable": false,
+  "sources": [
+    {
+      "file": "mark2.pdf",
+      "fileId": "1HJ9ffj51ddh2K_oqs183cTmIS1QU7QRf",
+      "url": "https://drive.google.com/file/d/1HJ9ffj51ddh2K_oqs183cTmIS1QU7QRf/view",
+      "sha256": "7ea5b341d89ab2c0e21139ef26c1984e92a40a3c6e3cae3b89ea839b40c62476",
+      "bytes": 867213,
+      "pages": 11
+    },
+    {
+      "file": "brief2.pptx",
+      "fileId": "1EtNUGg3w-2sbEM4l3dkEc0p-3yBa6Wo3",
+      "url": "https://drive.google.com/file/d/1EtNUGg3w-2sbEM4l3dkEc0p-3yBa6Wo3/view",
+      "sha256": "3866d7be85c1a9c17356df8a7c3943249de093176b02419d8ec862327503e219",
+      "bytes": 4542540,
+      "slides": 87
+    },
+    {
+      "file": "teacher.pdf",
+      "fileId": "1q2sCwaMDfEAo5anl0L1rbMQdSgmZR0-t",
+      "url": "https://drive.google.com/file/d/1q2sCwaMDfEAo5anl0L1rbMQdSgmZR0-t/view",
+      "sha256": "eaa4efef72fc7acad30700575cef074833b9d581fd7a48be62a641627bf6d6ea",
+      "bytes": 6601575,
+      "pages": 122
+    },
+    {
+      "file": "objective.pdf",
+      "fileId": "1NRcnkP74dpXmm2enYqCWNfxO2GyOMJzD",
+      "url": "https://drive.google.com/file/d/1NRcnkP74dpXmm2enYqCWNfxO2GyOMJzD/view",
+      "sha256": "a2481d5d42c2fee5adfd82925164b1e31c98594c16e53b2255b0fa0e833ae37f",
+      "bytes": 69343,
+      "pages": 1
+    },
+    {
+      "file": "qab.pdf",
+      "fileId": "1DUqyOsHX3YX6xb77mBbFxYFIuN41Z2Ml",
+      "url": "https://drive.google.com/file/d/1DUqyOsHX3YX6xb77mBbFxYFIuN41Z2Ml/view",
+      "sha256": "079b11f301ada9e662e6936ab7ed0e3e886e5965314050daa30157b2605405d1",
+      "bytes": 580644,
+      "pages": 12
+    }
+  ],
+  "derivedSources": [
+    {
+      "file": "brief2.pdf",
+      "from": "brief2.pptx",
+      "method": "LibreOffice PDF conversion; one page per slide",
+      "pages": 87,
+      "sha256": "9a837f349b81e6433951fb8540e8afeea7e3f9b8f707e0b5f5cd9746dd98fe35"
+    }
+  ],
+  "questions": [
+    {
+      "question": 9,
+      "group": null,
+      "blocks": 0,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 10,
+      "group": 2,
+      "blocks": 60,
+      "examples": 7,
+      "scores": [
+        4,
+        3,
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "question": 11,
+      "group": 2,
+      "blocks": 33,
+      "examples": 9,
+      "scores": [
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 12,
+      "group": 2,
+      "blocks": 54,
+      "examples": 6,
+      "scores": [
+        4,
+        3,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "question": 13,
+      "group": null,
+      "blocks": 0,
+      "examples": 0,
+      "scores": []
+    }
+  ],
+  "images": 119,
+  "imageManifest": [
+    {
+      "file": "teacher.pdf",
+      "page": 44,
+      "image": "marking/2023/teacher-044.webp",
+      "sha256": "16ed2c712917769b4181a8131e32c94e97c0a0a731b0b70ef5c1f8b0ce132833"
+    },
+    {
+      "file": "objective.pdf",
+      "page": 1,
+      "image": "marking/2023/objective-001.webp",
+      "sha256": "449397da266c9ddf097d55c7d8fe35ebe6ffb6b9f6a58981945522800273e318"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 2,
+      "image": "marking/2023/mark2-002.webp",
+      "sha256": "6020f7e3feaec27bc711999a8ebd6bdb75f2526a62437347e4f74a8d4af56e5f"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 3,
+      "image": "marking/2023/mark2-003.webp",
+      "sha256": "299ec4675c1a15154eae1e2adc0053c298989eebdd0c740748e7cce49bf8c6fe"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 4,
+      "image": "marking/2023/mark2-004.webp",
+      "sha256": "54ea834514e443db9c5c012609926a9470a04cc4c35da5abfef007277ec54dea"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 5,
+      "image": "marking/2023/mark2-005.webp",
+      "sha256": "5cb284ae8be2622a9d2fc2bb5b26b75f59636e1048d6d3b884d16a02eadc74d5"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 2,
+      "image": "marking/2023/brief2-002.webp",
+      "sha256": "6393d573c122817d336d2c59d6bf3ca3f61a1de4d92aba1e32421af8cb27c5c7"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 3,
+      "image": "marking/2023/brief2-003.webp",
+      "sha256": "b535177f9b00836c227a33c8a51f81bf5ecd12f836f6d73ef157b3bef2532456"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 4,
+      "image": "marking/2023/brief2-004.webp",
+      "sha256": "fdc8e2d08a1901d8d20b0a56d3a147acbe8fc9a0187fbdb58e99f78b263c91b9"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 5,
+      "image": "marking/2023/brief2-005.webp",
+      "sha256": "66c690d172995704ec162d01a33b37d62f3dd36542cd94ffc688626606f2e00f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 6,
+      "image": "marking/2023/brief2-006.webp",
+      "sha256": "063a6a287a0092540902a36138931db2d55a5e10f99ea6f80ee79219b597ec18"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 7,
+      "image": "marking/2023/brief2-007.webp",
+      "sha256": "d59df40d3d4456cca446921417f35fe8701ada3180668340df0fe36f333834ff"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 8,
+      "image": "marking/2023/brief2-008.webp",
+      "sha256": "87868a149d9e3ed19f1f84f23058d30fcdb21a62e0fd8780d0d2d274501fc1f3"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 9,
+      "image": "marking/2023/brief2-009.webp",
+      "sha256": "ecb0b144e9526ecfcc7471f16f7745114ea11c7774c1b77cab2c3bedb369be76"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 10,
+      "image": "marking/2023/brief2-010.webp",
+      "sha256": "5c7cdeb60f669c3cf305cce57bc4050f11662652e9ef799daa289e9a50f84ccf"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 11,
+      "image": "marking/2023/brief2-011.webp",
+      "sha256": "d72b7c7f9fb50c4735b14cdbc34c44b07640fc990d7c799d3ddc19750665a92b"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 12,
+      "image": "marking/2023/brief2-012.webp",
+      "sha256": "b1bda0d2bd5c317bb42ac36a2c876f72e1939428588bfa8cad5f6beef9fe02ef"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 13,
+      "image": "marking/2023/brief2-013.webp",
+      "sha256": "ef6440d1c015ff8954ff79347ac3c90434ecddefa0be06162cb6e0f5a476bf3f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 14,
+      "image": "marking/2023/brief2-014.webp",
+      "sha256": "a0cd6042fcc8b0215d4f348df775a42f74629639c0f06619d5a1d33cdbfc8d8f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 15,
+      "image": "marking/2023/brief2-015.webp",
+      "sha256": "b2ea80051a02e329a31625cd5190d1e577217ed06a124197a1bd6c73a8b77d42"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 16,
+      "image": "marking/2023/brief2-016.webp",
+      "sha256": "824ca659f0eff12594bfc1278f52f3205fd22ee33c4e92fae84eec27ea26691f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 17,
+      "image": "marking/2023/brief2-017.webp",
+      "sha256": "8f9ff6f570532a57f110fbfcc790859d1f072d5b6d90f44e31c1359e27d4a038"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 18,
+      "image": "marking/2023/brief2-018.webp",
+      "sha256": "a8d2a9f5dec229999fb43f61f79d8b738e56ad71e386919341d2d3ee7123c0ec"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 19,
+      "image": "marking/2023/brief2-019.webp",
+      "sha256": "2c3feb22ef0bf7d7581702218ab55ac11bd430cea8776417e54d2eede67ee157"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 20,
+      "image": "marking/2023/brief2-020.webp",
+      "sha256": "d3dbc15317c26e152b3873dcf843a4181fb0a09463d8b48ba99c51a9ad91d56d"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 21,
+      "image": "marking/2023/brief2-021.webp",
+      "sha256": "d60a70605858cc8a410d61c36c29de3b9e5263fe74b7e58008466c69cbd5e25f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 22,
+      "image": "marking/2023/brief2-022.webp",
+      "sha256": "379e21fd87982bd876438fba15e8d4560de598d7bc18e3bbc4d88b9869c7c6fb"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 23,
+      "image": "marking/2023/brief2-023.webp",
+      "sha256": "ca0205bf4e12f5c1d822a6527a7ee5f0ad5d91aedefee3683f43b5ef58ba2542"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 24,
+      "image": "marking/2023/brief2-024.webp",
+      "sha256": "1dda8ac6c94ff4c113249f13603d8bbeaf79422965b024bf782c6235a1dfe98b"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 25,
+      "image": "marking/2023/brief2-025.webp",
+      "sha256": "1ccf41d9e356a91c378dfc5db63f7c7071e270cd2a19c219c266aea2c01c3581"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 26,
+      "image": "marking/2023/brief2-026.webp",
+      "sha256": "781bfade4aaaaa976fe619293e3c620df37916e282c957d76d0cb3cbe0cdde15"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 27,
+      "image": "marking/2023/brief2-027.webp",
+      "sha256": "6f8dc0de368ace7398b510ab5c0e507c97e9cd4752ed203574486484d6d6ff4e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 28,
+      "image": "marking/2023/brief2-028.webp",
+      "sha256": "555249a7fb3ec28790676e0d26b4d288238a5f9a66177fe8d4229733278a37b4"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 29,
+      "image": "marking/2023/brief2-029.webp",
+      "sha256": "44a85e348e57db241848f7ec067e0a8570dbaa9d450636c414e76b6ca08bad8e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 30,
+      "image": "marking/2023/brief2-030.webp",
+      "sha256": "65f2ed6b8eb6fcf0483b393edfe98faf42a9b63fac91fa1b94ddd314f0129f74"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 31,
+      "image": "marking/2023/brief2-031.webp",
+      "sha256": "cd9cfd6413f1c69898ae3cb23e0ba7d327fe0b8975af4c000fd8dad8633ef512"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 32,
+      "image": "marking/2023/brief2-032.webp",
+      "sha256": "8c6729b1c92b6d37b2b9b0c875ac38c51201b744342395252b89a7c78b240670"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 33,
+      "image": "marking/2023/brief2-033.webp",
+      "sha256": "e216fcc7fe8ad0ed2a080ce098afc5802b7e0bc33653bd7c8897ae7692fa9aae"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 34,
+      "image": "marking/2023/brief2-034.webp",
+      "sha256": "40233b496bfb058d77453262de9880aa230a91772c23f9ff6d01c4261b60427e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 35,
+      "image": "marking/2023/brief2-035.webp",
+      "sha256": "bafab36140b0dea7e7810d9332e032f66edebab7d3f3603c0d27657d540f0792"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 49,
+      "image": "marking/2023/teacher-049.webp",
+      "sha256": "27325997a0fdcb55619783a4e2c2da7b9c3aea06fbd999be2bc4201b4f0c4f21"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 50,
+      "image": "marking/2023/teacher-050.webp",
+      "sha256": "a14b7c3a4040b1dc57ec23f0097ab033119e163d80b90bf3e274b9fec9dd2ca9"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 51,
+      "image": "marking/2023/teacher-051.webp",
+      "sha256": "4f7178e121c73ca1b0589d75fcec98b2c0a71d6e3bc1d232f625c73387f8adf3"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 52,
+      "image": "marking/2023/teacher-052.webp",
+      "sha256": "22fc798494010b54d1c73c15dd63d7996ab41503f60a4653627dec7cbae53026"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 53,
+      "image": "marking/2023/teacher-053.webp",
+      "sha256": "02cf91f4557be39606fd3e3a148b104a86da781fec035489d2855e94f7492958"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 54,
+      "image": "marking/2023/teacher-054.webp",
+      "sha256": "cf33f0c4045e7850daa45db18d1d14299cce321c079042d29648e2412169315c"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 55,
+      "image": "marking/2023/teacher-055.webp",
+      "sha256": "f1f7550b9058b4088dffd7c1ed15b8fa47af7e9e1b6f9a3dfef5c527b9552796"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 56,
+      "image": "marking/2023/teacher-056.webp",
+      "sha256": "77980c5bd65363dc64210015aeae9ad744735054188bfc6ed5f6411d543e6223"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 6,
+      "image": "marking/2023/mark2-006.webp",
+      "sha256": "1cb792a8a78314d30015e52f1abef328371bc6dc86bc67c943766d9042aff5b8"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 7,
+      "image": "marking/2023/mark2-007.webp",
+      "sha256": "72d3a1b4d5892554a71f64c95ac66b424bd8c0d81523597556cf66b4cdf3766a"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 8,
+      "image": "marking/2023/mark2-008.webp",
+      "sha256": "748fad20463b6bfcee9183517149d4f2120696701a0223688ceabdb3a3735595"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 36,
+      "image": "marking/2023/brief2-036.webp",
+      "sha256": "4dc6c31eff6204e9151be1ce6e9f1a71c2f39cb15f25811f0b226ba2c8286d93"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 37,
+      "image": "marking/2023/brief2-037.webp",
+      "sha256": "63c130bb518984bb663accd393e0b388e45d88747e9d9eac5c82e614d7ea1ac6"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 38,
+      "image": "marking/2023/brief2-038.webp",
+      "sha256": "8d4cab35aaae8ddec5d3ac8590a815f90f996be44eeab84447a6c6578948634f"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 39,
+      "image": "marking/2023/brief2-039.webp",
+      "sha256": "7af632cc7eed3cee8d638c286ecd2e3a7dfb8b7319ce59e7589c7543935028b3"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 40,
+      "image": "marking/2023/brief2-040.webp",
+      "sha256": "c0262f49b3593b81a70163eaaa6777b9d4f6d04aecdd5d5f90fa4859ae6185c1"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 41,
+      "image": "marking/2023/brief2-041.webp",
+      "sha256": "6ab3e22b75b8c00f86c26951b94ff5105189c734edc150a013e7d30011d33eae"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 42,
+      "image": "marking/2023/brief2-042.webp",
+      "sha256": "297ae1689698ed6026ee5544722de797ad07437d19e1702efd51cc2fe1a695d6"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 43,
+      "image": "marking/2023/brief2-043.webp",
+      "sha256": "d3df69c1503a1558df095d24c1477824db5213b309976f78ab4cd103882d1469"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 44,
+      "image": "marking/2023/brief2-044.webp",
+      "sha256": "0cde890aa054926e2d20c10c31ea8cfd89b609fed47d0d7d170b69fc81f7e548"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 45,
+      "image": "marking/2023/brief2-045.webp",
+      "sha256": "c7c420cfa13351f3d61e9240e79ca12a4c12c11eb4dc709eea0d4d0172ecfdd9"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 46,
+      "image": "marking/2023/brief2-046.webp",
+      "sha256": "20704063ac32f50450f7a24a83842a7609809e41e9e71ef285dc8341292b31a7"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 47,
+      "image": "marking/2023/brief2-047.webp",
+      "sha256": "5391441ac8d8f05fcd1bb380889feba46918bbc1419847efa3ddb75e122bf5d8"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 48,
+      "image": "marking/2023/brief2-048.webp",
+      "sha256": "0d5c70bacb6f25baaab1d95169ed2a5e168d1d4e2b8c2bab77e6759943efe790"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 49,
+      "image": "marking/2023/brief2-049.webp",
+      "sha256": "7259082fd597c8c3f2977f2cf6d1fdc1281acead3485875fcfb7958f42ef648c"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 50,
+      "image": "marking/2023/brief2-050.webp",
+      "sha256": "f68493d93ffc533dca62c230ac9a1da1f1bb07fafec874de6ec14a048b5a1be8"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 51,
+      "image": "marking/2023/brief2-051.webp",
+      "sha256": "c17321f3e33b5e7f6eb95ffc8da3b91f1d3438cb90ad870f04faade02b264096"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 52,
+      "image": "marking/2023/brief2-052.webp",
+      "sha256": "3460324d353b832e52fc00fc0c29623628c2cdf3a80c8268fcab0e29ccd3b6ae"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 53,
+      "image": "marking/2023/brief2-053.webp",
+      "sha256": "28a2dbd7c1dc4b18cd7ad9876acafbdb819827297abcf3089cee9e91fde47804"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 54,
+      "image": "marking/2023/brief2-054.webp",
+      "sha256": "7ec6e684e412237b7bf7b2a68bfc1219292b47381c75aa078f847f47dad8aa07"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 55,
+      "image": "marking/2023/brief2-055.webp",
+      "sha256": "70ee4d2d6a284e4d57215c088d3ac50dc9d332c89c203231555432841fee3069"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 56,
+      "image": "marking/2023/brief2-056.webp",
+      "sha256": "701560eaa45929b06ce0ebf1680f64ddcac1b2a5efe931f038b9cfe34e397584"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 57,
+      "image": "marking/2023/brief2-057.webp",
+      "sha256": "a395a95bbdf670fe37bbf01b6f9e38e7b948ff35838e80b95bd8a6018282ade4"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 58,
+      "image": "marking/2023/brief2-058.webp",
+      "sha256": "7ec1e591b807060dd029fbc2c1fe458b926d17ccc94ce971f3b88f99e43a3f87"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 57,
+      "image": "marking/2023/teacher-057.webp",
+      "sha256": "d0a052f984e1ee90eb861d5ed5d58b10adf3812325629e85fce608ab73cb8e61"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 58,
+      "image": "marking/2023/teacher-058.webp",
+      "sha256": "59090570578ed1f2df7c3ba21bb96e7a189328fd4bb57374e731dada756a3e0f"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 59,
+      "image": "marking/2023/teacher-059.webp",
+      "sha256": "afafd5d12bc9b0fe8ba2535be99a1db2918511caacd3ffa00b0d87fc09334cc9"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 60,
+      "image": "marking/2023/teacher-060.webp",
+      "sha256": "5a4e7dd32e7c8dde85ed466e15a49804fd07da5f8b45db262281db3105725d81"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 61,
+      "image": "marking/2023/teacher-061.webp",
+      "sha256": "13a375c2a5350477f6a243a376134f4d5d067954878737f66e5e9ab9cb056b33"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 62,
+      "image": "marking/2023/teacher-062.webp",
+      "sha256": "f318fcd7e4a10c924f0fe54b198f59fa31af16787a8f5babe03ff75d24bbb799"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 63,
+      "image": "marking/2023/teacher-063.webp",
+      "sha256": "48f64b81efa6e676495790aab7c2f09dd7da2d116d1d4340e9e8eed5b85aad80"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 9,
+      "image": "marking/2023/mark2-009.webp",
+      "sha256": "83de1d6fa4536374176aa4713031e5f726ea01e2c43ad087ea0314e881936910"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 10,
+      "image": "marking/2023/mark2-010.webp",
+      "sha256": "21acb608447f79ee92b18297a5709f6c91f9a3c7a7102cc0f70e68593020af81"
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 11,
+      "image": "marking/2023/mark2-011.webp",
+      "sha256": "c2affcc34e8599f34010c5026e4f367cfec8950b2e32d286215964470f5a9252"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 59,
+      "image": "marking/2023/brief2-059.webp",
+      "sha256": "9a666e2b4b37d641a5afe04920e430287978df66485f7df78bb29e8d11d4789c"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 60,
+      "image": "marking/2023/brief2-060.webp",
+      "sha256": "6168e803249060e38e781e4e4cc9758676f8035e2dd08a9a4897afced6146d7c"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 61,
+      "image": "marking/2023/brief2-061.webp",
+      "sha256": "3254dce7fba7df581c64c5ee661bf24c2531615fd4956541bbe66058991c3d7c"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 62,
+      "image": "marking/2023/brief2-062.webp",
+      "sha256": "79de18164f6a1a6d70428ea1bbabf808132dbdd4d345d1df414ba8743dbd0aeb"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 63,
+      "image": "marking/2023/brief2-063.webp",
+      "sha256": "7415f9dfcbd4cad777bcbe92474797ac9679ae15d6b41aa149f93edce6d2d434"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 64,
+      "image": "marking/2023/brief2-064.webp",
+      "sha256": "ecda7cba9744f61763bc15c7c153dab68e4581e9b5c40d3ee8ccb0122bcbe78c"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 65,
+      "image": "marking/2023/brief2-065.webp",
+      "sha256": "16085f3bc735400a84c6034f29434bf5d6a3079f60a40df2f54a10193d8cffd6"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 66,
+      "image": "marking/2023/brief2-066.webp",
+      "sha256": "ddb8ca23a535a0f3ce17a3acff7c9bbcab8f771e1287fed519f1882f21102842"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 67,
+      "image": "marking/2023/brief2-067.webp",
+      "sha256": "97c4ce20b8fad279220d6458d8e140c3fbc754dbc06d67d19f7e9fae5b85fcc7"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 68,
+      "image": "marking/2023/brief2-068.webp",
+      "sha256": "57ba03e4c76400230dc65700bbef767c0833e56c0bc56bd30b078f4875c54d1d"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 69,
+      "image": "marking/2023/brief2-069.webp",
+      "sha256": "dd6f4fe29ab76920d7af6c9ab38a03290b750697f25179ada8a560ac65129e05"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 70,
+      "image": "marking/2023/brief2-070.webp",
+      "sha256": "d1a28a378d7175f651ceff3d5c7dd6569db8ac9e27e1788385860fdd321c5c02"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 71,
+      "image": "marking/2023/brief2-071.webp",
+      "sha256": "81b319c7c77f8dc40f1368f7aac89f07a7e90af3139938419a7443991f1de990"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 72,
+      "image": "marking/2023/brief2-072.webp",
+      "sha256": "2227601168021d4c1110c06e22a33f8d61a1579a9b1412637c43caa0093a5939"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 73,
+      "image": "marking/2023/brief2-073.webp",
+      "sha256": "e208386fb6627136d03252984d95c1465dbf4d1fd3bced6622d390da27773960"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 74,
+      "image": "marking/2023/brief2-074.webp",
+      "sha256": "1c123fec91fa288ddd8fb239c9fad8e18e810e5ce8cc792b18d603295a70da19"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 75,
+      "image": "marking/2023/brief2-075.webp",
+      "sha256": "a0c41494c0979623b351ce64bc7d28d8228dfc7e21f24498209a47c123f7663e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 76,
+      "image": "marking/2023/brief2-076.webp",
+      "sha256": "7b31aa76a47a9f8c0e9dc7d2f08379fd4637325515da42b2c385ae48981d437e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 77,
+      "image": "marking/2023/brief2-077.webp",
+      "sha256": "e5c85de80224d039d29ac5810cbdf12a255385970bfe38e23b70ec47bfbb0a28"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 78,
+      "image": "marking/2023/brief2-078.webp",
+      "sha256": "7c47468bbe920dbcb5c5cd6067b8d2f3325179530cccedc741f4683494801bbc"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 79,
+      "image": "marking/2023/brief2-079.webp",
+      "sha256": "fddfa30575b718093f12992a2e1ab3b27515567f58e3706ce122b86da5761c2e"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 80,
+      "image": "marking/2023/brief2-080.webp",
+      "sha256": "617e28c2b87b82cf9fe5acb6ef150f125305fbbc732fd73030c2e2bae7950fd9"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 81,
+      "image": "marking/2023/brief2-081.webp",
+      "sha256": "80e08d0d1c07abb6a9363da3baf9f2be681647e3da082a2ca04aab56665d1920"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 82,
+      "image": "marking/2023/brief2-082.webp",
+      "sha256": "cb6fe828f10f5f480093dce4295b0b9d1395de366948a292fdb56b42c38c0dff"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 83,
+      "image": "marking/2023/brief2-083.webp",
+      "sha256": "1c84edd6527fbe4e8793f94300e05b436cbd11992a0d0f2a335f041514d62375"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 84,
+      "image": "marking/2023/brief2-084.webp",
+      "sha256": "4fd35e8426d8331da29e178347c4f6637c3c5e5eb500edb9a2de3fc3886f6f68"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 85,
+      "image": "marking/2023/brief2-085.webp",
+      "sha256": "d57a9edb3b16be75938a81b8137b9c4e0d6e005e110ecd3322e528201a6f8a60"
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 86,
+      "image": "marking/2023/brief2-086.webp",
+      "sha256": "95482afa5acbf95dc6b71d683c22ef3d4c9fd7c5757233fcb2fbd79ad53c775f"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 74,
+      "image": "marking/2023/teacher-074.webp",
+      "sha256": "7e3549ad0616ad45128d93666eb5e103de3e97b29141aa5cbe76b2e6bbb8c066"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 75,
+      "image": "marking/2023/teacher-075.webp",
+      "sha256": "dd30d9ad31924116ba4722243d4ec7ca3d9be73c00530066fd67185ea9263eeb"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 76,
+      "image": "marking/2023/teacher-076.webp",
+      "sha256": "7e427ef06dc9b9b6d4020b4852ea5a0d58d627562056db644af184c528d07033"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 77,
+      "image": "marking/2023/teacher-077.webp",
+      "sha256": "d2bf4e098733270ebf68732b67f81a7ad20c1c18fdaa425fe110da322db1dcde"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 78,
+      "image": "marking/2023/teacher-078.webp",
+      "sha256": "9aacf6b20f0d915fdd2b30d97c3dc432cd4591f767d4cfe1b0ae876edf218223"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 79,
+      "image": "marking/2023/teacher-079.webp",
+      "sha256": "1675512b29146158f41dcfda30a0050dc54dc359f23825706fd0b2eaef80bc29"
+    },
+    {
+      "file": "teacher.pdf",
+      "page": 80,
+      "image": "marking/2023/teacher-080.webp",
+      "sha256": "8f0228937c3c475ccbea41d1b1d1640a25b956bf6e577e132b73129b68a1d4f5"
+    }
+  ],
+  "contentCoverage": "All body CJK character multisets in final PDF pages 2–11 match extracted paragraphs and unique table cells."
+}
