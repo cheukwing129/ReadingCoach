@@ -2,18 +2,18 @@
   "year": 2022,
   "verifiedAt": "2026-12-01",
   "status": "partial",
-  "scope": "乙部第一篇第7至10題，共16分；第11至23題待後續批次",
+  "scope": "乙部第7至14題，共31分；第15至23題待後續批次",
   "completedQuestions": [
     7,
     8,
     9,
-    10
-  ],
-  "pendingQuestions": [
+    10,
     11,
     12,
     13,
-    14,
+    14
+  ],
+  "pendingQuestions": [
     15,
     16,
     17,
@@ -118,6 +118,56 @@
         1,
         0,
         0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 11,
+      "blocks": 29,
+      "examples": 11,
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 12,
+      "blocks": 12,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 13,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 14,
+      "blocks": 36,
+      "examples": 13,
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
         0,
         0
       ]
@@ -295,6 +345,110 @@
       "page": 43
     },
     {
+      "file": "brief2.pdf",
+      "page": 44
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 45
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 46
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 47
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 48
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 49
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 50
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 51
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 52
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 53
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 54
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 55
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 56
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 57
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 58
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 59
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 60
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 61
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 62
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 63
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 64
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 65
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 66
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 67
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 68
+    },
+    {
+      "file": "brief2.pdf",
+      "page": 69
+    },
+    {
       "file": "brief3.pdf",
       "page": 2
     },
@@ -365,6 +519,150 @@
     {
       "file": "brief3.pdf",
       "page": 19
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 20
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 21
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 22
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 23
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 24
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 25
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 26
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 27
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 28
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 29
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 30
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 31
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 32
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 33
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 34
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 35
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 36
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 37
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 38
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 39
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 40
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 41
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 42
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 43
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 44
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 45
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 46
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 47
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 48
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 49
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 50
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 51
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 52
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 53
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 54
+    },
+    {
+      "file": "brief3.pdf",
+      "page": 55
     },
     {
       "file": "objective.pdf",
@@ -493,6 +791,42 @@
     {
       "file": "supplement2.pdf",
       "page": 32
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 33
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 34
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 35
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 36
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 37
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 38
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 39
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 40
+    },
+    {
+      "file": "supplement2.pdf",
+      "page": 41
     }
   ],
   "coverage": [
@@ -541,5 +875,53 @@
       "page": 4,
       "bodyCJKMultisetMatches": true
     }
-  ]
+  ],
+  "batch2Coverage": [
+    {
+      "file": "mark3.pdf",
+      "page": 4,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 5,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 6,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark3.pdf",
+      "page": 7,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 10,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 11,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 12,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 13,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "mark2.pdf",
+      "page": 14,
+      "bodyCJKMultisetMatches": true
+    }
+  ],
+  "batch2Examples": 24
 }
