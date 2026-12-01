@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parent.parent;SRC=Path(sys.argv[1]);T=max((ROOT/'d
 d=json.loads(T.read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 ids={'mark2.pdf':'1BhDr5zFCBUMi3IWv4KhKIfyzJugJrgC1','mark3.pdf':'1bvQVW59IBHw3WlsIYGpW-F2BQFYvgl4z','objective.pdf':'19VZWsDkoIVM3UH5YPusPnc9SjNN1-TwD'}
 d['sources']=[{'file':name,'fileId':id,'url':f'https://drive.google.com/file/d/{id}/view','sha256':sha(SRC/name),'bytes':(SRC/name).stat().st_size,'pages':len(fitz.open(SRC/name))} for name,id in ids.items()]
-d['generalPrinciples'].insert(0,'以下為第三組一般原則，本批適用第10(ii)題；第9題另按第二組的專題規則評閱，本題不扣冗餘答案分；第11題亦依第二組專題規則獨立評閱。')
+d['generalPrinciples'].insert(0,'以下為第三組一般原則，本批適用第10(ii)及第14題；第9題另按第二組的專題規則評閱，本題不扣冗餘答案分；第11題亦依第二組專題規則獨立評閱。')
 assert [e['score'] for e in d['questions']['dse2021-q10']['examples']]==[3,3,2,2,2,1,1,0,0]
 assert sum(len(r['examples']) for r in d['questions'].values())==d['verification']['numberedLongExamples']
 assert sum(b['kind']=='table' for b in d['questions']['dse2021-q9']['blocks'])==4
