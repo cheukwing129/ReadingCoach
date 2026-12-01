@@ -120,3 +120,5 @@
 386項測試全部通過，涵蓋所有例答分數、各段／儲存格／評語的HTML保留、合併表格、客觀答案、全年度完成狀態、無原頁圖片、Word延後及2024–2026回歸。沒有宣稱本批完成瀏覽器老師模式互動或列印版面驗證。
 
 重建本批：primary runtime Python scripts/build-2023-marking-batch3.py SOURCE_DIR（mark4.docx、brief4.pptx、teacher.pdf）。下一個年份：2022；先核對現有進度及來源後分批收錄，繼續只保留轉換文字，Word排版統一處理。
+
+第三批已發布main 8d5c160d6cc905d00776796a76d1deef8fe4c3fc，Cloudflare Pages check run 142648991617 completed／success（Deployed successfully）。正式網站首頁、完整參考庫JS及reference-text.txt的SHA-256均與本地已驗證版本一致；正式參考庫status=complete、17題、58份長答、wordAvailable=false。本輪未作瀏覽器互動或Word排版驗證。下一步2022，保持文字交付。
