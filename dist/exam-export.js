@@ -85,7 +85,7 @@ function referenceData(questions){return questions.length?REFERENCES.find(ref=>q
 function availableReferenceData(questions){return REFERENCES.find(ref=>questions.length&&questions.every(q=>q.year===undefined||q.year===ref?.year)&&questions.some(q=>ref?.questions?.[q.id]));}
 function hasReference(questions){return Boolean(availableReferenceData(questions));}
 function referenceCoverageHTML(questions){
- const ref=availableReferenceData(questions);if(!ref||ref.status!=='partial')return '';
+ const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
  const completed=questions.filter(q=>ref.questions[q.id]).map(q=>q.number),pending=questions.filter(q=>!ref.questions[q.id]).map(q=>q.number);
  return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+'Word 排版稍後統一處理。</p>';
 }
