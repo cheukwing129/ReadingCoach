@@ -1,10 +1,10 @@
 (function(root,factory){
- const api=factory(typeof module==='object'&&module.exports?require('./self-study-core.js'):root.SelfStudyCore,typeof module==='object'&&module.exports?require('./dse2026-marking-reference.js'):root.ReadingCoachMarking2026,typeof module==='object'&&module.exports?require('./dse2025-marking-reference.js'):root.ReadingCoachMarking2025,typeof module==='object'&&module.exports?require('./dse2024-marking-reference.js'):root.ReadingCoachMarking2024,typeof module==='object'&&module.exports?require('./dse2023-marking-reference.js'):root.ReadingCoachMarking2023,typeof module==='object'&&module.exports?require('./dse2022-marking-reference.js'):root.ReadingCoachMarking2022);
+ const api=factory(typeof module==='object'&&module.exports?require('./self-study-core.js'):root.SelfStudyCore,typeof module==='object'&&module.exports?require('./dse2026-marking-reference.js'):root.ReadingCoachMarking2026,typeof module==='object'&&module.exports?require('./dse2025-marking-reference.js'):root.ReadingCoachMarking2025,typeof module==='object'&&module.exports?require('./dse2024-marking-reference.js'):root.ReadingCoachMarking2024,typeof module==='object'&&module.exports?require('./dse2023-marking-reference.js'):root.ReadingCoachMarking2023,typeof module==='object'&&module.exports?require('./dse2022-marking-reference.js'):root.ReadingCoachMarking2022,typeof module==='object'&&module.exports?require('./dse2021-marking-reference.js'):root.ReadingCoachMarking2021);
  if(typeof module==='object'&&module.exports)module.exports=api;else root.ReadingCoachExamExport=api;
-})(typeof window!=='undefined'?window:globalThis,function(C,FULL,FULL25,FULL24,FULL23,FULL22){
+})(typeof window!=='undefined'?window:globalThis,function(C,FULL,FULL25,FULL24,FULL23,FULL22,FULL21){
 'use strict';
 const E=C.escapeHTML;
-const REFERENCES=[FULL,FULL25,FULL24,FULL23,FULL22];
+const REFERENCES=[FULL,FULL25,FULL24,FULL23,FULL22,FULL21];
 function questionsFor(data,scope){
  return data.questions.filter(q=>scope.kind==='year'?q.year===scope.year:scope.kind==='article'&&q.exerciseId===scope.id).sort((a,b)=>a.number-b.number);
 }
@@ -97,10 +97,10 @@ function completeReferenceHTML(q){
   if(b.examples||b.rows[0]?.[1]?.text==='答案舉隅')return '<div class="reference-all-examples">'+(b.examples||r.examples).map(e=>'<section class="reference-example" data-source-example="'+q.id+':'+(e.id||e.index)+'"><h4>原例 '+e.index+' · '+E(e.band.replace(/\n/g,''))+'</h4><p class="reference-source-text">'+sourceText(e.text)+'</p><p class="reference-source-comment"><strong>原評語</strong><br>'+sourceText(e.comment)+'</p></section>').join('')+'</div>';
   return '<div class="exam-table-block"><table class="exam-table reference-source-table"><tbody>'+b.rows.map((row,i)=>'<tr>'+row.map(c=>'<'+(i===0?'th':'td')+' colspan="'+c.colSpan+'" rowspan="'+c.rowSpan+'">'+sourceText(c.text)+'</'+(i===0?'th':'td')+'>').join('')+'</tr>').join('')+'</tbody></table></div>';
  }).join('');
- return '<section class="teacher-complete-reference" data-complete-reference="'+q.id+'"><h4>完整評分參考</h4>'+(r.notes||[]).map(t=>'<p class="reference-version-note">'+E(t)+'</p>').join('')+(r.blocks.length?'<p class="exam-limit">定稿原文及全部原例照錄，保留原有分數與評語。例答可能含考生誤述，並非每句均可當作正確解讀。</p>'+primary:'<p>本題為客觀題；答案見上方，已轉換的補充說明見下方。</p>')+sourcePagesHTML(r.originalPages,'定稿原稿影像核對')+sourcePagesHTML(r.meetingPages,'閱卷員會議補充及手寫樣本')+sourcePagesHTML(r.teacherPages,'教師會議答案及考生表現')+'</section>';
+ return '<section class="teacher-complete-reference" data-complete-reference="'+q.id+'"><h4>完整評分參考</h4>'+(r.notes||[]).map(t=>'<p class="reference-version-note">'+E(t)+'</p>').join('')+(r.blocks.length?'<p class="exam-limit">評卷參考原文及全部原例照錄，保留原有分數與評語。例答可能含考生誤述，並非每句均可當作正確解讀。</p>'+primary:'<p>本題為客觀題；答案見上方，已轉換的補充說明見下方。</p>')+sourcePagesHTML(r.originalPages,'定稿原稿影像核對')+sourcePagesHTML(r.meetingPages,'閱卷員會議補充及手寫樣本')+sourcePagesHTML(r.teacherPages,'教師會議答案及考生表現')+'</section>';
 }
 function fullReferenceAvailable(questions){return Boolean(referenceData(questions));}
-function generalReferenceHTML(questions){const ref=referenceData(questions)||availableReferenceData(questions);return '<section class="reference-general"><h2>一般評分原則</h2><ul>'+ref.generalPrinciples.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul><p class="exam-limit">下列已核對的原文按題號排列。網頁的學習提示與解析屬教學說明，與定稿原文分開。</p></section>';}
+function generalReferenceHTML(questions){const ref=referenceData(questions)||availableReferenceData(questions);return '<section class="reference-general"><h2>一般評分原則</h2><ul>'+ref.generalPrinciples.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul><p class="exam-limit">下列已核對的原文按題號排列。網頁的學習提示與解析屬教學說明，與原評卷參考分開。</p></section>';}
 function referenceDownloads(questions){const ref=referenceData(questions);return ref&&ref.wordAvailable!==false?'<a class="button secondary" data-reference-word href="'+E(assetURL('worksheets/'+ref.year+'-complete-marking-reference.docx'))+'" download>下載'+ref.year+'完整評分參考 Word</a>':'';}
 
 function referenceHTML(q){

@@ -33,6 +33,6 @@ test('2024 Word downloads, local browser globals and both deployment entry point
  assert.match(X.completeReferenceHTML({id:'dse2024-q27'}),/最高可入中品/);
  for(const entry of ['index.html','dist/index.html']){
   const html=fs.readFileSync(path.join(root,entry),'utf8');
-  assert.ok(html.indexOf('dse2024-marking-reference.js')<html.indexOf('exam-export.js'));assert.match(html,/20261201-202[23]-(?:reference-batch\d+|text-only|complete-text)/);
+  assert.ok(html.indexOf('dse2024-marking-reference.js')<html.indexOf('exam-export.js'));assert.match(html,/20261201-202[123]-(?:reference-batch\d+|text-only|complete-text)/);
  }
 });

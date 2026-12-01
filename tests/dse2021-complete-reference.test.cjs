@@ -1,0 +1,44 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
+const R=require('../dist/dse2021-marking-reference.js'),X=require('../dist/exam-export.js'),root=path.resolve(__dirname,'..'),c={window:{}};
+for(const f of ['dse2021-data.js','dse2021-classical-data.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'dist',f),'utf8'),c);
+const qs=JSON.parse(JSON.stringify([...c.window.COACH_DSE2021_DATA.questions,...c.window.COACH_DSE2021_CLASSICAL_DATA.questions])),q=n=>qs.find(q=>q.number===n),norm=s=>String(s||'').replace(/[\uE000-\uF8FF]/g,'•').replace(/\s/g,'');
+test('2021 scanned first batch retains all nine original long examples and mixed objective marks',()=>{
+ assert.deepEqual(Object.keys(R.questions),[8,9,10].map(n=>'dse2021-q'+n));
+ assert.equal(R.questions['dse2021-q8'].objectiveAnswer,q(8).answerParts[0].answer);
+ assert.deepEqual(R.questions['dse2021-q10'].objectiveAnswers,q(10).answerParts.filter(p=>p.kind==='choice').map(p=>p.answer));
+ const e=R.questions['dse2021-q10'].examples;assert.deepEqual(e.map(e=>e.score),[3,3,2,2,2,1,1,0,0]);assert.deepEqual(e.map(e=>e.index),Array.from({length:9},(_,i)=>i+1));assert.equal(q(10).marks,7);
+});
+test('2021 four short-answer tables retain distinct zero-score categories and mixed-answer policy',()=>{
+ const r=R.questions['dse2021-q9'],tables=r.blocks.filter(b=>b.kind==='table');assert.equal(tables.length,4);
+ for(const t of tables){assert.equal(t.rows[0][2].colSpan,2);assert.equal(t.rows[0][0].rowSpan,2);assert.deepEqual(t.rows[1].map(c=>c.text),['錯誤答案','不給分答案']);}
+ const a=norm(JSON.stringify(r.blocks));for(const s of ['如包含錯誤答案，給0分','如只混雜不完備或不給分的答案，選取高分','本題不扣冗餘答案分','答案多於四個字不給分'])assert.ok(a.includes(s));
+ assert.match(tables[0].rows[2][2].text,/醜陋／憔悴/);assert.match(tables[0].rows[2][3].text,/鄉下姑娘／面容慘澹/);
+ assert.match(tables[2].rows[2][0].text,/鍥而不捨/);assert.match(tables[3].rows[2][0].text,/肅然起敬/);assert.ok(tables[0].sourceUnderlines.includes('她的形象是'));
+});
+test('2021 every reviewed paragraph, table cell, original example and comment survives HTML exactly once',()=>{
+ for(const [id,r]of Object.entries(R.questions)){
+ const html=X.completeReferenceHTML({id}),plain=html.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
+ const ids=[...html.matchAll(/data-source-example="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,r.examples.length);assert.equal(new Set(ids).size,ids.length);
+ for(const b of r.blocks){const ts=b.kind==='paragraph'?[b.text]:b.examples?b.examples.flatMap(e=>[e.text,e.comment]):b.rows.flatMap(row=>row.map(c=>c.text));for(const t of ts)assert.ok(norm(plain).includes(norm(t)),id+' '+t.slice(0,30));}
+ assert.doesNotMatch(html,/<img/);
+ }
+});
+test('2021 scoring directions, shared comments and redundant-text deduction are retained',()=>{
+ const r=R.questions['dse2021-q10'],s=norm(X.completeReferenceHTML(q(10)));
+ assert.ok(s.includes('任一個方向分析'));assert.ok(s.includes('錯誤理解作者對人生的看法，整題不給分'));
+ assert.ok(s.includes('1+2分'));assert.ok(s.includes('1+1分'));assert.ok(s.includes('1+1-1=1分'));
+ assert.equal(r.examples[5].comment,r.examples[6].comment);assert.equal(r.examples[7].comment,r.examples[8].comment);assert.ok(r.examples[6].sourceUnderlines[0].includes('鄉下女孩'));
+ assert.match(R.generalPrinciples[0],/第9題另按第二組/);
+});
+test('2021 partial-year coverage exposes complete teacher text without images or deferred Word downloads',()=>{
+ assert.equal(X.hasReference(qs),true);assert.equal(X.fullReferenceAvailable(qs),false);assert.equal(X.fullReferenceAvailable(qs.filter(q=>q.number<=10)),true);assert.equal(X.referenceDownloads(qs),'');assert.equal(X.hasReferenceImages(qs),false);assert.equal(X.completeReferenceHTML(q(11)),'');
+ const html=X.answerKeyHTML({teacher:true,questions:qs,total:56,scope:{kind:'year'}});assert.match(html,/第8、9、10題已核對/);assert.match(html,/第11、12、13、14、15、16、17、18、19、20、21、22題仍使用原有學習參考/);assert.match(html,/Word 排版稍後統一處理/);assert.equal((html.match(/data-complete-reference=/g)||[]).length,3);
+ assert.equal(fs.readdirSync(path.join(root,'dist/marking/2021')).some(f=>/\.(webp|png|jpg)$/.test(f)),false);assert.ok(fs.readFileSync(path.join(root,'dist/marking/2021/reference-text.txt'),'utf8').includes('刮目相看'));
+ for(const y of [2024,2025,2026])assert.match(X.referenceDownloads([{id:'dse'+y+'-q9',year:y}]),new RegExp(y+'-complete-marking-reference\\.docx'));
+});
+test('2021 provenance records scan review rather than claiming extracted-text equality',()=>{
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2021-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[8,9,10]);assert.deepEqual(a.pendingQuestions,Array.from({length:12},(_,i)=>11+i));assert.equal(a.verification.sourceTextLayer,false);assert.match(a.verification.method,/visual/);assert.equal(a.verification.visuallyReviewedPages.flatMap(p=>p.pages).length,6);assert.equal(a.images,0);
+ const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,a.transcript.path))).digest('hex');assert.equal(hash,a.transcript.sha256);
+ assert.equal(a.verification.shortNumberedEntries,41);
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2021-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261201-2021-reference-batch1/);}
+});
