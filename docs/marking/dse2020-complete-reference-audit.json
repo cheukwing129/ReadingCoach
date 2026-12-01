@@ -1,17 +1,17 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至10題，共17分；第11至23題待後續批次",
+  "scope": "乙部第8至11題，共23分；第12至23題待後續批次",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
   "completedQuestions": [
     8,
     9,
-    10
+    10,
+    11
   ],
   "pendingQuestions": [
-    11,
     12,
     13,
     14,
@@ -41,6 +41,14 @@
       "sha256": "a2155faacc47da56bb56acc1a34df9e0db053faa1a27818c3c587d4a32d53569",
       "bytes": 79531,
       "pages": 1
+    },
+    {
+      "file": "final3.pdf",
+      "fileId": "1M2LBiIe_N21E_m4JNj1Zx8wfuSpOSSGS",
+      "url": "https://drive.google.com/file/d/1M2LBiIe_N21E_m4JNj1Zx8wfuSpOSSGS/view",
+      "sha256": "fc2da5e4200a05bcfe545f9cb47dbe9a18048dc405e9e754818466a89902a71f",
+      "bytes": 824646,
+      "pages": 11
     }
   ],
   "verification": {
@@ -56,14 +64,23 @@
           5,
           6
         ]
+      },
+      {
+        "file": "final3.pdf",
+        "pages": [
+          2,
+          3,
+          4,
+          5
+        ]
       }
     ],
-    "numberedLongExamples": 28,
+    "numberedLongExamples": 45,
     "sourceContinuationPreserved": true
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch1.json",
-    "sha256": "c7899ce4926c5de854ecac109caeaa86a4c6898e6658fae3e99410e5a42494b5"
+    "path": "docs/marking/transcripts/2020-batch2.json",
+    "sha256": "ce68d8a7775475748fb9da05fefbbd7641c26ed9fa2bee478ad2fe0490ded024"
   },
   "coverage": [
     {
@@ -99,6 +116,34 @@
       "page": 6,
       "yMin": 30,
       "yMax": 348.015625,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final3.pdf",
+      "page": 2,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final3.pdf",
+      "page": 3,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final3.pdf",
+      "page": 4,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true
+    },
+    {
+      "file": "final3.pdf",
+      "page": 5,
+      "yMin": 30,
+      "yMax": 152.50564575195312,
       "bodyCJKMultisetMatches": true
     }
   ],
@@ -147,6 +192,30 @@
         2,
         1,
         2,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 11,
+      "blocks": 37,
+      "examples": 17,
+      "scores": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1,
         1,
         0,
         0,
