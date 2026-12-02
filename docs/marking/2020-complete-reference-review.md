@@ -274,3 +274,16 @@ dist/marking/2020/reference-text.txt：49abce5b1be0967024423d127b79b897d85343272
 下一批第16題核卷樣本A–F，從樣本PDF第5頁下半起；其後第17題及其他會議資料。第8題4處、第10題17處、本題4處手寫待辨保留原標示，不自行補寫。Word排版延後，無原頁圖片。
 
 本批424項測試全部通過：六份原分數／來源頁碼、每份2×10格及空格標點、格外旁插與覆寫、F原印1手改0和定稿f仍1的區別、四處待辨可見、原例經HTML保留、累計25處待辨與3份人工稿雜湊、既有年份回歸。重跑合併腳本後audit雜湊相同，無重複累加；原第13題十例及blocks保持不變，其餘各題JSON逐題不變。git diff --check通過，未作瀏覽器互動或列印版面測試。
+
+
+## 第十一批發布驗收
+
+已發布main 7de9c220aab310884353eb4465dc9d53871c2607，tree aa4d7cf71178d2ef6b9d6761dd0a4ad43c4b6766與本地已驗證版本完全一致。正式首頁、實際入口版本20261202-2020-reference-batch11的2020參考庫、exam-export.js、self-study-app.js及reference-text.txt均已下載，與本地SHA-256全部相同，證實正式站已部署本批內容。GitHub公開check-runs查詢回403，連接器combined status只有空statuses，未取得check ID，故不聲稱CI check已確認成功；正式站檔案驗收已完成。
+
+index.html：676cffa3b3a2ed80e0f3c7708de63343ca29974ab460f01b46c6a0a376fa5a77
+dist/dse2020-marking-reference.js：a8313379e437124e23b2164a0e4e9386671590a432ca7ed8b6090a8abf8296b5
+dist/exam-export.js：748d9775c649cd95da77a5ea2341a0b42210e102975f85530377ee694fb2fd17
+dist/self-study-app.js：caf0f576e391e41f5f3a020e8886e09efff55c9b99056f4338ce28f6a71aa6b8
+dist/marking/2020/reference-text.txt：ee5c2c75991f9b379b7607bd6320ade31537a52723aca2faa5c09cbf41d01379
+
+第13題A–F及原分數1、1、2、0、1、0已上線，F手改0和定稿f仍1的區別完整保留。424項測試通過；新增C一字及E三處刪改共4處待辨，累計25處，均逐處明示。定稿162份不變，核卷樣本共24份（含待辨／部分轉錄），下一批第16題核卷樣本A–F。Word排版延後。
