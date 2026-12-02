@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至20題，共55分；第21至23題待後續批次",
+  "scope": "乙部第8至23題定稿及客觀答案，共63分；獨立核卷樣本與補充資料待收錄",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -18,13 +18,12 @@
     17,
     18,
     19,
-    20
-  ],
-  "pendingQuestions": [
+    20,
     21,
     22,
     23
   ],
+  "pendingQuestions": [],
   "sources": [
     {
       "file": "final2.pdf",
@@ -83,16 +82,24 @@
           4,
           5,
           6,
-          7
+          7,
+          8,
+          9,
+          10,
+          11
         ]
       }
     ],
-    "numberedLongExamples": 140,
-    "sourceContinuationPreserved": true
+    "numberedLongExamples": 162,
+    "sourceContinuationPreserved": true,
+    "pendingSupplementSources": [
+      "第二組獨立樣本試卷及核分小組表",
+      "早期評卷稿及其他會議補充／教師報告，待盤點差異"
+    ]
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch7.json",
-    "sha256": "66931c5b1c8e15f43aa39afcf68a64ff24f5247e80342f2aa1496714d2b8a8da"
+    "path": "docs/marking/transcripts/2020-batch8.json",
+    "sha256": "8faef0831704b0e6ca8e2fa003e17afd4d87ead7b48565ca22e60b19c5324243"
   },
   "coverage": [
     {
@@ -277,6 +284,46 @@
       "yMax": 811.9199829101562,
       "bodyCJKMultisetMatches": true,
       "batch": 7
+    },
+    {
+      "file": "final3.pdf",
+      "page": 8,
+      "yMin": 30,
+      "yMax": 569.8255615234375,
+      "bodyCJKMultisetMatches": true,
+      "batch": 8
+    },
+    {
+      "file": "final3.pdf",
+      "page": 8,
+      "yMin": 569.8255615234375,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 8
+    },
+    {
+      "file": "final3.pdf",
+      "page": 9,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 8
+    },
+    {
+      "file": "final3.pdf",
+      "page": 10,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 8
+    },
+    {
+      "file": "final3.pdf",
+      "page": 11,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 8
     }
   ],
   "images": 0,
@@ -505,6 +552,48 @@
     },
     {
       "question": 20,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
+    },
+    {
+      "question": 21,
+      "blocks": 12,
+      "examples": 10,
+      "scores": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 22,
+      "blocks": 28,
+      "examples": 12,
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 23,
       "blocks": 1,
       "examples": 0,
       "scores": []

@@ -3,7 +3,7 @@ const R=require('../dist/dse2020-marking-reference.js'),X=require('../dist/exam-
 for(const f of ['dse2020-data.js','dse2020-classical-data.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'dist',f),'utf8'),c);
 const qs=JSON.parse(JSON.stringify([...c.window.COACH_DSE2020_DATA.questions,...c.window.COACH_DSE2020_CLASSICAL_DATA.questions])),q=n=>qs.find(q=>q.number===n),norm=s=>String(s||'').replace(/[\uE000-\uF8FF]/g,'•').replace(/\s/g,'');
 test('2020 Q8 retains both sets of nine source examples, segmentation alternatives and inline point annotations',()=>{
- assert.deepEqual(Object.keys(R.questions),[8,9,10,11,12,13,14,15,16,17,18,19,20].map(n=>'dse2020-q'+n));const r=R.questions['dse2020-q8'];assert.equal(r.examples.length,18);
+ assert.deepEqual(Object.keys(R.questions),[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23].map(n=>'dse2020-q'+n));const r=R.questions['dse2020-q8'];assert.equal(r.examples.length,18);
  assert.deepEqual(r.examples.filter(e=>e.part==='iv').map(e=>e.score),[3,3,3,2,2,2,2,0,0]);assert.deepEqual(r.examples.filter(e=>e.part==='v').map(e=>e.score),[3,3,3,3,2,2,2,1,0]);
  const s=norm(X.completeReferenceHTML(q(8)));for(const t of ['第1至2段','第3至7╱8段','第8╱9至12段','若第8.(i)題答案錯誤或未有作答，仍須評改本分題','傷感(-1)','報夢的目的(1)而感到迷茫(0)','原h例1-1=0'])assert.ok(s.includes(t),t);
  assert.deepEqual(r.examples.find(e=>e.index==='iv-g').sourceUnderlines,['引入下文，回想寡言的父親掛念大陸老家。']);assert.equal(q(8).marks,9);
@@ -21,12 +21,12 @@ test('2020 every paragraph, original example, annotation and source classificati
  for(const b of r.blocks){const ts=b.kind==='paragraph'?[b.text]:b.examples?b.examples.flatMap(e=>[e.text,e.comment,e.band]):b.rows.flatMap(row=>row.map(c=>c.text));for(const t of ts)assert.ok(norm(plain).includes(norm(t)),id+' '+t.slice(0,30));}assert.doesNotMatch(html,/<img/);
  }
 });
-test('2020 coverage remains partial and provenance distinguishes native extraction from 2021 scan transcription',()=>{
- assert.equal(X.hasReference(qs),true);assert.equal(X.fullReferenceAvailable(qs),false);assert.equal(X.fullReferenceAvailable(qs.filter(q=>q.number<=20)),true);assert.equal(X.referenceDownloads(qs),'');assert.equal(X.hasReferenceImages(qs),false);assert.equal(X.completeReferenceHTML(q(21)),'');
- const html=X.answerKeyHTML({teacher:true,questions:qs,total:63,scope:{kind:'year'}});assert.match(html,/第8、9、10、11、12、13、14、15、16、17、18、19、20題已核對/);assert.match(html,/第21、22、23題仍使用原有學習參考/);assert.match(html,/Word 排版稍後統一處理/);
- const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[8,9,10,11,12,13,14,15,16,17,18,19,20]);assert.equal(a.verification.sourceTextLayer,true);assert.equal(a.coverage.length,24);assert.ok(a.coverage.every(p=>p.bodyCJKMultisetMatches));assert.equal(a.verification.numberedLongExamples,140);assert.equal(a.images,0);assert.ok(a.coverage.find(p=>p.page===6).yMax<400);
+test('2020 all primary references are present while independent supplements remain pending',()=>{
+ assert.equal(X.hasReference(qs),true);assert.equal(X.fullReferenceAvailable(qs),true);assert.equal(X.fullReferenceAvailable(qs.filter(q=>q.number<=23)),true);assert.equal(X.referenceDownloads(qs),'');assert.equal(X.hasReferenceImages(qs),false);assert.ok(X.completeReferenceHTML(q(21)));
+ const html=X.answerKeyHTML({teacher:true,questions:qs,total:63,scope:{kind:'year'}});assert.match(html,/第8、9、10、11、12、13、14、15、16、17、18、19、20、21、22、23題已核對/);assert.doesNotMatch(html,/仍使用原有學習參考/);assert.match(html,/獨立核卷樣本及補充資料仍待收錄/);assert.match(html,/Word 排版稍後統一處理/);
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]);assert.equal(a.verification.sourceTextLayer,true);assert.equal(a.coverage.length,29);assert.ok(a.coverage.every(p=>p.bodyCJKMultisetMatches));assert.equal(a.verification.numberedLongExamples,162);assert.equal(a.images,0);assert.ok(a.coverage.find(p=>p.page===6).yMax<400);
  const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,a.transcript.path))).digest('hex');assert.equal(hash,a.transcript.sha256);assert.equal(fs.readdirSync(path.join(root,'dist/marking/2020')).some(f=>/\.(webp|png|jpg|docx)$/.test(f)),false);
- for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2020-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261202-2020-reference-batch7/);}
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2020-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261202-2020-reference-batch8/);}
 });
 
 test('2020 Q11 retains both comparison dimensions, all 17 original examples and cross-page notes',()=>{
@@ -38,7 +38,7 @@ test('2020 Q11 retains both comparison dimensions, all 17 original examples and 
  for(const t of ['僅指出父親╱作者「疼」的原因，全題不給分','原因不準確╱錯誤，仍可給分','思念(母親╱家鄉)及不能','離世及永遠不能','感覺歷久仍在','感覺難受','本組除第18題外，錯別字不扣分'])assert.ok(s.includes(t),t);
  const ctx=r.blocks.find(b=>b.kind==='table'&&b.rows[0][0].text==='人物');assert.equal(ctx.rows.length,3);assert.equal(ctx.rows[1][0].text,'父親');assert.equal(ctx.rows[2][0].text,'作者');assert.equal(ctx.sourceContinuationPage,4);
  assert.ok(r.examples.find(e=>e.index==='ii-2-b').sourceUnderlines.includes('無法喘氣'));assert.ok(!r.blocks.some(b=>b.kind==='paragraph'&&/^12\./.test(b.text.trim())));
- const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.pendingQuestions,[21,22,23]);assert.ok(a.coverage.find(p=>p.file==='final3.pdf'&&p.page===5).yMax<200);
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.pendingQuestions,[]);assert.ok(a.coverage.find(p=>p.file==='final3.pdf'&&p.page===5).yMax<200);
 });
 
 test('2020 Q12 keeps all 13 source examples and distinct inaccurate versus incorrect feeling rules',()=>{
@@ -70,7 +70,7 @@ test('2020 Q16 preserves 14 full examples with original grades, complete comment
  const n=r.examples.find(e=>e.sourceIndex==='n');assert.equal(n.score,0);assert.match(norm(n.text),/尚未解嚴年代游子的悲衰與無奈/);assert.equal(norm(n.comment),'-主題錯誤：鄉愁。');
  const rubric=r.blocks.find(b=>b.kind==='table');assert.equal(rubric.rows.length,6);assert.equal(rubric.rows[1][1].rowSpan,2);assert.equal(rubric.rows[5][1].colSpan,3);
  const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));const regions=a.coverage.filter(c=>c.batch===5);assert.deepEqual(regions.map(c=>c.page),[7,8,9,10]);assert.ok(regions.every(c=>c.bodyCJKMultisetMatches));
- assert.equal(qs.filter(q=>R.completedQuestions.includes(q.number)).reduce((s,q)=>s+q.marks,0),55);
+ assert.equal(qs.filter(q=>R.completedQuestions.includes(q.number)).reduce((s,q)=>s+q.marks,0),63);
 });
 
 
@@ -103,5 +103,25 @@ test('2020 Q19 preserves the two-pen table, 15 examples, own-word requirements a
  const table=r.blocks.find(b=>b.kind==='table'&&b.rows[0][1].text==='遭遇');assert.equal(table.rows.length,3);assert.equal(table.rows[1][0].text,'作者的筆');assert.equal(table.rows[2][0].text,'友人的筆');assert.equal(table.rows[1][2].text,'(i)：');assert.equal(table.rows[2][1].text,'(ii)：');
  for(const t of ['只引錄原文「雖甚久而猶新焉」而未有解釋，不給分','只引錄原文「則紀錢粟貨利卑猥事，不稍惜，視之與里巷所為偏欹軟惡者等」而未有解釋，不給分','歷久如新／雖久猶新','很新穎／完整','（2-1=1）','上述文句不通及冗餘答案，每道分題最多只扣1分'])assert.ok(s.includes(t),t);
  const e=r.examples.find(e=>e.index==='ii-f');assert.equal(e.score,1);assert.match(norm(e.text),/貧賤、兇惡的人/);assert.equal(R.questions['dse2020-q20'].objectiveAnswer,q(20).answerParts[0].answer);assert.equal(R.questions['dse2020-q20'].objectiveAnswer,'A');assert.equal([18,19,20].reduce((s,n)=>s+q(n).marks,0),10);
- const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.coverage.filter(c=>c.batch===7).map(c=>c.page),[6,7]);assert.ok(a.coverage.find(c=>c.batch===7&&c.page===6).yMin>150);assert.equal(new Set(a.coverage.map(c=>c.file+':'+c.page)).size,21);assert.deepEqual(a.pendingQuestions,[21,22,23]);
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.coverage.filter(c=>c.batch===7).map(c=>c.page),[6,7]);assert.ok(a.coverage.find(c=>c.batch===7&&c.page===6).yMin>150);assert.equal(new Set(a.coverage.map(c=>c.file+':'+c.page)).size,25);assert.deepEqual(a.pendingQuestions,[]);
+});
+
+
+test('2020 Q21 preserves ten source examples, both suggestion points and verbatim-only zero rule',()=>{
+ const r=R.questions['dse2020-q21'],s=norm(X.completeReferenceHTML(q(21)));
+ assert.equal(q(21).marks,2);assert.deepEqual(r.examples.map(e=>e.sourceIndex),'abcdefghij'.split(''));assert.deepEqual(r.examples.map(e=>e.score),[2,2,2,1,1,0,0,0,0,0]);
+ for(const t of ['努力做好自己能勝任的工作(1分)，等待别人任用自己(1分)','只引錄原文「若姑修其可任者，以待人之任己」而未有解釋，不給分','(抄錄原文)','作者建議君主改變'])assert.ok(s.includes(t),t);
+ assert.ok(!r.blocks.some(b=>b.kind==='paragraph'&&/^22\./.test(b.text.trim())));assert.equal(r.examples.find(e=>e.index==='j').score,0);
+});
+
+test('2020 Q22 preserves all twelve grades, both reasons for shame, comparison table and original partial-error comments; Q23 is C',()=>{
+ const r=R.questions['dse2020-q22'],s=norm(X.completeReferenceHTML(q(22))),ex=k=>r.examples.find(e=>e.index===k);
+ assert.equal(q(22).marks,4);assert.deepEqual(r.examples.map(e=>e.sourceIndex),'abcdefghijkl'.split(''));assert.deepEqual(r.examples.map(e=>e.score),[4,4,3,3,2,2,1,1,1,0,0,0]);assert.ok(r.examples.every(e=>e.comment.startsWith('- ')));
+ for(const t of ['表面的原因','真正原因','作者卻無力改變','筆易得，而賢士君子難求','筆用舊了而被棄，尚且盡其本分','「愧」的對象是友人','愧自己比友人愚味','錯誤理解作者「愧」的原因'])assert.ok(s.includes(t),t);
+ const table=r.blocks.find(b=>b.kind==='table'&&b.rows[0][1].text==='友人的筆');assert.equal(table.rows.length,5);assert.equal(table.rows[4][0].text,'結果');assert.match(norm(table.rows[4][2].text),/未能盡其本分/);
+ assert.equal(ex('d').score,3);assert.match(norm(ex('d').comment),/分析略有錯誤（作者與君主無異）/);assert.equal(ex('e').score,2);assert.match(norm(ex('e').comment),/分析略有錯誤（筆和人才均易得）/);
+ assert.equal(ex('h').score,1);assert.equal(ex('h').sourcePage,11);assert.match(norm(ex('h').band),/下品\(1分\)/);assert.equal(ex('i').score,1);assert.match(norm(ex('i').comment),/賢士遭遇與作者用筆繫連不當/);assert.equal(ex('l').score,0);assert.match(norm(ex('l').comment),/「愧」的原因與「賢士君子」無關/);
+ assert.equal(R.questions['dse2020-q23'].objectiveAnswer,q(23).answerParts[0].answer);assert.equal(R.questions['dse2020-q23'].objectiveAnswer,'C');assert.equal([21,22,23].reduce((s,n)=>s+q(n).marks,0),8);
+ const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));const regions=a.coverage.filter(c=>c.batch===8);assert.deepEqual(regions.map(c=>c.page),[8,8,9,10,11]);assert.ok(regions[0].yMax<regions[1].yMax);assert.equal(regions[0].yMax,regions[1].yMin);assert.ok(a.verification.pendingSupplementSources.length>0);assert.equal(a.status,'partial');assert.deepEqual(a.pendingQuestions,[]);
+ assert.match(fs.readFileSync(path.join(root,'dist/self-study-app.js'),'utf8'),/2020年第8至23題的定稿及客觀答案已核對/);
 });

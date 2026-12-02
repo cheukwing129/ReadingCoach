@@ -88,7 +88,7 @@ function hasReferenceImages(questions){const ref=availableReferenceData(question
 function referenceCoverageHTML(questions){
  const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial'&&ref.verification?.handwrittenUncertainties)return '<p class="reference-version-note" data-reference-coverage>本年份評分參考均已逐頁核對；手寫補充例有'+ref.verification.handwrittenUncertainties+'處字跡待辨，已逐處標示。Word 排版稍後統一處理。</p>';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
  const completed=questions.filter(q=>ref.questions[q.id]).map(q=>q.number),pending=questions.filter(q=>!ref.questions[q.id]).map(q=>q.number);
- return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+'Word 排版稍後統一處理。</p>';
+ return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+(ref.verification?.pendingSupplementSources?.length?'定稿及客觀答案已完成；獨立核卷樣本及補充資料仍待收錄。':'')+'Word 排版稍後統一處理。</p>';
 }
 function completeReferenceHTML(q){
  const r=REFERENCES.map(ref=>ref?.questions?.[q.id]).find(Boolean);if(!r)return '';
