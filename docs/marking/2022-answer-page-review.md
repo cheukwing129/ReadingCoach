@@ -43,4 +43,15 @@
 
 ## 發布狀態
 
-本地完成，待補錄發布提交及正式站資源一致性驗證。
+已發布 main ef9af951887dcff7d69221d9961cfb457196da93，tree e1cadd34aa133ac6296ba68e5876485a5618dc8b 與本地驗證版本一致。正式站兩個HTML入口及版本20261202-2022-answer-analysis的分析資料、頁面程式、樣式，連同自學主程式共6項，已下載且SHA-256全部與本地相符。初次取得前一部署，等待部署完成後再次核對全部一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | c47240ec82c6f4d26bd70c6593eb286ce5ef202aae4c9fc13de6e434c91183c9 |
+| dist/index.html | d14861e444af51c6387f26a39ab9a877c771dbde0394804c6605a4a5aadeefdf |
+| dist/dse2022-answer-analysis.js | cdb5cbc65e99535f133a99fa2af08239f17b1196f0efdaef30b5da58a0756b2e |
+| dist/teacher-answer-page.js | 65d5d01de61ec805723415de374a764f43cd1278cc3dd4aa92c9f3c58c13074d |
+| dist/self-study-app.js | 196649452bb1849787e8109df8cbeefded9301788dc62cec401ca80f155fa4e9 |
+| dist/teacher-answers.css | 9467f8fed4c10596341de5cd80354ea5ec6c4652feb802a69c3ea35eac035164 |
+
+458項測試通過；正式站資源一致性不取代實際手機／桌面瀏覽版面驗收，上述限制保留。
