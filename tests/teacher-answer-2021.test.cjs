@@ -35,6 +35,6 @@ test('38 options across 10 parts preserve keys, with original specified characte
 });
 test('all 414 original reference paragraphs and cells remain intact; current and unsupported routes are teacher gated',()=>{
  let count=0;for(const q of qs){const html=norm(plain(render(q.number)));for(const b of R.questions[q.id].blocks){if(b.examples||b.rows?.[0]?.[1]?.text==='答案舉隅')continue;for(const text of b.kind==='table'?b.rows.flatMap(row=>row.map(c=>c.text)):[b.text]){assert.ok(html.includes(norm(text)),q.id+':'+text.slice(0,30));count++;}}}assert.equal(count,414);
- assert.match(render(8),/15題 · 56分/);assert.match(render(22),/15 \/ 15/);assert.equal(T.hasYear(2021),true);assert.equal(T.hasYear(2018),false);assert.match(T.pageHTML(D,2021,10),/只供老師/);assert.doesNotMatch(T.pageHTML(D,2021,10),/data-answer-example/);
+ assert.match(render(8),/15題 · 56分/);assert.match(render(22),/15 \/ 15/);assert.equal(T.hasYear(2021),true);assert.equal(T.hasYear(2017),false);assert.match(T.pageHTML(D,2021,10),/只供老師/);assert.doesNotMatch(T.pageHTML(D,2021,10),/data-answer-example/);
  for(const file of ['index.html','dist/index.html']){const html=fs.readFileSync(path.join(root,file),'utf8');assert.ok(html.indexOf('dse2021-marking-reference.js')<html.indexOf('dse2021-answer-analysis.js'));assert.ok(html.indexOf('dse2021-answer-analysis.js')<html.indexOf('teacher-answer-page.js'));}
 });
