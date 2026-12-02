@@ -1,7 +1,7 @@
 {
   "year": 2019,
   "verifiedAt": "2026-12-03",
-  "scope": "乙部第7–22題；本批完成第一篇第7–10題20分",
+  "scope": "乙部第7–22題；已完成兩篇白話文第7–16題45分",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -9,15 +9,15 @@
     7,
     8,
     9,
-    10
-  ],
-  "pendingQuestions": [
+    10,
     11,
     12,
     13,
     14,
     15,
-    16,
+    16
+  ],
+  "pendingQuestions": [
     17,
     18,
     19,
@@ -2697,6 +2697,2224 @@
         "(i)兩則未編號分析方向保留於原文區，原稿沒有另標總分，不自行製成滿分卡。",
         "全部原例中的誤述照錄；(ii)第6例誤寫為主人前去慰問仍原2分，第9例原1分，不能因含虛偽與引文而擅升分。"
       ]
+    },
+    "dse2019-q11": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "11. 試解釋以下文句中的粗體字，並把答案寫在橫線上。以下引文中的粗體字運用了什麼寫作手法？（2分）試略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "真正的善人，有施無受，只許他教訓人，從不肯受人教訓，這就是所謂「自我犧牲精神」。（第1段）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)寫作手法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "答對給2分；不完備答案給1分；錯誤答案給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案如多於一個，包含錯誤答案，給0分；不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii)說明：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題獨立評分，11.(i)答案錯誤或未有作答，仍須評改本部。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案須說明為什麼「自我犧牲精神」是明褒實貶／反話正說。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "就文本（真正的善人，有施無受，只許他教訓人，從不肯受人教訓，這就是所謂「自我犧牲精神」）說明有關手法。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確說明為什麼是反語，恰當運用文本說明；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（2分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "能概括說明為什麼是反語或雙關；尚能運用文本說明；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "能約略說明為什麼是反語或雙關；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品：（0分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "未能說明為什麼是反語或雙關；概念錯誤；闡述混亂。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品次",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對寫作手法的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對文本的說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中品（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "概略",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解欠準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解欠準確／理解錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "混亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q11-i-1",
+              "index": "i-1",
+              "sourceIndex": 1,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "反語／反說／反諷／倒反／反辭",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-2",
+              "index": "i-2",
+              "sourceIndex": 2,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "反言正說／反話正說",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-3",
+              "index": "i-3",
+              "sourceIndex": 3,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "雙關",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-4",
+              "index": "i-4",
+              "sourceIndex": 4,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "諷刺／暗諷／諷喻／諷諭",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-5",
+              "index": "i-5",
+              "sourceIndex": 5,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "反寫／反話／反論／反義",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-6",
+              "index": "i-6",
+              "sourceIndex": 6,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "誇張／比喻／明喻／引用／排比／對比／襯托／反話",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-i-7",
+              "index": "i-7",
+              "sourceIndex": 7,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "正話反說／正反立論",
+              "comment": "原稿未另列評語；原分類見例文。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark3-q11-ii-1",
+              "index": "ii-1",
+              "sourceIndex": 1,
+              "part": "ii",
+              "score": 3,
+              "band": "上品（3分）",
+              "text": "1. 善人有施無受本是自我犧牲，可是道學家之「有施無受」卻是只會批評別人，而不接受別人批評，作者以對善人之嘉許話來嘲笑道學自以為是／自大，故是反語。",
+              "comment": "理解準確\n恰當運用文本說明\n闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-2",
+              "index": "ii-2",
+              "sourceIndex": 2,
+              "part": "ii",
+              "score": 3,
+              "band": "上品（3分）",
+              "text": "2. 引文用「自我犧牲」這話來諷刺只懂教訓別人卻不肯接受他人教訓的「善人」。「自我犧牲」有捨己成人之意，語帶褒義；但此處卻用來諷刺「善人有施無受」只知教訓別人卻不肯受他人教訓，內含貶義，故是反諷。",
+              "comment": "理解準確\n恰當運用文本說明\n闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-3",
+              "index": "ii-3",
+              "sourceIndex": 3,
+              "part": "ii",
+              "score": 2,
+              "band": "中品（2分）",
+              "text": "3. 一些人只去教訓人卻不領受別人的教訓，並不是擁有什麼美德，但作者卻將之美化為「自我犧牲」，只教訓別人，卻不聽他人的說話，諷刺他們自大。",
+              "comment": "理解準確\n尚能運用文本說明\n闡述一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-4",
+              "index": "ii-4",
+              "sourceIndex": 4,
+              "part": "ii",
+              "score": 2,
+              "band": "中品（2分）",
+              "text": "4. 自我犧牲精神有兩層意思：既指犧牲自己以成就他人，也指「犧牲」自己教訓別人，卻不肯接受別人的批評，因此是語帶雙關。",
+              "comment": "理解準確\n尚能運用文本說明\n闡述一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-5",
+              "index": "ii-5",
+              "sourceIndex": 5,
+              "part": "ii",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "5. 這句話看來是讚賞善人，說他們肯自我犧牲；但其實表示那些善人只不斷說別人的不當卻接受不了別人對他的教訓。",
+              "comment": "尚能理解\n文本說明有欠準確\n闡述粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-6",
+              "index": "ii-6",
+              "sourceIndex": 6,
+              "part": "ii",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "6. 「自我犧牲精神」看似讚揚，實是用來批評有些人是假道學。",
+              "comment": "尚能理解\n文本說明有欠準確\n闡述粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-7",
+              "index": "ii-7",
+              "sourceIndex": 7,
+              "part": "ii",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "7. 作者在文中以「自我犧牲精神」稱許那些只去教訓人，卻不接受別人教訓的人，這些人以為自己教訓人是「犧牲」。",
+              "comment": "錯誤理解文本",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-8",
+              "index": "ii-8",
+              "sourceIndex": 8,
+              "part": "ii",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "8. 作者用「自我犧牲精神」誇大不肯受人教訓的善人的「善行」，從而諷刺這些人自我犧牲。",
+              "comment": "錯誤理解寫作手法",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q11-ii-9",
+              "index": "ii-9",
+              "sourceIndex": 9,
+              "part": "ii",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "9. 作者諷刺那些真正的善人自己沒有道德，只一味去教訓和指責人，還以為自己的行為是自我犧牲。",
+              "comment": "沒有解說寫作手法",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q11-i-1",
+          "index": "i-1",
+          "sourceIndex": 1,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "反語／反說／反諷／倒反／反辭",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-2",
+          "index": "i-2",
+          "sourceIndex": 2,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "反言正說／反話正說",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-3",
+          "index": "i-3",
+          "sourceIndex": 3,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "雙關",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-4",
+          "index": "i-4",
+          "sourceIndex": 4,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "諷刺／暗諷／諷喻／諷諭",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-5",
+          "index": "i-5",
+          "sourceIndex": 5,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "反寫／反話／反論／反義",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-6",
+          "index": "i-6",
+          "sourceIndex": 6,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "誇張／比喻／明喻／引用／排比／對比／襯托／反話",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-i-7",
+          "index": "i-7",
+          "sourceIndex": 7,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "正話反說／正反立論",
+          "comment": "原稿未另列評語；原分類見例文。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark3-q11-ii-1",
+          "index": "ii-1",
+          "sourceIndex": 1,
+          "part": "ii",
+          "score": 3,
+          "band": "上品（3分）",
+          "text": "1. 善人有施無受本是自我犧牲，可是道學家之「有施無受」卻是只會批評別人，而不接受別人批評，作者以對善人之嘉許話來嘲笑道學自以為是／自大，故是反語。",
+          "comment": "理解準確\n恰當運用文本說明\n闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-2",
+          "index": "ii-2",
+          "sourceIndex": 2,
+          "part": "ii",
+          "score": 3,
+          "band": "上品（3分）",
+          "text": "2. 引文用「自我犧牲」這話來諷刺只懂教訓別人卻不肯接受他人教訓的「善人」。「自我犧牲」有捨己成人之意，語帶褒義；但此處卻用來諷刺「善人有施無受」只知教訓別人卻不肯受他人教訓，內含貶義，故是反諷。",
+          "comment": "理解準確\n恰當運用文本說明\n闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-3",
+          "index": "ii-3",
+          "sourceIndex": 3,
+          "part": "ii",
+          "score": 2,
+          "band": "中品（2分）",
+          "text": "3. 一些人只去教訓人卻不領受別人的教訓，並不是擁有什麼美德，但作者卻將之美化為「自我犧牲」，只教訓別人，卻不聽他人的說話，諷刺他們自大。",
+          "comment": "理解準確\n尚能運用文本說明\n闡述一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-4",
+          "index": "ii-4",
+          "sourceIndex": 4,
+          "part": "ii",
+          "score": 2,
+          "band": "中品（2分）",
+          "text": "4. 自我犧牲精神有兩層意思：既指犧牲自己以成就他人，也指「犧牲」自己教訓別人，卻不肯接受別人的批評，因此是語帶雙關。",
+          "comment": "理解準確\n尚能運用文本說明\n闡述一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-5",
+          "index": "ii-5",
+          "sourceIndex": 5,
+          "part": "ii",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "5. 這句話看來是讚賞善人，說他們肯自我犧牲；但其實表示那些善人只不斷說別人的不當卻接受不了別人對他的教訓。",
+          "comment": "尚能理解\n文本說明有欠準確\n闡述粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-6",
+          "index": "ii-6",
+          "sourceIndex": 6,
+          "part": "ii",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "6. 「自我犧牲精神」看似讚揚，實是用來批評有些人是假道學。",
+          "comment": "尚能理解\n文本說明有欠準確\n闡述粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-7",
+          "index": "ii-7",
+          "sourceIndex": 7,
+          "part": "ii",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "7. 作者在文中以「自我犧牲精神」稱許那些只去教訓人，卻不接受別人教訓的人，這些人以為自己教訓人是「犧牲」。",
+          "comment": "錯誤理解文本",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-8",
+          "index": "ii-8",
+          "sourceIndex": 8,
+          "part": "ii",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "8. 作者用「自我犧牲精神」誇大不肯受人教訓的善人的「善行」，從而諷刺這些人自我犧牲。",
+          "comment": "錯誤理解寫作手法",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q11-ii-9",
+          "index": "ii-9",
+          "sourceIndex": 9,
+          "part": "ii",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "9. 作者諷刺那些真正的善人自己沒有道德，只一味去教訓和指責人，還以為自己的行為是自我犧牲。",
+          "comment": "沒有解說寫作手法",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "評分參考題幹開頭「試解釋以下文句中的粗體字，並把答案寫在橫線上。」照錄；網站題目維持原QAB的寫作手法題幹，不把評分參考多出的指示套入題目。",
+        "原表「反話」同時出現在不完備1分與錯誤0分的詞組。兩組照錄，明示原稿分類重複，不自行選定唯一分數；學生遇此單詞應由老師按原稿及作答內容判斷。",
+        "短答表原項目沒有編號，此處sourceIndex僅為資料定位次序，不冒充原印編號。"
+      ]
+    },
+    "dse2019-q12": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第12題：(i)錯誤；(ii)錯誤；(iii)正確。每項2分，共6分。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "錯誤",
+        "錯誤",
+        "正確"
+      ]
+    },
+    "dse2019-q13": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "13. 在第4段，為什麼作者說上帝要懲罰人類，有時候會產生一個道德家？試分析說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須就第4段相關內容並結合文本分析，說明「產生道德家」為什麼是上帝對人類的懲罰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須理解道德家的特質：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "自信自己是真理和正義的代表；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "驕傲／自大／具自信心；具煽動力。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解道德家的行事：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "為了完成自己的理想而要求別人跟從；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "不能容納異己；對異己十分殘忍；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "為了成就個人的崇高理想，即使犧牲別人也認為是合乎道德的／合乎情理的。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解道德家帶給人類的禍害：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "迫害異己，對人類的傷害不下於饑荒、天災和戰爭。（三者均死傷無數）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "須說明道德家的特質和行事如何會給人類帶來禍害：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "文本依據：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "你覺得旁人不好，需要你的教訓，你不由自主地擺起架子來，最初你說旁人欠缺理想，慢慢地你覺得自己就是理想的人物，強迫旁人來學你。\n世界上的大罪惡，大殘忍——沒有比殘忍更大的罪惡了——大多是真有道德理想的人幹的。\n沒有道德的人犯罪，自己明白是罪；真有道德的人害了人，他還覺得是道德應有的代價。\n抱有高尚得一般人實現不了的理想，伴隨著和他的理想成正比例的自信心和煽動力，融合成不自覺得驕傲。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "道德家驕傲自大，以真理的代表自居，且有無比的信心和煽動力，鼓動群眾迫害異己，他的行為可以對人類造成極大的傷害。\n（人類歷史上不少浩劫往往也是由這些人所發動的。）",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上帝要懲罰人類，有時來一個荒年，有時來一次瘟疫或戰爭，有時產生一個道德家。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "道德家對人類可造成嚴重的傷害，猶如荒年、瘟疫或戰爭，殺人無數。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷答案是否與「禍害」有關；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若答案能指出「為人類帶來禍害」，可給1分；若答案未能指出「為人類帶來禍害」，整題給0分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "再判斷考生對道德家的「特質」、「行事」、「禍害」的理解是否準確，闡述是否清晰，從而判斷品第。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（3分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "能扣緊道德家的特質；分析其行事如何帶來嚴重的禍害；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（2分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "尚能就道德家的特質；概略分析其行事如何帶來禍害；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "大致理解道德家的特質和行事，概略指出其禍害；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品（0分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "分析與「道德家如何造成禍害」無關。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解文意／分析與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對禍害的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "分析特質和行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中品（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚可",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚可",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "模糊",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案舉隅：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "道德家自以為真理的化身而變得驕傲自大，往往為了完成他「偉大的理想」而強迫人們依從，甚至不擇手段傷害異見分子，對其他人殘忍無情，害了人還覺得這是追求真理應有的代價，他造成的災難不下於戰爭或饑荒。故作者說上帝給予人類一個道德家便是要懲罰人類。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q13-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（1+3分）",
+              "text": "1. 因為道德家殘忍無情，他造成的災難不下於戰爭或饑荒（禍害的嚴重性）。道德家自以為真理的化身而變得驕傲自大（特質），往往為了完成他「偉大的理想」而強迫人們依從，甚至不擇手段傷害異見分子（行事），故作者說上帝給予人類一個道德家便是要懲罰人類。",
+              "comment": "準確指出禍害的嚴重\n對道德家的特質和行事分析準確\n闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（1+3分）",
+              "text": "2. 有一些自詡為有真道德的人，抱有一些幾乎不可能實現的高尚理想，他們因此有著與其理想成正比的驕傲，認為眾人皆醉我獨醒（特質），為達到自己那理想而不擇手段，有時候做出了十惡不赦或殘忍的事，還認為自己無罪，而是道德應有的代價（行事）。作者因此認為這種人為社會帶來的禍害就如荒年、瘟疫或戰爭般大。（禍害的嚴重性）",
+              "comment": "準確指出禍害的嚴重\n對道德家的特質和行事分析準確\n闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（1+2分）",
+              "text": "3. 道德家抱有高尚得一般人實現不了的理想，他們具自信心和煽動力（特質），往往會造成世界上的大罪惡，他們犯罪時，還覺得自己沒有錯，他們會消除那些他們認為不合乎道德的人（行事），他們的煽動力會對人類造成具大的破壞。（禍害之巨大）",
+              "comment": "指出為人類帶來巨大的禍害\n對道德家的特質和行事分析準確\n闡述一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（1+2分）",
+              "text": "4. 上帝要懲罰人類，會產生一個道德家，因為道德家有不自覺的驕傲，他們有煽動力（特質），強迫人們跟從，實踐那高尚得一般人實現不了的道德理想（行事），他們對人類造成傷害，這些傷害不下於戰爭和瘟疫。（禍害的嚴重性）",
+              "comment": "準確指出禍害的嚴重\n未能指出道德家以真理的代表自居、對行事的說明準確\n闡述一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（1+1分）",
+              "text": "5. 因為道德家往往抱持一般人實現不了的高尚理想，自信自己是真理的代表，驕傲自大，配合其自信與煽動力（特質），從而禍害人類，所造成的後果與戰爭一樣。（禍害的嚴重性）",
+              "comment": "準確指出禍害的嚴重\n概略指出道德家的特質\n未能指出道德家的行事\n闡述粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（1+1分）",
+              "text": "6. 因為道德家抱有高尚的道德理想，他們還具有自信心和煽動力（特質），煽動別人學習他（行事），一傳十，十傳百，令社會風氣敗壞，產生內鬥。（禍害欠準確）",
+              "comment": "未能準確指出為人類帶來的禍害\n概略指出道德家的特質和行事\n闡述粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1+0分）",
+              "text": "7. 因為作者認為道德家會遺禍人間（禍害），道德家鼓吹道德，反而會慢慢地喪失他原有的道德，即使犯錯，仍覺得是道德應有的代價，變得驕傲。",
+              "comment": "僅指出為人類帶來禍害",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-8",
+              "index": "answer-8",
+              "sourceIndex": 8,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1+0分）",
+              "text": "8. 因為作者認為道德家的出現是對人類的禍害，他覺得讓真有道德的人教訓別人，只會令他們變得越來越驕傲，可能令社會變得腐敗（禍害欠準確），因為這種道德家影響人心。",
+              "comment": "僅指出為人類帶來禍害",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-9",
+              "index": "answer-9",
+              "sourceIndex": 9,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "9. 在基督教哲學，驕傲是七死罪之一，產生一個道德家，而這個道德家有不自覺得驕傲（特質），違反基督教哲學，這個道德家有高尚得一般人無法實現的理想（特質），這就是上帝以自己一套哲學中，認為是死罪之一的驕傲去懲罰人類。",
+              "comment": "未能指出為人類帶來禍害\n錯誤理解文本",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q13-answer-10",
+              "index": "answer-10",
+              "sourceIndex": 10,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "10. 因為一個道德家跟平凡人不同，有高尚的品德，令人難以理解，亦會公開地宣傳自己的抱負，可惜世人都不明白，難以實踐這個道德家的理想。",
+              "comment": "未能指出為人類帶來禍害\n錯誤理解文本",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q13-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（1+3分）",
+          "text": "1. 因為道德家殘忍無情，他造成的災難不下於戰爭或饑荒（禍害的嚴重性）。道德家自以為真理的化身而變得驕傲自大（特質），往往為了完成他「偉大的理想」而強迫人們依從，甚至不擇手段傷害異見分子（行事），故作者說上帝給予人類一個道德家便是要懲罰人類。",
+          "comment": "準確指出禍害的嚴重\n對道德家的特質和行事分析準確\n闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（1+3分）",
+          "text": "2. 有一些自詡為有真道德的人，抱有一些幾乎不可能實現的高尚理想，他們因此有著與其理想成正比的驕傲，認為眾人皆醉我獨醒（特質），為達到自己那理想而不擇手段，有時候做出了十惡不赦或殘忍的事，還認為自己無罪，而是道德應有的代價（行事）。作者因此認為這種人為社會帶來的禍害就如荒年、瘟疫或戰爭般大。（禍害的嚴重性）",
+          "comment": "準確指出禍害的嚴重\n對道德家的特質和行事分析準確\n闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（1+2分）",
+          "text": "3. 道德家抱有高尚得一般人實現不了的理想，他們具自信心和煽動力（特質），往往會造成世界上的大罪惡，他們犯罪時，還覺得自己沒有錯，他們會消除那些他們認為不合乎道德的人（行事），他們的煽動力會對人類造成具大的破壞。（禍害之巨大）",
+          "comment": "指出為人類帶來巨大的禍害\n對道德家的特質和行事分析準確\n闡述一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（1+2分）",
+          "text": "4. 上帝要懲罰人類，會產生一個道德家，因為道德家有不自覺的驕傲，他們有煽動力（特質），強迫人們跟從，實踐那高尚得一般人實現不了的道德理想（行事），他們對人類造成傷害，這些傷害不下於戰爭和瘟疫。（禍害的嚴重性）",
+          "comment": "準確指出禍害的嚴重\n未能指出道德家以真理的代表自居、對行事的說明準確\n闡述一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（1+1分）",
+          "text": "5. 因為道德家往往抱持一般人實現不了的高尚理想，自信自己是真理的代表，驕傲自大，配合其自信與煽動力（特質），從而禍害人類，所造成的後果與戰爭一樣。（禍害的嚴重性）",
+          "comment": "準確指出禍害的嚴重\n概略指出道德家的特質\n未能指出道德家的行事\n闡述粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（1+1分）",
+          "text": "6. 因為道德家抱有高尚的道德理想，他們還具有自信心和煽動力（特質），煽動別人學習他（行事），一傳十，十傳百，令社會風氣敗壞，產生內鬥。（禍害欠準確）",
+          "comment": "未能準確指出為人類帶來的禍害\n概略指出道德家的特質和行事\n闡述粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1+0分）",
+          "text": "7. 因為作者認為道德家會遺禍人間（禍害），道德家鼓吹道德，反而會慢慢地喪失他原有的道德，即使犯錯，仍覺得是道德應有的代價，變得驕傲。",
+          "comment": "僅指出為人類帶來禍害",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-8",
+          "index": "answer-8",
+          "sourceIndex": 8,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1+0分）",
+          "text": "8. 因為作者認為道德家的出現是對人類的禍害，他覺得讓真有道德的人教訓別人，只會令他們變得越來越驕傲，可能令社會變得腐敗（禍害欠準確），因為這種道德家影響人心。",
+          "comment": "僅指出為人類帶來禍害",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-9",
+          "index": "answer-9",
+          "sourceIndex": 9,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "9. 在基督教哲學，驕傲是七死罪之一，產生一個道德家，而這個道德家有不自覺得驕傲（特質），違反基督教哲學，這個道德家有高尚得一般人無法實現的理想（特質），這就是上帝以自己一套哲學中，認為是死罪之一的驕傲去懲罰人類。",
+          "comment": "未能指出為人類帶來禍害\n錯誤理解文本",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q13-answer-10",
+          "index": "answer-10",
+          "sourceIndex": 10,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "10. 因為一個道德家跟平凡人不同，有高尚的品德，令人難以理解，亦會公開地宣傳自己的抱負，可惜世人都不明白，難以實踐這個道德家的理想。",
+          "comment": "未能指出為人類帶來禍害\n錯誤理解文本",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "評分方法先給禍害1分，再把分析按0–3分入品，全題滿分4分。原分析表「上品3分」不是整題只得3分。",
+        "原第3例「具大的破壞」、第9例「不自覺得驕傲」等用字照錄，不改考生原例；新增分析另列。"
+      ]
+    },
+    "dse2019-q14": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第14題：C（2分）。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2019-q15": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第15題：D（2分）。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "D"
+      ]
+    },
+    "dse2019-q16": {
+      "group": 3,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "16. 就諷刺文章而言，你較欣賞第一篇還是第二篇？試綜合全文，並就該篇的特點分析說明。（6分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須扣緊諷刺文章的特點說明欣賞第一篇《聰明人和傻子和奴才》或第二篇《談教訓》的原因。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生只須就所選篇章的特點作分析說明，無須兼論第一篇和第二篇的諷刺特點。如考生能準確比較兩篇文章，以凸顯欣賞所選文章的原因，評分時當考慮兼論的部分。如考生兼論另一篇文章時分析有誤，又或未能凸顯欣賞所選文章的原因，則毋須理會兼論部分，只就其所選該篇的分析評分便可。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生可就以下方向說明欣賞的原因（僅供參考）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺對象：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第一篇：對社會上不同階層的人展現的劣根性觀察十分細微／人物形象鮮明。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺逼害百姓的統治者、冷漠自私的讀書人、愚昧懦弱的百姓、魯莽不智的革命者。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第二篇：諷刺假道學的虛偽／諷刺人性的自大傲慢。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺手法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第一篇：能以簡單的筆觸／寓言故事描寫人物的特點，並加以諷刺。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者雖沒有直接抒發個人批評，但通過對人物奴性的刻劃，批評已是不言而喻。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第二篇：擅以嬉笑怒罵／幽默的手法諷刺，令人會心微笑。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺效果：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第一篇：沉重／尖銳／深刻／入木三分／發人深省／一針見血……",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "第二篇：輕鬆／幽默／尖銳／生動……",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（5-6分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對有關篇章的諷刺特點理解準確，並具體說明欣賞的原因（諷刺效果），整體闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（3-4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對有關篇章的諷刺特點理解準確，能指出欣賞的原因，闡述簡略。或對有關篇章的諷刺特點理解準確，惟未能清晰交代欣賞的原因，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1-2分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對有關篇章的諷刺特點理解尚準確，欣賞的原因含糊不清，闡述粗疏。或只準確寫出篇章諷刺的特點，沒有說明欣賞原因。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品：（0分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對有關篇章的特點理解錯誤；欣賞的原因闡述混亂。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對諷刺特點的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欣賞的原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（6分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "具體",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰飽滿",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（5分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中品（3-4分）",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "欠清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1-2分）",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略／含糊",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "混亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "／",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案舉隅：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "我較欣賞《聰明人和傻子和奴才》這篇文章。作者的諷刺深刻，富時代意義。作者從日常生活中取材，選取社會不同的階層作諷刺對象，具普遍性。他從簡易淺見的故事帶出人性的弱點，故事中的角色形象鮮明，一般人面對不公平的制度也因為懦弱而不敢反抗，盡顯人性的弱點；而敢於反抗的人反而被認為是「傻子」，更見人生的荒謬；同時只要利之所在，自然有人投機取巧，助紂為虐。可見這篇文章對現今的社會仍具啟發，意義深遠。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q16-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5-6分）",
+              "text": "1. 我較欣賞《聰明人和傻子和奴才》這篇文章。作者的諷刺深刻，富時代意義。作者從日常生活中取材，選取社會不同的階層作諷刺對象，具普遍性。他從簡易淺見的故事帶出人性的弱點，故事中的角色形象鮮明，一般人面對不公平的制度也因為懦弱而不敢反抗，盡顯人性的弱點；而敢於反抗的人反而被認為是「傻子」，更見人生的荒謬；同時只要利之所在，自然有人投機取巧，助紂為虐。可見這篇文章對現今的社會仍具啟發，意義深遠。（6分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n諷刺深刻（效果）\n諷刺對象具普遍性及啟發性（對象）\n具體說明欣賞的原因，闡述飽滿。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5-6分）",
+              "text": "2. 我較欣賞《談教訓》這篇文章。文章中用了不同的手法作幽默的諷刺。作者多處正言反說，語帶幽默，表面上讚美假道學「難能可貴」、「大公無我」，實際上批評假道學虛偽。作者也擅用比喻，如把沒道德而以道德教訓人的人比作沒學問而教學的人，帶出假道學以無為有，騙術高明，諷刺具體生動；作者以女子化妝「不要臉」嘲笑假道學放棄道德，幽默詼諧；作者在文末更以從容的態度自嘲，讀來妙趣橫生，令人拍案叫絕。（6分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n反諷幽默（效果）\n比喻具體生動（手法）\n具體說明欣賞的原因，闡述飽滿。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "part": "answer",
+              "score": 5,
+              "band": "上品（5-6分）",
+              "text": "3. 我較欣賞第二篇的諷刺技巧。第二篇的作者故意反話正說，形成含而不露的辛辣諷刺。他多次運用反語，例如以「真正的善人」、「自我犧牲精神」等褒義的詞語形容「假道學」的人，諷刺他們不肯受人教訓，委婉含蓄。他又刻意讚揚假道學更難能可貴，沒道德而能以道德教人才是真本領，凸顯假道學之可笑。相反，第一篇運用意象和象徵，諷喻當時社會的不同階層，略嫌過於含蓄，未能像第二篇般達至委婉而鮮明的諷刺效果。（5分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n反語（手法）\n辛辣諷刺（效果）\n具體說明欣賞的原因，闡述清晰。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "part": "answer",
+              "score": 4,
+              "band": "中品（3-4分）",
+              "text": "4. 我較欣賞第一篇。第一篇以寓言故事的形式，帶出作者所希望諷刺的道理。真正有理想的革命者，為被壓迫者討公道，反而受到被壓迫者的反對。以這個荒誕的故事，帶出道理及諷刺。如把被壓迫者比喻為奴才，革命者比喻成傻子。讀者需要自行思考，以明白作者所諷刺的道理。（4分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n寓言／比喻（手法）\n沒有分析諷刺效果，惟特點闡述尚清晰。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "part": "answer",
+              "score": 3,
+              "band": "中品（3-4分）",
+              "text": "5. 我較欣賞第一篇。第一篇表面上其樂融融，實則暗藏諷刺，以具體人物形象諷刺社會的弊端，奴才即百姓，主人即政府，百姓被政府所欺壓而苦不堪言，百姓對其有抱怨的聲音，卻又盲目跟從而不思進取，就如當傻子為奴才平反，奴才只會反對，而不思進取。第一篇深刻反映社會的病態。（3分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n人物形象（諷刺對象）\n暗藏諷刺（手法）\n沒有具體說明欣賞的原因，闡述一般。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1-2分）",
+              "text": "6. 我較欣賞第二篇。第二篇以幽默的手法，看似鼓勵假道學，實則是批評假道學的荒謬之處，直接而有趣的手法讓人容易明白而難以反駁。（2分）",
+              "comment": "能準確掌握有關篇章的諷刺特點：\n幽默（手法）\n闡述簡單，對諷刺效果分析含糊欠準確。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1-2分）",
+              "text": "7. 我較欣賞第一篇。第一篇以不同角色代表中國當時的情況，以及不同人物的行為，以諷刺當時不同階層的人。當中描述不同的人的行為，更隱含批評諷刺的意思。（1分）",
+              "comment": "對有關篇章的諷刺特點理解尚準確，惟闡述粗疏，亦沒有交代欣賞原因。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            },
+            {
+              "id": "mark3-q16-answer-8",
+              "index": "answer-8",
+              "sourceIndex": 8,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "8. 諷刺文章而言，我較欣賞第一篇文章的表達，能夠直接交代人物的語言、動作。",
+              "comment": "所述特點與諷刺無關，原因亦含糊。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long",
+              "sourceScoreExplicit": true
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q16-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5-6分）",
+          "text": "1. 我較欣賞《聰明人和傻子和奴才》這篇文章。作者的諷刺深刻，富時代意義。作者從日常生活中取材，選取社會不同的階層作諷刺對象，具普遍性。他從簡易淺見的故事帶出人性的弱點，故事中的角色形象鮮明，一般人面對不公平的制度也因為懦弱而不敢反抗，盡顯人性的弱點；而敢於反抗的人反而被認為是「傻子」，更見人生的荒謬；同時只要利之所在，自然有人投機取巧，助紂為虐。可見這篇文章對現今的社會仍具啟發，意義深遠。（6分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n諷刺深刻（效果）\n諷刺對象具普遍性及啟發性（對象）\n具體說明欣賞的原因，闡述飽滿。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5-6分）",
+          "text": "2. 我較欣賞《談教訓》這篇文章。文章中用了不同的手法作幽默的諷刺。作者多處正言反說，語帶幽默，表面上讚美假道學「難能可貴」、「大公無我」，實際上批評假道學虛偽。作者也擅用比喻，如把沒道德而以道德教訓人的人比作沒學問而教學的人，帶出假道學以無為有，騙術高明，諷刺具體生動；作者以女子化妝「不要臉」嘲笑假道學放棄道德，幽默詼諧；作者在文末更以從容的態度自嘲，讀來妙趣橫生，令人拍案叫絕。（6分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n反諷幽默（效果）\n比喻具體生動（手法）\n具體說明欣賞的原因，闡述飽滿。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "part": "answer",
+          "score": 5,
+          "band": "上品（5-6分）",
+          "text": "3. 我較欣賞第二篇的諷刺技巧。第二篇的作者故意反話正說，形成含而不露的辛辣諷刺。他多次運用反語，例如以「真正的善人」、「自我犧牲精神」等褒義的詞語形容「假道學」的人，諷刺他們不肯受人教訓，委婉含蓄。他又刻意讚揚假道學更難能可貴，沒道德而能以道德教人才是真本領，凸顯假道學之可笑。相反，第一篇運用意象和象徵，諷喻當時社會的不同階層，略嫌過於含蓄，未能像第二篇般達至委婉而鮮明的諷刺效果。（5分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n反語（手法）\n辛辣諷刺（效果）\n具體說明欣賞的原因，闡述清晰。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "part": "answer",
+          "score": 4,
+          "band": "中品（3-4分）",
+          "text": "4. 我較欣賞第一篇。第一篇以寓言故事的形式，帶出作者所希望諷刺的道理。真正有理想的革命者，為被壓迫者討公道，反而受到被壓迫者的反對。以這個荒誕的故事，帶出道理及諷刺。如把被壓迫者比喻為奴才，革命者比喻成傻子。讀者需要自行思考，以明白作者所諷刺的道理。（4分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n寓言／比喻（手法）\n沒有分析諷刺效果，惟特點闡述尚清晰。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "part": "answer",
+          "score": 3,
+          "band": "中品（3-4分）",
+          "text": "5. 我較欣賞第一篇。第一篇表面上其樂融融，實則暗藏諷刺，以具體人物形象諷刺社會的弊端，奴才即百姓，主人即政府，百姓被政府所欺壓而苦不堪言，百姓對其有抱怨的聲音，卻又盲目跟從而不思進取，就如當傻子為奴才平反，奴才只會反對，而不思進取。第一篇深刻反映社會的病態。（3分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n人物形象（諷刺對象）\n暗藏諷刺（手法）\n沒有具體說明欣賞的原因，闡述一般。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1-2分）",
+          "text": "6. 我較欣賞第二篇。第二篇以幽默的手法，看似鼓勵假道學，實則是批評假道學的荒謬之處，直接而有趣的手法讓人容易明白而難以反駁。（2分）",
+          "comment": "能準確掌握有關篇章的諷刺特點：\n幽默（手法）\n闡述簡單，對諷刺效果分析含糊欠準確。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1-2分）",
+          "text": "7. 我較欣賞第一篇。第一篇以不同角色代表中國當時的情況，以及不同人物的行為，以諷刺當時不同階層的人。當中描述不同的人的行為，更隱含批評諷刺的意思。（1分）",
+          "comment": "對有關篇章的諷刺特點理解尚準確，惟闡述粗疏，亦沒有交代欣賞原因。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        },
+        {
+          "id": "mark3-q16-answer-8",
+          "index": "answer-8",
+          "sourceIndex": 8,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "8. 諷刺文章而言，我較欣賞第一篇文章的表達，能夠直接交代人物的語言、動作。",
+          "comment": "所述特點與諷刺無關，原因亦含糊。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long",
+          "sourceScoreExplicit": true
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第1、2例原同列上品5–6分，例末明標6分；第3例末明標5分，保留實際分數。第8例列不入品0分，例末沒有另印0分。",
+        "第2例「正言反說」為原例表述，分析另指出方向不準確；原評分仍6分，不因一處用語自行重評。",
+        "原未編號答案與第1例重複，照錄於原文區；不另算多一份評分示例。"
+      ]
     }
   },
   "sources": [
@@ -2726,6 +4944,25 @@
         1
       ],
       "sha256": "088bded075039a947121bd18eeda72143a6d2bc4642394eca2e382cda4bfa7f4"
+    },
+    {
+      "file": "mark3.pdf",
+      "fileId": "1LtIer-i-xRKeuVoyMxc-VsxKOSUWV1_W",
+      "pdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "b2bb9bf44a7081c3fa9fdd85b1f7c68642d3942dba28f2b9af5edbc325e0d00c"
     }
   ],
   "collectionPolicy": "只收錄評分參考內例答；不收錄獨立樣本試卷。",
@@ -2740,15 +4977,15 @@
       7,
       8,
       9,
-      10
-    ],
-    "pendingQuestions": [
+      10,
       11,
       12,
       13,
       14,
       15,
-      16,
+      16
+    ],
+    "pendingQuestions": [
       17,
       18,
       19,
@@ -2756,9 +4993,12 @@
       21,
       22
     ],
-    "longExamples": 21,
-    "shortExamples": 39,
+    "longExamples": 48,
+    "shortExamples": 46,
     "sourceImagesPublished": false,
-    "independentSampleScriptsIncluded": false
+    "independentSampleScriptsIncluded": false,
+    "sourceClassificationConflicts": [
+      "第11(i)題「反話」同列1分及0分，原分類照錄並提示教師判斷。"
+    ]
   }
 }

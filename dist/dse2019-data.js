@@ -940,7 +940,8 @@ root.COACH_DSE2019_DATA = {
       ],
       "quoteHighlights": [
         "自我犧牲精神"
-      ]
+      ],
+      "quoteHighlightRanges": [{"start":32,"end":38}]
     },
     {
       "id": "dse2019-q12",
