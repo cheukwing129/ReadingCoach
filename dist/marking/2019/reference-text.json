@@ -1,0 +1,2764 @@
+{
+  "year": 2019,
+  "verifiedAt": "2026-12-03",
+  "scope": "乙部第7–22題；本批完成第一篇第7–10題20分",
+  "status": "partial",
+  "sourceFormat": "text-only",
+  "wordAvailable": false,
+  "completedQuestions": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "pendingQuestions": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "questions": {
+    "dse2019-q7": {
+      "group": 2,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第7題：(i)統治者；(ii)百姓；(iii)讀書人；(iv)革命者。每項1分，共4分。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "統治者",
+        "百姓",
+        "讀書人",
+        "革命者"
+      ]
+    },
+    "dse2019-q8": {
+      "group": 2,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第二組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "8. 本篇是一則寓言，故事中奴才居住的「破小屋」比喻什麼？傻子想為奴才「開一個窗」又比喻什麼？（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)「破小屋」：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「小屋」所指，給1分；說明「破」的意涵，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解「小屋」所指，或未有指出「小屋」的意涵，全題不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "「小屋」是奴才居住的地方，意指當時的中國，也可以指當時的社會、政權或政治制度。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "「破」形容小屋的情況，也暗指當時中國人身處的惡劣環境。如「腐敗」、「專橫」、「民不聊生」、「貧窮」、「不自由」等可反映人民生活的形容詞也可給分，惟答案須有文本依據。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於一個，如包含錯誤答案，給0分；不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "形容詞與名詞的搭配不當，「破」字一項不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii)「開一個窗」：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出喻意給2分；不完備答案給1分；答案錯誤給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "傻子為奴才的「破小屋開一個窗」，可理解為「推翻現有的政權」或「推行改革」，目的是「改善百姓的生活」或「建立更合理的制度」。考生可就這幾方面說明「開一個窗」的意涵。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於一個，如包含錯誤答案，給0分；不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q8-i-1",
+              "index": "i-1",
+              "sourceIndex": 1,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "1. 腐敗的(1)政權(1)",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-2",
+              "index": "i-2",
+              "sourceIndex": 2,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "2. 內憂外患的(1)，中國(1)",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-3",
+              "index": "i-3",
+              "sourceIndex": 3,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "3. 不公平的(1)制度(1)",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-4",
+              "index": "i-4",
+              "sourceIndex": 4,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "4. 當時社會",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-5",
+              "index": "i-5",
+              "sourceIndex": 5,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "5. 舊中國",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-6",
+              "index": "i-6",
+              "sourceIndex": 6,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "6. 軍閥割據的制度",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-7",
+              "index": "i-7",
+              "sourceIndex": 7,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "7. 惡劣的居住環境",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-8",
+              "index": "i-8",
+              "sourceIndex": 8,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "8. 內憂外患，卻沒有人打破限制。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-i-9",
+              "index": "i-9",
+              "sourceIndex": 9,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "9. 自由的社會",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-1",
+              "index": "ii-1",
+              "sourceIndex": 1,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "1. 追求民主社會",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-2",
+              "index": "ii-2",
+              "sourceIndex": 2,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "2. 革命／推翻政權",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-3",
+              "index": "ii-3",
+              "sourceIndex": 3,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "3. 改善百姓生活",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-4",
+              "index": "ii-4",
+              "sourceIndex": 4,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "4. 解決社會問題",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-5",
+              "index": "ii-5",
+              "sourceIndex": 5,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "5. 過火的革命",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-6",
+              "index": "ii-6",
+              "sourceIndex": 6,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "6. 說出不滿",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-7",
+              "index": "ii-7",
+              "sourceIndex": 7,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "7. 武力／新思想",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q8-ii-8",
+              "index": "ii-8",
+              "sourceIndex": 8,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "8. 改善居住環境",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q8-i-1",
+          "index": "i-1",
+          "sourceIndex": 1,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "1. 腐敗的(1)政權(1)",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-2",
+          "index": "i-2",
+          "sourceIndex": 2,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "2. 內憂外患的(1)，中國(1)",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-3",
+          "index": "i-3",
+          "sourceIndex": 3,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "3. 不公平的(1)制度(1)",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-4",
+          "index": "i-4",
+          "sourceIndex": 4,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "4. 當時社會",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-5",
+          "index": "i-5",
+          "sourceIndex": 5,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "5. 舊中國",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-6",
+          "index": "i-6",
+          "sourceIndex": 6,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "6. 軍閥割據的制度",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-7",
+          "index": "i-7",
+          "sourceIndex": 7,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "7. 惡劣的居住環境",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-8",
+          "index": "i-8",
+          "sourceIndex": 8,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "8. 內憂外患，卻沒有人打破限制。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-i-9",
+          "index": "i-9",
+          "sourceIndex": 9,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "9. 自由的社會",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-1",
+          "index": "ii-1",
+          "sourceIndex": 1,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "1. 追求民主社會",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-2",
+          "index": "ii-2",
+          "sourceIndex": 2,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "2. 革命／推翻政權",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-3",
+          "index": "ii-3",
+          "sourceIndex": 3,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "3. 改善百姓生活",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-4",
+          "index": "ii-4",
+          "sourceIndex": 4,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "4. 解決社會問題",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-5",
+          "index": "ii-5",
+          "sourceIndex": 5,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "5. 過火的革命",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-6",
+          "index": "ii-6",
+          "sourceIndex": 6,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "6. 說出不滿",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-7",
+          "index": "ii-7",
+          "sourceIndex": 7,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "7. 武力／新思想",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q8-ii-8",
+          "index": "ii-8",
+          "sourceIndex": 8,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "8. 改善居住環境",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2019-q9": {
+      "group": 2,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第二組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "9. 綜合全文，作者對傻子和奴才有何批評？試分別指出一項。（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須指出作者對有關人物的批評，答案須為負面的評價；如非負面的評價，不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案準確、表達清晰，給2分；答案概念雖正確，惟表達欠清晰，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案如缺乏文本依據，不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於一個，如包含錯誤答案，給0分；如只混雜不完備或不給分的答案，選取高分的答案。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題不扣冗餘答案分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)傻子",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "參考答案：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "批評",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "衝動",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "當奴才向傻子訴苦時，傻子激於義憤，抱打不平，未深入了解問題，就立即要奴才帶他到破小屋，動手就砸泥牆，要為奴才打一個窗洞，改善他的困境，即使奴才制止他，他也毫不理會繼續砸。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不智",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "傻子未能洞悉奴才懦弱畏縮的性情、依附權勢的奴性，強要為奴才出頭，結果反被奴才誣衊為強盜，遭一群奴才趕走。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii)奴才",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "參考答案：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "批評",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "懦弱畏縮",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "奴才就身處不人道的處境，「總不過是尋人訴苦。只要這樣，也只能這樣。」他滿足於聰明人虛偽的空言安慰，卻制止傻子改善問題的實際行動，不敢向主人爭取權益。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "愚昧無知",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "奴才對身處不人道的處境，毫無解決良策，只會四處尋人訴苦，甚至昧於分辨訴苦對象的真情假意，稱讚空言安慰的聰明人有先見之明，卻把誠心為他解困的傻子誣為強盜，加以驅趕。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "依附權勢",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "奴才召眾趕走傻子後，就恭敬地向主人邀功，誣衊傻子為強盜，強調是自己首先喊起來，大家才一起趕走強盜，並為主人的誇獎沾沾自喜，意得志滿。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-i-1",
+              "index": "i-1",
+              "sourceIndex": 1,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "1. 衝動／魯莽／做事不顧後果",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-2",
+              "index": "i-2",
+              "sourceIndex": 2,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "2. 不智／愚蠢／有勇無謀",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-3",
+              "index": "i-3",
+              "sourceIndex": 3,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "3. 暴躁",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-4",
+              "index": "i-4",
+              "sourceIndex": 4,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "4. 激進",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-5",
+              "index": "i-5",
+              "sourceIndex": 5,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "5. 傻",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-6",
+              "index": "i-6",
+              "sourceIndex": 6,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "6. 熱血／勇敢／嫉惡如仇／坐言起行／愛恨分明",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-7",
+              "index": "i-7",
+              "sourceIndex": 7,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "7. 好大喜功／橫蠻無理",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-8",
+              "index": "i-8",
+              "sourceIndex": 8,
+              "part": "i",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "8. 不擇手段／大膽妄為／自以為是／罔顧他人感受／好心做壞事",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-9",
+              "index": "i-9",
+              "sourceIndex": 9,
+              "part": "i",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "9. 老安",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-10",
+              "index": "i-10",
+              "sourceIndex": 10,
+              "part": "i",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "10. 使用暴力",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-i-11",
+              "index": "i-11",
+              "sourceIndex": 11,
+              "part": "i",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "11. 可憐／傻氣",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-1",
+              "index": "ii-1",
+              "sourceIndex": 1,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "1. 懦弱／畏縮／怕事／缺乏勇氣",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-2",
+              "index": "ii-2",
+              "sourceIndex": 2,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "2. 愚昧無知／愚蠢",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-3",
+              "index": "ii-3",
+              "sourceIndex": 3,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "3. 依附權勢／助紂為虐／奴性重／甘於為奴",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-4",
+              "index": "ii-4",
+              "sourceIndex": 4,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "4. 不敢抗爭／只懂抱怨／怨天尤人／逆來順受／屈服順從",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-5",
+              "index": "ii-5",
+              "sourceIndex": 5,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "5. 是非不分",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-6",
+              "index": "ii-6",
+              "sourceIndex": 6,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "6. 阿諛奉承／諂媚討好／奴顏婢膝／厚顏無恥／巴結主人／愚忠",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-7",
+              "index": "ii-7",
+              "sourceIndex": 7,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "7. 刻苦耐勞／樂觀正面",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-8",
+              "index": "ii-8",
+              "sourceIndex": 8,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "8. 奸險狡詐／墨守成規",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-9",
+              "index": "ii-9",
+              "sourceIndex": 9,
+              "part": "ii",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "9. 嘮嘮叨叨／膽小如鼠／毫不反省／沒有主見／自以為是／忘恩負義／冤枉好人／缺乏上進心",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-10",
+              "index": "ii-10",
+              "sourceIndex": 10,
+              "part": "ii",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "10. 尋人訴苦／邀功／自食其果",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q9-ii-11",
+              "index": "ii-11",
+              "sourceIndex": 11,
+              "part": "ii",
+              "score": 0,
+              "band": "不給分答案（0分）",
+              "text": "11. 可恨／可憐",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q9-i-1",
+          "index": "i-1",
+          "sourceIndex": 1,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "1. 衝動／魯莽／做事不顧後果",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-2",
+          "index": "i-2",
+          "sourceIndex": 2,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "2. 不智／愚蠢／有勇無謀",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-3",
+          "index": "i-3",
+          "sourceIndex": 3,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "3. 暴躁",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-4",
+          "index": "i-4",
+          "sourceIndex": 4,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "4. 激進",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-5",
+          "index": "i-5",
+          "sourceIndex": 5,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "5. 傻",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-6",
+          "index": "i-6",
+          "sourceIndex": 6,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "6. 熱血／勇敢／嫉惡如仇／坐言起行／愛恨分明",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-7",
+          "index": "i-7",
+          "sourceIndex": 7,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "7. 好大喜功／橫蠻無理",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-8",
+          "index": "i-8",
+          "sourceIndex": 8,
+          "part": "i",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "8. 不擇手段／大膽妄為／自以為是／罔顧他人感受／好心做壞事",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-9",
+          "index": "i-9",
+          "sourceIndex": 9,
+          "part": "i",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "9. 老安",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-10",
+          "index": "i-10",
+          "sourceIndex": 10,
+          "part": "i",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "10. 使用暴力",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-i-11",
+          "index": "i-11",
+          "sourceIndex": 11,
+          "part": "i",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "11. 可憐／傻氣",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-1",
+          "index": "ii-1",
+          "sourceIndex": 1,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "1. 懦弱／畏縮／怕事／缺乏勇氣",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-2",
+          "index": "ii-2",
+          "sourceIndex": 2,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "2. 愚昧無知／愚蠢",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-3",
+          "index": "ii-3",
+          "sourceIndex": 3,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "3. 依附權勢／助紂為虐／奴性重／甘於為奴",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-4",
+          "index": "ii-4",
+          "sourceIndex": 4,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "4. 不敢抗爭／只懂抱怨／怨天尤人／逆來順受／屈服順從",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-5",
+          "index": "ii-5",
+          "sourceIndex": 5,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "5. 是非不分",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-6",
+          "index": "ii-6",
+          "sourceIndex": 6,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "6. 阿諛奉承／諂媚討好／奴顏婢膝／厚顏無恥／巴結主人／愚忠",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-7",
+          "index": "ii-7",
+          "sourceIndex": 7,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "7. 刻苦耐勞／樂觀正面",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-8",
+          "index": "ii-8",
+          "sourceIndex": 8,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "8. 奸險狡詐／墨守成規",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-9",
+          "index": "ii-9",
+          "sourceIndex": 9,
+          "part": "ii",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "9. 嘮嘮叨叨／膽小如鼠／毫不反省／沒有主見／自以為是／忘恩負義／冤枉好人／缺乏上進心",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-10",
+          "index": "ii-10",
+          "sourceIndex": 10,
+          "part": "ii",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "10. 尋人訴苦／邀功／自食其果",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q9-ii-11",
+          "index": "ii-11",
+          "sourceIndex": 11,
+          "part": "ii",
+          "score": 0,
+          "band": "不給分答案（0分）",
+          "text": "11. 可恨／可憐",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "「錯誤答案」與「不給分答案」都是0分但混答後果不同：混有錯誤答案全項0分；只混有不完備或不給分答案取高分。本題不扣冗餘答案分。",
+        "傻子原第9項「老安」照錄，不猜改為其他詞。"
+      ]
+    },
+    "dse2019-q10": {
+      "group": 2,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第二組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組考題錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "10. 綜合全文，聰明人有何聰明之處？（4分）作者對他又有何批評？（4分）試分析說明。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)聰明之處",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須指出「聰明之處」才入品評分。若未有指出「聰明之處」，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須運用文本事例說明聰明人聰明之處。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分重點及文本依據：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "聰明之處",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "理解準確，最高可給上品：審時度勢、明哲保身、圓滑機巧。\n理解一般，最高可給中品：免於禍患、不費氣力而令奴才感激。（只說明得益，未能準確概括聰明之處）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "深明奴才的本性，甘於被勞役，因此面對奴才的訴苦，只會表達虛偽的同情，作出空洞的安慰，讓奴才內心舒坦。\n不會批評主人（統治者），也不會說支持奴才反抗主人（革命）的話。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確指出聰明人聰明之處；對文本的理解深入；能恰當引用文本事例說明；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（2-3分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "能指出聰明人聰明之處；對文本的理解尚可；能引用文本事例說明；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "尚能指出聰明人聰明之處；未有闡述／闡述極之粗疏。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "聰明之處（論點）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據（論據）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（4分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "事例具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例扼要",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解一般／欠準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "事例一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述稍粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "沒有指出聰明之處／錯誤理解文意，闡述不合理。",
+                "rowSpan": 1,
+                "colSpan": 3
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案舉隅：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "他審時度勢，深明奴才的本性，對不合理的政權逆來順受，沒有勇氣反抗，甘於被勞役，幫助他們不單徒勞無功，反會惹禍上身，倒不如給予空洞虛偽的安慰，讓奴才安於自己的命運。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "他處事圓滑，不會得罪任何人，如奴才向他訴苦，他以虛言安慰，表示同情，卻不會批評統治者，也不會說支持革命，靜觀時局變化，巧妙地置身事外，無論結果如何，也不會惹禍。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii)作者的批評",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須指出作者的批評才入品評分。若未有指出，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須運用文本事例說明作者有何批評。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分重點及文本依據：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "作者的批評",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冷漠無情\n理解準確，可給上品\n手寫補充：自私自利。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "奴才向聰明人訴苦，聰明人裝作同情，為奴才嘆息，裝扮出似乎要下淚的樣子。\n奴才想改變現狀，聰明人只回應「你總會好起來。」並沒有任何具體建議，置身事外。\n奴才獲主人讚賞，感到十分高興，表現興奮，聰明人也只是冷眼旁觀，說「可不是麼」，看似關心，實置身事外。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "虛偽奸詐\n理解準確，可給上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "奴才向聰明人訴苦，聰明人從不關心，卻惺惺作態，裝作關懷同情，如說「這實在令人同情」、「唉唉……」，「似要流淚來」的樣子也是假裝出來的。\n奴才獲主人讚賞，感到十分高興，表現興奮，聰明人假裝替他高興，說「可不是麼」，其實只是敷衍應對。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "助紂為虐（其他）\n理解欠準確，只給中下品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "統治者奴役百姓，百姓生活困苦，聰明人沒有對統治者提出任何批評和意見，置身事外。\n（沒有明顯助紂為虐的表現，只可間接推論，故不宜給高分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確指出批評；對文本的理解深入；能恰當引用事例說明；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（2-3分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能指出批評；對文本的理解準確；能引用事例說明；闡述一般。（3分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能指出批評；對文本的理解欠準確；尚能舉出事例；闡述粗略。（2分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "尚能指出作者的批評；未有闡述／闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "所指的批評錯誤；完全沒有文本依據或內容矛盾；闡述混亂。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "作者的批評（論點）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據（論據）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（4分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "事例具體",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解一般／欠準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "事例一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述稍粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "沒有指出作者的批評／錯誤理解文意，闡述不合理。",
+                "rowSpan": 1,
+                "colSpan": 3
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q10-i-1",
+              "index": "i-1",
+              "sourceIndex": 1,
+              "part": "i",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "1. 他對時勢的了解很透徹，明白到主人殘酷無情，故不會強出頭，以免如傻子般被趕走。面對奴才的抱怨，他僅以「你總會好起來」作空泛的安慰，因他明白到奴才僅是希望找人訴苦，沒有反抗勇氣，又知道為奴才找出路更會得罪主人，招來禍患，故以空言安慰。",
+              "comment": "理解準確\n具體舉述事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-2",
+              "index": "i-2",
+              "sourceIndex": 2,
+              "part": "i",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "2. 聰明人縱使明白奴才的生活有多困苦，但只作口頭安慰，沒有實質行動，不會像傻子般被打壓，吃力不討好。空言安慰，既得到奴才感恩，又免於禍患，實在是聰明。",
+              "comment": "理解準確\n事例簡略\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-3",
+              "index": "i-3",
+              "sourceIndex": 3,
+              "part": "i",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "3. 聰明人對奴才的回應是十分巧妙，看似與奴才的立場一致，反映出他的才智和小心。讀書人就是文中的聰明人，把事情看得通透，但會慎言，以免被統治者迫害，不衝動做事。",
+              "comment": "理解準確\n事例簡略\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-4",
+              "index": "i-4",
+              "sourceIndex": 4,
+              "part": "i",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "4. 聰明人聰明之處就是他從一開始就沒有參與這次事件，只會附和奴才的說話，有別於傻子般會為奴才的苦難挺身而出，因為他知道像傻子的做法是會被人趕走的。",
+              "comment": "理解一般（原印「理解準確」的「準確」已劃去，手改「一般」）\n事例簡略\n闡述稍粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-5",
+              "index": "i-5",
+              "sourceIndex": 5,
+              "part": "i",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "5. 不給予奴才意見，也不會幫助奴才，只作為聆聽者，不以真相告訴奴才。置身事外，讓自己生存更久，也不會輕易得罪他人。",
+              "comment": "理解一般\n事例簡略\n闡述稍粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-6",
+              "index": "i-6",
+              "sourceIndex": 6,
+              "part": "i",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "6. 適當給予奴才安慰，並給予希望，又不會浪費時間去說服奴才，因為知道奴才不會改變，以免自己受到主人懲罰。從文中「會好起來的」一話，便可見到。",
+              "comment": "理解一般\n事例簡略\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-7",
+              "index": "i-7",
+              "sourceIndex": 7,
+              "part": "i",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "7. 在奴才來傾訴時，同情對方的境況，卻不作建議，不為對方出頭，以模棱兩可的回答方法敷衍過去，以這樣即不會錯，亦不會把自身牽扯進事件中的方法，同時向奴才表現出感同身受的同理心，獲得奴才信任。",
+              "comment": "理解欠準確\n事例簡略\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-8",
+              "index": "i-8",
+              "sourceIndex": 8,
+              "part": "i",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "8. 讀書識字，有學識有學問；不為任何事情插手或加入事件之中，不說太多話，以免禍從口出，招惹麻煩。",
+              "comment": "理解一般\n事例極為簡略\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-9",
+              "index": "i-9",
+              "sourceIndex": 9,
+              "part": "i",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "9. 聰明人雖然同情奴才的處境，但卻把自己置身事外，令自己免於被人斥責或趕走。後來他站到了慰問者的一方，向奴才慰問，假裝感到高興，避免了被得勢的奴才的不悅，和避免自己成為下一個傻子，被趕走。",
+              "comment": "誤解文意\n闡述不合理",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-i-10",
+              "index": "i-10",
+              "sourceIndex": 10,
+              "part": "i",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "10. 聰明人遇到訴苦的人也會為他們感到同情，聰明人為他們的際遇感到悲傷，也用鼓勵的語氣去安慰他們，使他們的心情能夠得以舒坦。而當奴才立了功，好起來時，便出現為他們祝賀，給予他們希望。",
+              "comment": "沒指出聰明之處，只陳述事實。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-1",
+              "index": "ii-1",
+              "sourceIndex": 1,
+              "part": "ii",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "1. 作者批評聰明人冷漠無情。當奴才向聰明人訴說苦況時，聰明人總是裝作同情，或表現似乎要下淚的樣子。他又以「你總會好起來」回應奴才的求助，沒有任何具體的建議。因他深明貧苦百姓甘於被奴役，幫助他們只是徒勞無功，所以眼見他們在極權的統治下生活困苦，卻只考慮個人利益，對他們漠不關心，任由他們受難，從不想方法改變不合理的制度。",
+              "comment": "批評準確\n事例具體\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-2",
+              "index": "ii-2",
+              "sourceIndex": 2,
+              "part": "ii",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "2. 作者批評聰明人圓滑奸詐。他深明幫助奴才只是徒勞無功，即使知道他們被欺壓，也從不表明個人立場，說話沒有對錯是非之分，只表示「這實在令人同情。」「唉唉……」以虛言應世。他對奴才的苦況，裝作憂戚哀傷，假意安慰他們。這樣既不得罪統治者，又會討好群眾，左右逢源，從中取利，不會惹禍。",
+              "comment": "批評準確\n事例具體\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-3",
+              "index": "ii-3",
+              "sourceIndex": 3,
+              "part": "ii",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "3. 作者批評聰明人冷漠，不對奴才提供援助，任由奴才飽受主人欺壓，只是用三言兩語安慰奴才，表達惋惜之情後離去。而在奴才盲目服從主人時，亦沒有嘗試改變奴才的思想，幫助他脫離困境。",
+              "comment": "批評準確\n事例簡略\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-4",
+              "index": "ii-4",
+              "sourceIndex": 4,
+              "part": "ii",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "4. 作者認為聰明人所做的事皆是表面客套功夫，並非真心想協助奴才。他們好比讀書人般擁有知識而不付諸實際行動，拯救水深火熱的百姓，只會置身事外，袖手旁觀，只顧個人安危，而不像傻子般伸出援手。",
+              "comment": "批評準確\n事例簡略\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-5",
+              "index": "ii-5",
+              "sourceIndex": 5,
+              "part": "ii",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "5. 作者批評聰明人只說不做，實在是枉作聰明人。如今社會動盪，需要有識之士打救，但他們害怕遇上災禍而不行動，只是口頭評論社會事件，沒有實質行動，作者十分鄙視這些人。",
+              "comment": "批評欠準確\n事例粗疏\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-6",
+              "index": "ii-6",
+              "sourceIndex": 6,
+              "part": "ii",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "6. 批評讀書人表面安撫和激勵奴才，實質討好剝削奴才的主人，趨炎附勢。他不但沒有幫助奴才想辦法有更好的生活環境，還為主人因被傻子砸屋而前去慰問。這諷刺當時的讀書人一方面蒙騙百姓，日子會越來越好，一方面取悅了統治權利的統治者，讓自身的地位得以保全。讀書人沒有令百姓明白統治者一時的禮遇只是誇獎百姓，沒有改善待遇，但百姓因而感到高興。",
+              "comment": "批評欠準確\n事例稍有誤\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-7",
+              "index": "ii-7",
+              "sourceIndex": 7,
+              "part": "ii",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "7. 表面上同情奴才，實則無行動幫助，既不得失主人，又得到奴才的感激，處事雖圓滑但虛偽，眼見他人受苦有難但坐視不理，給予假希望給奴才，可見是個無情的人。",
+              "comment": "批評準確\n事例過於概略\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-8",
+              "index": "ii-8",
+              "sourceIndex": 8,
+              "part": "ii",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "8. 聰明人只會說話而不做任何行動，當邀功的時候才會出現，批評「聰明人」這一階層的人虛偽、自私。",
+              "comment": "指出批評\n欠事例\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-9",
+              "index": "ii-9",
+              "sourceIndex": 9,
+              "part": "ii",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "9. 作者批評聰明人的怯懦與虛偽。聰明人眼見奴才這類人被上層階級剝削，自己卻不敢於挑戰這不公義的封建制度，膽小如鼠。他明知自己不願幫助奴才改善生活，仍假惺惺地說出「令人同情」、「總會好起來」這類說話來麻醉這些奴才，表達口頭支持，可見其虛偽。",
+              "comment": "部分批評欠準確\n事例概略\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-10",
+              "index": "ii-10",
+              "sourceIndex": 10,
+              "part": "ii",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "10. 聰明人只懂說一些空泛的話，會同情奴才又未嘗幫助他，所謂「聰明」只是表面，未能真正運用才能幫助他人。",
+              "comment": "批評錯誤",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q10-ii-11",
+              "index": "ii-11",
+              "sourceIndex": 11,
+              "part": "ii",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "11. 聰明人其實只是在空口說白話，並沒有實際行動以幫助困苦的時勢，就如他只有認同奴才的說話，卻沒有助他擺脫困局的行為。他的言論隨波逐流，隨社會現況而改變，對國家無幫助。",
+              "comment": "批評錯誤\n內容與文本不符",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q10-i-1",
+          "index": "i-1",
+          "sourceIndex": 1,
+          "part": "i",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "1. 他對時勢的了解很透徹，明白到主人殘酷無情，故不會強出頭，以免如傻子般被趕走。面對奴才的抱怨，他僅以「你總會好起來」作空泛的安慰，因他明白到奴才僅是希望找人訴苦，沒有反抗勇氣，又知道為奴才找出路更會得罪主人，招來禍患，故以空言安慰。",
+          "comment": "理解準確\n具體舉述事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-2",
+          "index": "i-2",
+          "sourceIndex": 2,
+          "part": "i",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "2. 聰明人縱使明白奴才的生活有多困苦，但只作口頭安慰，沒有實質行動，不會像傻子般被打壓，吃力不討好。空言安慰，既得到奴才感恩，又免於禍患，實在是聰明。",
+          "comment": "理解準確\n事例簡略\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-3",
+          "index": "i-3",
+          "sourceIndex": 3,
+          "part": "i",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "3. 聰明人對奴才的回應是十分巧妙，看似與奴才的立場一致，反映出他的才智和小心。讀書人就是文中的聰明人，把事情看得通透，但會慎言，以免被統治者迫害，不衝動做事。",
+          "comment": "理解準確\n事例簡略\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-4",
+          "index": "i-4",
+          "sourceIndex": 4,
+          "part": "i",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "4. 聰明人聰明之處就是他從一開始就沒有參與這次事件，只會附和奴才的說話，有別於傻子般會為奴才的苦難挺身而出，因為他知道像傻子的做法是會被人趕走的。",
+          "comment": "理解一般（原印「理解準確」的「準確」已劃去，手改「一般」）\n事例簡略\n闡述稍粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-5",
+          "index": "i-5",
+          "sourceIndex": 5,
+          "part": "i",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "5. 不給予奴才意見，也不會幫助奴才，只作為聆聽者，不以真相告訴奴才。置身事外，讓自己生存更久，也不會輕易得罪他人。",
+          "comment": "理解一般\n事例簡略\n闡述稍粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-6",
+          "index": "i-6",
+          "sourceIndex": 6,
+          "part": "i",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "6. 適當給予奴才安慰，並給予希望，又不會浪費時間去說服奴才，因為知道奴才不會改變，以免自己受到主人懲罰。從文中「會好起來的」一話，便可見到。",
+          "comment": "理解一般\n事例簡略\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-7",
+          "index": "i-7",
+          "sourceIndex": 7,
+          "part": "i",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "7. 在奴才來傾訴時，同情對方的境況，卻不作建議，不為對方出頭，以模棱兩可的回答方法敷衍過去，以這樣即不會錯，亦不會把自身牽扯進事件中的方法，同時向奴才表現出感同身受的同理心，獲得奴才信任。",
+          "comment": "理解欠準確\n事例簡略\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-8",
+          "index": "i-8",
+          "sourceIndex": 8,
+          "part": "i",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "8. 讀書識字，有學識有學問；不為任何事情插手或加入事件之中，不說太多話，以免禍從口出，招惹麻煩。",
+          "comment": "理解一般\n事例極為簡略\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-9",
+          "index": "i-9",
+          "sourceIndex": 9,
+          "part": "i",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "9. 聰明人雖然同情奴才的處境，但卻把自己置身事外，令自己免於被人斥責或趕走。後來他站到了慰問者的一方，向奴才慰問，假裝感到高興，避免了被得勢的奴才的不悅，和避免自己成為下一個傻子，被趕走。",
+          "comment": "誤解文意\n闡述不合理",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-i-10",
+          "index": "i-10",
+          "sourceIndex": 10,
+          "part": "i",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "10. 聰明人遇到訴苦的人也會為他們感到同情，聰明人為他們的際遇感到悲傷，也用鼓勵的語氣去安慰他們，使他們的心情能夠得以舒坦。而當奴才立了功，好起來時，便出現為他們祝賀，給予他們希望。",
+          "comment": "沒指出聰明之處，只陳述事實。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-1",
+          "index": "ii-1",
+          "sourceIndex": 1,
+          "part": "ii",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "1. 作者批評聰明人冷漠無情。當奴才向聰明人訴說苦況時，聰明人總是裝作同情，或表現似乎要下淚的樣子。他又以「你總會好起來」回應奴才的求助，沒有任何具體的建議。因他深明貧苦百姓甘於被奴役，幫助他們只是徒勞無功，所以眼見他們在極權的統治下生活困苦，卻只考慮個人利益，對他們漠不關心，任由他們受難，從不想方法改變不合理的制度。",
+          "comment": "批評準確\n事例具體\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-2",
+          "index": "ii-2",
+          "sourceIndex": 2,
+          "part": "ii",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "2. 作者批評聰明人圓滑奸詐。他深明幫助奴才只是徒勞無功，即使知道他們被欺壓，也從不表明個人立場，說話沒有對錯是非之分，只表示「這實在令人同情。」「唉唉……」以虛言應世。他對奴才的苦況，裝作憂戚哀傷，假意安慰他們。這樣既不得罪統治者，又會討好群眾，左右逢源，從中取利，不會惹禍。",
+          "comment": "批評準確\n事例具體\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-3",
+          "index": "ii-3",
+          "sourceIndex": 3,
+          "part": "ii",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "3. 作者批評聰明人冷漠，不對奴才提供援助，任由奴才飽受主人欺壓，只是用三言兩語安慰奴才，表達惋惜之情後離去。而在奴才盲目服從主人時，亦沒有嘗試改變奴才的思想，幫助他脫離困境。",
+          "comment": "批評準確\n事例簡略\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-4",
+          "index": "ii-4",
+          "sourceIndex": 4,
+          "part": "ii",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "4. 作者認為聰明人所做的事皆是表面客套功夫，並非真心想協助奴才。他們好比讀書人般擁有知識而不付諸實際行動，拯救水深火熱的百姓，只會置身事外，袖手旁觀，只顧個人安危，而不像傻子般伸出援手。",
+          "comment": "批評準確\n事例簡略\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-5",
+          "index": "ii-5",
+          "sourceIndex": 5,
+          "part": "ii",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "5. 作者批評聰明人只說不做，實在是枉作聰明人。如今社會動盪，需要有識之士打救，但他們害怕遇上災禍而不行動，只是口頭評論社會事件，沒有實質行動，作者十分鄙視這些人。",
+          "comment": "批評欠準確\n事例粗疏\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-6",
+          "index": "ii-6",
+          "sourceIndex": 6,
+          "part": "ii",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "6. 批評讀書人表面安撫和激勵奴才，實質討好剝削奴才的主人，趨炎附勢。他不但沒有幫助奴才想辦法有更好的生活環境，還為主人因被傻子砸屋而前去慰問。這諷刺當時的讀書人一方面蒙騙百姓，日子會越來越好，一方面取悅了統治權利的統治者，讓自身的地位得以保全。讀書人沒有令百姓明白統治者一時的禮遇只是誇獎百姓，沒有改善待遇，但百姓因而感到高興。",
+          "comment": "批評欠準確\n事例稍有誤\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-7",
+          "index": "ii-7",
+          "sourceIndex": 7,
+          "part": "ii",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "7. 表面上同情奴才，實則無行動幫助，既不得失主人，又得到奴才的感激，處事雖圓滑但虛偽，眼見他人受苦有難但坐視不理，給予假希望給奴才，可見是個無情的人。",
+          "comment": "批評準確\n事例過於概略\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-8",
+          "index": "ii-8",
+          "sourceIndex": 8,
+          "part": "ii",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "8. 聰明人只會說話而不做任何行動，當邀功的時候才會出現，批評「聰明人」這一階層的人虛偽、自私。",
+          "comment": "指出批評\n欠事例\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-9",
+          "index": "ii-9",
+          "sourceIndex": 9,
+          "part": "ii",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "9. 作者批評聰明人的怯懦與虛偽。聰明人眼見奴才這類人被上層階級剝削，自己卻不敢於挑戰這不公義的封建制度，膽小如鼠。他明知自己不願幫助奴才改善生活，仍假惺惺地說出「令人同情」、「總會好起來」這類說話來麻醉這些奴才，表達口頭支持，可見其虛偽。",
+          "comment": "部分批評欠準確\n事例概略\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-10",
+          "index": "ii-10",
+          "sourceIndex": 10,
+          "part": "ii",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "10. 聰明人只懂說一些空泛的話，會同情奴才又未嘗幫助他，所謂「聰明」只是表面，未能真正運用才能幫助他人。",
+          "comment": "批評錯誤",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q10-ii-11",
+          "index": "ii-11",
+          "sourceIndex": 11,
+          "part": "ii",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "11. 聰明人其實只是在空口說白話，並沒有實際行動以幫助困苦的時勢，就如他只有認同奴才的說話，卻沒有助他擺脫困局的行為。他的言論隨波逐流，隨社會現況而改變，對國家無幫助。",
+          "comment": "批評錯誤\n內容與文本不符",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "(i)原第4例評語「理解準確」中「準確」劃去，手改「一般」；分數仍2分。",
+        "(ii)評分重點「冷漠無情」旁手寫補充「自私自利」，已明示為手寫補充。",
+        "(i)兩則未編號分析方向保留於原文區，原稿沒有另標總分，不自行製成滿分卡。",
+        "全部原例中的誤述照錄；(ii)第6例誤寫為主人前去慰問仍原2分，第9例原1分，不能因含虛偽與引文而擅升分。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "file": "mark2.pdf",
+      "fileId": "16E0WqDO2wYpIiGdwr5PQYEmRj0PJd2PG",
+      "pdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "91aad15b8c0b27475fc1660cd2a7922e7ec5dd33e66f7f7d9bb336dbeb63562f"
+    },
+    {
+      "file": "objective.pdf",
+      "fileId": "1CrWj5gRCUxUzJJZu1V62Krs2lIg-hKej",
+      "pdfPages": [
+        1
+      ],
+      "sha256": "088bded075039a947121bd18eeda72143a6d2bc4642394eca2e382cda4bfa7f4"
+    }
+  ],
+  "collectionPolicy": "只收錄評分參考內例答；不收錄獨立樣本試卷。",
+  "generalPrinciples": [
+    "本組考題錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+    "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+    "冗文與答案相矛盾，給0分；不相干冗文嚴重影響準確度，扣1分；與答案相包容，不必扣分。",
+    "文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。第9題按本題不扣冗餘答案分的規定處理。"
+  ],
+  "verification": {
+    "completedQuestions": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "pendingQuestions": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "longExamples": 21,
+    "shortExamples": 39,
+    "sourceImagesPublished": false,
+    "independentSampleScriptsIncluded": false
+  }
+}
