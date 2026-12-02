@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部定稿及客觀答案63分；另收第8、10、13、16題30份核卷樣本（含待辨）及核分表，其餘補充待收",
+  "scope": "乙部定稿及客觀答案63分；另收第二組A–F共36份核卷樣本（含待辨）及核分表，G–J及其餘補充待收",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -115,9 +115,11 @@
           3,
           4,
           5,
-          6
+          6,
+          7,
+          8
         ],
-        "scope": "第1–6頁已按題目分批轉錄，含待辨；第17題未收錄"
+        "scope": "第1–8頁A–F已按題目轉錄，含待辨；第9–13頁G–J僅盤點，第14頁視讀空白"
       },
       {
         "file": "review-scores.pdf",
@@ -126,16 +128,16 @@
         ]
       }
     ],
-    "numberedLongExamples": 192,
+    "numberedLongExamples": 198,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第8題4處、第10題17處、第13題4處、第16題9處手寫待辨，均保留原標示",
-      "第二組第17題樣本文字",
+      "第8題4處、第10題17處、第13題4處、第16題9處、第17題5處手寫待辨，均保留原標示",
+      "第二組G–J核卷用樣本（PDF第9–13頁），分數亦待核對",
       "早期評卷稿及其他會議補充／教師報告，待盤點差異"
     ],
     "finalReferenceExamples": 162,
-    "independentSampleExamples": 30,
-    "handwrittenUncertainties": 34,
+    "independentSampleExamples": 36,
+    "handwrittenUncertainties": 39,
     "handwrittenUncertaintyDetails": [
       {
         "marker": "？？①",
@@ -374,6 +376,41 @@
         "sample": "F",
         "context": "一轍後的上方旁插",
         "note": "旁插動詞未能確認，原行可辨字照錄，不以合意動詞替換。"
+      },
+      {
+        "marker": "？？17-A1",
+        "question": 17,
+        "sample": "A",
+        "context": "反正…所以",
+        "note": "第四行描述地方與感受的字句未能逐字確認。"
+      },
+      {
+        "marker": "？？17-B1",
+        "question": 17,
+        "sample": "B",
+        "context": "認為…已久後",
+        "note": "離鄉的手寫短語未能逐字確認。"
+      },
+      {
+        "marker": "？？17-C1",
+        "question": 17,
+        "sample": "C",
+        "context": "認為…久了後",
+        "note": "第三至第四行的離鄉字句未能逐字確定。"
+      },
+      {
+        "marker": "？？17-F1",
+        "question": 17,
+        "sample": "F",
+        "context": "全然陌生…故鄉",
+        "note": "此段有密集覆寫／刪改，未能逐字辨明，保留整段待辨。"
+      },
+      {
+        "marker": "？？17-F2",
+        "question": 17,
+        "sample": "F",
+        "context": "反而視自己…下來",
+        "note": "動詞未能確認，不依文意補寫。"
       }
     ],
     "partiallyTranscribedSamples": [
@@ -407,12 +444,65 @@
           "F"
         ],
         "unresolvedSpans": 9
+      },
+      {
+        "question": 17,
+        "samples": [
+          "A",
+          "B",
+          "C",
+          "F"
+        ],
+        "unresolvedSpans": 5
       }
-    ]
+    ],
+    "sourceInventory": {
+      "file": "sample2.pdf",
+      "pages": 14,
+      "transcribedReviewSamplePages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "additionalReviewSamples": {
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "labels": [
+          "G",
+          "H",
+          "I",
+          "J"
+        ],
+        "questionParts": [
+          "8(iv)",
+          "8(v)",
+          "10",
+          "13",
+          "16",
+          "17(i)/(ii)"
+        ],
+        "status": "inventoried-not-transcribed",
+        "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified"
+      },
+      "visuallyBlankPages": [
+        14
+      ],
+      "method": "Visual page inventory; blank page is not missing OCR text"
+    }
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch12.json",
-    "sha256": "0f7f8a584969d55d2474b89da27d45f799ac9f52a0c3189b2bf7034517819fe8"
+    "path": "docs/marking/transcripts/2020-batch13.json",
+    "sha256": "83dc30f0a50f01a5494a7b90dc46acb7fafa16cea16af34e4a7d92cb8ae89c9d"
   },
   "coverage": [
     {
@@ -689,6 +779,17 @@
       "handwritten": true,
       "scope": "第5頁第16題A–B及第6頁C–F；第13、17題不重複轉錄",
       "batch": 12
+    },
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第17題A–F，包含原(i)所選及(ii)論述",
+      "batch": 13
     }
   ],
   "supplementaryTables": [
@@ -1171,13 +1272,56 @@
       "notes": [
         "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
         "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
-        "A–F為獨立核卷樣本，與定稿原例並非同一套答案。已收第8、10、13、16題30份樣本（含部分轉錄及待辨）；第17題目前僅列核分表分數，例答仍待收錄。"
+        "A–F為獨立核卷樣本，與定稿原例不同來源。已收第8、10、13、16、17題共36份樣本（含部分轉錄及待辨）；第17.2列只屬(ii)，不包含(i)。第9–13頁另有G–J核卷用樣本，文字與分數仍待核對。"
       ]
     }
   ],
+  "sourceInventory": {
+    "file": "sample2.pdf",
+    "pages": 14,
+    "transcribedReviewSamplePages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "additionalReviewSamples": {
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "labels": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "status": "inventoried-not-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified"
+    },
+    "visuallyBlankPages": [
+      14
+    ],
+    "method": "Visual page inventory; blank page is not missing OCR text"
+  },
   "manualTranscript": {
-    "path": "docs/marking/transcripts/2020-supplement4-source.json",
-    "sha256": "026b58d2fe8fbf0b0e7324d09fdde2a15f2b9c491b7066196f1ae240ce61b56b"
+    "path": "docs/marking/transcripts/2020-supplement5-source.json",
+    "sha256": "f6eec57fefac7f3dd7ac2d14cfd59314f9fac5af44d22546c96ea95be467f233"
   },
   "manualTranscripts": [
     {
@@ -1195,6 +1339,10 @@
     {
       "path": "docs/marking/transcripts/2020-supplement4-source.json",
       "sha256": "026b58d2fe8fbf0b0e7324d09fdde2a15f2b9c491b7066196f1ae240ce61b56b"
+    },
+    {
+      "path": "docs/marking/transcripts/2020-supplement5-source.json",
+      "sha256": "f6eec57fefac7f3dd7ac2d14cfd59314f9fac5af44d22546c96ea95be467f233"
     }
   ],
   "images": 0,
@@ -1374,8 +1522,8 @@
     },
     {
       "question": 17,
-      "blocks": 48,
-      "examples": 24,
+      "blocks": 51,
+      "examples": 30,
       "scores": [
         4,
         4,
@@ -1400,7 +1548,13 @@
         0,
         0,
         0,
-        0
+        0,
+        2,
+        3,
+        3,
+        1,
+        2,
+        4
       ]
     },
     {

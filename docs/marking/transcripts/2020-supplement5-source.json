@@ -1,0 +1,345 @@
+{
+  "batch": 13,
+  "scope": "第二組第17題A–F，含原(i)選項及(ii)論述；分數只屬(ii)",
+  "method": "Manual visual transcription of scanned handwritten sample pages, with printed choices retained separately from official keys",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q17-A",
+      "index": "核卷樣本A",
+      "sourceIndex": "A",
+      "part": "ii",
+      "score": 2,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本A · 2分",
+      "text": "(i)①那些和父親一樣的遊子：落葉歸根處；②王鼎鈞：心定所安處。\n(ii)《夢中的父親》中「那些和父親一樣的遊子」對故鄉的想法就是「自己落葉歸根，自己的出生地，自己的故鄉」；但王鼎鈞對故鄉的看法，就是所經過的每一個地方，反正[？？17-A1]，所以兩篇文章所提及的故鄉都是有矛盾的。",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本A照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。手寫待辨：？？17-A1 第四行描述地方與感受的字句未能逐字確認。樣本(i)②原印「心定所安處」照錄，與正式客觀答案「心之所安處」分開。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 7,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "A"
+      },
+      "sourceObjectiveAnswers": [
+        "落葉歸根處",
+        "心定所安處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？17-A1",
+          "question": 17,
+          "sample": "A",
+          "context": "反正…所以",
+          "note": "第四行描述地方與感受的字句未能逐字確認。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q17-B",
+      "index": "核卷樣本B",
+      "sourceIndex": "B",
+      "part": "ii",
+      "score": 3,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本B · 3分",
+      "text": "(i)①那些和父親一樣的遊子：落葉歸根處；②王鼎鈞：流浪起點處。\n(ii)兩者對故鄉的看法有矛盾。和父親一樣的遊子執意於返鄉一事，即使在過世後，也想被歸葬於故鄉以落葉歸根；王鼎鈞則認為[？？17-B1]已久後，故鄉已是另一個異鄉，不必糾結返鄉一事，只需於異鄉有所價值，過世後故鄉仍可分享其價值。",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本B照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。手寫待辨：？？17-B1 離鄉的手寫短語未能逐字確認。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 7,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "B"
+      },
+      "sourceObjectiveAnswers": [
+        "落葉歸根處",
+        "流浪起點處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？17-B1",
+          "question": 17,
+          "sample": "B",
+          "context": "認為…已久後",
+          "note": "離鄉的手寫短語未能逐字確認。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q17-C",
+      "index": "核卷樣本C",
+      "sourceIndex": "C",
+      "part": "ii",
+      "score": 3,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本C · 3分",
+      "text": "(i)①那些和父親一樣的遊子：落葉歸根處；②王鼎鈞：心之所安處。\n(ii)有。《夢中的父親》中「那些和父親一樣的遊子」重視故鄉，視之為落葉歸根處，生前死後都希望回去，即使到異鄉多久自己也是屬於故鄉的；王鼎鈞則認為[？？17-C1]久了後它便成為了一個他不熟悉的異鄉，反而他流浪的最後一站會變成他的故鄉。前者認為故鄉無可取代，後者反之，可見兩者有矛盾。[旁插：認為故鄉是可以變的]",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本C照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。手寫待辨：？？17-C1 第三至第四行的離鄉字句未能逐字確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 7,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "C"
+      },
+      "sourceObjectiveAnswers": [
+        "落葉歸根處",
+        "心之所安處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？17-C1",
+          "question": 17,
+          "sample": "C",
+          "context": "認為…久了後",
+          "note": "第三至第四行的離鄉字句未能逐字確定。"
+        }
+      ],
+      "sourceInsertions": [
+        "認為故鄉是可以變的"
+      ]
+    },
+    {
+      "id": "sample2-q17-D",
+      "index": "核卷樣本D",
+      "sourceIndex": "D",
+      "part": "ii",
+      "score": 1,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本D · 1分",
+      "text": "(i)①那些和父親一樣的遊子：流浪起點處；②王鼎鈞：成家立室處。\n(ii)沒有矛盾，《夢中的父親》中的遊子與王鼎鈞對故鄉的看法不同；王鼎鈞認為「還鄉」沒有意義，就算死了也不必還鄉。但「遊子」就認為人年老時就要回鄉，否則死了就沒有意義。王鼎鈞着重於意義層次，遊子着重於時間層次，兩者沒矛盾。",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本D照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 8,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "D"
+      },
+      "sourceObjectiveAnswers": [
+        "流浪起點處",
+        "成家立室處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "visually-transcribed"
+    },
+    {
+      "id": "sample2-q17-E",
+      "index": "核卷樣本E",
+      "sourceIndex": "E",
+      "part": "ii",
+      "score": 2,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本E · 2分",
+      "text": "(i)①那些和父親一樣的遊子：流浪起點處；②王鼎鈞：落葉歸根處。\n(ii)沒有矛盾。因為對於兩人而言，故鄉皆是令人想念的地方。王鼎鈞明白故鄉在多年的離去後已成了另一個異鄉，多年的改變已令人不熟悉。而父親亦明白雖然思念故鄉，卻已歸不去的無奈。因此二人都明白，[旁插：即使思念]故鄉已是難以歸去的地方。",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本E照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 8,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "E"
+      },
+      "sourceObjectiveAnswers": [
+        "流浪起點處",
+        "落葉歸根處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "visually-transcribed",
+      "sourceInsertions": [
+        "即使思念"
+      ]
+    },
+    {
+      "id": "sample2-q17-F",
+      "index": "核卷樣本F",
+      "sourceIndex": "F",
+      "part": "ii",
+      "score": 4,
+      "scoreScope": "ii-only",
+      "band": "(ii) 核卷樣本F · 4分",
+      "text": "(i)①那些和父親一樣的遊子：流浪起點處；②王鼎鈞：落葉歸根處。\n(ii)兩者有矛盾。《夢》一文「遊子」心目中的故鄉是其出生的地方，即使遠離該地多年，仍一心希望能再次回到那地，死後能回到可歸根源之處。然王鼎鈞卻認為離遠多年的地方對自己來說已全然陌生，[？？17-F1]故鄉，反而視自己[？？17-F2]下來，能長久留下的地方為故鄉，兩者對故鄉的定義完全相反。[旁插：及異鄉]",
+      "comment": "原卷未另列文字評語；本卡分數只屬(ii)，依第二組核分小組表第1頁第17.2列樣本F照錄，不是重新評分。(i)選項照原樣本保留，沒有自行推算其分數或用以改動(ii)分數。手寫待辨：？？17-F1 此段有密集覆寫／刪改，未能逐字辨明，保留整段待辨。；？？17-F2 動詞未能確認，不依文意補寫。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 8,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "17.2",
+        "sample": "F"
+      },
+      "sourceObjectiveAnswers": [
+        "流浪起點處",
+        "落葉歸根處"
+      ],
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？17-F1",
+          "question": 17,
+          "sample": "F",
+          "context": "全然陌生…故鄉",
+          "note": "此段有密集覆寫／刪改，未能逐字辨明，保留整段待辨。"
+        },
+        {
+          "marker": "？？17-F2",
+          "question": 17,
+          "sample": "F",
+          "context": "反而視自己…下來",
+          "note": "動詞未能確認，不依文意補寫。"
+        }
+      ],
+      "sourceInsertions": [
+        "及異鄉"
+      ],
+      "sourceUnresolvedRevisions": [
+        "？？17-F1"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？17-A1",
+      "question": 17,
+      "sample": "A",
+      "context": "反正…所以",
+      "note": "第四行描述地方與感受的字句未能逐字確認。"
+    },
+    {
+      "marker": "？？17-B1",
+      "question": 17,
+      "sample": "B",
+      "context": "認為…已久後",
+      "note": "離鄉的手寫短語未能逐字確認。"
+    },
+    {
+      "marker": "？？17-C1",
+      "question": 17,
+      "sample": "C",
+      "context": "認為…久了後",
+      "note": "第三至第四行的離鄉字句未能逐字確定。"
+    },
+    {
+      "marker": "？？17-F1",
+      "question": 17,
+      "sample": "F",
+      "context": "全然陌生…故鄉",
+      "note": "此段有密集覆寫／刪改，未能逐字辨明，保留整段待辨。"
+    },
+    {
+      "marker": "？？17-F2",
+      "question": 17,
+      "sample": "F",
+      "context": "反而視自己…下來",
+      "note": "動詞未能確認，不依文意補寫。"
+    }
+  ],
+  "transcriptionStatus": "partial",
+  "transcriptionComplete": false,
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        7,
+        8
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第17題A–F，包含原(i)所選及(ii)論述"
+    }
+  ],
+  "sourceInventory": {
+    "file": "sample2.pdf",
+    "pages": 14,
+    "transcribedReviewSamplePages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "additionalReviewSamples": {
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "labels": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "status": "inventoried-not-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified"
+    },
+    "visuallyBlankPages": [
+      14
+    ],
+    "method": "Visual page inventory; blank page is not missing OCR text"
+  },
+  "pendingSamplePages": [
+    9,
+    10,
+    11,
+    12,
+    13
+  ]
+}
