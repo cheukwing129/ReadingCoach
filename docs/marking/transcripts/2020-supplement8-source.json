@@ -1,0 +1,332 @@
+{
+  "batch": 16,
+  "scope": "第二組核卷用第13題G–J四份；分數未核實；保留20格",
+  "method": "Manual visual transcription of PDF page 11 upper section with 2x10 cell positions; no inferred scores",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q13-G",
+      "index": "核卷用樣本G",
+      "sourceIndex": "G",
+      "part": "answer",
+      "score": null,
+      "band": "核卷用樣本G · 分數未核實",
+      "text": "死後被子女遺忘，想把\n骨灰送回老家被拒絕。",
+      "comment": "原卷未另列分數及文字評語；核分表只列A–F，早期稿第13題未提供G–J對應核分。分數未核實，不當作0分，不套用小寫同字母原例分數，不自行重評。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 11,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "sourceAnswerGrid": [
+        [
+          "死",
+          "後",
+          "被",
+          "子",
+          "女",
+          "遺",
+          "忘",
+          "，",
+          "想",
+          "把"
+        ],
+        [
+          "骨",
+          "灰",
+          "送",
+          "回",
+          "老",
+          "家",
+          "被",
+          "拒",
+          "絕",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    },
+    {
+      "id": "sample2-q13-H",
+      "index": "核卷用樣本H",
+      "sourceIndex": "H",
+      "part": "answer",
+      "score": null,
+      "band": "核卷用樣本H · 分數未核實",
+      "text": "親人嫌[？？13GJ-H1]送骨灰麻煩，\n沒有想把父親葬回鄉。",
+      "comment": "原卷未另列分數及文字評語；核分表只列A–F，早期稿第13題未提供G–J對應核分。分數未核實，不當作0分，不套用小寫同字母原例分數，不自行重評。本例屬部分轉錄，手寫待辨：？？13GJ-H1 第一行第四格字形未能確認；保留單一格位，不按語意補字。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 11,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "sourceAnswerGrid": [
+        [
+          "親",
+          "人",
+          "嫌",
+          "[？？13GJ-H1]",
+          "送",
+          "骨",
+          "灰",
+          "麻",
+          "煩",
+          "，"
+        ],
+        [
+          "沒",
+          "有",
+          "想",
+          "把",
+          "父",
+          "親",
+          "葬",
+          "回",
+          "鄉",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？13GJ-H1",
+          "question": 13,
+          "sample": "H",
+          "context": "親人嫌[？？13GJ-H1]送骨灰麻煩，",
+          "note": "第一行第四格字形未能確認；保留單一格位，不按語意補字。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q13-I",
+      "index": "核卷用樣本I",
+      "sourceIndex": "I",
+      "part": "answer",
+      "score": null,
+      "band": "核卷用樣本I · 分數未核實",
+      "text": "被拒絕把骨灰送回老家\n，死了也沒流回故鄉。",
+      "comment": "原卷未另列分數及文字評語；核分表只列A–F，早期稿第13題未提供G–J對應核分。分數未核實，不當作0分，不套用小寫同字母原例分數，不自行重評。原寫「流回」照錄，不改成其他字。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 11,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "sourceAnswerGrid": [
+        [
+          "被",
+          "拒",
+          "絕",
+          "把",
+          "骨",
+          "灰",
+          "送",
+          "回",
+          "老",
+          "家"
+        ],
+        [
+          "，",
+          "死",
+          "了",
+          "也",
+          "沒",
+          "流",
+          "回",
+          "故",
+          "鄉",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    },
+    {
+      "id": "sample2-q13-J",
+      "index": "核卷用樣本J",
+      "sourceIndex": "J",
+      "part": "answer",
+      "score": null,
+      "band": "核卷用樣本J · 分數未核實",
+      "text": "骨灰一直待在靈骨塔裏\n，家鄉的人不肯接收。",
+      "comment": "原卷未另列分數及文字評語；核分表只列A–F，早期稿第13題未提供G–J對應核分。分數未核實，不當作0分，不套用小寫同字母原例分數，不自行重評。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 11,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "sourceAnswerGrid": [
+        [
+          "骨",
+          "灰",
+          "一",
+          "直",
+          "待",
+          "在",
+          "靈",
+          "骨",
+          "塔",
+          "裏"
+        ],
+        [
+          "，",
+          "家",
+          "鄉",
+          "的",
+          "人",
+          "不",
+          "肯",
+          "接",
+          "收",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？13GJ-H1",
+      "question": 13,
+      "sample": "H",
+      "context": "親人嫌[？？13GJ-H1]送骨灰麻煩，",
+      "note": "第一行第四格字形未能確認；保留單一格位，不按語意補字。"
+    }
+  ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        11
+      ],
+      "region": "upper: Q13 G–J only; Q16 G below excluded",
+      "question": 13,
+      "samples": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "sourceTextLayer": false,
+      "method": "Visual grid transcription; one uncertain cell and null scores"
+    }
+  ],
+  "sourceInventory": {
+    "file": "sample2.pdf",
+    "pages": 14,
+    "transcribedReviewSamplePages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "additionalReviewSamples": {
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "labels": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "status": "partially-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified",
+      "transcribedQuestionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13"
+      ],
+      "pendingQuestionParts": [
+        "16",
+        "17(i)/(ii)"
+      ],
+      "transcribedPages": [
+        9,
+        10
+      ],
+      "pendingPages": [
+        11,
+        12,
+        13
+      ],
+      "partiallyTranscribedPages": [
+        11
+      ]
+    },
+    "visuallyBlankPages": [
+      14
+    ],
+    "method": "Visual page inventory; blank page is not missing OCR text",
+    "partiallyTranscribedPages": [
+      11
+    ]
+  },
+  "pendingSamplePages": [
+    11,
+    12,
+    13
+  ],
+  "scoreSourceSearch": {
+    "file": "early2.pdf",
+    "fileId": "1fhAT7EKKEo0-e8UEfTheX3LWhBr5ZZUE",
+    "sha256": "7675365444712193931cf17a8027f5dc3d774e6711497d59ccf3ab8e8796648d",
+    "pages": 16,
+    "sourceTextLayer": false,
+    "visuallySearchedPages": [
+      6
+    ],
+    "finding": "第6頁下半部第13題只列小寫a–j定稿式答案舉隅及分數；未列G–J核卷用樣本對應核分。核分表另視讀確認僅列A–F，故本批分數均為null。"
+  }
+}

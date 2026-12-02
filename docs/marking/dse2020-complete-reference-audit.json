@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部定稿及客觀答案63分；另收第二組A–F共36份及G–J第8／10題12份核卷樣本（含待辨），G–J分數未核實；其餘補充待收",
+  "scope": "乙部定稿及客觀答案63分；另收A–F共36份及G–J第8／10／13題16份核卷樣本（含待辨），G–J分數未核實；其餘補充待收",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -119,9 +119,10 @@
           7,
           8,
           9,
-          10
+          10,
+          11
         ],
-        "scope": "第1–8頁A–F及第9–10頁第8／10題G–J已轉錄，含待辨與G–J未核實分數；第11–13頁僅盤點，第14頁空白"
+        "scope": "第1–10頁及第11頁上半Q13已轉錄（含待辨）；第11頁下半Q16及第12–13頁待轉錄，第14頁空白"
       },
       {
         "file": "review-scores.pdf",
@@ -130,16 +131,16 @@
         ]
       }
     ],
-    "numberedLongExamples": 210,
+    "numberedLongExamples": 214,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第8題原4處、第10題17處、第13題4處、第16題9處、第17題5處及G–J第8題6處、第10題11處手寫待辨，均保留原標示",
-      "第二組G–J第8／10題12份分數未核實；第13／16／17題G–J（PDF第11–13頁）文字及分數待核對",
-      "早期評卷稿其餘頁及其他會議補充／教師報告，待盤點差異"
+      "既有56處及本批H一格共57處手寫待辨，保留原標示；第10題17處A–F待辨仍維持",
+      "G–J已收第8／10／13題16份分數未核實；第16題G（第11頁下半）、H–J（第12頁）及第17題G–J（第13頁）待轉錄與核分",
+      "早期評卷稿其餘頁及教師報告差異待盤點"
     ],
     "finalReferenceExamples": 162,
-    "independentSampleExamples": 48,
-    "handwrittenUncertainties": 56,
+    "independentSampleExamples": 52,
+    "handwrittenUncertainties": 57,
     "handwrittenUncertaintyDetails": [
       {
         "marker": "？？①",
@@ -538,6 +539,13 @@
         "sample": "J",
         "context": "[？？10GJ-J3]父親",
         "note": "第四至第五行「亦因為」後至「父親」前字串不清。"
+      },
+      {
+        "marker": "？？13GJ-H1",
+        "question": 13,
+        "sample": "H",
+        "context": "親人嫌[？？13GJ-H1]送骨灰麻煩，",
+        "note": "第一行第四格字形未能確認；保留單一格位，不按語意補字。"
       }
     ],
     "partiallyTranscribedSamples": [
@@ -604,6 +612,14 @@
           "J"
         ],
         "unresolvedSpans": 11
+      },
+      {
+        "question": 13,
+        "collection": "additional-review-GJ",
+        "samples": [
+          "H"
+        ],
+        "unresolvedSpans": 1
       }
     ],
     "sourceInventory": {
@@ -648,10 +664,10 @@
         "transcribedQuestionParts": [
           "8(iv)",
           "8(v)",
-          "10"
+          "10",
+          "13"
         ],
         "pendingQuestionParts": [
-          "13",
           "16",
           "17(i)/(ii)"
         ],
@@ -663,15 +679,21 @@
           11,
           12,
           13
+        ],
+        "partiallyTranscribedPages": [
+          11
         ]
       },
       "visuallyBlankPages": [
         14
       ],
-      "method": "Visual page inventory; blank page is not missing OCR text"
+      "method": "Visual page inventory; blank page is not missing OCR text",
+      "partiallyTranscribedPages": [
+        11
+      ]
     },
     "independentAFSamples": 36,
-    "additionalGJSamples": 12,
+    "additionalGJSamples": 16,
     "unverifiedScoreSamples": [
       "sample2-q8-iv-G",
       "sample2-q8-iv-H",
@@ -684,7 +706,11 @@
       "sample2-q10-G",
       "sample2-q10-H",
       "sample2-q10-I",
-      "sample2-q10-J"
+      "sample2-q10-J",
+      "sample2-q13-G",
+      "sample2-q13-H",
+      "sample2-q13-I",
+      "sample2-q13-J"
     ],
     "scoreSourceSearch": {
       "file": "early2.pdf",
@@ -726,12 +752,23 @@
           6
         ],
         "finding": "第10題早期稿位於PDF第5頁及第6頁上半部；分數列在小寫a–j定稿式原例旁，未提供G–J核卷用樣本的對應核分，不把小寫同字母分數套用。第6頁下半部第13題只作盤點，未計入本批第10題轉錄。"
+      },
+      {
+        "file": "early2.pdf",
+        "fileId": "1fhAT7EKKEo0-e8UEfTheX3LWhBr5ZZUE",
+        "sha256": "7675365444712193931cf17a8027f5dc3d774e6711497d59ccf3ab8e8796648d",
+        "pages": 16,
+        "sourceTextLayer": false,
+        "visuallySearchedPages": [
+          6
+        ],
+        "finding": "第6頁下半部第13題只列小寫a–j定稿式答案舉隅及分數；未列G–J核卷用樣本對應核分。核分表另視讀確認僅列A–F，故本批分數均為null。"
       }
     ]
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch15.json",
-    "sha256": "fd438f1e6319d37348eaf3bf18a79ae53915348f1638fe9b61aebd87c4c76393"
+    "path": "docs/marking/transcripts/2020-batch16.json",
+    "sha256": "e8594f64eb448f0ea3b334e55a304093f5dc1af16e36afe94f29ba0fe73877e9"
   },
   "coverage": [
     {
@@ -1055,6 +1092,23 @@
       "sourceTextLayer": false,
       "method": "Visual partial transcription; explicit gaps and null scores",
       "batch": 15
+    },
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        11
+      ],
+      "region": "upper: Q13 G–J only; Q16 G below excluded",
+      "question": 13,
+      "samples": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "sourceTextLayer": false,
+      "method": "Visual grid transcription; one uncertain cell and null scores",
+      "batch": 16
     }
   ],
   "supplementaryTables": [
@@ -1537,7 +1591,7 @@
       "notes": [
         "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
         "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
-        "A–F為獨立核卷樣本，與定稿原例不同來源。已收第8、10、13、16、17題共36份A–F樣本（含部分轉錄及待辨）；第17.2列只屬(ii)，不包含(i)。另收第8(iv)/(v) G–J八份及第10題G–J四份，分數未核實，不屬本表；第11–13頁其餘G–J仍待收錄。"
+        "A–F共36份核卷樣本與定稿來源分開；另收第8／10／13題G–J共16份，分數未核實，不屬本表。第16／17題G–J仍待收錄。"
       ]
     }
   ],
@@ -1583,10 +1637,10 @@
       "transcribedQuestionParts": [
         "8(iv)",
         "8(v)",
-        "10"
+        "10",
+        "13"
       ],
       "pendingQuestionParts": [
-        "13",
         "16",
         "17(i)/(ii)"
       ],
@@ -1598,16 +1652,22 @@
         11,
         12,
         13
+      ],
+      "partiallyTranscribedPages": [
+        11
       ]
     },
     "visuallyBlankPages": [
       14
     ],
-    "method": "Visual page inventory; blank page is not missing OCR text"
+    "method": "Visual page inventory; blank page is not missing OCR text",
+    "partiallyTranscribedPages": [
+      11
+    ]
   },
   "manualTranscript": {
-    "path": "docs/marking/transcripts/2020-supplement7-source.json",
-    "sha256": "547ab7d16450a830474da38c3a152a01fbb8a6988153f3506ef74841ac1db612"
+    "path": "docs/marking/transcripts/2020-supplement8-source.json",
+    "sha256": "ecc19c2f2ec20f1d32f4bd5d4a5ed0041f16052cae9991391e9b1279eaf5920e"
   },
   "manualTranscripts": [
     {
@@ -1637,6 +1697,10 @@
     {
       "path": "docs/marking/transcripts/2020-supplement7-source.json",
       "sha256": "547ab7d16450a830474da38c3a152a01fbb8a6988153f3506ef74841ac1db612"
+    },
+    {
+      "path": "docs/marking/transcripts/2020-supplement8-source.json",
+      "sha256": "ecc19c2f2ec20f1d32f4bd5d4a5ed0041f16052cae9991391e9b1279eaf5920e"
     }
   ],
   "images": 0,
@@ -1766,8 +1830,8 @@
     },
     {
       "question": 13,
-      "blocks": 14,
-      "examples": 16,
+      "blocks": 16,
+      "examples": 20,
       "scores": [
         2,
         2,
@@ -1784,7 +1848,11 @@
         2,
         0,
         1,
-        0
+        0,
+        null,
+        null,
+        null,
+        null
       ]
     },
     {
