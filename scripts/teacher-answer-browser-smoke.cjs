@@ -30,7 +30,7 @@ const root=path.resolve(__dirname,'..'),output=process.env.BROWSER_QA_OUTPUT_DIR
   // Second public entry and direct reload retain the teacher gate and correct question.
   await page.goto(origin+'dist/index.html#answers/2026/26');await page.locator('[data-answer-question="dse2026-q26"]').waitFor();assert.equal(await page.locator('[data-answer-example]').count(),9);assert.match(await page.locator('[data-answer-example="dse2026-q26-1"] .ta-analysis').innerText(),/財物掉出.*誤讀/);await page.reload();await page.locator('[data-answer-question="dse2026-q26"]').waitFor();
   assert.equal(await page.evaluate(()=>JSON.stringify(JSON.parse(localStorage.getItem(SelfStudyCore.KEY)).questions)),before,'reading answer analyses leaves student drafts intact');
-  await page.goto(origin+'#answers/2023/9');await page.locator('.empty-page').waitFor();assert.equal(await page.locator('[data-answer-example]').count(),0);
+  await page.goto(origin+'#answers/2022/9');await page.locator('.empty-page').waitFor();assert.equal(await page.locator('[data-answer-example]').count(),0);
   assert.deepEqual(errors,[]);console.log(JSON.stringify({questions:18,longExamples:long,shortExamples:short,objectiveOptions:options,widths:[320,390,768,1440],errors,output}));
  }finally{await browser?.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exit(1)});

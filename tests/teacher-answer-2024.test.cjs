@@ -39,5 +39,5 @@ test('every non-example original reference paragraph and table cell remains avai
 });
 test('2024 data dependencies load in both entries and unsupported/student requests reveal no answer cards',()=>{
  for(const file of ['index.html','dist/index.html']){const html=fs.readFileSync(path.join(root,file),'utf8');assert.ok(html.indexOf('dse2024-marking-reference.js')<html.indexOf('dse2024-answer-analysis.js'));assert.ok(html.indexOf('dse2024-answer-analysis.js')<html.indexOf('teacher-answer-page.js'));}
- assert.equal(T.hasYear(2024),true);assert.equal(T.hasYear(2023),false);assert.doesNotMatch(T.pageHTML(D,2024,13),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2024,13),/只供老師/);assert.match(T.pageHTML(D,2023,9,{teacher:true}),/找不到/);
+ assert.equal(T.hasYear(2024),true);assert.equal(T.hasYear(2022),false);assert.doesNotMatch(T.pageHTML(D,2024,13),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2024,13),/只供老師/);assert.match(T.pageHTML(D,2022,9,{teacher:true}),/找不到/);
 });
