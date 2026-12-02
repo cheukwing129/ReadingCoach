@@ -24,7 +24,7 @@ test('every original objective option has an explanation, correct flags use veri
 });
 test('teacher gate denies unauthenticated or unsupported routes, raw image samples stay outside this page',()=>{
  const html=T.pageHTML(D,2026,9);assert.doesNotMatch(html,/data-answer-example|人工智能缺乏/);assert.match(html,/只供老師/);
- for(const args of [[2020,9],[2026,8],[2026,999]])assert.match(T.pageHTML(D,...args,{teacher:true}),/找不到/);
+ for(const args of [[2019,9],[2026,8],[2026,999]])assert.match(T.pageHTML(D,...args,{teacher:true}),/找不到/);
  for(const q of qs){const html=T.pageHTML(D,2026,q.number,{teacher:true});assert.doesNotMatch(html,/<img|reference-original-pages|核卷用樣本/);}
  const app=fs.readFileSync(path.join(root,'dist/self-study-app.js'),'utf8');assert.match(app,/route\(\).view==='answers'&&!teacherMode\(\)/);
 });
@@ -50,14 +50,14 @@ function appHarness(access='none'){
  for(const f of scripts){if(f.startsWith('vendor/'))continue;if(f==='year-access-config.js'){w.COACH_YEAR_ACCESS_CONFIG=config;continue;}if(f==='reading-support.js'){w.ReadingCoachReadingSupport={bind:()=>({close(){}})};continue;}vm.runInContext(fs.readFileSync(path.join(root,'dist',f),'utf8'),w,{filename:f});}
  return{main,w,storage,navigate(hash){location.hash=hash;for(const f of events.hashchange)f();},async login(password){const input=new El(),button=new El(),error=new El(),form=new El();input.value=password;form.dataset.year='2026';form.querySelector=s=>s==='[name="password"]'?input:button;main.querySelector=s=>s==='#year-access-error'?error:null;for(const f of main.handlers.submit)await f({target:{closest:()=>form},preventDefault(){}});return error;}};
 }
-test('actual app routes deny students, accept teacher login and preserve drafts across six years and all 104 answer pages',async()=>{
+test('actual app routes deny students, accept teacher login and preserve drafts across seven years and all 120 answer pages',async()=>{
  const h=appHarness('student');assert.match(h.main.innerHTML,/請輸入教師通行碼/);assert.doesNotMatch(h.main.innerHTML,/data-answer-example/);
  const rejected=await h.login('qa-year-only');assert.match(rejected.textContent,/只供老師/);assert.doesNotMatch(h.main.innerHTML,/data-answer-example/);
  await h.login('qa-teacher-only');assert.match(h.main.innerHTML,/data-answer-question="dse2026-q26"/);assert.match(h.main.innerHTML,/data-answer-example="dse2026-q26-9"/);
  h.navigate('#year/2026');assert.match(h.main.innerHTML,/href="#answers\/2026"/);const before=JSON.stringify(JSON.parse(h.storage.get(h.w.SelfStudyCore.KEY)).questions);
- for(const year of [2026,2025,2024,2023,2022,2021]){h.navigate('#year/'+year);assert.ok(h.main.innerHTML.includes('href="#answers/'+year+'"'));for(let n=year===2022?7:year===2021?8:9;n<=(year===2024?27:year===2023?25:year===2022?23:year===2021?22:26);n++){h.navigate('#answers/'+year+'/'+n);assert.ok(h.main.innerHTML.includes('data-answer-question="dse'+year+'-q'+n+'"'));}}
+ for(const year of [2026,2025,2024,2023,2022,2021,2020]){h.navigate('#year/'+year);assert.ok(h.main.innerHTML.includes('href="#answers/'+year+'"'));for(let n=year===2022?7:(year===2021||year===2020)?8:9;n<=(year===2024?27:year===2023?25:year===2022?23:year===2021?22:year===2020?23:26);n++){h.navigate('#answers/'+year+'/'+n);assert.ok(h.main.innerHTML.includes('data-answer-question="dse'+year+'-q'+n+'"'));}}
  assert.equal(JSON.stringify(JSON.parse(h.storage.get(h.w.SelfStudyCore.KEY)).questions),before);
- const student=appHarness('student');for(const year of [2026,2025,2024,2023,2022,2021]){student.navigate('#answers/'+year+'/12');assert.match(student.main.innerHTML,/請輸入教師通行碼/);assert.doesNotMatch(student.main.innerHTML,/data-answer-example/);}student.navigate('#year/2026');assert.doesNotMatch(student.main.innerHTML,/teacher-analysis-link/);
+ const student=appHarness('student');for(const year of [2026,2025,2024,2023,2022,2021,2020]){student.navigate('#answers/'+year+'/12');assert.match(student.main.innerHTML,/請輸入教師通行碼/);assert.doesNotMatch(student.main.innerHTML,/data-answer-example/);}student.navigate('#year/2026');assert.doesNotMatch(student.main.innerHTML,/teacher-analysis-link/);
 });
 test('score filter event hides unmatched cards and groups and updates accessible pressed state',()=>{
  const cards=[{dataset:{answerScore:'4'},hidden:false},{dataset:{answerScore:'0'},hidden:false},{dataset:{answerScore:'0'},hidden:false}],buttons=['all','4','0'].map(score=>({dataset:{scoreFilter:score},setAttribute(k,v){this[k]=v;}})),status={},group={hidden:false,querySelectorAll:()=>cards};let handler;
