@@ -220,3 +220,16 @@ dist/marking/2020/reference-text.txt：a1cfa86429312956bdaa4367f53dcb63fed102e8d
 下一批第10題核卷樣本A–F，在sample2.pdf第3–4頁；其後第13題第4–5頁、第16與17題按實際頁量處理。仍需盤點早期評卷稿及其他會議補充／教師報告差異，不把只完成第8題樣本誤稱全部補充已齊。4處手寫待辨仍保留原標示。
 
 本批422項測試全部通過：核卷12例及分數來源、全部原例與原評語經HTML保留、全核分表只顯示一次、F印刷與手改分數、--與總分照錄、4處待辨與兩處刪改、來源人工轉錄雜湊、無原頁圖片及無虛設Word下載，以及既有年份回歸。原162份定稿例答及第8題原定稿blocks完全不變，第9–23題JSON逐題不變，學生題目／提示資料不變。git diff --check通過；未進行瀏覽器互動或列印版面測試。
+
+
+## 第九批發布驗收
+
+已發布main 7d15d164fa3582ac22b49f0e43c8aa6af7e6a7a7，tree 79b0d167bfd159a0b2498f9d632d04c21b43eccf與本地已驗證版本完全一致。Cloudflare Pages check 143164782718 completed/success，預覽8ec44a4e.readingcoach.pages.dev的2020參考庫與本地相同。正式站最初仍回傳上一版，核對預覽後再取正式站實際入口版本20261202-2020-reference-batch9，首頁、2020參考庫、exam-export.js、self-study-app.js及reference-text.txt全部與本地SHA-256一致。
+
+index.html：bfa9c56bc17785210bfb5d42bf70705b3f01be09d1bfcef98e26e0d4c91042fc
+dist/dse2020-marking-reference.js：e5340cb16b4bbb2b4600ca6016ec4462e54a260f883978d8faec28fd61f2992a
+dist/exam-export.js：748d9775c649cd95da77a5ea2341a0b42210e102975f85530377ee694fb2fd17
+dist/self-study-app.js：f81bd5f8566547a7f56c9337d4435c1808d14145d7308d5ad066c3110168d775
+dist/marking/2020/reference-text.txt：9731f664097873007d8144a397dbb7c7eb561932d21780289c936dc13390e020
+
+第8題12份獨立核卷樣本及完整核分表已上線；422項測試通過。162份定稿原例保持不變，現另有12份核卷樣本，4處手寫待辨已逐處標示。樣本F第13題手改0的核分表修訂及原刪改已保存。下一批第10題核卷樣本A–F（樣本PDF第3–4頁）；其餘會議資料及Word排版仍待後批。
