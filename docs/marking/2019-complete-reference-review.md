@@ -40,4 +40,16 @@
 
 ## 發布狀態
 
-本批已通過本地檢查，推送及核對正式站後追加證據。
+已發布 main fd298e6974ffa5fd999b32bd4b369b0968c1a686，tree 10d0b00235488ed40de2d9c41aa48d7a9f90b3e5 與本地驗證內容相同。正式站以下7項已下載，SHA-256全部與本地一致；初次為舊部署，等待後重取已一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | eef171aaeefd3c51adcc2be99747709b22411e1b7450c33fd3cc92a6db153f0b |
+| dist/index.html | 53542a94db0edb09e4b8d78942d73338aa7565cbb7cbd2fc5a243c48484ef8a2 |
+| dist/dse2019-data.js | a5e78e24cde896b0a8535935e544286ae236065840141d86f97f3228cc362b92 |
+| dist/dse2019-marking-reference.js | 6cfb19103def6d300b0cdcf4f6b844ad8425fc9459588d1da6087e56f41c21e9 |
+| dist/dse2019-answer-analysis.js | 342152a2649a54c6ccdc107ccdf7a820ead98d0479cf49b1dec056f0c2a33df2 |
+| dist/teacher-answer-page.js | eea76a932088456bacc7aa9af058e77359c6e9c08eee9146a1f412f2705c0114 |
+| dist/exam-export.js | 2a36ec4b4c272bdae872a6940bb366adaa12282ac637d538503236478da99b4d |
+
+475項測試通過；2019目前僅第7–10題完成，後續按上列批次接續。真實手機／桌面視覺驗收仍待進行。
