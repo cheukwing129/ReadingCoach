@@ -415,3 +415,11 @@ self-study-app.js e60ccdc917a7ee6323ae4ab297787a408ff288b0b1b67a69e53ebfc086edfa
 421項現行測試全部通過，包含162份定稿逐題對照、所有原文經HTML保留、原分數及細則、排除獨立樣本與未核實提示、其他年份回歸。原獨立試卷樣本展示專用的9項測試隨展示需求移除，以一項定稿完整性與排除樣本測試取代；沒有為通過測試而更改定稿答案。git diff --check通過，未另作瀏覽器或列印版面測試。
 
 下一個收錄年份2019。來源已定位：第二組修訂版16E0WqDO2wYpIiGdwr5PQYEmRj0PJd2PG、第三組修訂版1LtIer-i-xRKeuVoyMxc-VsxKOSUWV1_W、客觀答案1CrWj5gRCUxUzJJZu1V62Krs2lIg-hKej；文言第四組按docs/dse2019-classical-source-manifest.json。此處僅定位，未宣稱2019完整轉錄已完成。建議首批第7–8題，按第8題原例篇幅核對，後續第9–10題、第11–13題、第14–16題、文言第17–22題。只收評分參考各分數原例及準則，不再補獨立試卷樣本；不要求原頁圖片，Word後處理。
+
+
+## 評分參考專用版發布驗收
+
+main 4c22fe826139b30f1880c8fbb3a4cf81a0022b93、tree 34ff1e886f212dad6129861cabcb3da82d9a94cd已發布。正式站首頁及實際入口20261202-2020-reference-batch17的參考庫、文字檔、self-study-app.js均已下載核對，全部SHA-256與本地一致：
+首頁962e0159ed6373591f79913bcc7edeaeb81ee37e45f3a2751d3cb88393321c74；參考庫c488812d91cb1c068a1337f46541a5e7b2e4a6dade844d8dc4d212360ca509d7；文字檔8d3f1a63fa2233ccbdaeff9956fa050d68535cce888c1493c73bfda7d25fbc33；app 319ce42584d350d8fb91412e5be9798e501c957c0ed0bf2c9301ffbba09402e4。
+
+162份定稿原例完整，52份獨立試卷樣本及其待辨／待核分提示已從網站移除。421項現行測試通過，combined status沒有列出checks，正式站檔案核對成功。下一批2019第7–8題，只收評分參考，不補試卷樣本。Word延後。
