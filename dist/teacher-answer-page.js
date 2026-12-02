@@ -10,7 +10,38 @@
  function longExamplesHTML(q,a){const es=reference.questions[q.id].examples;if(!es.length)return '';return '<section class="ta-example-group" data-answer-group><div class="ta-section-heading"><h3>'+(q.number===9?'(ii) 各分數長答示例':'各分數長答示例')+'</h3><span>'+es.length+'份原例</span></div>'+es.map(e=>'<article class="ta-example" data-answer-example="'+q.id+'-'+e.index+'" data-answer-score="'+e.score+'"><header><h4>原例 '+e.index+'</h4><span class="ta-score '+(e.score===0?'is-zero':e.score===4?'is-full':'')+'">'+e.score+' / 4分</span></header><p class="ta-answer-text">'+lines(e.text.trim())+'</p><div class="ta-source-comment"><strong>原評語</strong><p>'+lines(e.comment.trim())+'</p></div>'+analysisHTML(a.examples[String(e.index)])+'</article>').join('')+'</section>';}
  function shortExamplesHTML(q,a){const keys=[...new Set(a.shortAnswers.map(e=>e.part))];return keys.map(key=>{const es=a.shortAnswers.filter(e=>e.part===key),part=q.answerParts.find(p=>p.key===key)||q.answerParts[0];return '<section class="ta-example-group" data-answer-group><div class="ta-section-heading"><h3>'+E(key==='traits'?'兩欄共用 · 品格詞示例':part.label)+'</h3><span>'+es.length+'項原例</span></div><div class="ta-short-grid">'+es.map((e,i)=>'<article class="ta-example ta-short-example" data-short-example="'+q.id+'-'+key+'-'+i+'" data-answer-score="'+e.score+'"><header><h4>'+E(e.text)+'</h4><span class="ta-score '+(e.score===0?'is-zero':e.score===part.marks?'is-full':'')+'">'+e.score+' / '+part.marks+'分</span></header><div class="ta-analysis"><p class="ta-analysis-label">答案分析</p><p>'+lines(e.analysis)+'</p><p class="ta-improve"><strong>答題啟示</strong> '+lines(e.improve)+'</p></div></article>').join('')+'</div></section>';}).join('');}
  function choicesHTML(q,a){return q.answerParts.filter(p=>p.kind==='choice').map(p=>'<section class="ta-objective"><div class="ta-section-heading"><h3>'+E(p.label)+'</h3><span>'+p.marks+'分</span></div>'+p.choices.map(c=>{const correct=C.choiceValues(p,p.answer).includes(c.value);return '<article class="ta-option '+(correct?'is-correct':'')+'" data-choice-analysis="'+q.id+'-'+p.key+'-'+E(c.value)+'"><h4><span class="ta-option-status">'+(correct?'正確':'不選')+'</span> '+E(c.value)+(c.value!==c.text?' · '+E(c.text):'')+'</h4><p>'+lines(a.choices[p.key][c.value])+'</p></article>';}).join('')+'</section>').join('');}
- function sourceHTML(q){const r=reference.questions[q.id];return '<details class="ta-source"><summary>定稿評分參考原文</summary><div class="ta-source-body">'+r.blocks.map(b=>{if(b.examples||b.rows?.[0]?.[1]?.text==='答案舉隅')return '';if(b.kind==='paragraph')return '<p>'+lines(b.text)+'</p>';return '<div class="ta-table-wrap"><table><tbody>'+b.rows.map(row=>'<tr>'+row.map(c=>'<td colspan="'+(c.colSpan||1)+'" rowspan="'+(c.rowSpan||1)+'">'+lines(c.text)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';}).join('')+'</div></details>';}
+ function sourceInline(text){
+  const label=/^(正確答案|不給分答案|不完備答案|歌聲的特點|歌聲給人的感受|行為|神態)[：:]/.exec(text);
+  if(label)return '<strong class="ta-source-inline-label">'+E(label[0])+'</strong>'+sourceInline(text.slice(label[0].length));
+  return lines(text).replace(/(最高只給[0-9一二三四五六七八九十]+分|給[0-9一二三四五六七八九十]+分|不給分|不必扣分|不扣分)/g,'<strong class="ta-source-key">$1</strong>');
+ }
+ function sourceTableHTML(b){
+  const headers=b.rows[0]||[],rubric=headers[0]?.text.trim()==='品第';
+  return '<div class="ta-table-wrap ta-source-table-wrap" tabindex="0" role="region" aria-label="'+(rubric?'入品表':'答案分類表')+'（可左右捲動）"><table class="ta-source-table'+(rubric?' ta-rubric-table':'')+'"><thead><tr>'+headers.map(c=>'<th scope="col" colspan="'+(c.colSpan||1)+'" rowspan="'+(c.rowSpan||1)+'">'+lines(c.text)+'</th>').join('')+'</tr></thead><tbody>'+b.rows.slice(1).map(row=>'<tr>'+row.map((c,i)=>{const tag=rubric&&i===0?'th':'td';return '<'+tag+(tag==='th'?' scope="row"':'')+' colspan="'+(c.colSpan||1)+'" rowspan="'+(c.rowSpan||1)+'">'+sourceInline(c.text)+'</'+tag+'>';}).join('')+'</tr>').join('')+'</tbody></table></div>';
+ }
+ function sourceHTML(q){
+  const r=reference.questions[q.id];if(!r.blocks.length)return '';
+  const major=/^(評分原則|文本依據|參考答案|評卷時須思考|分三品評分|入品表|答案舉隅|分析方向舉隅)[：:]?$/;
+  let html='',listOpen=false,gradeOpen=false,mode='rules';
+  function closeList(){if(listOpen){html+='</ul>';listOpen=false;}}
+  function closeGrade(){if(gradeOpen){html+='</div></section>';gradeOpen=false;}}
+  for(const b of r.blocks){
+   if(b.examples||b.rows?.[0]?.[1]?.text==='答案舉隅')continue;
+   if(b.kind==='table'){closeList();closeGrade();html+=sourceTableHTML(b);continue;}
+   const text=b.text.trim();if(!text)continue;
+   const grade=/^(上品|中上品|中下品|下品|不入品)[：:]?\s*[（(]\s*(\d+)分\s*[）)]$/.exec(text);
+   if(/^\d+[.．]/.test(text)){closeList();closeGrade();html+='<p class="ta-source-question"><strong>'+lines(b.text)+'</strong></p>';continue;}
+   if(major.test(text)){closeList();closeGrade();mode=text.startsWith('文本依據')?'evidence':text.startsWith('答案舉隅')?'model':'rules';html+='<h4 class="ta-source-heading">'+lines(b.text)+'</h4>';continue;}
+   if(grade){closeList();closeGrade();html+='<section class="ta-grade-rule" data-source-grade="'+grade[2]+'"><h5>'+sourceInline(b.text)+'</h5><div class="ta-grade-copy">';gradeOpen=true;mode='grade';continue;}
+   if(text.length<=48&&/[：:]$/.test(text)){closeList();closeGrade();mode='rules';html+='<h5 class="ta-source-subheading">'+sourceInline(b.text)+'</h5>';continue;}
+   if(mode==='evidence'||mode==='model'){closeList();html+='<blockquote class="ta-source-'+mode+'">'+sourceInline(b.text)+'</blockquote>';continue;}
+   if(gradeOpen){html+='<p>'+sourceInline(b.text)+'</p>';continue;}
+   if(!listOpen){html+='<ul class="ta-source-list">';listOpen=true;}
+   html+='<li'+(b.bold?' class="ta-source-original-bold"':'')+'>'+sourceInline(b.text)+'</li>';
+  }
+  closeList();closeGrade();
+  return '<details class="ta-source"><summary>定稿評分參考原文</summary><div class="ta-source-body">'+html+'</div></details>';
+ }
  function pageHTML(data,year,number,{teacher=false}={}){
   if(!teacher)return '<section class="empty-page"><h1>答案與分析只供老師使用</h1><a href="#year/'+E(String(year))+'">返回年份頁</a></section>';
   const qs=data.questions.filter(q=>q.year===year).sort((a,b)=>a.number-b.number),q=qs.find(q=>q.number===number),a=q&&analysis.questions[q.id];
