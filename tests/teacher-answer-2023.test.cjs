@@ -41,5 +41,5 @@ test('mixed question renders short part before long part without double counting
 });
 test('both entry dependencies support 2023 while student and unsupported-year routes reveal no answers',()=>{
  for(const file of ['index.html','dist/index.html']){const html=fs.readFileSync(path.join(root,file),'utf8');assert.ok(html.indexOf('dse2023-marking-reference.js')<html.indexOf('dse2023-answer-analysis.js'));assert.ok(html.indexOf('dse2023-answer-analysis.js')<html.indexOf('teacher-answer-page.js'));}
- assert.equal(T.hasYear(2023),true);assert.equal(T.hasYear(2022),false);assert.doesNotMatch(T.pageHTML(D,2023,10),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2023,10),/只供老師/);assert.match(T.pageHTML(D,2022,9,{teacher:true}),/找不到/);
+ assert.equal(T.hasYear(2023),true);assert.equal(T.hasYear(2021),false);assert.doesNotMatch(T.pageHTML(D,2023,10),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2023,10),/只供老師/);assert.match(T.pageHTML(D,2021,9,{teacher:true}),/找不到/);
 });
