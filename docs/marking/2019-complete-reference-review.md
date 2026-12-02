@@ -84,4 +84,16 @@ Q16任選一篇可滿分，不要求兼論；兼論若不當只就所選篇章�
 
 新增兩個批次2合併腳本，只更新Q11–16，保留第一批；偵測到第三批則拒絕覆蓋。下一批僅餘〈海鷗〉第17–22題，原稿及未核對OCR位置同上；第一批重建腳本不得對已擴充的資料直接執行。
 
-第二批部署：本地已完成，推送後追加正式站資源核對。
+第二批已發布 main 018e6d7df81fde2a5ac3836de35205acb89e8f21，tree 9b25301ba05af6a0caa56db39d7fab4260d7a640 與本地驗證內容一致。正式站以下7項SHA-256與本地全數相符；部署初期部分資源仍為舊版，等待後重取已一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 30b91e3e5538a5d9e0f5d5749fb6d6ea9dc67c646beabaae57b0ac46a55fef12 |
+| dist/index.html | 964e019ab638f27979ca77f7db29c5becc671bf2209cb10e11d7b243567dbaa3 |
+| dist/dse2019-data.js | a8bbb837f4d2a5524c1d8b696845d6e114209e5fad07ba87236cb9ab2fa12ece |
+| dist/dse2019-marking-reference.js | 5add1bc1a998f6b0f1ef6070032a9c4f692552294b943816fa1346db801900c5 |
+| dist/dse2019-answer-analysis.js | 46a2955c597d6b6a1ec108e9a47e960ea94f83eeb5142db6b8dc928ee91833d5 |
+| dist/teacher-answer-page.js | eea76a932088456bacc7aa9af058e77359c6e9c08eee9146a1f412f2705c0114 |
+| dist/exam-export.js | 2a36ec4b4c272bdae872a6940bb366adaa12282ac637d538503236478da99b4d |
+
+480項測試通過，2019完成第7–16題45分；下一批第17–22題18分。真實裝置視覺驗收仍待進行。
