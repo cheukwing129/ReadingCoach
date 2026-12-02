@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至15題，共35分；第16至23題待後續批次",
+  "scope": "乙部第8至16題，共39分；第17至23題待後續批次",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -13,10 +13,10 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "pendingQuestions": [
-    16,
     17,
     18,
     19,
@@ -62,7 +62,11 @@
           3,
           4,
           5,
-          6
+          6,
+          7,
+          8,
+          9,
+          10
         ]
       },
       {
@@ -76,12 +80,12 @@
         ]
       }
     ],
-    "numberedLongExamples": 68,
+    "numberedLongExamples": 82,
     "sourceContinuationPreserved": true
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch4.json",
-    "sha256": "54756010de23e0ff2a69a071f45df00e173f28aba817ad71942e2192fe42a05b"
+    "path": "docs/marking/transcripts/2020-batch5.json",
+    "sha256": "e00fb6e3f1287333c20e386e73ddf71f82b69da5d3f043ed2cecdfda1e5bf690"
   },
   "coverage": [
     {
@@ -170,6 +174,38 @@
       "yMax": 811.9199829101562,
       "bodyCJKMultisetMatches": true,
       "batch": 4
+    },
+    {
+      "file": "final2.pdf",
+      "page": 7,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 5
+    },
+    {
+      "file": "final2.pdf",
+      "page": 8,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 5
+    },
+    {
+      "file": "final2.pdf",
+      "page": 9,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 5
+    },
+    {
+      "file": "final2.pdf",
+      "page": 10,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 5
     }
   ],
   "images": 0,
@@ -295,6 +331,27 @@
       "blocks": 1,
       "examples": 0,
       "scores": []
+    },
+    {
+      "question": 16,
+      "blocks": 31,
+      "examples": 14,
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
     }
   ]
 }
