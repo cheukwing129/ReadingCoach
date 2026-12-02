@@ -47,4 +47,14 @@
 
 ## 發布狀態
 
-本地內容與測試已完成；推送及正式站資源核對後追加部署證據。
+已發布 main 7c51fd44f4ff0860e60d592baa4c8bd8a9321d9c，tree 5832b060a480bb3b3c9cba8bfd1fa0dbf31aba3f 與本地驗證內容相同。正式站兩個HTML入口、新增2020分析、共用答案頁及自學主程式共5項已下載，SHA-256全部與本地一致。首次仍為前一部署，等待後重取已全數一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 6adacf7d50dff6ccbb1dd15be340d91b210a5b400c2a999ffaa4779f1a06e96b |
+| dist/index.html | 159ef374376dc237a22b2f63861f961f8feefae9b3ade7e4e4233bcb919e8995 |
+| dist/dse2020-answer-analysis.js | f26af1ed861c2e22f3c09e314f8ea6b198c593384568f3ebf8db926bfdb8788a |
+| dist/teacher-answer-page.js | 69db4bee99618b632079f292e2ad98c8ccb0c08fd477203207a1feca2d7136b0 |
+| dist/self-study-app.js | 196649452bb1849787e8109df8cbeefded9301788dc62cec401ca80f155fa4e9 |
+
+470項測試通過；正式站資源一致性不取代實際手機／桌面視覺驗收。2020本階段已完成，後續年份待使用者安排。
