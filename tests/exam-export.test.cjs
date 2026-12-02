@@ -2,7 +2,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const X=require('../dist/exam-export.js'),C=require('../dist/self-study-core.js'),root=path.resolve(__dirname,'..'),ctx={window:{}};
 vm.createContext(ctx);
 for(const m of fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/src="dist\/([^"?]+)\?/g)){
- if(/vendor|self-study-app|self-study-core|year-access|reading-support|exam-export/.test(m[1]))continue;
+ if(/vendor|self-study-app|self-study-core|year-access|reading-support|exam-export|teacher-answer-page/.test(m[1]))continue;
  vm.runInContext(fs.readFileSync(path.join(root,'dist',m[1]),'utf8'),ctx);
 }
 const D=JSON.parse(JSON.stringify(ctx.window.SelfStudyData)),S=JSON.parse(JSON.stringify(ctx.window.SELF_STUDY_SAMPLES)),q=id=>D.questions.find(q=>q.id===id);
