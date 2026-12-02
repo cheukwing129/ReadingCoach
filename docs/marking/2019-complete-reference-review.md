@@ -122,4 +122,15 @@ Q22保留五份不同角度4分例、兩份3分、兩份2分、兩份1分及三�
 
 恢復位置：本年已完成。所有完整轉換文字在dist/marking/2019/reference-text.json，模組在dist/dse2019-marking-reference.js與dist/dse2019-answer-analysis.js；第三批腳本合併Q17–22，前兩批腳本會拒絕覆寫已完成的後續範圍。下一年度按既定倒序為2018，尚未開始本輪完整評分參考核對。
 
-第三批部署：本地內容已通過，推送後追加正式站核對證據。
+第三批已發布 main 7ab534fa0f803d4ead51375b7e45edfa52d02716，tree 678d622184598c62efbf71c0a69752d8b543bd8d 與本地驗證內容一致。正式站以下6項SHA-256全數相符；初次仍為前一部署，等待後重取已一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 35df186f23059a3e9204c4ba4d67a454d5c539431b28e69bc60ccd339048060b |
+| dist/index.html | d2419dccd7680d2656a61f5c79738d1064d815b798b113a843ae236d540c3252 |
+| dist/dse2019-marking-reference.js | 3aaf87f7b2d84d2dfef630fb75013457dab25168bf4b998549c774dc45ea707e |
+| dist/dse2019-answer-analysis.js | ebeaabb77470452769316de399c84bb93d5dcead4a4bedac81f85783d20df90b |
+| dist/teacher-answer-page.js | a628bbfc95e4c532f9ada70bb397a58350f94338b8b5f66d1ca22ce34a804c5f |
+| dist/marking/2019/reference-text.json | 7967b17c885fda8503bc2d6d15e783f4d868a29f68ef228ca13ff95e0d9c3e1b |
+
+484項測試通過。2019乙部第7–22題16題63分完整收錄及答案網頁已完成，沒有本年待收錄題目；Word排版、真實裝置視覺驗收延後。下一年度為2018，尚未開始完整原稿核對。
