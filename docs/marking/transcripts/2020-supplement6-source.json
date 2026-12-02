@@ -1,0 +1,385 @@
+{
+  "batch": 14,
+  "scope": "第二組核卷用第8(iv)/(v) G–J共8份；分數未核實",
+  "method": "Manual visual transcription; preserve uncertainty, insertions and original part label. No inferred scores.",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q8-iv-G",
+      "index": "iv-核卷用樣本G",
+      "sourceIndex": "G",
+      "part": "iv",
+      "score": null,
+      "band": "(iv) 核卷用樣本G · 分數未核實",
+      "text": "記述父親過世將近二十年，近半年來，[？？8GJ-G-iv-1]經常和妹妹於夢中遇見父親，令作者思考父親是否有未完的心願。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。手寫待辨：？？8GJ-G-iv-1 第二行開頭字跡未能確認；不按語意補字。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？8GJ-G-iv-1",
+          "question": 8,
+          "part": "iv",
+          "sample": "G",
+          "context": "二十年，近半年來，[？？8GJ-G-iv-1]經常和妹妹於夢中遇",
+          "note": "第二行開頭字跡未能確認；不按語意補字。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q8-iv-H",
+      "index": "iv-核卷用樣本H",
+      "sourceIndex": "H",
+      "part": "iv",
+      "score": null,
+      "band": "(iv) 核卷用樣本H · 分數未核實",
+      "text": "記述離世二十多年的父親在作者夢中出現，並以父親「不開口說一句話」，沒有交代任何事情開啟下文。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    },
+    {
+      "id": "sample2-q8-iv-I",
+      "index": "iv-核卷用樣本I",
+      "sourceIndex": "I",
+      "part": "iv",
+      "score": null,
+      "band": "(iv) 核卷用樣本I · 分數未核實",
+      "text": "記述父親不知不覺已離世[？？8GJ-I-iv-1]，但卻不斷出現在作者和妹妹的夢境中，表達作者為不知道父親出現在夢中的原因而感到迷惑之情。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。手寫待辨：？？8GJ-I-iv-1 首行表示離世年數的字串不清，沒有自行訂正成二十年。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？8GJ-I-iv-1",
+          "question": 8,
+          "part": "iv",
+          "sample": "I",
+          "context": "父親不知不覺已離世[？？8GJ-I-iv-1]，但卻不斷出現在作",
+          "note": "首行表示離世年數的字串不清，沒有自行訂正成二十年。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q8-iv-J",
+      "index": "iv-核卷用樣本J",
+      "sourceIndex": "J",
+      "part": "iv",
+      "score": null,
+      "band": "(iv) 核卷用樣本J · 分數未核實",
+      "text": "作者最近都容易與父親在夢中相見，父親過世後經常找作者。作者察覺到父親有話想說，卻不知道其內容。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    },
+    {
+      "id": "sample2-q8-v-G",
+      "index": "v-核卷用樣本G",
+      "sourceIndex": "G",
+      "part": "v",
+      "score": null,
+      "band": "(v) 核卷用樣本G · 分數未核實",
+      "text": "記述當作者思及母親時，菸突然熄滅一事，猜想是父親挂念着年老的母親，借此表達[？？8GJ-G-v-1]眼前時光，關心母親，[旁插：的啟示]以菸把父親對母親的愛以及作者對父母的愛串連。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。 手寫待辨：？？8GJ-G-v-1 第三行「表達」後至「眼前時光」前字串不清，不按語意補成通順句。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？8GJ-G-v-1",
+          "question": 8,
+          "part": "v",
+          "sample": "G",
+          "context": "[？？8GJ-G-v-1]眼前時光",
+          "note": "第三行「表達」後至「眼前時光」前字串不清，不按語意補成通順句。"
+        }
+      ],
+      "sourceInsertions": [
+        "的啟示"
+      ]
+    },
+    {
+      "id": "sample2-q8-v-H",
+      "index": "v-核卷用樣本H",
+      "sourceIndex": "H",
+      "part": "v",
+      "score": null,
+      "band": "(v) 核卷用樣本H · 分數未核實",
+      "text": "記述作者抽完了[？？8GJ-H-v-1]菸，才忽然想到父親在夢境出現，是母親緣故，[？？8GJ-H-v-2]，抒發了作者對母親的思念及後悔沒多見老了的母親。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。手寫待辨：？？8GJ-H-v-1 第幾根的手寫數量字串未能確認，保留待辨。 手寫待辨：？？8GJ-H-v-2 第三行「故」後至「抒發」前字串未能逐字確認。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？8GJ-H-v-1",
+          "question": 8,
+          "part": "v",
+          "sample": "H",
+          "context": "記述作者抽完了[？？8GJ-H-v-1]菸，才忽然想到父親",
+          "note": "第幾根的手寫數量字串未能確認，保留待辨。"
+        },
+        {
+          "marker": "？？8GJ-H-v-2",
+          "question": 8,
+          "part": "v",
+          "sample": "H",
+          "context": "[？？8GJ-H-v-2]",
+          "note": "第三行「故」後至「抒發」前字串未能逐字確認。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q8-v-I",
+      "index": "v-核卷用樣本I",
+      "sourceIndex": "I",
+      "part": "v",
+      "score": null,
+      "band": "(v) 核卷用樣本I · 分數未核實",
+      "text": "記述作者思及母親時，父親突然在夢中出現，也因此想起母親漸老，不禁打電話尋找很久不見的母親。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "visually-transcribed",
+      "handwrittenUncertainties": []
+    },
+    {
+      "id": "sample2-q8-v-J",
+      "index": "v-核卷用樣本J",
+      "sourceIndex": "J",
+      "part": "v",
+      "score": null,
+      "band": "(v) 核卷用樣本J · 分數未核實",
+      "text": "(v)：記述作者終於意會父親[旁插：在夢中]想「操心的是」她的事——照顧好年老的母親，並帶出「孝」這個主題，提醒人們要珍惜家人相處的[？？8GJ-J-v-1]。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，未能確認本G–J樣本的原核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。手寫待辨：？？8GJ-J-v-1 頁底末行在「相處的」後字跡密集且貼近框線，未能逐字確認，不補寫結尾。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 9,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？8GJ-J-v-1",
+          "question": 8,
+          "part": "v",
+          "sample": "J",
+          "context": "們要珍惜家人相處的[？？8GJ-J-v-1]。",
+          "note": "頁底末行在「相處的」後字跡密集且貼近框線，未能逐字確認，不補寫結尾。"
+        }
+      ],
+      "sourceInsertions": [
+        "在夢中"
+      ],
+      "sourcePartLabel": "(v)"
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？8GJ-G-iv-1",
+      "question": 8,
+      "part": "iv",
+      "sample": "G",
+      "context": "二十年，近半年來，[？？8GJ-G-iv-1]經常和妹妹於夢中遇",
+      "note": "第二行開頭字跡未能確認；不按語意補字。"
+    },
+    {
+      "marker": "？？8GJ-I-iv-1",
+      "question": 8,
+      "part": "iv",
+      "sample": "I",
+      "context": "父親不知不覺已離世[？？8GJ-I-iv-1]，但卻不斷出現在作",
+      "note": "首行表示離世年數的字串不清，沒有自行訂正成二十年。"
+    },
+    {
+      "marker": "？？8GJ-H-v-1",
+      "question": 8,
+      "part": "v",
+      "sample": "H",
+      "context": "記述作者抽完了[？？8GJ-H-v-1]菸，才忽然想到父親",
+      "note": "第幾根的手寫數量字串未能確認，保留待辨。"
+    },
+    {
+      "marker": "？？8GJ-J-v-1",
+      "question": 8,
+      "part": "v",
+      "sample": "J",
+      "context": "們要珍惜家人相處的[？？8GJ-J-v-1]。",
+      "note": "頁底末行在「相處的」後字跡密集且貼近框線，未能逐字確認，不補寫結尾。"
+    },
+    {
+      "marker": "？？8GJ-G-v-1",
+      "question": 8,
+      "part": "v",
+      "sample": "G",
+      "context": "[？？8GJ-G-v-1]眼前時光",
+      "note": "第三行「表達」後至「眼前時光」前字串不清，不按語意補成通順句。"
+    },
+    {
+      "marker": "？？8GJ-H-v-2",
+      "question": 8,
+      "part": "v",
+      "sample": "H",
+      "context": "[？？8GJ-H-v-2]",
+      "note": "第三行「故」後至「抒發」前字串未能逐字確認。"
+    }
+  ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        9
+      ],
+      "question": 8,
+      "parts": [
+        "iv",
+        "v"
+      ],
+      "samples": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "sourceTextLayer": false,
+      "method": "Visual transcription with explicit gaps; score not verified"
+    }
+  ],
+  "sourceInventory": {
+    "file": "sample2.pdf",
+    "pages": 14,
+    "transcribedReviewSamplePages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "additionalReviewSamples": {
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "labels": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "status": "partially-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified",
+      "transcribedQuestionParts": [
+        "8(iv)",
+        "8(v)"
+      ],
+      "pendingQuestionParts": [
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "transcribedPages": [
+        9
+      ],
+      "pendingPages": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "visuallyBlankPages": [
+      14
+    ],
+    "method": "Visual page inventory; blank page is not missing OCR text"
+  },
+  "pendingSamplePages": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "scoreSourceSearch": {
+    "file": "early2.pdf",
+    "fileId": "1fhAT7EKKEo0-e8UEfTheX3LWhBr5ZZUE",
+    "sha256": "7675365444712193931cf17a8027f5dc3d774e6711497d59ccf3ab8e8796648d",
+    "pages": 16,
+    "sourceTextLayer": false,
+    "visuallySearchedPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "finding": "第8題位於PDF第3–4頁，按定稿式小寫a–i列例，未見G–J對應核分；不是全份早期稿差異覆檢。review-scores.pdf僅列A–F，G–J仍無已核實分數。"
+  }
+}

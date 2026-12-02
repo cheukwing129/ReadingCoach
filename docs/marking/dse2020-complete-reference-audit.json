@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部定稿及客觀答案63分；另收第二組A–F共36份核卷樣本（含待辨）及核分表，G–J及其餘補充待收",
+  "scope": "乙部定稿及客觀答案63分；另收第二組A–F共36份及G–J第8題8份核卷樣本（含待辨），G–J分數未核實；其餘補充待收",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -117,9 +117,10 @@
           5,
           6,
           7,
-          8
+          8,
+          9
         ],
-        "scope": "第1–8頁A–F已按題目轉錄，含待辨；第9–13頁G–J僅盤點，第14頁視讀空白"
+        "scope": "第1–8頁A–F及第9頁第8題G–J已轉錄，含待辨與G–J未核實分數；第10–13頁僅盤點，第14頁空白"
       },
       {
         "file": "review-scores.pdf",
@@ -128,16 +129,16 @@
         ]
       }
     ],
-    "numberedLongExamples": 198,
+    "numberedLongExamples": 206,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第8題4處、第10題17處、第13題4處、第16題9處、第17題5處手寫待辨，均保留原標示",
-      "第二組G–J核卷用樣本（PDF第9–13頁），分數亦待核對",
-      "早期評卷稿及其他會議補充／教師報告，待盤點差異"
+      "第8題原4處、第10題17處、第13題4處、第16題9處、第17題5處及第8題G–J新增6處手寫待辨，均保留原標示",
+      "第二組G–J第8題8份分數未核實；第10／13／16／17題G–J（PDF第10–13頁）文字及分數待核對",
+      "早期評卷稿其餘頁及其他會議補充／教師報告，待盤點差異"
     ],
     "finalReferenceExamples": 162,
-    "independentSampleExamples": 36,
-    "handwrittenUncertainties": 39,
+    "independentSampleExamples": 44,
+    "handwrittenUncertainties": 45,
     "handwrittenUncertaintyDetails": [
       {
         "marker": "？？①",
@@ -411,6 +412,54 @@
         "sample": "F",
         "context": "反而視自己…下來",
         "note": "動詞未能確認，不依文意補寫。"
+      },
+      {
+        "marker": "？？8GJ-G-iv-1",
+        "question": 8,
+        "part": "iv",
+        "sample": "G",
+        "context": "二十年，近半年來，[？？8GJ-G-iv-1]經常和妹妹於夢中遇",
+        "note": "第二行開頭字跡未能確認；不按語意補字。"
+      },
+      {
+        "marker": "？？8GJ-I-iv-1",
+        "question": 8,
+        "part": "iv",
+        "sample": "I",
+        "context": "父親不知不覺已離世[？？8GJ-I-iv-1]，但卻不斷出現在作",
+        "note": "首行表示離世年數的字串不清，沒有自行訂正成二十年。"
+      },
+      {
+        "marker": "？？8GJ-H-v-1",
+        "question": 8,
+        "part": "v",
+        "sample": "H",
+        "context": "記述作者抽完了[？？8GJ-H-v-1]菸，才忽然想到父親",
+        "note": "第幾根的手寫數量字串未能確認，保留待辨。"
+      },
+      {
+        "marker": "？？8GJ-J-v-1",
+        "question": 8,
+        "part": "v",
+        "sample": "J",
+        "context": "們要珍惜家人相處的[？？8GJ-J-v-1]。",
+        "note": "頁底末行在「相處的」後字跡密集且貼近框線，未能逐字確認，不補寫結尾。"
+      },
+      {
+        "marker": "？？8GJ-G-v-1",
+        "question": 8,
+        "part": "v",
+        "sample": "G",
+        "context": "[？？8GJ-G-v-1]眼前時光",
+        "note": "第三行「表達」後至「眼前時光」前字串不清，不按語意補成通順句。"
+      },
+      {
+        "marker": "？？8GJ-H-v-2",
+        "question": 8,
+        "part": "v",
+        "sample": "H",
+        "context": "[？？8GJ-H-v-2]",
+        "note": "第三行「故」後至「抒發」前字串未能逐字確認。"
       }
     ],
     "partiallyTranscribedSamples": [
@@ -454,6 +503,18 @@
           "F"
         ],
         "unresolvedSpans": 5
+      },
+      {
+        "question": 8,
+        "collection": "additional-review-GJ",
+        "samples": [
+          "iv-G",
+          "iv-I",
+          "v-G",
+          "v-H",
+          "v-J"
+        ],
+        "unresolvedSpans": 6
       }
     ],
     "sourceInventory": {
@@ -467,7 +528,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ],
       "additionalReviewSamples": {
         "pages": [
@@ -491,18 +553,63 @@
           "16",
           "17(i)/(ii)"
         ],
-        "status": "inventoried-not-transcribed",
-        "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified"
+        "status": "partially-transcribed",
+        "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified",
+        "transcribedQuestionParts": [
+          "8(iv)",
+          "8(v)"
+        ],
+        "pendingQuestionParts": [
+          "10",
+          "13",
+          "16",
+          "17(i)/(ii)"
+        ],
+        "transcribedPages": [
+          9
+        ],
+        "pendingPages": [
+          10,
+          11,
+          12,
+          13
+        ]
       },
       "visuallyBlankPages": [
         14
       ],
       "method": "Visual page inventory; blank page is not missing OCR text"
+    },
+    "independentAFSamples": 36,
+    "additionalGJSamples": 8,
+    "unverifiedScoreSamples": [
+      "sample2-q8-iv-G",
+      "sample2-q8-iv-H",
+      "sample2-q8-iv-I",
+      "sample2-q8-iv-J",
+      "sample2-q8-v-G",
+      "sample2-q8-v-H",
+      "sample2-q8-v-I",
+      "sample2-q8-v-J"
+    ],
+    "scoreSourceSearch": {
+      "file": "early2.pdf",
+      "fileId": "1fhAT7EKKEo0-e8UEfTheX3LWhBr5ZZUE",
+      "sha256": "7675365444712193931cf17a8027f5dc3d774e6711497d59ccf3ab8e8796648d",
+      "pages": 16,
+      "sourceTextLayer": false,
+      "visuallySearchedPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "finding": "第8題位於PDF第3–4頁，按定稿式小寫a–i列例，未見G–J對應核分；不是全份早期稿差異覆檢。review-scores.pdf僅列A–F，G–J仍無已核實分數。"
     }
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch13.json",
-    "sha256": "83dc30f0a50f01a5494a7b90dc46acb7fafa16cea16af34e4a7d92cb8ae89c9d"
+    "path": "docs/marking/transcripts/2020-batch14.json",
+    "sha256": "578f88d101125ddc02365a87e17fbe18cb0e2d1251c0c9757420affa1bf2b942"
   },
   "coverage": [
     {
@@ -790,6 +897,26 @@
       "handwritten": true,
       "scope": "第17題A–F，包含原(i)所選及(ii)論述",
       "batch": 13
+    },
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        9
+      ],
+      "question": 8,
+      "parts": [
+        "iv",
+        "v"
+      ],
+      "samples": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "sourceTextLayer": false,
+      "method": "Visual transcription with explicit gaps; score not verified",
+      "batch": 14
     }
   ],
   "supplementaryTables": [
@@ -1272,7 +1399,7 @@
       "notes": [
         "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
         "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
-        "A–F為獨立核卷樣本，與定稿原例不同來源。已收第8、10、13、16、17題共36份樣本（含部分轉錄及待辨）；第17.2列只屬(ii)，不包含(i)。第9–13頁另有G–J核卷用樣本，文字與分數仍待核對。"
+        "A–F為獨立核卷樣本，與定稿原例不同來源。已收第8、10、13、16、17題共36份A–F樣本（含部分轉錄及待辨）；第17.2列只屬(ii)，不包含(i)。另收第8(iv)/(v) G–J共8份，分數未核實，不屬本表；第10–13頁其餘G–J仍待收錄。"
       ]
     }
   ],
@@ -1287,7 +1414,8 @@
       5,
       6,
       7,
-      8
+      8,
+      9
     ],
     "additionalReviewSamples": {
       "pages": [
@@ -1311,8 +1439,27 @@
         "16",
         "17(i)/(ii)"
       ],
-      "status": "inventoried-not-transcribed",
-      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified"
+      "status": "partially-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified",
+      "transcribedQuestionParts": [
+        "8(iv)",
+        "8(v)"
+      ],
+      "pendingQuestionParts": [
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "transcribedPages": [
+        9
+      ],
+      "pendingPages": [
+        10,
+        11,
+        12,
+        13
+      ]
     },
     "visuallyBlankPages": [
       14
@@ -1320,8 +1467,8 @@
     "method": "Visual page inventory; blank page is not missing OCR text"
   },
   "manualTranscript": {
-    "path": "docs/marking/transcripts/2020-supplement5-source.json",
-    "sha256": "f6eec57fefac7f3dd7ac2d14cfd59314f9fac5af44d22546c96ea95be467f233"
+    "path": "docs/marking/transcripts/2020-supplement6-source.json",
+    "sha256": "e17532462172ef19cf2f2a8b60f7cd961ce5233a08e7210ca1f01895fca294dc"
   },
   "manualTranscripts": [
     {
@@ -1343,6 +1490,10 @@
     {
       "path": "docs/marking/transcripts/2020-supplement5-source.json",
       "sha256": "f6eec57fefac7f3dd7ac2d14cfd59314f9fac5af44d22546c96ea95be467f233"
+    },
+    {
+      "path": "docs/marking/transcripts/2020-supplement6-source.json",
+      "sha256": "e17532462172ef19cf2f2a8b60f7cd961ce5233a08e7210ca1f01895fca294dc"
     }
   ],
   "images": 0,
@@ -1350,8 +1501,8 @@
   "questions": [
     {
       "question": 8,
-      "blocks": 36,
-      "examples": 30,
+      "blocks": 39,
+      "examples": 38,
       "scores": [
         3,
         3,
@@ -1382,7 +1533,15 @@
         3,
         1,
         2,
-        3
+        3,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
       ]
     },
     {
