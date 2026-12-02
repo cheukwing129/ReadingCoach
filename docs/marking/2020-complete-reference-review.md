@@ -190,3 +190,16 @@ n的答案與評語兩欄皆跨PDF第14–15頁，已先接合再顯示，保留
 下一批先處理第二組獨立樣本試卷1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu及核分表189-BFXKfC1szsW0a38H53PubtsgndqOT，按實際頁量分批；保留核分表第13題樣本F原1手改0的修訂，不能與定稿f例混同。其他會議補充先與定稿比對，再收錄新增方向／原例，不覆蓋已核對內容。
 
 本批420項測試全部通過，涵蓋第21題10例及兩個建議要點／抄錄原文0分、第22題12例全部分級與原評語、表面及真正原因、比較表、d／e／i局部錯誤的原得分、承接下品及0分方向、第23題C、全16題63分覆蓋、獨立補充待辦提示、所有原文經HTML保留與既有年份回歸。第8–20題JSON與基準逐題完全相同，git diff --check通過；未進行瀏覽器互動或列印版面測試。
+
+
+## 第八批發布驗收
+
+已發布main 2d4ec67d8f1fb46c793b3362b9a62a14864ee3a1，tree 4a10927d3ed2dfec7447bb1517494d2b0ad94d3a與本地已驗證版本完全一致。Cloudflare Pages check 143159282675 completed/success，預覽9a4d25c4.readingcoach.pages.dev。以各輪新查詢參數取得check結果，避免沿用舊in_progress快取。正式站self-study-app.js最初回傳上一版，再取實際入口版本20261202-2020-reference-batch8後，首頁、2020參考庫、exam-export.js、self-study-app.js及reference-text.txt全部與本地SHA-256一致。
+
+index.html：9099ad4c2205a18c82a781d5e615a713781756a30f532fb550d7daeba6c6c3cf
+dist/dse2020-marking-reference.js：fb371df4c939b0b7b2f61a9ada21fd7271eba2f48a04f959185cb5f92c138e57
+dist/exam-export.js：566e7d37e11a917427a993884a1d838e3e53a72d8c11230dc6ab1cf3c6b9b02b
+dist/self-study-app.js：5e4b09c3b093dbc6ae1ceb56c23b1a522809b5b84cf00899d9446eac27cb9df9
+dist/marking/2020/reference-text.txt：a1cfa86429312956bdaa4367f53dcb63fed102e8dd571f77322968f025aed040
+
+第21–23題、22份原例及全部原評語／入品細則已上線；420項測試通過。累計乙部第8–23題63分、162份定稿原例。這僅表示定稿與客觀答案完成；獨立核卷樣本及其他會議補充仍待收錄，網站明示待辦，Word排版延後。下一批按上節的第二組獨立樣本與核分表開始。
