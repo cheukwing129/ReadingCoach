@@ -1,0 +1,334 @@
+{
+  "batch": 12,
+  "scope": "第二組第16題核卷樣本A–F；第5頁下半A–B及第6頁C–F",
+  "method": "Manual visual transcription from handwritten scanned pages at full-page and enlarged views; uncertainty explicitly retained",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q16-A",
+      "index": "核卷樣本A",
+      "sourceIndex": "A",
+      "part": "answer",
+      "score": 4,
+      "band": "核卷樣本A · 4分",
+      "text": "沒有偏離主題，反能昇華，深化主題。作者全文描述父親的性格，[？？16-A1]，抒發對他的懷念和喜愛。而最後寫年邁的母親的出現是由想起父親延伸的，她的作用是讓作者透出對父親的遺憾轉射在母親上，故那時她會珍惜母親，不願再留下遺憾，正與父親故事相對，能更深切體現作者對父親的愛與[？？16-A2]，符合[旁插：主旨]。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本A照錄，不是重新評分。手寫待辨：？？16-A1 性格後的手寫短語未能逐字確認，不以語意補寫。；？？16-A2 末行兩字未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 5,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "A"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？16-A1",
+          "question": 16,
+          "sample": "A",
+          "context": "父親的性格…抒發",
+          "note": "性格後的手寫短語未能逐字確認，不以語意補寫。"
+        },
+        {
+          "marker": "？？16-A2",
+          "question": 16,
+          "sample": "A",
+          "context": "愛與…符合",
+          "note": "末行兩字未能確定。"
+        }
+      ],
+      "sourceInsertions": [
+        "主旨"
+      ]
+    },
+    {
+      "id": "sample2-q16-B",
+      "index": "核卷樣本B",
+      "sourceIndex": "B",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本B · 1分",
+      "text": "我認為並沒有偏離主題，因為在文中作者一直是[？？16-B1]父親在作者夢中常常出現何原因，其後不斷憶起舊時的回憶，作者最後思想的時，憶起父親對他朋友所說的話而記起母親，而猜測父親常出現於作者的夢中是因為掛心老去的妻子，貼合文章的主題。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本B照錄，不是重新評分。手寫待辨：？？16-B1 第一行思考動詞的字形未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 5,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "B"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？16-B1",
+          "question": 16,
+          "sample": "B",
+          "context": "一直是…父親",
+          "note": "第一行思考動詞的字形未能確定。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q16-C",
+      "index": "核卷樣本C",
+      "sourceIndex": "C",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本C · 2分",
+      "text": "我認為不是，因為前文可為最後一段作鋪墊，前文主要寫了作者對父親的思念再寫到最後一段的思念母親，更突顯了作者對家人的重視和珍惜。作者已經失去了父親，並對父親深深思念，而最後想到母親時，作者知道自己要更加珍惜母親，而且令最後的結尾感情更深刻，扣緊合乎主題。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本C照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 6,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "C"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "visually-transcribed"
+    },
+    {
+      "id": "sample2-q16-D",
+      "index": "核卷樣本D",
+      "sourceIndex": "D",
+      "part": "answer",
+      "score": 4,
+      "band": "核卷樣本D · 4分",
+      "text": "不是，全文圍繞着父親有家不可歸的痛苦展開，描寫了作者終不能理解父親的痛苦，父親[？？16-D1]去世，作者無法再補救，令作者因「遺憾」而痛苦。而文末描寫急速蒼老的母親，是想表達母親已如父親般快步入死亡，故作者主動聯絡母親，希望可照顧母親，令自己和母親可以不留下遺憾之痛，貫全了全文的[？？16-D2]。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本D照錄，不是重新評分。手寫待辨：？？16-D1 第二行連接字句未能逐字確定。；？？16-D2 末行名詞未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 6,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "D"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？16-D1",
+          "question": 16,
+          "sample": "D",
+          "context": "父親…去世",
+          "note": "第二行連接字句未能逐字確定。"
+        },
+        {
+          "marker": "？？16-D2",
+          "question": 16,
+          "sample": "D",
+          "context": "全文的…",
+          "note": "末行名詞未能確定。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q16-E",
+      "index": "核卷樣本E",
+      "sourceIndex": "E",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本E · 1分",
+      "text": "沒有，因為父親離世，而借用描寫的[？？16-E1]回想父親，[旁插：？？16-E2]現，[刪去：母親]也像父親一樣老去，父親告訴作者不要思念父親，要關心母親。這也是父親想作者做到，所以作者的父親入夢[？？16-E3]告訴他要提醒母親，這些都是由父親的心願，所以沒有奔離題。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本E照錄，不是重新評分。手寫待辨：？？16-E1 第一行字句未能確定。；？？16-E2 旁插文字未能逐字確認，保留位置標示。；？？16-E3 第三行連接字句未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 6,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "E"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？16-E1",
+          "question": 16,
+          "sample": "E",
+          "context": "描寫的…回想父親",
+          "note": "第一行字句未能確定。"
+        },
+        {
+          "marker": "？？16-E2",
+          "question": 16,
+          "sample": "E",
+          "context": "第一行右上旁插",
+          "note": "旁插文字未能逐字確認，保留位置標示。"
+        },
+        {
+          "marker": "？？16-E3",
+          "question": 16,
+          "sample": "E",
+          "context": "父親入夢…告訴他",
+          "note": "第三行連接字句未能確定。"
+        }
+      ],
+      "sourceInsertions": [
+        "？？16-E2"
+      ],
+      "sourceDeletions": [
+        "母親"
+      ]
+    },
+    {
+      "id": "sample2-q16-F",
+      "index": "核卷樣本F",
+      "sourceIndex": "F",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本F · 2分",
+      "text": "不是。本篇描寫了[旁插：作者]對父親的思念，以及作者未能在父親去世前多陪伴父親的遺憾，這種對於親情在母親上也是同樣的，而且最後一段提到母親的老化和父親比出一轍，[旁插：？？16-F1]愛作者對母親的思念。以這種思念正符合主題。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第16題列樣本F照錄，不是重新評分。手寫待辨：？？16-F1 旁插動詞未能確認，原行可辨字照錄，不以合意動詞替換。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 6,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "16",
+        "sample": "F"
+      },
+      "scoreVerifiedFromTable": true,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？16-F1",
+          "question": 16,
+          "sample": "F",
+          "context": "一轍後的上方旁插",
+          "note": "旁插動詞未能確認，原行可辨字照錄，不以合意動詞替換。"
+        }
+      ],
+      "sourceInsertions": [
+        "作者",
+        "？？16-F1"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？16-A1",
+      "question": 16,
+      "sample": "A",
+      "context": "父親的性格…抒發",
+      "note": "性格後的手寫短語未能逐字確認，不以語意補寫。"
+    },
+    {
+      "marker": "？？16-A2",
+      "question": 16,
+      "sample": "A",
+      "context": "愛與…符合",
+      "note": "末行兩字未能確定。"
+    },
+    {
+      "marker": "？？16-B1",
+      "question": 16,
+      "sample": "B",
+      "context": "一直是…父親",
+      "note": "第一行思考動詞的字形未能確定。"
+    },
+    {
+      "marker": "？？16-D1",
+      "question": 16,
+      "sample": "D",
+      "context": "父親…去世",
+      "note": "第二行連接字句未能逐字確定。"
+    },
+    {
+      "marker": "？？16-D2",
+      "question": 16,
+      "sample": "D",
+      "context": "全文的…",
+      "note": "末行名詞未能確定。"
+    },
+    {
+      "marker": "？？16-E1",
+      "question": 16,
+      "sample": "E",
+      "context": "描寫的…回想父親",
+      "note": "第一行字句未能確定。"
+    },
+    {
+      "marker": "？？16-E2",
+      "question": 16,
+      "sample": "E",
+      "context": "第一行右上旁插",
+      "note": "旁插文字未能逐字確認，保留位置標示。"
+    },
+    {
+      "marker": "？？16-E3",
+      "question": 16,
+      "sample": "E",
+      "context": "父親入夢…告訴他",
+      "note": "第三行連接字句未能確定。"
+    },
+    {
+      "marker": "？？16-F1",
+      "question": 16,
+      "sample": "F",
+      "context": "一轍後的上方旁插",
+      "note": "旁插動詞未能確認，原行可辨字照錄，不以合意動詞替換。"
+    }
+  ],
+  "transcriptionStatus": "partial",
+  "transcriptionComplete": false,
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        5,
+        6
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第5頁第16題A–B及第6頁C–F；第13、17題不重複轉錄"
+    }
+  ],
+  "pendingSamplePages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}
