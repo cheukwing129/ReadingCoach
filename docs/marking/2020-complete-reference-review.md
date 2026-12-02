@@ -300,3 +300,16 @@ dist/marking/2020/reference-text.txt：ee5c2c75991f9b379b7607bd6320ade31537a5272
 下一批第17(ii)核卷樣本A–F，樣本PDF第7–8頁；須保留各樣本(i)所選答案及(ii)論述、旁插與刪改，(ii)分數按核分表17.2列，不能以(i)答錯推定(ii)0分。第9–14頁亦待盤點，不能只憑前8頁聲稱整份14頁已完成。手寫待辨34處保留，其他會議補充與Word排版仍待後批，無原頁圖片。
 
 本批425項測試全部通過，涵蓋六份原核分與頁碼、9處待辨逐處可見、旁插與刪字、partial狀態、既有14份定稿與全數舊例保留、4份人工來源稿雜湊、累計34處待辨、無原頁圖片及既有年份回歸。重跑合併腳本後audit雜湊一致，無重複累加。第16題原定稿examples與blocks不變，其餘題目JSON逐題不變；git diff --check通過，未作瀏覽器互動或列印版面測試。
+
+
+## 第十二批發布驗收
+
+已發布main 11b4d85896317e5a69af74564baea09e6bae115e，tree 9f56da070cec0b20a9eff9f95a5b74ea1d7905df與本地已驗證版本完全一致。Cloudflare Pages check 143272522942 completed/success。正式首頁、實際入口版本20261202-2020-reference-batch12的2020參考庫、exam-export.js、self-study-app.js及reference-text.txt均已下載，SHA-256全部與本地相同。
+
+index.html：c57818182d4d1cfc33ab94e5923fef038838af0493f224aa126b46cd489e4fdf
+dist/dse2020-marking-reference.js：825d5fc52132a0cfea2baee5be335920f20c616d1bcb54b5c0333ebd9355797e
+dist/exam-export.js：748d9775c649cd95da77a5ea2341a0b42210e102975f85530377ee694fb2fd17
+dist/self-study-app.js：ed600f6599ae4a5652a5936a7f7566fd3ae2dedf1d8311a2a3eea4f1ee297885
+dist/marking/2020/reference-text.txt：94c7fd73e2afe6d9561cbc6c4b064a1391b9b3cd5e05e6f71d621cf799873fd5
+
+第16題A–F及原核分4、1、2、4、1、2已上線；新增9處手寫仍待辨，個別卡片及總提示均明示。425項測試通過，原162份定稿及先前核卷24份維持，現核卷30份（含待辨／部分轉錄）、儲存總數192份；累計34處待辨不視為已辨清。下一批第17題核卷樣本A–F，並盤點第9–14頁；其他會議資料及Word排版仍待後批。
