@@ -1,0 +1,358 @@
+{
+  "batch": 15,
+  "scope": "第二組核卷用第10題G–J四份；分數未核實；部分轉錄",
+  "method": "Manual visual transcription of PDF page 10 with explicit gaps and insertions; no inferred scores",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q10-G",
+      "index": "核卷用樣本G",
+      "sourceIndex": "G",
+      "score": null,
+      "band": "核卷用樣本G · 分數未核實",
+      "text": "因為父親即使在生前，平日都是個沉默寡言，[？？10GJ-G1]之間沒有太多言語上的交流或者表達感情，因此二人之間應該在心中有[？？10GJ-G2]，尤其是在離世前。但是作者對於其在離世前預示自己的將不久世的談話沒有太過在意，沒有把握與其相處時間，加上父親走得突然，沒有留下遺囑，因此[頁底旁插及末句：？？10GJ-G3]",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，早期稿亦未提供G–J對應核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。本例屬部分轉錄，不能當作完整逐字稿。手寫待辨：？？10GJ-G1 第二行起首指稱二人的字串未能逐字確認。；？？10GJ-G2 第三行「有」後至逗號前的說話內容字串未能確認。；？？10GJ-G3 最底一行末句及擠在框線上的旁插重疊，不強行補成完整結語。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 10,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10GJ-G1",
+          "question": 10,
+          "sample": "G",
+          "context": "日都是個沉默寡言，[？？10GJ-G1]之間沒有太多言語上",
+          "note": "第二行起首指稱二人的字串未能逐字確認。"
+        },
+        {
+          "marker": "？？10GJ-G2",
+          "question": 10,
+          "sample": "G",
+          "context": "人之間應該在心中有[？？10GJ-G2]，尤其是在離世前。",
+          "note": "第三行「有」後至逗號前的說話內容字串未能確認。"
+        },
+        {
+          "marker": "？？10GJ-G3",
+          "question": 10,
+          "sample": "G",
+          "context": "此[頁底旁插及末句：？？10GJ-G3]",
+          "note": "最底一行末句及擠在框線上的旁插重疊，不強行補成完整結語。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q10-H",
+      "index": "核卷用樣本H",
+      "sourceIndex": "H",
+      "score": null,
+      "band": "核卷用樣本H · 分數未核實",
+      "text": "父親的「姿態」在作者的心中如真似幻，說明父親與作者的關係並不親密和深厚。[覆寫：？？10GJ-H1]而在第6段所指的遺憾是自己沒有將父親對快要見到已離世的姥姥的說話放在心頭，[旁插：沒有]珍惜彼此相處的時光，不理解父親的[？？10GJ-H3][旁插：和想法，去世前留下最後的說話]，因而感到遺憾。由此表達父親於作者心中[？？10GJ-H2]的象徵[旁插：的姿態]是成為作者沒有在父親生前建立緊密關係和盡孝道照顧父親的遺憾。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，早期稿亦未提供G–J對應核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。本例屬部分轉錄，不能當作完整逐字稿。手寫待辨：？？10GJ-H1 第二行「而」前原有覆寫字痕未能辨認，未作刪去字的猜測。；？？10GJ-H2 第四行心中後的密集字串有覆寫，未能確認。 三處可辨旁插另以標記保留，其貼近原行的位置不強行合併為順句。；？？10GJ-H3 第三行「不理解父親的」後兩字未能確認，不猜寫成健康或其他詞。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 10,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10GJ-H1",
+          "question": 10,
+          "sample": "H",
+          "context": "親密和深厚。[覆寫：？？10GJ-H1]而在第6段所指的遺",
+          "note": "第二行「而」前原有覆寫字痕未能辨認，未作刪去字的猜測。"
+        },
+        {
+          "marker": "？？10GJ-H2",
+          "question": 10,
+          "sample": "H",
+          "context": "表達父親於作者心中[？？10GJ-H2]的象徵[旁插：的姿",
+          "note": "第四行心中後的密集字串有覆寫，未能確認。"
+        },
+        {
+          "marker": "？？10GJ-H3",
+          "question": 10,
+          "sample": "H",
+          "context": "[？？10GJ-H3]",
+          "note": "第三行「不理解父親的」後兩字未能確認，不猜寫成健康或其他詞。"
+        }
+      ],
+      "sourceInsertions": [
+        "沒有",
+        "和想法，去世前留下最後的說話",
+        "的姿態"
+      ]
+    },
+    {
+      "id": "sample2-q10-I",
+      "index": "核卷用樣本I",
+      "sourceIndex": "I",
+      "score": null,
+      "band": "核卷用樣本I · 分數未核實",
+      "text": "首先父親的姿態無論是在世還是離世時都是沉默寡言：在世時，他總是默默地背負思念的疼痛，作者卻因不能理解父親而沒有去與父親分担痛楚。即使是死后出現在作者面前，作者也為自己[？？10GJ-I1]的不解，而感到懊悔，而為父親在世時沒有珍惜時光，感到[？？10GJ-I2]遺憾。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，早期稿亦未提供G–J對應核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。本例屬部分轉錄，不能當作完整逐字稿。手寫待辨：？？10GJ-I1 第三行「自己」後至「的不解」前的字串未能逐字確認。；？？10GJ-I2 末行「感到」與「遺憾」之間有一字未能確認。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 10,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10GJ-I1",
+          "question": 10,
+          "sample": "I",
+          "context": "面前，作者也為自己[？？10GJ-I1]的不解，而感到懊悔",
+          "note": "第三行「自己」後至「的不解」前的字串未能逐字確認。"
+        },
+        {
+          "marker": "？？10GJ-I2",
+          "question": 10,
+          "sample": "I",
+          "context": "沒有珍惜時光，感到[？？10GJ-I2]遺憾。",
+          "note": "末行「感到」與「遺憾」之間有一字未能確認。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q10-J",
+      "index": "核卷用樣本J",
+      "sourceIndex": "J",
+      "score": null,
+      "band": "核卷用樣本J · 分數未核實",
+      "text": "作者的遺憾是來不及與突然過世的父親道別，因他的離世非常突然，就如那件「姿態」一樣。那件姿態是[？？10GJ-J1]，[？？10GJ-J2]，而且又似是真的，卻又像是在幻想，已因父親的迅即消逝就「突然的離世」，令作者為到不能與他道別，而感到遺憾，亦因為[？？10GJ-J3]父親常常在夢裡相處，使認為父親又似是在世上，但他卻是離世了。",
+      "comment": "原卷未另列分數及文字評語；現有核分表只列A–F，早期稿亦未提供G–J對應核分。分數未核實，不當作0分，不套用其他樣本分數，也不是重新評分。本例屬部分轉錄，不能當作完整逐字稿。手寫待辨：？？10GJ-J1 第二行「那件姿態是」後的整段描述未能逐字確認。；？？10GJ-J2 第三行起首至「而且」前的短語未能確認。；？？10GJ-J3 第四至第五行「亦因為」後至「父親」前字串不清。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 10,
+      "kind": "long",
+      "sourceCollection": "additional-review-GJ",
+      "sourceScore": null,
+      "scoreVerifiedFromTable": false,
+      "transcriptionStatus": "partial",
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10GJ-J1",
+          "question": 10,
+          "sample": "J",
+          "context": "」一樣。那件姿態是[？？10GJ-J1]，[？？10GJ-",
+          "note": "第二行「那件姿態是」後的整段描述未能逐字確認。"
+        },
+        {
+          "marker": "？？10GJ-J2",
+          "question": 10,
+          "sample": "J",
+          "context": "10GJ-J1]，[？？10GJ-J2]，而且又似是真的，",
+          "note": "第三行起首至「而且」前的短語未能確認。"
+        },
+        {
+          "marker": "？？10GJ-J3",
+          "question": 10,
+          "sample": "J",
+          "context": "[？？10GJ-J3]父親",
+          "note": "第四至第五行「亦因為」後至「父親」前字串不清。"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？10GJ-G1",
+      "question": 10,
+      "sample": "G",
+      "context": "日都是個沉默寡言，[？？10GJ-G1]之間沒有太多言語上",
+      "note": "第二行起首指稱二人的字串未能逐字確認。"
+    },
+    {
+      "marker": "？？10GJ-G2",
+      "question": 10,
+      "sample": "G",
+      "context": "人之間應該在心中有[？？10GJ-G2]，尤其是在離世前。",
+      "note": "第三行「有」後至逗號前的說話內容字串未能確認。"
+    },
+    {
+      "marker": "？？10GJ-G3",
+      "question": 10,
+      "sample": "G",
+      "context": "此[頁底旁插及末句：？？10GJ-G3]",
+      "note": "最底一行末句及擠在框線上的旁插重疊，不強行補成完整結語。"
+    },
+    {
+      "marker": "？？10GJ-H1",
+      "question": 10,
+      "sample": "H",
+      "context": "親密和深厚。[覆寫：？？10GJ-H1]而在第6段所指的遺",
+      "note": "第二行「而」前原有覆寫字痕未能辨認，未作刪去字的猜測。"
+    },
+    {
+      "marker": "？？10GJ-H2",
+      "question": 10,
+      "sample": "H",
+      "context": "表達父親於作者心中[？？10GJ-H2]的象徵[旁插：的姿",
+      "note": "第四行心中後的密集字串有覆寫，未能確認。"
+    },
+    {
+      "marker": "？？10GJ-I1",
+      "question": 10,
+      "sample": "I",
+      "context": "面前，作者也為自己[？？10GJ-I1]的不解，而感到懊悔",
+      "note": "第三行「自己」後至「的不解」前的字串未能逐字確認。"
+    },
+    {
+      "marker": "？？10GJ-I2",
+      "question": 10,
+      "sample": "I",
+      "context": "沒有珍惜時光，感到[？？10GJ-I2]遺憾。",
+      "note": "末行「感到」與「遺憾」之間有一字未能確認。"
+    },
+    {
+      "marker": "？？10GJ-J1",
+      "question": 10,
+      "sample": "J",
+      "context": "」一樣。那件姿態是[？？10GJ-J1]，[？？10GJ-",
+      "note": "第二行「那件姿態是」後的整段描述未能逐字確認。"
+    },
+    {
+      "marker": "？？10GJ-J2",
+      "question": 10,
+      "sample": "J",
+      "context": "10GJ-J1]，[？？10GJ-J2]，而且又似是真的，",
+      "note": "第三行起首至「而且」前的短語未能確認。"
+    },
+    {
+      "marker": "？？10GJ-H3",
+      "question": 10,
+      "sample": "H",
+      "context": "[？？10GJ-H3]",
+      "note": "第三行「不理解父親的」後兩字未能確認，不猜寫成健康或其他詞。"
+    },
+    {
+      "marker": "？？10GJ-J3",
+      "question": 10,
+      "sample": "J",
+      "context": "[？？10GJ-J3]父親",
+      "note": "第四至第五行「亦因為」後至「父親」前字串不清。"
+    }
+  ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        10
+      ],
+      "question": 10,
+      "samples": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "sourceTextLayer": false,
+      "method": "Visual partial transcription; explicit gaps and null scores"
+    }
+  ],
+  "sourceInventory": {
+    "file": "sample2.pdf",
+    "pages": 14,
+    "transcribedReviewSamplePages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "additionalReviewSamples": {
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "labels": [
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "questionParts": [
+        "8(iv)",
+        "8(v)",
+        "10",
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "status": "partially-transcribed",
+      "scoreStatus": "Existing review score sheet contains A–F only; G–J scores not verified",
+      "transcribedQuestionParts": [
+        "8(iv)",
+        "8(v)",
+        "10"
+      ],
+      "pendingQuestionParts": [
+        "13",
+        "16",
+        "17(i)/(ii)"
+      ],
+      "transcribedPages": [
+        9,
+        10
+      ],
+      "pendingPages": [
+        11,
+        12,
+        13
+      ]
+    },
+    "visuallyBlankPages": [
+      14
+    ],
+    "method": "Visual page inventory; blank page is not missing OCR text"
+  },
+  "pendingSamplePages": [
+    11,
+    12,
+    13
+  ],
+  "scoreSourceSearch": {
+    "file": "early2.pdf",
+    "fileId": "1fhAT7EKKEo0-e8UEfTheX3LWhBr5ZZUE",
+    "sha256": "7675365444712193931cf17a8027f5dc3d774e6711497d59ccf3ab8e8796648d",
+    "pages": 16,
+    "sourceTextLayer": false,
+    "visuallySearchedPages": [
+      5,
+      6
+    ],
+    "finding": "第10題早期稿位於PDF第5頁及第6頁上半部；分數列在小寫a–j定稿式原例旁，未提供G–J核卷用樣本的對應核分，不把小寫同字母分數套用。第6頁下半部第13題只作盤點，未計入本批第10題轉錄。"
+  }
+}
