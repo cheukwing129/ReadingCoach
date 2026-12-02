@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至23題定稿及客觀答案共63分；第8題12份核卷樣本、第10題6份部分轉錄及核分表已收，難辨文字與其餘補充待完成",
+  "scope": "乙部定稿及客觀答案63分；另收第8、10、13題24份核卷樣本（含待辨）及核分表，其餘補充待收",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -113,9 +113,10 @@
           1,
           2,
           3,
-          4
+          4,
+          5
         ],
-        "scope": "第1–3頁及第4頁第10題E–F；第13題未轉錄"
+        "scope": "第1–4頁及第5頁第13題D–F；第16題未轉錄"
       },
       {
         "file": "review-scores.pdf",
@@ -124,16 +125,16 @@
         ]
       }
     ],
-    "numberedLongExamples": 180,
+    "numberedLongExamples": 186,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第10題核卷樣本17處手寫待辨（6份可辨文字及原分數已收）",
-      "第二組第13、16、17題樣本文字（第8題12份及核分表全文已收錄）",
+      "第8題4處、第10題17處、第13題4處手寫待辨，均保留原標示",
+      "第二組第16、17題樣本文字",
       "早期評卷稿及其他會議補充／教師報告，待盤點差異"
     ],
     "finalReferenceExamples": 162,
-    "independentSampleExamples": 18,
-    "handwrittenUncertainties": 21,
+    "independentSampleExamples": 24,
+    "handwrittenUncertainties": 25,
     "handwrittenUncertaintyDetails": [
       {
         "marker": "？？①",
@@ -281,6 +282,34 @@
         "sample": "F",
         "context": "沒有…那段時間",
         "note": "動詞字形未能確認，不依文意改寫。"
+      },
+      {
+        "marker": "？？13-C1",
+        "question": 13,
+        "sample": "C",
+        "context": "因為…的親戚嫌棄",
+        "note": "第一行第三格字形近「島」，但未能確認，不擅改作故鄉等合意文字。"
+      },
+      {
+        "marker": "？？13-E1",
+        "question": 13,
+        "sample": "E",
+        "context": "第一行第一格刪字",
+        "note": "被劃去的字未能辨明。"
+      },
+      {
+        "marker": "？？13-E2",
+        "question": 13,
+        "sample": "E",
+        "context": "第一行第四至第五格刪字",
+        "note": "兩格被劃去字未能辨明，保留跨格位置，不補寫。"
+      },
+      {
+        "marker": "？？13-E3",
+        "question": 13,
+        "sample": "E",
+        "context": "第一行第九格改作不",
+        "note": "目前可辨為不，原被覆寫的字未能辨明。"
       }
     ],
     "partiallyTranscribedSamples": [
@@ -295,12 +324,20 @@
           "F"
         ],
         "unresolvedSpans": 17
+      },
+      {
+        "question": 13,
+        "samples": [
+          "C",
+          "E"
+        ],
+        "unresolvedSpans": 4
       }
     ]
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch10.json",
-    "sha256": "4fddf41ecc0f1aac98381e0e0bed2445db88ad5b71822988da77a79d1418bf39"
+    "path": "docs/marking/transcripts/2020-batch11.json",
+    "sha256": "459cc765f4b0c0b0d7a6c81e4ebefa2aba816decf551e1a62064ee9840f72655"
   },
   "coverage": [
     {
@@ -555,6 +592,17 @@
       "handwritten": true,
       "scope": "第3頁A–D及第4頁上半E–F；第13題未轉錄",
       "batch": 10
+    },
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第4頁下半A–C及第5頁上半D–F；第10、16題不重複轉錄",
+      "batch": 11
     }
   ],
   "supplementaryTables": [
@@ -1037,13 +1085,13 @@
       "notes": [
         "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
         "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
-        "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。第8題已收12份樣本，第10題已收6份可辨文字（17處待辨，屬部分轉錄）；其餘題目目前僅列核分表分數，未當作例答已收錄。"
+        "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。第8題已收12份樣本，第10題已收6份可辨文字（17處待辨）；第13題已收6份格內文字及刪改（4處待辨），F採手改0分；第16、17題目前僅列核分表分數，例答仍待收錄。"
       ]
     }
   ],
   "manualTranscript": {
-    "path": "docs/marking/transcripts/2020-supplement2-source.json",
-    "sha256": "0811e770f4ee0e776f881a6be17bd4c70e6aa4e9fd387e0334c4ed2b1a6497ea"
+    "path": "docs/marking/transcripts/2020-supplement3-source.json",
+    "sha256": "848d155cd51330e38b48a115fa73c5b43d4743727ece3b3b4deb5b7271530c8c"
   },
   "manualTranscripts": [
     {
@@ -1053,6 +1101,10 @@
     {
       "path": "docs/marking/transcripts/2020-supplement2-source.json",
       "sha256": "0811e770f4ee0e776f881a6be17bd4c70e6aa4e9fd387e0334c4ed2b1a6497ea"
+    },
+    {
+      "path": "docs/marking/transcripts/2020-supplement3-source.json",
+      "sha256": "848d155cd51330e38b48a115fa73c5b43d4743727ece3b3b4deb5b7271530c8c"
     }
   ],
   "images": 0,
@@ -1170,8 +1222,8 @@
     },
     {
       "question": 13,
-      "blocks": 11,
-      "examples": 10,
+      "blocks": 14,
+      "examples": 16,
       "scores": [
         2,
         2,
@@ -1182,6 +1234,12 @@
         0,
         0,
         0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
         0
       ]
     },

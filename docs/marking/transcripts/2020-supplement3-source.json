@@ -1,0 +1,432 @@
+{
+  "batch": 11,
+  "scope": "第二組第13題核卷樣本A–F，含20格位置、原刪改、格外旁插及核分表F手改0",
+  "method": "Manual visual transcription from scanned grid answers at enlarged crops; uncertain original/deleted characters explicitly marked",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q13-A",
+      "index": "核卷樣本A",
+      "sourceIndex": "A",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本A · 1分",
+      "text": "老家的親戚在電話上婉\n拒把父親送回故鄉。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本A照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 4,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "A"
+      },
+      "sourceAnswerGrid": [
+        [
+          "老",
+          "家",
+          "的",
+          "親",
+          "戚",
+          "在",
+          "電",
+          "話",
+          "上",
+          "婉"
+        ],
+        [
+          "拒",
+          "把",
+          "父",
+          "親",
+          "送",
+          "回",
+          "故",
+          "鄉",
+          "。",
+          ""
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q13-B",
+      "index": "核卷樣本B",
+      "sourceIndex": "B",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本B · 1分",
+      "text": "死後的骨灰仍無法放回\n故鄉，親戚拒絕接受。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本B照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 4,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "B"
+      },
+      "sourceAnswerGrid": [
+        [
+          "死",
+          "後",
+          "的",
+          "骨",
+          "灰",
+          "仍",
+          "無",
+          "法",
+          "放",
+          "回"
+        ],
+        [
+          "故",
+          "鄉",
+          "，",
+          "親",
+          "戚",
+          "拒",
+          "絕",
+          "接",
+          "受",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q13-C",
+      "index": "核卷樣本C",
+      "sourceIndex": "C",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本C · 2分",
+      "text": "因為[？？13-C1]的親戚嫌棄，骨\n灰無法送返落地歸根。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本C照錄，不是重新評分。手寫待辨：？？13-C1 第一行第三格字形近「島」，但未能確認，不擅改作故鄉等合意文字。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 4,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "C"
+      },
+      "sourceAnswerGrid": [
+        [
+          "因",
+          "為",
+          "[？？13-C1]",
+          "的",
+          "親",
+          "戚",
+          "嫌",
+          "棄",
+          "，",
+          "骨"
+        ],
+        [
+          "灰",
+          "無",
+          "法",
+          "送",
+          "返",
+          "落",
+          "地",
+          "歸",
+          "根",
+          "。"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true,
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？13-C1",
+          "question": 13,
+          "sample": "C",
+          "context": "因為…的親戚嫌棄",
+          "note": "第一行第三格字形近「島」，但未能確認，不擅改作故鄉等合意文字。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q13-D",
+      "index": "核卷樣本D",
+      "sourceIndex": "D",
+      "part": "answer",
+      "score": 0,
+      "band": "核卷樣本D · 0分",
+      "text": "父親的骨灰罈放在靈骨\n塔裏，直到現在。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本D照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 5,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "D"
+      },
+      "sourceAnswerGrid": [
+        [
+          "父",
+          "親",
+          "的",
+          "骨",
+          "灰",
+          "罈",
+          "放",
+          "在",
+          "靈",
+          "骨"
+        ],
+        [
+          "塔",
+          "裏",
+          "，",
+          "直",
+          "到",
+          "現",
+          "在",
+          "。",
+          "",
+          ""
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q13-E",
+      "index": "核卷樣本E",
+      "sourceIndex": "E",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本E · 1分",
+      "text": "[刪去：？？13-E1]老家[刪去：？？13-E2，跨兩格]的親戚[改作：不；原字待辨？？13-E3]想\n添煩令父親不能回家安[格外旁插：息。]",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本E照錄，不是重新評分。手寫待辨：？？13-E1 被劃去的字未能辨明。；？？13-E2 兩格被劃去字未能辨明，保留跨格位置，不補寫。；？？13-E3 目前可辨為不，原被覆寫的字未能辨明。保留格外「息。」旁插，不自行重算字數或更改原1分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 5,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "E"
+      },
+      "sourceAnswerGrid": [
+        [
+          "[刪去：？？13-E1]",
+          "老",
+          "家",
+          "[刪去：？？13-E2，跨兩格]",
+          "",
+          "的",
+          "親",
+          "戚",
+          "[改作：不；原字待辨？？13-E3]",
+          "想"
+        ],
+        [
+          "添",
+          "煩",
+          "令",
+          "父",
+          "親",
+          "不",
+          "能",
+          "回",
+          "家",
+          "安"
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true,
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？13-E1",
+          "question": 13,
+          "sample": "E",
+          "context": "第一行第一格刪字",
+          "note": "被劃去的字未能辨明。"
+        },
+        {
+          "marker": "？？13-E2",
+          "question": 13,
+          "sample": "E",
+          "context": "第一行第四至第五格刪字",
+          "note": "兩格被劃去字未能辨明，保留跨格位置，不補寫。"
+        },
+        {
+          "marker": "？？13-E3",
+          "question": 13,
+          "sample": "E",
+          "context": "第一行第九格改作不",
+          "note": "目前可辨為不，原被覆寫的字未能辨明。"
+        }
+      ],
+      "sourceDeletions": [
+        "？？13-E1",
+        "？？13-E2"
+      ],
+      "sourceOverwrites": [
+        {
+          "row": 1,
+          "column": 9,
+          "current": "不",
+          "original": "？？13-E3"
+        }
+      ],
+      "sourceOutOfGridAdditions": [
+        "息。"
+      ]
+    },
+    {
+      "id": "sample2-q13-F",
+      "index": "核卷樣本F",
+      "sourceIndex": "F",
+      "part": "answer",
+      "score": 0,
+      "band": "核卷樣本F · 0分",
+      "text": "沒有人將父親骨灰送回\n故鄉又安放在罈內。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第13題列樣本F照錄，不是重新評分。核分表原印1分劃去，手改0分，採修訂分數；與定稿小寫f例的1分不是同一份答案。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 5,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "13",
+        "sample": "F",
+        "printed": 1,
+        "revised": 0
+      },
+      "sourceAnswerGrid": [
+        [
+          "沒",
+          "有",
+          "人",
+          "將",
+          "父",
+          "親",
+          "骨",
+          "灰",
+          "送",
+          "回"
+        ],
+        [
+          "故",
+          "鄉",
+          "又",
+          "安",
+          "放",
+          "在",
+          "罈",
+          "內",
+          "。",
+          ""
+        ]
+      ],
+      "answerGridCells": 20,
+      "answerLimitIncludesPunctuation": true,
+      "transcriptionStatus": "visually-transcribed",
+      "scoreVerifiedFromTable": true
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？13-C1",
+      "question": 13,
+      "sample": "C",
+      "context": "因為…的親戚嫌棄",
+      "note": "第一行第三格字形近「島」，但未能確認，不擅改作故鄉等合意文字。"
+    },
+    {
+      "marker": "？？13-E1",
+      "question": 13,
+      "sample": "E",
+      "context": "第一行第一格刪字",
+      "note": "被劃去的字未能辨明。"
+    },
+    {
+      "marker": "？？13-E2",
+      "question": 13,
+      "sample": "E",
+      "context": "第一行第四至第五格刪字",
+      "note": "兩格被劃去字未能辨明，保留跨格位置，不補寫。"
+    },
+    {
+      "marker": "？？13-E3",
+      "question": 13,
+      "sample": "E",
+      "context": "第一行第九格改作不",
+      "note": "目前可辨為不，原被覆寫的字未能辨明。"
+    }
+  ],
+  "transcriptionStatus": "partial",
+  "transcriptionComplete": false,
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        4,
+        5
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第4頁下半A–C及第5頁上半D–F；第10、16題不重複轉錄"
+    }
+  ],
+  "pendingSamplePages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}
