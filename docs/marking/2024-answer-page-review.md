@@ -38,4 +38,15 @@
 
 ## 發布狀態
 
-本地完成，待補錄發布提交及正式站資源一致性驗證。
+已發布 main e0146399428d4c81376e7384c40948655d2d753b，tree 4720442c4190bdcaa95a96831f40b6ab7cb74662 與本地驗證版本一致。正式站首頁、dist入口及20261202-2024-answer-analysis版本的分析資料、共用頁面程式、樣式均已下載，連同自學主程式共6項，SHA-256全部與本地相符。dist入口初次仍為前版快取，後續帶發布識別重新取得已一致。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | da07569d7fe01455028a53e1eea626407530ac7fb8be772b2b4788068104153c |
+| dist/index.html | b212734c1aff45fc724d37afa1025808270bf4ee9daec8b76987b824da0d9be8 |
+| dist/dse2024-answer-analysis.js | 0b45937729e383ca853049c0b8122e1c9d82d9c08dd00440b82c8eb016c48d5c |
+| dist/teacher-answer-page.js | f9be9910ad3d6a0ce21876779c46ff560e96375bd73092098d5d99e900c1e671 |
+| dist/self-study-app.js | 196649452bb1849787e8109df8cbeefded9301788dc62cec401ca80f155fa4e9 |
+| dist/teacher-answers.css | 9bf6d8b68e537df3b948241fd223afea2d6f254ccb087a7c2e1aabd2115485b5 |
+
+443項測試通過；正式站資源一致性不取代真實手機／桌面瀏覽版面驗收，上述限制仍保留。
