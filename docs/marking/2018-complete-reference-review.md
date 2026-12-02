@@ -27,4 +27,16 @@
 
 下一批從第13題開始；先核對第三組PDF第3–7頁第13題、第8–9頁第14題，再處理第二組PDF第5–11頁第15題及第三組第10頁第16題。後續第二組第12–16頁為第19題。原生文字可重新由相同Drive檔案提取；不依賴暫存圖片。全年仍未標完成。
 
-發布及正式站資源雜湊核對結果待本批推送後補記。
+已發布main `b53866871961e66598703028a7a7882857da3ffe`，tree `0947a9d0942b18d46b7f4f7062f85dee100e6d88` 與本地驗證內容一致。正式站初次仍為舊部署，等待後重取，下列7項SHA-256全部一致：
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 597901daa0f2ae3789c2260ebebc0c1cbb051b9867ad25d23632ec4828761ffa |
+| dist/index.html | 03aba2c5fd28b4caf0a71c0c4e7b11bc49246a9fd5ac3cdfebe498e870cc8172 |
+| dist/dse2018-marking-reference.js | db8f039ce2f6de8b0b5e9d7a0182c6cebdf1d4c5c1238a890efb3b1112f12547 |
+| dist/dse2018-answer-analysis.js | 37586718fb7f32a5e13b31b320a52cea14e59ae5f6231745e56e80694cddc7d9 |
+| dist/teacher-answer-page.js | dd9e3cd27b39c3475b516dcf9b82a55aafd02b5c229a9329c128a861eb41d70a |
+| dist/exam-export.js | eaac87c0180cd672bbcc72cc4786e5ff5877ab3ae3949e33728a19ad6b28861a |
+| dist/marking/2018/reference-text.json | 926f6f2aa6670597f85d745b444c6c1b527a6ef7aa385bb920819983ebdfff2b |
+
+488項測試通過；工作樹已同步發布版本。全年仍待第13–26題，恢復位置不變。
