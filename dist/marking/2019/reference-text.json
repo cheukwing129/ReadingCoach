@@ -1,8 +1,8 @@
 {
   "year": 2019,
   "verifiedAt": "2026-12-03",
-  "scope": "乙部第7–22題；已完成兩篇白話文第7–16題45分",
-  "status": "partial",
+  "scope": "乙部三篇第7–22題；16題63分；不含甲部指定篇章",
+  "status": "complete",
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "completedQuestions": [
@@ -15,9 +15,7 @@
     13,
     14,
     15,
-    16
-  ],
-  "pendingQuestions": [
+    16,
     17,
     18,
     19,
@@ -25,6 +23,7 @@
     21,
     22
   ],
+  "pendingQuestions": [],
   "questions": {
     "dse2019-q7": {
       "group": 2,
@@ -4915,6 +4914,2111 @@
         "第2例「正言反說」為原例表述，分析另指出方向不準確；原評分仍6分，不因一處用語自行重評。",
         "原未編號答案與第1例重複，照錄於原文區；不另算多一份評分示例。"
       ]
+    },
+    "dse2019-q17": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第四組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組除第2題和第17題外，錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "17. 試解釋以下文句中的粗體字，並把答案寫在橫線上。（6分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "每道分題答對給2分；概念欠準確、表達欠清晰的不完備答案給1分；錯誤答案給0分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於一個，如包含錯誤答案，給0分；不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個錯別字扣1分，請以評卷符號○標示，每道分題最多只扣一個錯別字。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q17-i-1",
+              "index": "i-1",
+              "sourceIndex": 1,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "這（事）／這件事",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-i-2",
+              "index": "i-2",
+              "sourceIndex": 2,
+              "part": "i",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "此（事）",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-i-3",
+              "index": "i-3",
+              "sourceIndex": 3,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "這樣／這個情況／這樣的情況",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-i-4",
+              "index": "i-4",
+              "sourceIndex": 4,
+              "part": "i",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "決定／給／因此／那",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-ii-1",
+              "index": "ii-1",
+              "sourceIndex": 1,
+              "part": "ii",
+              "score": 2,
+              "band": "正確答案（2分）",
+              "text": "明白／瞭解／理解／知曉／懂得",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-ii-2",
+              "index": "ii-2",
+              "sourceIndex": 2,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "明／解／知",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-ii-3",
+              "index": "ii-3",
+              "sourceIndex": 3,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "清楚",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-ii-4",
+              "index": "ii-4",
+              "sourceIndex": 4,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "說話／回答",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            },
+            {
+              "id": "mark4-q17-ii-5",
+              "index": "ii-5",
+              "sourceIndex": 5,
+              "part": "ii",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "理會／愉悅",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 4,
+              "kind": "short",
+              "sourceNumbered": false
+            }
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q17-i-1",
+          "index": "i-1",
+          "sourceIndex": 1,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "這（事）／這件事",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-i-2",
+          "index": "i-2",
+          "sourceIndex": 2,
+          "part": "i",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "此（事）",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-i-3",
+          "index": "i-3",
+          "sourceIndex": 3,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "這樣／這個情況／這樣的情況",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-i-4",
+          "index": "i-4",
+          "sourceIndex": 4,
+          "part": "i",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "決定／給／因此／那",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-ii-1",
+          "index": "ii-1",
+          "sourceIndex": 1,
+          "part": "ii",
+          "score": 2,
+          "band": "正確答案（2分）",
+          "text": "明白／瞭解／理解／知曉／懂得",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-ii-2",
+          "index": "ii-2",
+          "sourceIndex": 2,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "明／解／知",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-ii-3",
+          "index": "ii-3",
+          "sourceIndex": 3,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "清楚",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-ii-4",
+          "index": "ii-4",
+          "sourceIndex": 4,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "說話／回答",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        },
+        {
+          "id": "mark4-q17-ii-5",
+          "index": "ii-5",
+          "sourceIndex": 5,
+          "part": "ii",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "理會／愉悅",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 4,
+          "kind": "short",
+          "sourceNumbered": false
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "評卷參考第17題題幹印「6分」為原稿誤植，照錄於來源。原QAB第17題為4分，兩道分題各2分；本頁題目總分及分母按原QAB4分，不按誤植加成6分。",
+        "第四組另有甲部第2題語譯，屬本專案不收錄的指定篇章，未納入其準則及例答。一般原則中提及第2題的原文保留，並不表示本頁包含該題。",
+        "本題短答表沒有原印編號，sourceIndex只作資料定位；每組近義表述整組照錄，不拆成自行創作的例答。"
+      ]
+    },
+    "dse2019-q18": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第18題：B（2分）。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2019-q19": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第19題：A（2分）。依原客觀題答案核對。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2019-q20": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第四組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組除第2題和第17題外，錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "20. 巷燕因為哪一件事才想起海鷗的話？試以自己的文句略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "文本依據：「巷人方食，燕泥污其羹，因怒而逐燕」因為這件事燕子才想起海鷗的說話。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "參考答案：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "燕子弄髒了巷人的湯（1分）；巷人遷怒（1分）燕子並把牠趕走（1分）。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "「羹」可理解為「湯」、「食物」，而解作「東西」、「用具」、「容器」、「地方」則不給分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "摘錄原文不加解釋給0分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字不扣分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文未有影響燕子被逐的因果關係，不扣分；反之扣1分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q20-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "1. 燕子弄髒了巷人的湯，那人遷怒燕子並把牠趕走。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（2分）",
+              "text": "2. 燕子弄髒了巷人的湯，巷人於是遷怒於燕子。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（2分）",
+              "text": "3. 燕子偷食巷人的湯，弄髒了巷人的湯而被人趕走。（冗文扣1分）",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "4. 燕子弄污了巷人的地方，而被驅逐，才想起海鷗的話。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "5. 燕子被巷人逐出巷。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "part": "answer",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "6. 燕子用泥弄髒了巷人的容器。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "part": "answer",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "7. 燕子做錯了事。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q20-answer-8",
+              "index": "answer-8",
+              "sourceIndex": 8,
+              "part": "answer",
+              "score": 0,
+              "band": "錯誤答案（0分）",
+              "text": "8. 巷人認為燕子身上的泥會弄污自己的食物，所以逐走燕子。",
+              "comment": "原稿未另列評語；原分類及括註見例文。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q20-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "1. 燕子弄髒了巷人的湯，那人遷怒燕子並把牠趕走。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（2分）",
+          "text": "2. 燕子弄髒了巷人的湯，巷人於是遷怒於燕子。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（2分）",
+          "text": "3. 燕子偷食巷人的湯，弄髒了巷人的湯而被人趕走。（冗文扣1分）",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "4. 燕子弄污了巷人的地方，而被驅逐，才想起海鷗的話。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "5. 燕子被巷人逐出巷。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "part": "answer",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "6. 燕子用泥弄髒了巷人的容器。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "part": "answer",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "7. 燕子做錯了事。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q20-answer-8",
+          "index": "answer-8",
+          "sourceIndex": 8,
+          "part": "answer",
+          "score": 0,
+          "band": "錯誤答案（0分）",
+          "text": "8. 巷人認為燕子身上的泥會弄污自己的食物，所以逐走燕子。",
+          "comment": "原稿未另列評語；原分類及括註見例文。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第3例「偷食」冗文破壞被逐的因果，原例2分；不把原得分拆成另造示例，也不因有弄髒湯、被逐便自動改分。"
+      ]
+    },
+    "dse2019-q21": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第四組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組除第2題和第17題外，錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "21. 這則故事有何寓意？試以自己的文句略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須準確理解文意，並綜合全文說明寓意。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "先按對文本的理解分高下，再就其闡述給分。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解準確：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "愛憎相對：所有事物均是相對的，愛憎相對，福禍相依。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "無待逍遙：無所待於外物，不受拘束故逍遙自在。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "自主獨立：不依附他人，自我建立的價值不會因環境改變而失去。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解尚可：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "自食其力之可貴、被安穩蒙蔽之不智、寄人籬下之可憐……",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解欠準確：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "居安思危、不應耽溺於物質生活……",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "理解錯誤：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "中庸之道、安貧樂道、尊重他人、諷刺君主……",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（3分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "對文章寓意的理解準確，具文本依據；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（2分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "對文章寓意的理解尚可，略具文本依據；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "對文章寓意的理解欠準確；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品：（0分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "對文章寓意的理解錯誤，闡述混亂。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q21-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "part": "answer",
+              "score": 3,
+              "band": "上品（3分）",
+              "text": "1. 能夠被別人所愛，同時也表示可以被別人憎恨，由於被愛的人同時也有被人憎厭的可能，故此說被愛者危矣。就像巷燕之安全全賴巷人之愛憎，海鷗不涉人世間的愛憎，突破相對主義，而逍遙自在。",
+              "comment": "寓意準確\n闡述清晰",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "part": "answer",
+              "score": 3,
+              "band": "上品（3分）",
+              "text": "2. 本文寓意是只有無待於外物才能自由自主，如海鷗不受拘束、不因有所依歸受制於人而能逍遙於野；巷燕為求生活安穩而依托巷人，但為愛者亦為人憎，後因觸怒巷人而失去居所，而置身危險之中。",
+              "comment": "寓意準確\n闡述清晰",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "part": "answer",
+              "score": 2,
+              "band": "中品（2分）",
+              "text": "3. 這則故事寓意人應自食其力，不依靠別人。如海鷗獨立自主，不需依賴別人也可以快樂地生活；相反，巷燕依賴巷人才可以過活，生活也受制於別人的愛憎，最終也被巷人趕走。",
+              "comment": "寓意尚可\n闡述一般",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "4. 這故事的寓言是不應完全依靠他人生存，巷燕依靠人類的屋蔭來生活，但被逐出後，便失去容身之所。",
+              "comment": "寓意欠準確\n闡述一般",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "5. 應該把目光放遠，不要為片刻的安穩而依靠別人，為自己的未來三思，否則就會落得燕下場。",
+              "comment": "寓意牽強\n闡述粗疏",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "6. 萬物應依從「中庸之道」不需要別人的愛惜或憎惡，像海鷗一樣，沒有別被人愛惜或憎恨，最後，沒有被人驅逐。反觀，巷燕不能安於「中庸之道」，最後被人驅逐趕走。",
+              "comment": "寓意錯誤",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q21-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "7. 人不應受任何事情拘束，或是依靠任何人來令自己生活舒適，反而應該要靠自己得到舒適，但不要將愛憎關係看得太重要。（1分）要相信自己可以有能力，得到愛亦要珍惜，不要自滿。（扣1分）",
+              "comment": "寓意尚準確\n闡述粗疏\n冗文：理解錯誤",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q21-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "part": "answer",
+          "score": 3,
+          "band": "上品（3分）",
+          "text": "1. 能夠被別人所愛，同時也表示可以被別人憎恨，由於被愛的人同時也有被人憎厭的可能，故此說被愛者危矣。就像巷燕之安全全賴巷人之愛憎，海鷗不涉人世間的愛憎，突破相對主義，而逍遙自在。",
+          "comment": "寓意準確\n闡述清晰",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "part": "answer",
+          "score": 3,
+          "band": "上品（3分）",
+          "text": "2. 本文寓意是只有無待於外物才能自由自主，如海鷗不受拘束、不因有所依歸受制於人而能逍遙於野；巷燕為求生活安穩而依托巷人，但為愛者亦為人憎，後因觸怒巷人而失去居所，而置身危險之中。",
+          "comment": "寓意準確\n闡述清晰",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "part": "answer",
+          "score": 2,
+          "band": "中品（2分）",
+          "text": "3. 這則故事寓意人應自食其力，不依靠別人。如海鷗獨立自主，不需依賴別人也可以快樂地生活；相反，巷燕依賴巷人才可以過活，生活也受制於別人的愛憎，最終也被巷人趕走。",
+          "comment": "寓意尚可\n闡述一般",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "4. 這故事的寓言是不應完全依靠他人生存，巷燕依靠人類的屋蔭來生活，但被逐出後，便失去容身之所。",
+          "comment": "寓意欠準確\n闡述一般",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "5. 應該把目光放遠，不要為片刻的安穩而依靠別人，為自己的未來三思，否則就會落得燕下場。",
+          "comment": "寓意牽強\n闡述粗疏",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "6. 萬物應依從「中庸之道」不需要別人的愛惜或憎惡，像海鷗一樣，沒有別被人愛惜或憎恨，最後，沒有被人驅逐。反觀，巷燕不能安於「中庸之道」，最後被人驅逐趕走。",
+          "comment": "寓意錯誤",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q21-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "7. 人不應受任何事情拘束，或是依靠任何人來令自己生活舒適，反而應該要靠自己得到舒適，但不要將愛憎關係看得太重要。（1分）要相信自己可以有能力，得到愛亦要珍惜，不要自滿。（扣1分）",
+          "comment": "寓意尚準確\n闡述粗疏\n冗文：理解錯誤",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第7例前半寓意原可1分，後半「得到愛亦要珍惜，不要自滿」原扣1分，最終0分；原行內1分與扣1分標記完整保留。",
+        "原第6例「沒有別被人」等用字照錄，不重寫考生句子。"
+      ]
+    },
+    "dse2019-q22": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第四組一般原則（本題適用）：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "文字表達",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "錯別字",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 本組除第2題和第17題外，錯別字不扣分；\n2. 如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通而嚴重影響答案的準確度，可扣1分；\n2. 行文稍欠通順而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，給0分；\n2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；\n3. 冗文若與答案相包容，不必扣分。",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+                "colSpan": 3,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "22.《海鷗》一文寓意深遠，有論者指與孔子說「君子求諸己」或莊子「無用之用」的思想相通。試任擇其一，略述與本文是否有相通之處。（4分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "對《海鷗》一文的主旨理解正確：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "所有事物均是相對的，沒有必然／愛憎是相對的，並非必然。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "別人賦與的價值並不永久／自我建立的價值不會因環境改變而失去。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「君子求諸己」或「無用之用」的理解正確：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "「君子求諸己」：君子的價值是自我建立的／君子處世行事只會要求自己（不會要求別人）。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "「不患無位，患所以立，不患莫己知，求為可知也。」《論語‧里仁》",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "「君子病無能焉，不病人之不己知也。」《論語‧衛靈公》",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "按《論語集解》注本節云：「君子責己，小人責人。」又《論語集釋》引《四書證義》云：「求諸己者，凡事祇求自盡，見得盡倫踐形皆己正常事務，不可不求，而窮通夭壽俟之於天，用舍毀譽聽之於人，於己無與也。」本節乃闡明君子修身處世之道。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "「無用之用」：打破大用和小用（有用和無用）之區分，生命不為外物或相對的概念所規限，心靈方可超脫世俗的規限，逍遙自在。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "（文本依據：「今子有大樹，患其無用，何不樹之於無何有之鄉，廣莫之野，彷徨乎無為其側，逍遙乎寢臥其下，不夭斤斧，物無害者，無所可用，安所困苦哉。」）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "《莊子》郭象注云：「夫小大之物，苟失其極，則利害之理均；用得其所，則物皆逍遙也。」",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "王叔岷《莊子校詮》云：「莊子蓋以無用之樗，自喻其無用之言可以逍遙自得乎！明無待之義，則小用可以大用，即無用亦有用也。」",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "就選項提出個人看法：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "有／沒有相通的地方。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "提出比較的原則：自律（自我主宰）／世事是相對的……",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判別考生對文本的理解是否準確，再依考生論述的合理性及清晰飽滿程度決定品第。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "對文本的理解：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "「君子求諸己」",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "《海鷗》的對應",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "「無用之用」",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "《海鷗》的對應",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "君子的本質／價值由自我建立（以道德為本、自我反省等）→自我主宰",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "海鷗的價值由自我建立（不依靠別人，依乎本性生活）→自我主宰",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "破除世俗有用、無用的成見→突破相對主義",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "破除世俗愛憎的成見→突破相對主義",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "君子對自己有要求／依靠自己（不依靠別人）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "海鷗對自己有要求／依靠自己（不依靠別人）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事物看似無用，實有大用／看似無用之物才可全生",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "以海鷗及燕子為例，說明事物看似無用，實有大用／看似無用之物才可全生",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品：（4分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "對《海鷗》一文主旨的理解準確；對「君子求諸己」或「無用之用」的理解準確；能合理解釋兩者有或沒有相通的原因；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品：（2-3分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "對《海鷗》一文主旨的理解大致準確；對「君子求諸己」或「無用之用」的理解大致準確；尚能解釋兩者有或沒有相通的原因；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品：（1分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "對《海鷗》一文主旨的理解大致準確；對「君子求諸己」或「無用之用」的理解大致準確；尚能回應兩者有或沒有相通的原因；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品：（0分）",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解《海鷗》一文和「君子求諸己」或「無用之用」的意涵。",
+          "bold": false,
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "《海鷗》主旨",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "「君子求諸己」／「無用之用」的意涵",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（4分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "能合理解釋相通或不相通的原因；闡述清晰飽滿",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能解釋相通或不相通的原因；闡述清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能解釋相通或不相通的原因；闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能回應相通或不相通的原因；闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／理解錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／理解錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "無效／沒有回應相通或不相通的原因；闡述混亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q22-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "1. 本文與「無用之大用」的思想有相通之處：兩者都不贊成人將生命陷落於相對主義。《海鷗》強調不陷於愛、憎的相對主義，既無愛憎，故能率性自由；莊子則強調不陷於有用、無用的相對主義，人才能夠全生、才能夠逍遙。",
+              "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破相對主義），闡述清晰飽滿。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "2. 本文與「君子求諸己」的思想相通：兩者都強調人能夠自我主宰。《海鷗》強調「傲以野」，不依靠人過活，依乎本性，故能主宰自己的生命，自由自在地生活；《論語》中，君子追求自己的才德是否能夠名實相符，不會為不實的名聲而放棄道德修業，這樣君子之名實全然主宰於君子日進之心，不假外求。／君子追求修養道德，處事只求自己盡心無愧，不會埋怨或把責任推諉給別人，故得失在己而不在人。",
+              "comment": "對《海鷗》主旨理解準確；\n對「君子求諸己」的意涵理解準確；\n能合理解釋相通原因（自我主宰）；\n闡述清晰飽滿。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "3. 與莊子「無用之用」的思想相通。「無用之用」是指事物本來看似無用，卻在保養天年的情況下有用，就如樗樹主幹和樹枝不符合圓規直尺的標準，旁人不理會，而得以不遭砍伐，甚至可供人在鄉野之地作休息之用，達至逍遙境界。《海鷗》則寓意若海鷗不受人喜愛或厭惡，所以能夠不依賴他人生存，生活自由而不受拘束。兩者同樣指出只要思想、形體不受外物束縛，不必在意別人對自己的看法，便能達至逍遙境界。",
+              "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破外物束縛）；\n闡述清晰飽滿。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "4. 本文和「君子求諸己」有相通之處。海鷗天性不受拘束，喜歡自由自在，靠自己的本領在野外覓食，因而才能安穩生活，但巷燕靠他人的愛去求庇護，則不能安穩和長久。正如君子嚴格要求自己的言行合於仁，才可以保有仁德，因此內省而不疚，不會要求別人，但小人要求他人又不要求自己言行當合於仁，因此仁德不能長久地保有下去。正如《海鷗》一文中，要有安穩的生活需靠自己，而孔子也提及成功保有仁德的君子都要求自己。",
+              "comment": "對《海鷗》主旨理解準確；\n對「君子求諸己」的意涵理解準確；\n能合理解釋相通原因（發揮本性／實踐理想）；\n闡述清晰飽滿。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "5. 本文與莊子的「無用之用」的思想相通。文中海鷗的說話帶出了不應拘束於別人的想法，應自由生活。「無用之用」的思想與其相通，我們去判斷事物的「有用」、「無用」不應跟從世俗的眼光和價值觀，應該依從事物本身的特性去判斷，故兩者有相通之處。",
+              "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破世俗眼光）；\n闡述清晰。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "6. 與「君子求諸己」相同。孔子認為君子會向自己負責任，時刻以修身立德為首要條件。就如海鷗所說，它以不受拘束，所以要靠自己。正因此，它沒有對別人造成依賴，更不會因而對人造成任何愛恨。海鷗亦是對自己有所要求，不會受外人影響，亦不會對別人有所奢求，因此與「君子求諸己」相通。",
+              "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解準確；\n能提出相通原因（對自己要求）；\n闡述清晰。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "7. 我認為此文與莊子「無用之用」的思想有相通之處，「無用之用」的思想中提及樗樹雖在世俗的眼光中為無用，不能用來制作任何器具，卻因自身本性而得以保命不受侵害，因而無用而達至逍遙的大用；而《海鷗》一文則提及海鷗沒有得到人的愛戴或憎惡而可自由自在地逍遙過活，沒有得到人的愛情實亦為一種「無用」，但卻可保全海鷗不受拘束而怡然自得的生活，也是達至逍遙的一大用。",
+              "comment": "對《海鷗》主旨理解大致準確；\n對「無用之用」的意涵理解大致準確；\n能提出相通原因（無用有大用）；\n闡述清晰。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-8",
+              "index": "answer-8",
+              "sourceIndex": 8,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "8. 本文與莊子「無用之用」有相通，因為海鷗在天上無所拘束，人見到海鷗都不是特別喜愛和憎恨他們，所以沒有任何價值，沒有人會捕殺牠們，牠們能自由地生存。如莊子的「無用之用」的思想一樣，正因無用，如犛牛、大樗的無用，順應天理，牠們可以安全生活在世上。",
+              "comment": "對《海鷗》主旨理解大致準確；\n對「無用之用」的意涵理解大致準確；\n能提出相通原因（無用而有大用）；\n闡述一般。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-9",
+              "index": "answer-9",
+              "sourceIndex": 9,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "9. 我認為與「君子求諸己」相通。此話的意思是君子會依靠、求事於自己，會懂得自我反省，不會依賴別人或靠於別人。而文中的海鷗正正是例子，牠不喜歡依靠人類，凡事靠自己，即使遇上困境亦會自己學會面對，不像老燕般習慣了依靠人類，忘記了野性，過著生活安穩的生活，正正是不能依靠自己，從而達不到「君子求諸己」，遇上困難時無法習慣，正是諷刺這些人。",
+              "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解準確；\n能提出相通原因（依靠自己）；\n闡述一般。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-10",
+              "index": "answer-10",
+              "sourceIndex": 10,
+              "part": "answer",
+              "score": 1,
+              "band": "中品（1分；原例表題）",
+              "text": "10. 「君子求諸己」是指君子會要求自己把事情做好，凡事都應靠自己，不要求別人。這與《海鷗》的寓意一樣，要過自己想要和安穩的生活應要像海鷗一樣靠自己，而不是像巷燕一樣靠別人。",
+              "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解大致準確；\n能提出相通原因（依靠自己）；\n闡述粗疏。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-11",
+              "index": "answer-11",
+              "sourceIndex": 11,
+              "part": "answer",
+              "score": 1,
+              "band": "中品（1分；原例表題）",
+              "text": "11. 在莊子「無用之用」與《海鷗》，文章都提及只要從不同的方面去思考，所有事物都會有它的用處和作用。",
+              "comment": "對《海鷗》主旨理解模糊；\n對「無用之用」的意涵理解模糊；\n能提出相通原因（從不同方面思考）；\n闡述粗疏。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-12",
+              "index": "answer-12",
+              "sourceIndex": 12,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "12. 「君子求諸己」是形容君子只要求自己有能耐，而「無用之用」是形容只要能把自己的功能用在合適的方法就是可以發揮用處，所以兩者都是講求自身的能力，而《海鷗》一文就是說明要靠自己的能力生存，不要理會別人的認同。",
+              "comment": "分述三篇內容；\n誤解「無用之用」；\n尚能提出相通原因（依靠自己）；\n闡述混亂。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-13",
+              "index": "answer-13",
+              "sourceIndex": 13,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "13. 莊子的「無用之用」與本文有相通之處，就像每個人都有自己的優點和長處，只要懂得去靈活變通，便能夠去將世俗眼光所看的無用，變為有用。",
+              "comment": "對「無用之用」的詮釋錯誤；\n未有回應《海鷗》的主旨；\n未有提出相通原因。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q22-answer-14",
+              "index": "answer-14",
+              "sourceIndex": 14,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "14. 與「君子求諸己」有相通之處，因為君子都是會時刻地求諸自己，反省自身的，小人卻求諸別人，不會反省自身，但《海鷗》一文的巷燕只會求諸別人，不會求諸自己。",
+              "comment": "對《海鷗》主旨分析無效；\n對「君子求諸己」的意涵理解大致準確；\n以反例作說明，未能證明相通原因，闡述粗疏。",
+              "sourceFile": "mark4.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q22-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "1. 本文與「無用之大用」的思想有相通之處：兩者都不贊成人將生命陷落於相對主義。《海鷗》強調不陷於愛、憎的相對主義，既無愛憎，故能率性自由；莊子則強調不陷於有用、無用的相對主義，人才能夠全生、才能夠逍遙。",
+          "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破相對主義），闡述清晰飽滿。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "2. 本文與「君子求諸己」的思想相通：兩者都強調人能夠自我主宰。《海鷗》強調「傲以野」，不依靠人過活，依乎本性，故能主宰自己的生命，自由自在地生活；《論語》中，君子追求自己的才德是否能夠名實相符，不會為不實的名聲而放棄道德修業，這樣君子之名實全然主宰於君子日進之心，不假外求。／君子追求修養道德，處事只求自己盡心無愧，不會埋怨或把責任推諉給別人，故得失在己而不在人。",
+          "comment": "對《海鷗》主旨理解準確；\n對「君子求諸己」的意涵理解準確；\n能合理解釋相通原因（自我主宰）；\n闡述清晰飽滿。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "3. 與莊子「無用之用」的思想相通。「無用之用」是指事物本來看似無用，卻在保養天年的情況下有用，就如樗樹主幹和樹枝不符合圓規直尺的標準，旁人不理會，而得以不遭砍伐，甚至可供人在鄉野之地作休息之用，達至逍遙境界。《海鷗》則寓意若海鷗不受人喜愛或厭惡，所以能夠不依賴他人生存，生活自由而不受拘束。兩者同樣指出只要思想、形體不受外物束縛，不必在意別人對自己的看法，便能達至逍遙境界。",
+          "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破外物束縛）；\n闡述清晰飽滿。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "4. 本文和「君子求諸己」有相通之處。海鷗天性不受拘束，喜歡自由自在，靠自己的本領在野外覓食，因而才能安穩生活，但巷燕靠他人的愛去求庇護，則不能安穩和長久。正如君子嚴格要求自己的言行合於仁，才可以保有仁德，因此內省而不疚，不會要求別人，但小人要求他人又不要求自己言行當合於仁，因此仁德不能長久地保有下去。正如《海鷗》一文中，要有安穩的生活需靠自己，而孔子也提及成功保有仁德的君子都要求自己。",
+          "comment": "對《海鷗》主旨理解準確；\n對「君子求諸己」的意涵理解準確；\n能合理解釋相通原因（發揮本性／實踐理想）；\n闡述清晰飽滿。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "5. 本文與莊子的「無用之用」的思想相通。文中海鷗的說話帶出了不應拘束於別人的想法，應自由生活。「無用之用」的思想與其相通，我們去判斷事物的「有用」、「無用」不應跟從世俗的眼光和價值觀，應該依從事物本身的特性去判斷，故兩者有相通之處。",
+          "comment": "對《海鷗》主旨理解準確；\n對「無用之用」的意涵理解準確；\n能合理解釋相通原因（突破世俗眼光）；\n闡述清晰。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "6. 與「君子求諸己」相同。孔子認為君子會向自己負責任，時刻以修身立德為首要條件。就如海鷗所說，它以不受拘束，所以要靠自己。正因此，它沒有對別人造成依賴，更不會因而對人造成任何愛恨。海鷗亦是對自己有所要求，不會受外人影響，亦不會對別人有所奢求，因此與「君子求諸己」相通。",
+          "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解準確；\n能提出相通原因（對自己要求）；\n闡述清晰。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "7. 我認為此文與莊子「無用之用」的思想有相通之處，「無用之用」的思想中提及樗樹雖在世俗的眼光中為無用，不能用來制作任何器具，卻因自身本性而得以保命不受侵害，因而無用而達至逍遙的大用；而《海鷗》一文則提及海鷗沒有得到人的愛戴或憎惡而可自由自在地逍遙過活，沒有得到人的愛情實亦為一種「無用」，但卻可保全海鷗不受拘束而怡然自得的生活，也是達至逍遙的一大用。",
+          "comment": "對《海鷗》主旨理解大致準確；\n對「無用之用」的意涵理解大致準確；\n能提出相通原因（無用有大用）；\n闡述清晰。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-8",
+          "index": "answer-8",
+          "sourceIndex": 8,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "8. 本文與莊子「無用之用」有相通，因為海鷗在天上無所拘束，人見到海鷗都不是特別喜愛和憎恨他們，所以沒有任何價值，沒有人會捕殺牠們，牠們能自由地生存。如莊子的「無用之用」的思想一樣，正因無用，如犛牛、大樗的無用，順應天理，牠們可以安全生活在世上。",
+          "comment": "對《海鷗》主旨理解大致準確；\n對「無用之用」的意涵理解大致準確；\n能提出相通原因（無用而有大用）；\n闡述一般。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-9",
+          "index": "answer-9",
+          "sourceIndex": 9,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "9. 我認為與「君子求諸己」相通。此話的意思是君子會依靠、求事於自己，會懂得自我反省，不會依賴別人或靠於別人。而文中的海鷗正正是例子，牠不喜歡依靠人類，凡事靠自己，即使遇上困境亦會自己學會面對，不像老燕般習慣了依靠人類，忘記了野性，過著生活安穩的生活，正正是不能依靠自己，從而達不到「君子求諸己」，遇上困難時無法習慣，正是諷刺這些人。",
+          "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解準確；\n能提出相通原因（依靠自己）；\n闡述一般。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-10",
+          "index": "answer-10",
+          "sourceIndex": 10,
+          "part": "answer",
+          "score": 1,
+          "band": "中品（1分；原例表題）",
+          "text": "10. 「君子求諸己」是指君子會要求自己把事情做好，凡事都應靠自己，不要求別人。這與《海鷗》的寓意一樣，要過自己想要和安穩的生活應要像海鷗一樣靠自己，而不是像巷燕一樣靠別人。",
+          "comment": "對《海鷗》主旨理解大致準確；\n對「君子求諸己」的意涵理解大致準確；\n能提出相通原因（依靠自己）；\n闡述粗疏。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-11",
+          "index": "answer-11",
+          "sourceIndex": 11,
+          "part": "answer",
+          "score": 1,
+          "band": "中品（1分；原例表題）",
+          "text": "11. 在莊子「無用之用」與《海鷗》，文章都提及只要從不同的方面去思考，所有事物都會有它的用處和作用。",
+          "comment": "對《海鷗》主旨理解模糊；\n對「無用之用」的意涵理解模糊；\n能提出相通原因（從不同方面思考）；\n闡述粗疏。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-12",
+          "index": "answer-12",
+          "sourceIndex": 12,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "12. 「君子求諸己」是形容君子只要求自己有能耐，而「無用之用」是形容只要能把自己的功能用在合適的方法就是可以發揮用處，所以兩者都是講求自身的能力，而《海鷗》一文就是說明要靠自己的能力生存，不要理會別人的認同。",
+          "comment": "分述三篇內容；\n誤解「無用之用」；\n尚能提出相通原因（依靠自己）；\n闡述混亂。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-13",
+          "index": "answer-13",
+          "sourceIndex": 13,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "13. 莊子的「無用之用」與本文有相通之處，就像每個人都有自己的優點和長處，只要懂得去靈活變通，便能夠去將世俗眼光所看的無用，變為有用。",
+          "comment": "對「無用之用」的詮釋錯誤；\n未有回應《海鷗》的主旨；\n未有提出相通原因。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q22-answer-14",
+          "index": "answer-14",
+          "sourceIndex": 14,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "14. 與「君子求諸己」有相通之處，因為君子都是會時刻地求諸自己，反省自身的，小人卻求諸別人，不會反省自身，但《海鷗》一文的巷燕只會求諸別人，不會求諸自己。",
+          "comment": "對《海鷗》主旨分析無效；\n對「君子求諸己」的意涵理解大致準確；\n以反例作說明，未能證明相通原因，闡述粗疏。",
+          "sourceFile": "mark4.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原第1例「無用之大用」及第9例「老燕」照錄；不改成題目用語或人物名稱，教學分析另列。",
+        "原例表第10、11例的表題印「中品1分」，與前文入品表的「下品1分」標籤不一致；保留兩處原稱及實際1分，不自行改品第。",
+        "任擇其一，可論有或沒有相通；原14份示例均以相通方向作答，不自行創作其他分數示例。"
+      ]
     }
   },
   "sources": [
@@ -4963,11 +7067,33 @@
         13
       ],
       "sha256": "b2bb9bf44a7081c3fa9fdd85b1f7c68642d3942dba28f2b9af5edbc325e0d00c"
+    },
+    {
+      "file": "mark4.pdf",
+      "fileId": "1rOWKyyEisE90dZSMuPV71Plo47bUJbsv",
+      "pdfPages": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "8b89e00fdaf7841718917309837b16ecd415e361ce9cee731820217518d9fc17",
+      "excludedPages": {
+        "3": "甲部指定篇章第2題，不收錄",
+        "4": "僅收錄下半頁第17題；上半頁第2題例答不收錄"
+      }
     }
   ],
   "collectionPolicy": "只收錄評分參考內例答；不收錄獨立樣本試卷。",
   "generalPrinciples": [
-    "本組考題錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+    "第二、三組錯別字不扣分；第四組除第2題和第17題外不扣分。本站不收錄甲部第2題；第17題每道分題最多扣一個錯別字1分。錯別字過多或於關鍵處影響文意者，按文句不通處理。",
     "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
     "冗文與答案相矛盾，給0分；不相干冗文嚴重影響準確度，扣1分；與答案相包容，不必扣分。",
     "文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。第9題按本題不扣冗餘答案分的規定處理。"
@@ -4983,9 +7109,7 @@
       13,
       14,
       15,
-      16
-    ],
-    "pendingQuestions": [
+      16,
       17,
       18,
       19,
@@ -4993,12 +7117,14 @@
       21,
       22
     ],
-    "longExamples": 48,
-    "shortExamples": 46,
+    "pendingQuestions": [],
+    "longExamples": 77,
+    "shortExamples": 55,
     "sourceImagesPublished": false,
     "independentSampleScriptsIncluded": false,
     "sourceClassificationConflicts": [
       "第11(i)題「反話」同列1分及0分，原分類照錄並提示教師判斷。"
-    ]
+    ],
+    "scopeComplete": true
   }
 }

@@ -12,6 +12,7 @@
  function sourceAnswer(text,year){return lines((year<=2020||(year>=2022&&year<=2025))?text.trim().split(/\n\s*\n/).map(p=>p.replace(/\n\s*/g,'')).join('\n\n'):text.trim());}
  function sourceComment(text,year){
   if(!text.trim())return '原稿此例未另列評語。';
+  if(year===2019)return lines(text.trim());
   if(year>2020&&(year<2022||year>2025))return lines(text.trim());
   return lines(text.trim().replace(/[\uF0A0\uF0FA\uF09E]/g,'- ').replace(/[\s]+/g,' ').split(/(?=[−-] )/).map(t=>t.replace(/\s/g,'')).filter(Boolean).join('\n'));
  }
