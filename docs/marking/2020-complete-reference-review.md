@@ -391,3 +391,15 @@ dist/marking/2020/reference-text.txt：54f5b12df05c9166f89a7e8a9ef2f3e2f07a2016e
 下一批第16題G–J（第11頁下半G及第12頁H–J）；其後第17題G–J第13頁、早期稿其餘差異及教師報告。57處手寫待辨與16份未核實分數仍列待辦。
 
 發布狀態：本批完成驗證，尚未發布。自動審批拒絕推送公開main，理由為本次「收錄答案」未被視為明確授權發布本批；未改用其他路徑推送。等待使用者明確批准後再檢查最新遠端、合併並發布驗收。
+
+
+## 第十六批發布驗收
+
+使用者本對話明確批准後，以最新遠端33ad42d為父提交發布main c0bfb76be69ef161b98b70a708c005dc593d445a；tree c433342729ee0a5a96331aee6efbd7d095fe6d94與本地429項測試通過的版本一致。正式站首頁、實際入口版本20261202-2020-reference-batch16的答案參考庫及self-study-app.js、reference-text.txt均已下載，SHA-256全部與本地一致。combined status未列出checks，故只宣稱正式站檔案驗收成功，未宣稱CI check核實。
+
+首頁 b733e8a926163fde1191a9245cb21518870b9f0b5c0ec43026abf6f49df33032
+參考庫 b7702c6045c58fcb7c1b3f5c42bcb1340f7df1655b2ecb3630625342bba228fa
+文字檔 7d6ce37ab9fae47fad7e9e0affac1f30369cbb512039f435a46fc31abd96b9ab
+self-study-app.js e60ccdc917a7ee6323ae4ab297787a408ff288b0b1b67a69e53ebfc086edfaf6
+
+第13題G–J四份已上線，分數均未核實，H一字待辨；其餘原例不變。累計214份含部分轉錄、57處手寫待辨及16份未核實分數。下一批第16題G–J（第11頁下半G、第12頁H–J），其後第17題G–J；只保留轉換文字，Word排版延後。此前等待批准的發布狀態已解除。
