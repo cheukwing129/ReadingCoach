@@ -53,7 +53,7 @@ function appHarness(access='none'){
 test('actual app routes deny students, accept teacher login and preserve drafts across all 18 answer pages',async()=>{
  const h=appHarness('student');assert.match(h.main.innerHTML,/請輸入教師通行碼/);assert.doesNotMatch(h.main.innerHTML,/data-answer-example/);
  const rejected=await h.login('qa-year-only');assert.match(rejected.textContent,/只供老師/);assert.doesNotMatch(h.main.innerHTML,/data-answer-example/);
- await h.login('qa-teacher-only');assert.match(h.main.innerHTML,/data-answer-question="dse2026-q26"/);assert.match(h.main.innerHTML,/原例 9/);
+ await h.login('qa-teacher-only');assert.match(h.main.innerHTML,/data-answer-question="dse2026-q26"/);assert.match(h.main.innerHTML,/data-answer-example="dse2026-q26-9"/);
  h.navigate('#year/2026');assert.match(h.main.innerHTML,/href="#answers\/2026"/);const before=JSON.stringify(JSON.parse(h.storage.get(h.w.SelfStudyCore.KEY)).questions);
  for(let n=9;n<=26;n++){h.navigate('#answers/2026/'+n);assert.ok(h.main.innerHTML.includes('data-answer-question="dse2026-q'+n+'"'));}
  assert.equal(JSON.stringify(JSON.parse(h.storage.get(h.w.SelfStudyCore.KEY)).questions),before);
