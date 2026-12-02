@@ -35,4 +35,15 @@
 
 ## 發布狀態
 
-本地內容完成；發布後補錄提交及正式站資源驗證。
+已發布 main ad02c34f94c9f242a7c29836fb75576cfa974837，tree 2df4ca9bd489d90a3ea48105f3e7b5cb54909040 與本地驗證版本一致。正式站兩個HTML入口及版本20261202-2025-answer-analysis的新增分析資料、共用頁面程式、自學主程式、樣式皆已下載，SHA-256與本地完全相符。
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| 首頁 | d4fb46097c48eac280dadff1a7c9e764851a8bd12f5948597ab33d5b8934db53 |
+| dist/index.html | 67cc43d5b1c2d05a3cfdc4e7bafc8366c9b106e1fe92dc86b6639437aecc0bba |
+| dse2025-answer-analysis.js | fb897083f4e3b523b1f301ad47666dce868df1d5230bebc1151d75e476134d8f |
+| teacher-answer-page.js | f51024f0df0a7fdbbd95838d012ea95e525c3ad7593eb866bc02e21b5b075393 |
+| self-study-app.js | 196649452bb1849787e8109df8cbeefded9301788dc62cec401ca80f155fa4e9 |
+| teacher-answers.css | 64fe34af8aa2e84f49f1cd3eaccd030d48dd5d85d61c854de487d6b34e540557 |
+
+436項測試全部通過；上述是正式站資源一致性驗收，實際瀏覽版面限制仍適用。
