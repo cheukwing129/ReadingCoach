@@ -42,7 +42,7 @@ test('2022 partial coverage and missing Word are accurate while prior years rema
 test('2022 source provenance, content coverage and both public load orders are retained',()=>{
  const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2022-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,Array.from({length:17},(_,i)=>7+i));assert.deepEqual(a.pendingQuestions,[]);assert.equal(a.images,0);assert.equal(a.coverage.length,9);assert.ok(a.coverage.every(p=>p.bodyCJKMultisetMatches));
  assert.ok(a.sources.every(s=>/^[a-f0-9]{64}$/.test(s.sha256)&&s.bytes>0));
- for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2022-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261202-2020-reference-batch6/);}
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2022-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261202-2020-reference-batch7/);}
 });
 
 

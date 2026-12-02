@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至17題，共45分；第18至23題待後續批次",
+  "scope": "乙部第8至20題，共55分；第21至23題待後續批次",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -15,12 +15,12 @@
     14,
     15,
     16,
-    17
-  ],
-  "pendingQuestions": [
+    17,
     18,
     19,
-    20,
+    20
+  ],
+  "pendingQuestions": [
     21,
     22,
     23
@@ -82,16 +82,17 @@
           3,
           4,
           5,
-          6
+          6,
+          7
         ]
       }
     ],
-    "numberedLongExamples": 106,
+    "numberedLongExamples": 140,
     "sourceContinuationPreserved": true
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch6.json",
-    "sha256": "8846b75d94bff1c3e59dc85eb3243f57aaf9016cfa4477c5402119532a7c5bce"
+    "path": "docs/marking/transcripts/2020-batch7.json",
+    "sha256": "66931c5b1c8e15f43aa39afcf68a64ff24f5247e80342f2aa1496714d2b8a8da"
   },
   "coverage": [
     {
@@ -260,6 +261,22 @@
       "yMax": 811.9199829101562,
       "bodyCJKMultisetMatches": true,
       "batch": 6
+    },
+    {
+      "file": "final3.pdf",
+      "page": 6,
+      "yMin": 185.50564575195312,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 7
+    },
+    {
+      "file": "final3.pdf",
+      "page": 7,
+      "yMin": 30,
+      "yMax": 811.9199829101562,
+      "bodyCJKMultisetMatches": true,
+      "batch": 7
     }
   ],
   "images": 0,
@@ -437,6 +454,60 @@
         0,
         0
       ]
+    },
+    {
+      "question": 18,
+      "blocks": 16,
+      "examples": 19,
+      "scores": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 19,
+      "blocks": 19,
+      "examples": 15,
+      "scores": [
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "question": 20,
+      "blocks": 1,
+      "examples": 0,
+      "scores": []
     }
   ]
 }
