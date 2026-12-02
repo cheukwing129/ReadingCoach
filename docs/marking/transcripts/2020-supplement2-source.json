@@ -1,0 +1,463 @@
+{
+  "batch": 10,
+  "scope": "第二組第10題獨立核卷樣本A–F共6份；不包括第4頁下方第13題",
+  "method": "Manual visual transcription at full-page and enlarged crops; unresolved passages explicitly marked; no native-text equality claim",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q10-A",
+      "index": "核卷樣本A",
+      "sourceIndex": "A",
+      "part": "answer",
+      "score": 3,
+      "band": "核卷樣本A · 3分",
+      "text": "父親在生時是沉默寡言的人。常常抽菸沉思令作者[？？10-A1]\n[？？10-A2]無法理解他[？？10-A3]；而父親[刪去：在離世時]\n回[？？10-A4]的[刪去：遺言]，作者一方面為[？？10-A5]而感遺憾，\n另一方面為自己在父親身前沒[？？10-A6]了解他[刪去：其]痛苦而感遺憾。\n[旁插：這是父親的姿態]\n[旁插：那句話語]\n[旁插：心中的]\n[刪去：？？10-A7]",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本A照錄，不是重新評分。手寫待辨：？？10-A1 重疊字句未能逐字確定。；？？10-A2 重疊及插改字句未能逐字確定。；？？10-A3 重疊字句未能完整確定，不依語意補寫。；？？10-A4 第三行開始字句未能逐字確定。；？？10-A5 多次覆寫的原因說明未能確定。；？？10-A6 第四行字句與改字未能逐字確定。；？？10-A7 被劃去的重疊字未能辨明，保留刪改標記。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 3,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "A"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-A1",
+          "question": 10,
+          "sample": "A",
+          "context": "令作者…（第一行尾）",
+          "note": "重疊字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-A2",
+          "question": 10,
+          "sample": "A",
+          "context": "第二行開始、無法理解之前",
+          "note": "重疊及插改字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-A3",
+          "question": 10,
+          "sample": "A",
+          "context": "無法理解他…；而父親",
+          "note": "重疊字句未能完整確定，不依語意補寫。"
+        },
+        {
+          "marker": "？？10-A4",
+          "question": 10,
+          "sample": "A",
+          "context": "回…的遺言",
+          "note": "第三行開始字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-A5",
+          "question": 10,
+          "sample": "A",
+          "context": "作者一方面為…而感遺憾",
+          "note": "多次覆寫的原因說明未能確定。"
+        },
+        {
+          "marker": "？？10-A6",
+          "question": 10,
+          "sample": "A",
+          "context": "父親身前沒…了解他",
+          "note": "第四行字句與改字未能逐字確定。"
+        },
+        {
+          "marker": "？？10-A7",
+          "question": 10,
+          "sample": "A",
+          "context": "右側刪去字句",
+          "note": "被劃去的重疊字未能辨明，保留刪改標記。"
+        }
+      ],
+      "sourceDeletions": [
+        "在離世時",
+        "遺言",
+        "其",
+        "？？10-A7"
+      ],
+      "sourceInsertions": [
+        "這是父親的姿態",
+        "那句話語",
+        "心中的"
+      ],
+      "transcriptionNote": "原行文按可辨行序保留；密集重疊處以待辨標記呈現，旁插不擅自併入不確定的語序。",
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q10-B",
+      "index": "核卷樣本B",
+      "sourceIndex": "B",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本B · 2分",
+      "text": "作者因為在父親離世前沒能明白一向寡言的父親的話，而沒有安慰他，跟他作更多的[？？10-B1]而感遺憾。正因父親沉默寡言，他臨終前的話更是珍貴，而作者平日也沒能[？？10-B2]關心，了解和助他排解心中有家歸不得的痛，作者沒能安慰他，深感遺憾。父親的姿態引起和加深作者（[？？10-B3]）[旁插：的遺憾]。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本B照錄，不是重新評分。手寫待辨：？？10-B1 手寫短語未能逐字確定。；？？10-B2 字句未能逐字確定。；？？10-B3 括號內手寫字未能逐字確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 3,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "B"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-B1",
+          "question": 10,
+          "sample": "B",
+          "context": "跟他作更多的…而感遺憾",
+          "note": "手寫短語未能逐字確定。"
+        },
+        {
+          "marker": "？？10-B2",
+          "question": 10,
+          "sample": "B",
+          "context": "平日也沒能…關心",
+          "note": "字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-B3",
+          "question": 10,
+          "sample": "B",
+          "context": "作者（…）的遺憾",
+          "note": "括號內手寫字未能逐字確定。"
+        }
+      ],
+      "sourceInsertions": [
+        "的遺憾"
+      ],
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q10-C",
+      "index": "核卷樣本C",
+      "sourceIndex": "C",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本C · 2分",
+      "text": "作者之所以認為父親的姿態[？？10-C1]，是因[？？10-C2]與父親疏遠，以致作者對父親的印象不深，[？？10-C3]，而第6段作者的遺憾是因為當時年輕的自己沒有把父親的話放心上，未有用父親的話而行動與父親疏遠，以致[？？10-C4]父親在生前也未能把可能臨終前想說的話留下，作者因而感到遺憾。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本C照錄，不是重新評分。手寫待辨：？？10-C1 形容姿態的字句未能逐字確定。；？？10-C2 第一行中間重寫字句未能逐字確定。；？？10-C3 手寫短語未能逐字確定。；？？10-C4 第三行後段字句未能逐字確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 3,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "C"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-C1",
+          "question": 10,
+          "sample": "C",
+          "context": "父親的姿態…",
+          "note": "形容姿態的字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-C2",
+          "question": 10,
+          "sample": "C",
+          "context": "是因…與父親疏遠",
+          "note": "第一行中間重寫字句未能逐字確定。"
+        },
+        {
+          "marker": "？？10-C3",
+          "question": 10,
+          "sample": "C",
+          "context": "印象不深，…，而第6段",
+          "note": "手寫短語未能逐字確定。"
+        },
+        {
+          "marker": "？？10-C4",
+          "question": 10,
+          "sample": "C",
+          "context": "以致…父親在生前",
+          "note": "第三行後段字句未能逐字確定。"
+        }
+      ],
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q10-D",
+      "index": "核卷樣本D",
+      "sourceIndex": "D",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本D · 2分",
+      "text": "父親的姿態是沉默寡言的。在[刪去：？？10-D1]世前他曾告訴作者自己快將見到死去的姥姥，而因此言太過簡短，作者沒有加以追問[旁插：（以為是父親尋常的話，因而沒有及時重視）]；父親在家中風去世時亦沒有留下更多話語，令作者沒有來得及珍惜父親在生時最後的時光以盡孝，只因她沒有將平常沉默的父親所言重視，令至「遺憾」的發生。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本D照錄，不是重新評分。手寫待辨：？？10-D1 被劃去字句未能確認，不還原成推測字詞。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 3,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "D"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-D1",
+          "question": 10,
+          "sample": "D",
+          "context": "在…世前",
+          "note": "被劃去字句未能確認，不還原成推測字詞。"
+        }
+      ],
+      "sourceDeletions": [
+        "？？10-D1"
+      ],
+      "sourceInsertions": [
+        "（以為是父親尋常的話，因而沒有及時重視）"
+      ],
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q10-E",
+      "index": "核卷樣本E",
+      "sourceIndex": "E",
+      "part": "answer",
+      "score": 2,
+      "band": "核卷樣本E · 2分",
+      "text": "[旁插：那是因果關係，]父親的姿態，也就是沉默寡言。而作者們遺憾是指在父親生前沒有多跟他聊天。因為父親的姿態令他人有一種惶恐，好像是有一種不友善的氣氛[旁插：？？10-E1]圍着父親，因此與作者有一種距離感，令作者即使在父親身旁亦難以啟齒。而因缺乏溝通令作者不能深入了解父親而感到遺憾。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本E照錄，不是重新評分。手寫待辨：？？10-E1 上方插字未能確定，沒有補作推測字。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 4,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "E"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-E1",
+          "question": 10,
+          "sample": "E",
+          "context": "氣氛…圍着父親",
+          "note": "上方插字未能確定，沒有補作推測字。"
+        }
+      ],
+      "sourceInsertions": [
+        "那是因果關係，",
+        "？？10-E1"
+      ],
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    },
+    {
+      "id": "sample2-q10-F",
+      "index": "核卷樣本F",
+      "sourceIndex": "F",
+      "part": "answer",
+      "score": 1,
+      "band": "核卷樣本F · 1分",
+      "text": "由於父親的「姿態」是令人生畏，嚴肅可怕，所以作者平常是不敢與父親談話，不敢繼續詢問父親那番說話的意思，也不想打擾父親，但當父親突然離世後，作者終於明白那番說話的意思，作者後悔沒有[？？10-F1]那段時間來陪父親盡孝意。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第10題列樣本F照錄，不是重新評分。手寫待辨：？？10-F1 動詞字形未能確認，不依文意改寫。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 4,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "10",
+        "sample": "F"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？10-F1",
+          "question": 10,
+          "sample": "F",
+          "context": "沒有…那段時間",
+          "note": "動詞字形未能確認，不依文意改寫。"
+        }
+      ],
+      "transcriptionStatus": "partial",
+      "scoreVerifiedFromTable": true
+    }
+  ],
+  "uncertainties": [
+    {
+      "marker": "？？10-A1",
+      "question": 10,
+      "sample": "A",
+      "context": "令作者…（第一行尾）",
+      "note": "重疊字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-A2",
+      "question": 10,
+      "sample": "A",
+      "context": "第二行開始、無法理解之前",
+      "note": "重疊及插改字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-A3",
+      "question": 10,
+      "sample": "A",
+      "context": "無法理解他…；而父親",
+      "note": "重疊字句未能完整確定，不依語意補寫。"
+    },
+    {
+      "marker": "？？10-A4",
+      "question": 10,
+      "sample": "A",
+      "context": "回…的遺言",
+      "note": "第三行開始字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-A5",
+      "question": 10,
+      "sample": "A",
+      "context": "作者一方面為…而感遺憾",
+      "note": "多次覆寫的原因說明未能確定。"
+    },
+    {
+      "marker": "？？10-A6",
+      "question": 10,
+      "sample": "A",
+      "context": "父親身前沒…了解他",
+      "note": "第四行字句與改字未能逐字確定。"
+    },
+    {
+      "marker": "？？10-A7",
+      "question": 10,
+      "sample": "A",
+      "context": "右側刪去字句",
+      "note": "被劃去的重疊字未能辨明，保留刪改標記。"
+    },
+    {
+      "marker": "？？10-B1",
+      "question": 10,
+      "sample": "B",
+      "context": "跟他作更多的…而感遺憾",
+      "note": "手寫短語未能逐字確定。"
+    },
+    {
+      "marker": "？？10-B2",
+      "question": 10,
+      "sample": "B",
+      "context": "平日也沒能…關心",
+      "note": "字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-B3",
+      "question": 10,
+      "sample": "B",
+      "context": "作者（…）的遺憾",
+      "note": "括號內手寫字未能逐字確定。"
+    },
+    {
+      "marker": "？？10-C1",
+      "question": 10,
+      "sample": "C",
+      "context": "父親的姿態…",
+      "note": "形容姿態的字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-C2",
+      "question": 10,
+      "sample": "C",
+      "context": "是因…與父親疏遠",
+      "note": "第一行中間重寫字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-C3",
+      "question": 10,
+      "sample": "C",
+      "context": "印象不深，…，而第6段",
+      "note": "手寫短語未能逐字確定。"
+    },
+    {
+      "marker": "？？10-C4",
+      "question": 10,
+      "sample": "C",
+      "context": "以致…父親在生前",
+      "note": "第三行後段字句未能逐字確定。"
+    },
+    {
+      "marker": "？？10-D1",
+      "question": 10,
+      "sample": "D",
+      "context": "在…世前",
+      "note": "被劃去字句未能確認，不還原成推測字詞。"
+    },
+    {
+      "marker": "？？10-E1",
+      "question": 10,
+      "sample": "E",
+      "context": "氣氛…圍着父親",
+      "note": "上方插字未能確定，沒有補作推測字。"
+    },
+    {
+      "marker": "？？10-F1",
+      "question": 10,
+      "sample": "F",
+      "context": "沒有…那段時間",
+      "note": "動詞字形未能確認，不依文意改寫。"
+    }
+  ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第3頁A–D及第4頁上半E–F；第13題未轉錄"
+    }
+  ],
+  "pendingSamplePages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "transcriptionStatus": "partial",
+  "transcriptionComplete": false
+}

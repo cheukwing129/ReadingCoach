@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至23題定稿及客觀答案共63分，另收第8題12份核卷樣本及核分表；其餘樣本／會議補充待收錄",
+  "scope": "乙部第8至23題定稿及客觀答案共63分；第8題12份核卷樣本、第10題6份部分轉錄及核分表已收，難辨文字與其餘補充待完成",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -111,8 +111,11 @@
         "file": "sample2.pdf",
         "pages": [
           1,
-          2
-        ]
+          2,
+          3,
+          4
+        ],
+        "scope": "第1–3頁及第4頁第10題E–F；第13題未轉錄"
       },
       {
         "file": "review-scores.pdf",
@@ -121,15 +124,16 @@
         ]
       }
     ],
-    "numberedLongExamples": 174,
+    "numberedLongExamples": 180,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第二組第10、13、16、17題樣本文字（第8題12份及核分表全文已收錄）",
+      "第10題核卷樣本17處手寫待辨（6份可辨文字及原分數已收）",
+      "第二組第13、16、17題樣本文字（第8題12份及核分表全文已收錄）",
       "早期評卷稿及其他會議補充／教師報告，待盤點差異"
     ],
     "finalReferenceExamples": 162,
-    "independentSampleExamples": 12,
-    "handwrittenUncertainties": 4,
+    "independentSampleExamples": 18,
+    "handwrittenUncertainties": 21,
     "handwrittenUncertaintyDetails": [
       {
         "marker": "？？①",
@@ -158,12 +162,145 @@
         "sample": "F",
         "context": "自己…醒覺",
         "note": "「自己」與「醒覺」之間的兩個手寫字未能確定。"
+      },
+      {
+        "marker": "？？10-A1",
+        "question": 10,
+        "sample": "A",
+        "context": "令作者…（第一行尾）",
+        "note": "重疊字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-A2",
+        "question": 10,
+        "sample": "A",
+        "context": "第二行開始、無法理解之前",
+        "note": "重疊及插改字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-A3",
+        "question": 10,
+        "sample": "A",
+        "context": "無法理解他…；而父親",
+        "note": "重疊字句未能完整確定，不依語意補寫。"
+      },
+      {
+        "marker": "？？10-A4",
+        "question": 10,
+        "sample": "A",
+        "context": "回…的遺言",
+        "note": "第三行開始字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-A5",
+        "question": 10,
+        "sample": "A",
+        "context": "作者一方面為…而感遺憾",
+        "note": "多次覆寫的原因說明未能確定。"
+      },
+      {
+        "marker": "？？10-A6",
+        "question": 10,
+        "sample": "A",
+        "context": "父親身前沒…了解他",
+        "note": "第四行字句與改字未能逐字確定。"
+      },
+      {
+        "marker": "？？10-A7",
+        "question": 10,
+        "sample": "A",
+        "context": "右側刪去字句",
+        "note": "被劃去的重疊字未能辨明，保留刪改標記。"
+      },
+      {
+        "marker": "？？10-B1",
+        "question": 10,
+        "sample": "B",
+        "context": "跟他作更多的…而感遺憾",
+        "note": "手寫短語未能逐字確定。"
+      },
+      {
+        "marker": "？？10-B2",
+        "question": 10,
+        "sample": "B",
+        "context": "平日也沒能…關心",
+        "note": "字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-B3",
+        "question": 10,
+        "sample": "B",
+        "context": "作者（…）的遺憾",
+        "note": "括號內手寫字未能逐字確定。"
+      },
+      {
+        "marker": "？？10-C1",
+        "question": 10,
+        "sample": "C",
+        "context": "父親的姿態…",
+        "note": "形容姿態的字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-C2",
+        "question": 10,
+        "sample": "C",
+        "context": "是因…與父親疏遠",
+        "note": "第一行中間重寫字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-C3",
+        "question": 10,
+        "sample": "C",
+        "context": "印象不深，…，而第6段",
+        "note": "手寫短語未能逐字確定。"
+      },
+      {
+        "marker": "？？10-C4",
+        "question": 10,
+        "sample": "C",
+        "context": "以致…父親在生前",
+        "note": "第三行後段字句未能逐字確定。"
+      },
+      {
+        "marker": "？？10-D1",
+        "question": 10,
+        "sample": "D",
+        "context": "在…世前",
+        "note": "被劃去字句未能確認，不還原成推測字詞。"
+      },
+      {
+        "marker": "？？10-E1",
+        "question": 10,
+        "sample": "E",
+        "context": "氣氛…圍着父親",
+        "note": "上方插字未能確定，沒有補作推測字。"
+      },
+      {
+        "marker": "？？10-F1",
+        "question": 10,
+        "sample": "F",
+        "context": "沒有…那段時間",
+        "note": "動詞字形未能確認，不依文意改寫。"
+      }
+    ],
+    "partiallyTranscribedSamples": [
+      {
+        "question": 10,
+        "samples": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "unresolvedSpans": 17
       }
     ]
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch9.json",
-    "sha256": "23db48a4ec40ea0b89d44e43b50a168dcaad5ecf6569a7e32f27cc2a4590bfb4"
+    "path": "docs/marking/transcripts/2020-batch10.json",
+    "sha256": "4fddf41ecc0f1aac98381e0e0bed2445db88ad5b71822988da77a79d1418bf39"
   },
   "coverage": [
     {
@@ -407,6 +544,17 @@
       ],
       "visuallyReviewed": true,
       "handwritten": true
+    },
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true,
+      "scope": "第3頁A–D及第4頁上半E–F；第13題未轉錄",
+      "batch": 10
     }
   ],
   "supplementaryTables": [
@@ -889,14 +1037,24 @@
       "notes": [
         "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
         "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
-        "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。此批只轉錄第8(iv)、(v)樣本文字，其餘題目目前僅列核分表分數，未當作例答已收錄。"
+        "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。第8題已收12份樣本，第10題已收6份可辨文字（17處待辨，屬部分轉錄）；其餘題目目前僅列核分表分數，未當作例答已收錄。"
       ]
     }
   ],
   "manualTranscript": {
-    "path": "docs/marking/transcripts/2020-supplement1-source.json",
-    "sha256": "770458678146e3c5cd11fbdcaeb693675d31f1ab6225a8e062706771d4b2821c"
+    "path": "docs/marking/transcripts/2020-supplement2-source.json",
+    "sha256": "0811e770f4ee0e776f881a6be17bd4c70e6aa4e9fd387e0334c4ed2b1a6497ea"
   },
+  "manualTranscripts": [
+    {
+      "path": "docs/marking/transcripts/2020-supplement1-source.json",
+      "sha256": "770458678146e3c5cd11fbdcaeb693675d31f1ab6225a8e062706771d4b2821c"
+    },
+    {
+      "path": "docs/marking/transcripts/2020-supplement2-source.json",
+      "sha256": "0811e770f4ee0e776f881a6be17bd4c70e6aa4e9fd387e0334c4ed2b1a6497ea"
+    }
+  ],
   "images": 0,
   "imageManifest": [],
   "questions": [
@@ -945,8 +1103,8 @@
     },
     {
       "question": 10,
-      "blocks": 14,
-      "examples": 10,
+      "blocks": 17,
+      "examples": 16,
       "scores": [
         4,
         4,
@@ -957,7 +1115,13 @@
         1,
         0,
         0,
-        0
+        0,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
       ]
     },
     {
