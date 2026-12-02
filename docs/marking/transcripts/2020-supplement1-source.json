@@ -1,0 +1,852 @@
+{
+  "batch": 9,
+  "scope": "第二組獨立核卷樣本第8(iv)、(v)各A–F共12份，及核分表全文",
+  "method": "Manual visual transcription of scanned PDF, page review at multiple zooms; no native-text equality claim",
+  "sources": [
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
+    }
+  ],
+  "examples": [
+    {
+      "id": "sample2-q8-iv-A",
+      "index": "iv-樣本A",
+      "sourceIndex": "A",
+      "part": "iv",
+      "score": 2,
+      "band": "(iv) 核卷樣本A · 2分",
+      "text": "記述自己和妹妹最近常夢到過世已久的父親，提出父親有什麼想交代的疑問，引出下文對父親的記憶。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本A照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "A"
+      }
+    },
+    {
+      "id": "sample2-q8-iv-B",
+      "index": "iv-樣本B",
+      "sourceIndex": "B",
+      "part": "iv",
+      "score": 0,
+      "band": "(iv) 核卷樣本B · 0分",
+      "text": "記述作者常常在夢境遇見爸爸，並描寫爸爸的形像，並慨歎思念讓人感到痛苦。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本B照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "B"
+      }
+    },
+    {
+      "id": "sample2-q8-iv-C",
+      "index": "iv-樣本C",
+      "sourceIndex": "C",
+      "part": "iv",
+      "score": 0,
+      "band": "(iv) 核卷樣本C · 0分",
+      "text": "記述作者經常夢見父親，及父親生前的姿態和思念故鄉的疼痛感。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本C照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "C"
+      }
+    },
+    {
+      "id": "sample2-q8-iv-D",
+      "index": "iv-樣本D",
+      "sourceIndex": "D",
+      "part": "iv",
+      "score": 2,
+      "band": "(iv) 核卷樣本D · 2分",
+      "text": "記述作者近半年來常常在做夢時看到父親，帶出父親離世已經很久，現在可能是有事交代。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本D照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "D"
+      }
+    },
+    {
+      "id": "sample2-q8-iv-E",
+      "index": "iv-樣本E",
+      "sourceIndex": "E",
+      "part": "iv",
+      "score": 2,
+      "band": "(iv) 核卷樣本E · 2分",
+      "text": "述父親在臨了的時候託夢，希望交代一些事情給作者和家人，以帶出作者對父親的回憶。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本E照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "E"
+      }
+    },
+    {
+      "id": "sample2-q8-iv-F",
+      "index": "iv-樣本F",
+      "sourceIndex": "F",
+      "part": "iv",
+      "score": 2,
+      "band": "(iv) 核卷樣本F · 2分",
+      "text": "記述父親報夢一事，表達出文中父親報夢的原因表示不解。[刪去：以及時光飛逝之快，勾勒出]以前與父親的回憶。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.4列樣本F照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 1,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.4",
+        "sample": "F"
+      },
+      "sourceDeletions": [
+        "以及時光飛逝之快，勾勒出"
+      ]
+    },
+    {
+      "id": "sample2-q8-v-A",
+      "index": "v-樣本A",
+      "sourceIndex": "A",
+      "part": "v",
+      "score": 3,
+      "band": "(v) 核卷樣本A · 3分",
+      "text": "指出作者終悟到父親到夢中的目的，希望作者關心年老的母親，別在母親離世後留下遺憾。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本A照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "A"
+      }
+    },
+    {
+      "id": "sample2-q8-v-B",
+      "index": "v-樣本B",
+      "sourceIndex": "B",
+      "part": "v",
+      "score": 1,
+      "band": "(v) 核卷樣本B · 1分",
+      "text": "記述作者想起年邁的母親也[？？①]的父親一般，[？？②]，掛念在世的親人。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本B照錄，不是重新評分。手寫待辨：？？① 「也」與「的父親」之間的手寫字未能確定，不補成推測文字。；？？② 形容母親外貌的手寫短語未能逐字確定，不以語意補寫。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "B"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？①",
+          "part": "v",
+          "sample": "B",
+          "context": "母親也…的父親一般",
+          "note": "「也」與「的父親」之間的手寫字未能確定，不補成推測文字。"
+        },
+        {
+          "marker": "？？②",
+          "part": "v",
+          "sample": "B",
+          "context": "一般，…，掛念",
+          "note": "形容母親外貌的手寫短語未能逐字確定，不以語意補寫。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q8-v-C",
+      "index": "v-樣本C",
+      "sourceIndex": "C",
+      "part": "v",
+      "score": 3,
+      "band": "(v) 核卷樣本C · 3分",
+      "text": "記述作者的菸突然熄滅，突然領悟到父親的托付以及要好好珍惜與母親餘下的時光，抒發自己對母親懷念，以及珍惜眼前人，以免後悔莫及。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本C照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "C"
+      }
+    },
+    {
+      "id": "sample2-q8-v-D",
+      "index": "v-樣本D",
+      "sourceIndex": "D",
+      "part": "v",
+      "score": 1,
+      "band": "(v) 核卷樣本D · 1分",
+      "text": "記述回念及母親時，菸煙[？？③]突然熄了，才恍覺父親來夢中是為了年邁的母親，打電話回去聽到沙啞的聲音，鼻頭酸酸的。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本D照錄，不是重新評分。手寫待辨：？？③ 「菸煙」後是否另有一字及字形未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "D"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？③",
+          "part": "v",
+          "sample": "D",
+          "context": "菸煙…突然熄了",
+          "note": "「菸煙」後是否另有一字及字形未能確定。"
+        }
+      ]
+    },
+    {
+      "id": "sample2-q8-v-E",
+      "index": "v-樣本E",
+      "sourceIndex": "E",
+      "part": "v",
+      "score": 2,
+      "band": "(v) 核卷樣本E · 2分",
+      "text": "記述作者在父親的提示下，才領悟現在他最應該做的是關心自己的母親。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本E照錄，不是重新評分。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "E"
+      }
+    },
+    {
+      "id": "sample2-q8-v-F",
+      "index": "v-樣本F",
+      "sourceIndex": "F",
+      "part": "v",
+      "score": 3,
+      "band": "(v) 核卷樣本F · 3分",
+      "text": "記述自己[？？④]醒覺，猜想父親想帶出訊息其實是想作者多掛心母親，[刪去：好好珍惜]尚在人世，卻急速蒼老的母親。",
+      "comment": "原卷未另列文字評語；分數依第二組核分小組表第1頁第8.5列樣本F照錄，不是重新評分。手寫待辨：？？④ 「自己」與「醒覺」之間的兩個手寫字未能確定。",
+      "sourceFile": "sample2.pdf",
+      "sourcePage": 2,
+      "kind": "long",
+      "sourceCollection": "independent-review",
+      "sourceScore": {
+        "file": "review-scores.pdf",
+        "page": 1,
+        "row": "8.5",
+        "sample": "F"
+      },
+      "handwrittenUncertainties": [
+        {
+          "marker": "？？④",
+          "part": "v",
+          "sample": "F",
+          "context": "自己…醒覺",
+          "note": "「自己」與「醒覺」之間的兩個手寫字未能確定。"
+        }
+      ],
+      "sourceDeletions": [
+        "好好珍惜"
+      ]
+    }
+  ],
+  "scoreTable": {
+    "title": "2020第二組試卷樣本評分（核分小組）",
+    "sourceFile": "review-scores.pdf",
+    "sourcePage": 1,
+    "rows": [
+      [
+        {
+          "text": "題號",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "分額",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本A",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本B",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本C",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本D",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本E",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "樣本F",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "8.1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "8.2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "8.3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "8.4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "0",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "0",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "8.5",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "10",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "13",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "0",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "0（原印1，手改0）",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "16",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "17.2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "3",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "1",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "2",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "4",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ],
+      [
+        {
+          "text": "總分",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "23",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        },
+        {
+          "text": "--",
+          "rowSpan": 1,
+          "colSpan": 1
+        }
+      ]
+    ],
+    "scoreCorrections": [
+      {
+        "question": 13,
+        "sample": "F",
+        "printed": 1,
+        "revised": 0
+      }
+    ],
+    "notes": [
+      "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
+      "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
+      "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。此批只轉錄第8(iv)、(v)樣本文字，其餘題目目前僅列核分表分數，未當作例答已收錄。"
+    ]
+  },
+  "uncertainties": [
+    {
+      "marker": "？？①",
+      "part": "v",
+      "sample": "B",
+      "context": "母親也…的父親一般",
+      "note": "「也」與「的父親」之間的手寫字未能確定，不補成推測文字。"
+    },
+    {
+      "marker": "？？②",
+      "part": "v",
+      "sample": "B",
+      "context": "一般，…，掛念",
+      "note": "形容母親外貌的手寫短語未能逐字確定，不以語意補寫。"
+    },
+    {
+      "marker": "？？③",
+      "part": "v",
+      "sample": "D",
+      "context": "菸煙…突然熄了",
+      "note": "「菸煙」後是否另有一字及字形未能確定。"
+    },
+    {
+      "marker": "？？④",
+      "part": "v",
+      "sample": "F",
+      "context": "自己…醒覺",
+      "note": "「自己」與「醒覺」之間的兩個手寫字未能確定。"
+    }
+  ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true
+    },
+    {
+      "file": "review-scores.pdf",
+      "pages": [
+        1
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true
+    }
+  ],
+  "pendingSamplePages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}

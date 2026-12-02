@@ -88,7 +88,7 @@ function hasReferenceImages(questions){const ref=availableReferenceData(question
 function referenceCoverageHTML(questions){
  const ref=availableReferenceData(questions);if(!ref)return '';if(ref.status!=='partial'&&ref.verification?.handwrittenUncertainties)return '<p class="reference-version-note" data-reference-coverage>本年份評分參考均已逐頁核對；手寫補充例有'+ref.verification.handwrittenUncertainties+'處字跡待辨，已逐處標示。Word 排版稍後統一處理。</p>';if(ref.status!=='partial')return ref.wordAvailable===false?'<p class="reference-version-note" data-reference-coverage>本年份已收錄題目的完整轉換文字全部已核對。Word 排版稍後統一處理。</p>':'';
  const completed=questions.filter(q=>ref.questions[q.id]).map(q=>q.number),pending=questions.filter(q=>!ref.questions[q.id]).map(q=>q.number);
- return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+(ref.verification?.pendingSupplementSources?.length?'定稿及客觀答案已完成；獨立核卷樣本及補充資料仍待收錄。':'')+'Word 排版稍後統一處理。</p>';
+ return '<p class="reference-version-note" data-reference-coverage>完整原稿收錄進度：第'+completed.join('、')+'題已核對。'+(pending.length?'第'+pending.join('、')+'題仍使用原有學習參考，待逐批完整核對。':'')+(ref.verification?.pendingSupplementSources?.length?'定稿及客觀答案已完成；獨立核卷樣本及補充資料仍待收錄。':'')+(ref.verification?.handwrittenUncertainties?'手寫補充樣本有'+ref.verification.handwrittenUncertainties+'處待辨，已逐處標示。':'')+'Word 排版稍後統一處理。</p>';
 }
 function completeReferenceHTML(q){
  const r=REFERENCES.map(ref=>ref?.questions?.[q.id]).find(Boolean);if(!r)return '';
@@ -100,7 +100,10 @@ function completeReferenceHTML(q){
  return '<section class="teacher-complete-reference" data-complete-reference="'+q.id+'"><h4>完整評分參考</h4>'+(r.notes||[]).map(t=>'<p class="reference-version-note">'+E(t)+'</p>').join('')+(r.blocks.length?'<p class="exam-limit">評卷參考原文及全部原例照錄，保留原有分數與評語。例答可能含考生誤述，並非每句均可當作正確解讀。</p>'+primary:'<p>本題為客觀題；答案見上方，已轉換的補充說明見下方。</p>')+sourcePagesHTML(r.originalPages,'定稿原稿影像核對')+sourcePagesHTML(r.meetingPages,'閱卷員會議補充及手寫樣本')+sourcePagesHTML(r.teacherPages,'教師會議答案及考生表現')+'</section>';
 }
 function fullReferenceAvailable(questions){return Boolean(referenceData(questions));}
-function generalReferenceHTML(questions){const ref=referenceData(questions)||availableReferenceData(questions);return '<section class="reference-general"><h2>一般評分原則</h2><ul>'+ref.generalPrinciples.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul><p class="exam-limit">下列已核對的原文按題號排列。網頁的學習提示與解析屬教學說明，與原評卷參考分開。</p></section>';}
+function supplementaryTablesHTML(ref){
+ return (ref.supplementaryTables||[]).map(t=>'<section class="reference-supplement-table" data-source-score-table="'+E(t.sourceFile)+'"><h3>'+E(t.title)+'</h3><div class="exam-table-block"><table class="exam-table reference-source-table"><thead><tr>'+t.rows[0].map(c=>'<th>'+E(c.text)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.slice(1).map(row=>'<tr>'+row.map(c=>'<td>'+E(c.text)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+(t.notes||[]).map(n=>'<p class="reference-version-note">'+E(n)+'</p>').join('')+'</section>').join('');
+}
+function generalReferenceHTML(questions){const ref=referenceData(questions)||availableReferenceData(questions);return '<section class="reference-general"><h2>一般評分原則</h2><ul>'+ref.generalPrinciples.map(t=>'<li>'+E(t)+'</li>').join('')+'</ul>'+supplementaryTablesHTML(ref)+'<p class="exam-limit">下列已核對的原文按題號排列。網頁的學習提示與解析屬教學說明，與原評卷參考分開。</p></section>';}
 function referenceDownloads(questions){const ref=referenceData(questions);return ref&&ref.wordAvailable!==false?'<a class="button secondary" data-reference-word href="'+E(assetURL('worksheets/'+ref.year+'-complete-marking-reference.docx'))+'" download>下載'+ref.year+'完整評分參考 Word</a>':'';}
 
 function referenceHTML(q){

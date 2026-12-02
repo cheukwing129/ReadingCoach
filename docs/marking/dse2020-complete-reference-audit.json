@@ -1,7 +1,7 @@
 {
   "year": 2020,
   "verifiedAt": "2026-12-02",
-  "scope": "乙部第8至23題定稿及客觀答案，共63分；獨立核卷樣本與補充資料待收錄",
+  "scope": "乙部第8至23題定稿及客觀答案共63分，另收第8題12份核卷樣本及核分表；其餘樣本／會議補充待收錄",
   "status": "partial",
   "sourceFormat": "text",
   "wordAvailable": false,
@@ -48,10 +48,28 @@
       "sha256": "fc2da5e4200a05bcfe545f9cb47dbe9a18048dc405e9e754818466a89902a71f",
       "bytes": 824646,
       "pages": 11
+    },
+    {
+      "file": "sample2.pdf",
+      "fileId": "1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu",
+      "url": "https://drive.google.com/file/d/1QOtFAHbvTeJtYyAjmt805Ho7o6-Q-HGu/view",
+      "sha256": "69c700f6025bd274df5b1ac9f97569bf91a6b1720879c8a92627c2400d480a01",
+      "bytes": 1161086,
+      "pages": 14,
+      "sourceTextLayer": false
+    },
+    {
+      "file": "review-scores.pdf",
+      "fileId": "189-BFXKfC1szsW0a38H53PubtsgndqOT",
+      "url": "https://drive.google.com/file/d/189-BFXKfC1szsW0a38H53PubtsgndqOT/view",
+      "sha256": "d68c12996e720a8c448b961077911f481695388529abcd0176a8fc1f1329abc4",
+      "bytes": 63763,
+      "pages": 1,
+      "sourceTextLayer": false
     }
   ],
   "verification": {
-    "method": "Native PDF text/table extraction, independent body CJK multiset comparison and visual page review",
+    "method": "Native PDF extraction for final references; manual visual transcription for scanned independent samples and score table",
     "sourceTextLayer": true,
     "visuallyReviewedPages": [
       {
@@ -88,18 +106,64 @@
           10,
           11
         ]
+      },
+      {
+        "file": "sample2.pdf",
+        "pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "file": "review-scores.pdf",
+        "pages": [
+          1
+        ]
       }
     ],
-    "numberedLongExamples": 162,
+    "numberedLongExamples": 174,
     "sourceContinuationPreserved": true,
     "pendingSupplementSources": [
-      "第二組獨立樣本試卷及核分小組表",
+      "第二組第10、13、16、17題樣本文字（第8題12份及核分表全文已收錄）",
       "早期評卷稿及其他會議補充／教師報告，待盤點差異"
+    ],
+    "finalReferenceExamples": 162,
+    "independentSampleExamples": 12,
+    "handwrittenUncertainties": 4,
+    "handwrittenUncertaintyDetails": [
+      {
+        "marker": "？？①",
+        "part": "v",
+        "sample": "B",
+        "context": "母親也…的父親一般",
+        "note": "「也」與「的父親」之間的手寫字未能確定，不補成推測文字。"
+      },
+      {
+        "marker": "？？②",
+        "part": "v",
+        "sample": "B",
+        "context": "一般，…，掛念",
+        "note": "形容母親外貌的手寫短語未能逐字確定，不以語意補寫。"
+      },
+      {
+        "marker": "？？③",
+        "part": "v",
+        "sample": "D",
+        "context": "菸煙…突然熄了",
+        "note": "「菸煙」後是否另有一字及字形未能確定。"
+      },
+      {
+        "marker": "？？④",
+        "part": "v",
+        "sample": "F",
+        "context": "自己…醒覺",
+        "note": "「自己」與「醒覺」之間的兩個手寫字未能確定。"
+      }
     ]
   },
   "transcript": {
-    "path": "docs/marking/transcripts/2020-batch8.json",
-    "sha256": "8faef0831704b0e6ca8e2fa003e17afd4d87ead7b48565ca22e60b19c5324243"
+    "path": "docs/marking/transcripts/2020-batch9.json",
+    "sha256": "23db48a4ec40ea0b89d44e43b50a168dcaad5ecf6569a7e32f27cc2a4590bfb4"
   },
   "coverage": [
     {
@@ -326,13 +390,520 @@
       "batch": 8
     }
   ],
+  "scanCoverage": [
+    {
+      "file": "sample2.pdf",
+      "pages": [
+        1,
+        2
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true
+    },
+    {
+      "file": "review-scores.pdf",
+      "pages": [
+        1
+      ],
+      "visuallyReviewed": true,
+      "handwritten": true
+    }
+  ],
+  "supplementaryTables": [
+    {
+      "title": "2020第二組試卷樣本評分（核分小組）",
+      "sourceFile": "review-scores.pdf",
+      "sourcePage": 1,
+      "rows": [
+        [
+          {
+            "text": "題號",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "分額",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本A",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本B",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本C",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本D",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本E",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "樣本F",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8.1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8.2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8.3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8.4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "0",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "0",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "8.5",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "10",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "13",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "0",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "0（原印1，手改0）",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "16",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "17.2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "3",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "1",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "2",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "4",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ],
+        [
+          {
+            "text": "總分",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "23",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "--",
+            "rowSpan": 1,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "scoreCorrections": [
+        {
+          "question": 13,
+          "sample": "F",
+          "printed": 1,
+          "revised": 0
+        }
+      ],
+      "notes": [
+        "全表照錄；第8.1至8.3及總分欄的「--」並非0分，沒有自行加總樣本總分。",
+        "第13題樣本F原印1分被劃去，手改0分；保留修訂，不與定稿第13題f例的1分混同。",
+        "A–F為獨立核卷樣本，與定稿a–j等編號並非同一套答案。此批只轉錄第8(iv)、(v)樣本文字，其餘題目目前僅列核分表分數，未當作例答已收錄。"
+      ]
+    }
+  ],
+  "manualTranscript": {
+    "path": "docs/marking/transcripts/2020-supplement1-source.json",
+    "sha256": "770458678146e3c5cd11fbdcaeb693675d31f1ab6225a8e062706771d4b2821c"
+  },
   "images": 0,
   "imageManifest": [],
   "questions": [
     {
       "question": 8,
-      "blocks": 33,
-      "examples": 18,
+      "blocks": 36,
+      "examples": 30,
       "scores": [
         3,
         3,
@@ -351,7 +922,19 @@
         2,
         2,
         1,
-        0
+        0,
+        2,
+        0,
+        0,
+        2,
+        2,
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        3
       ]
     },
     {
