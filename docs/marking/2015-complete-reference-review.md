@@ -156,3 +156,7 @@ Q11六分，全部24則未編號原例：6分4則、5分2則、4分4則、3分2�
 新增`2015-batch6-transcription.json`及`build-2015-answer-batch6.py`，承接前批並拒絕覆蓋更後進度；老師頁及整卷答案匯出同步，兩入口快取`20261203-2015-answer-batch6`。558項測試通過，核對全部24例原文／原評／分析／原分及各自6分上限、全部來源規則在老師頁與匯出可見、原例唯一匯出、白話53＋文言33＝86分、十二年份206頁教師導航／門禁／草稿保留；重建SHA-256冪等及diff空白檢查通過。未另做真實裝置視覺驗收或正式站逐檔hash，Word版面延後。
 
 下一批文言Q12開始；先依`docs/dse2015-classical-source-manifest.json`取得第三組與正式彙編，盤點Q12–19來源及版本，再按詞解／翻譯與長答題的例量分批。勿重跑首批覆蓋後續進度。
+
+### 第六批發布核實
+
+main `7d74a7d9b250cf97ec0ced203b4bb55e7361ab71`，tree `2319ea5ac82fb5df5b9c884fb97dcfd96954be18`與本地558項測試內容完全一致。以expected_sha核對`12acc2ca6a160b6006be0e74b00cb302be1a9738`後非強制更新，未覆蓋並行修改。Cloudflare Pages檢查`144307391998`於2026-12-03 22:00:23香港時間completed／success，明示Deployed successfully。未另做正式站逐檔hash或真實裝置視覺驗收。工作提交`da703ce`及追蹤分支`codex/2015-batch6-published`可恢復；白話53分完成，下一批文言Q12。
