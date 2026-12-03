@@ -85,4 +85,17 @@ Q9保留完整5欄合併入品表，回應跑道／寧靜兩項及比較意識�
 
 下一批由Q11開始：第一組PDF7–10頁Q11，原客觀PDF1頁Q12A，第一組PDF11–18頁Q13。先完成第一篇餘下3題12分，再處理文言Q14–21共33分。第一組Drive與hash見首批記錄；已下載不代表已完成本輪答案頁。
 
-本批發布與正式站核對結果待追加。
+本批發布main `322464efa6eff778ccb2cf5d6ecd4acff3a51985`，tree `1b978726aad7243f83e1d250db8c2d2a612c53b5` 與本地驗證內容一致。正式站初次仍為舊部署，等待後重取，下列7項SHA-256全部一致：
+
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | c02be00ebf6f80275bbb0ef4d47bfcd60210d4d9933c5c8a503d304756fa8151 |
+| dist/index.html | d57cc35b0ddc1338a6dfcd3496ccb2a4ca53974cceb07c02886b08e1057ecd95 |
+| dist/dse2017-marking-reference.js | f5e868f80fbc60a19f88ec4844c702934ae1c6e4be2dcfa0555616d54b4e9a11 |
+| dist/dse2017-answer-analysis.js | e4c9b750f51270b02a9563e84a3aad0859b3724ebda0bee6764d57c4f62ba051 |
+| dist/teacher-answer-page.js | 044f5a0e3f1855d34da8e000bddbce6519321b434457eec185ba1b90c98bf4fc |
+| dist/exam-export.js | 96f3bf2938a3b82ca16f81f94fa9226f9cdcc95836afdf0b4a85daa10acdee6d |
+| dist/marking/2017/reference-text.json | 336574ffedc33ad166f1f7186836c52009e5a5db8ba4df0a740250a9eee842a7 |
+
+正式站已核對第二批10題45分版本；508項測試通過。下一批由第11題開始。
