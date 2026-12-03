@@ -714,7 +714,8 @@ root.COACH_DSE2016_CLASSICAL_DATA={
             "全部",
             "一起",
             "一同",
-            "都會"
+            "都會",
+            "全都"
           ],
           "examples": [
             {

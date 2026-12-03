@@ -1,7 +1,7 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第一篇〈紅心番薯〉第1–12題12題51分已完整整理；文言第13–20題8題33分待整理",
+  "scope": "第1–16題16題68分已完整整理；文言第17–20題4題16分待整理",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -17,13 +17,13 @@
     9,
     10,
     11,
-    12
-  ],
-  "pendingQuestions": [
+    12,
     13,
     14,
     15,
-    16,
+    16
+  ],
+  "pendingQuestions": [
     17,
     18,
     19,
@@ -7070,13 +7070,1446 @@
       "objectiveAnswers": [
         "C"
       ]
+    },
+    "dse2016-q13": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組19/4/2016修訂本；另附正式彙編覆核）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "一般原則（第三組）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13及14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗餘答案：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "1. 冗文與答案相矛盾，給0分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "3. 冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "13. 試解釋以下文句中的粗體字，並把答案寫在橫線上。（10分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下每道分題，答對給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生答多於一個答案，而答案包含正確及錯誤答案，給0分；若答案不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個錯別字（有明顯筆畫增減／錯誤）扣1分，每道分題最多只扣一個錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "題號",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(i) 方",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "正值／正在／在／正當／當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "剛剛／剛好／開始\n當時",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "剛巧／碰巧／遇上／剛才／才／方才\n將／始／適\n現正／有日／期後",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(ii) 之",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "前往／往／去／到",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "至／到達／到了",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "來\n這／的",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iii) 益",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "更加／更／愈（越）來愈（越）／愈／越發",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "增加／益發",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "日益／漸漸\n好處／充滿\n很多／十分",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iv) 讓",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "責備／譴責／相責／詰責／質問／責罵／質疑",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "問／詢問／評論\n退讓／要求",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(v) 咸",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "都／皆／均／全部／一起",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一齊／所有",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一律／一致／劃一\n紛紛／通常／普遍／也\n將／因此",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編覆核：以下原印頁71的滿分答案按原文照錄；第三組的印刷分類表與彙編並列保存，不把手寫圈注當作正式規則。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "分題",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "正式彙編滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(i)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "正值／在／正當／當",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(ii)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "前往／往／去／到",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iii)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "更加／更／愈（越）來愈（越）／愈／越發／益發／越加",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iv)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "責備／譴責／相責／詰責／質問／責罵／質疑／責問",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(v)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "都／皆／均／全部／一起／一同／都會／全都",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q13-i-1",
+              "index": "i-1",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "正值／正在／在／正當／當",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-i-2",
+              "index": "i-2",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "剛剛／剛好／開始／當時",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-i-3",
+              "index": "i-3",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "剛巧／碰巧／遇上／剛才／才／方才／將／始／適／現正／有日／期後",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-ii-4",
+              "index": "ii-4",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "前往／往／去／到",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-ii-5",
+              "index": "ii-5",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "至／到達／到了",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-ii-6",
+              "index": "ii-6",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "來／這／的",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-iii-7",
+              "index": "iii-7",
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "更加／更／愈（越）來愈（越）／愈／越發",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-iii-8",
+              "index": "iii-8",
+              "part": "iii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "增加",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-iii-9",
+              "index": "iii-9",
+              "part": "iii",
+              "score": 2,
+              "band": "彙編滿分2分；第三組印刷表原列1分",
+              "text": "益發",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "sourceOriginalScore": 1,
+              "scoreMethod": "第三組PDF3原列1分；正式彙編PDF10（印頁71）明列2分，採彙編。"
+            },
+            {
+              "id": "mark3-q13-iii-10",
+              "index": "iii-10",
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "日益／漸漸／好處／充滿／很多／十分",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-iv-11",
+              "index": "iv-11",
+              "part": "iv",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "責備／譴責／相責／詰責／質問／責罵／質疑",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-iv-12",
+              "index": "iv-12",
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "問／詢問／評論／退讓／要求",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-v-13",
+              "index": "v-13",
+              "part": "v",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "都／皆／均／全部／一起",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-v-14",
+              "index": "v-14",
+              "part": "v",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "一齊／所有",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q13-v-15",
+              "index": "v-15",
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "一律／一致／劃一／紛紛／通常／普遍／也／將／因此",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "full-q13-iii-16",
+              "index": "iii-16",
+              "part": "iii",
+              "score": 2,
+              "band": "正式彙編補列滿分答案（2分）",
+              "text": "越加",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "full.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "full-q13-iv-17",
+              "index": "iv-17",
+              "part": "iv",
+              "score": 2,
+              "band": "正式彙編補列滿分答案（2分）",
+              "text": "責問",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "full.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "full-q13-v-18",
+              "index": "v-18",
+              "part": "v",
+              "score": 2,
+              "band": "正式彙編補列滿分答案（2分）",
+              "text": "一同／都會／全都",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "full.pdf",
+              "sourcePage": 10
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q13-i-1",
+          "index": "i-1",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "正值／正在／在／正當／當",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-i-2",
+          "index": "i-2",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "剛剛／剛好／開始／當時",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-i-3",
+          "index": "i-3",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "剛巧／碰巧／遇上／剛才／才／方才／將／始／適／現正／有日／期後",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-ii-4",
+          "index": "ii-4",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "前往／往／去／到",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-ii-5",
+          "index": "ii-5",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "至／到達／到了",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-ii-6",
+          "index": "ii-6",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "來／這／的",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-iii-7",
+          "index": "iii-7",
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "更加／更／愈（越）來愈（越）／愈／越發",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-iii-8",
+          "index": "iii-8",
+          "part": "iii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "增加",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-iii-9",
+          "index": "iii-9",
+          "part": "iii",
+          "score": 2,
+          "band": "彙編滿分2分；第三組印刷表原列1分",
+          "text": "益發",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "sourceOriginalScore": 1,
+          "scoreMethod": "第三組PDF3原列1分；正式彙編PDF10（印頁71）明列2分，採彙編。"
+        },
+        {
+          "id": "mark3-q13-iii-10",
+          "index": "iii-10",
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "日益／漸漸／好處／充滿／很多／十分",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-iv-11",
+          "index": "iv-11",
+          "part": "iv",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "責備／譴責／相責／詰責／質問／責罵／質疑",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-iv-12",
+          "index": "iv-12",
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "問／詢問／評論／退讓／要求",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-v-13",
+          "index": "v-13",
+          "part": "v",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "都／皆／均／全部／一起",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-v-14",
+          "index": "v-14",
+          "part": "v",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "一齊／所有",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q13-v-15",
+          "index": "v-15",
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "一律／一致／劃一／紛紛／通常／普遍／也／將／因此",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "full-q13-iii-16",
+          "index": "iii-16",
+          "part": "iii",
+          "score": 2,
+          "band": "正式彙編補列滿分答案（2分）",
+          "text": "越加",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "full-q13-iv-17",
+          "index": "iv-17",
+          "part": "iv",
+          "score": 2,
+          "band": "正式彙編補列滿分答案（2分）",
+          "text": "責問",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "full-q13-v-18",
+          "index": "v-18",
+          "part": "v",
+          "score": 2,
+          "band": "正式彙編補列滿分答案（2分）",
+          "text": "一同／都會／全都",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q14": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組19/4/2016修訂本；另附正式彙編覆核）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "一般原則（第三組）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13及14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗餘答案：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "1. 冗文與答案相矛盾，給0分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "3. 冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "14. 試根據文意把以下文句譯為白話文。（3分）子之兄弟一身矣，又唯子言之從。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "句譯無誤，給3分；關鍵詞錯譯，每個扣1分；非關鍵詞可不譯，如誤譯，每個扣1分。「子之兄弟一身矣」一句，最多扣1分；「又唯子言之從」一句，最多扣2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字（有明顯筆畫增減／錯誤）扣1分，重錯不扣分；文句不通扣1分；錯別字、文句不通，最多只扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "完全誤解原句文意，如：將「又唯子言之從」句中的「子」誤解為季子禮／他／他們，全題得0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "部分（關鍵字詞）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不扣分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "扣分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "子之兄弟一身矣",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "關係密切／兄弟至親／手足相連／骨肉相連／兄弟一心／同胞兄弟",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兄弟眾多／孤身一人\n兄弟一體／出自同一個身體",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "又唯子言",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "你／你的",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "季子禮／他／他們",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "之從",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "聽從／遵從／順從／服從／依從／跟從",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "從來",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "你與他兄弟至親，他又只聽從你的說話。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q14-a",
+              "index": "a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 你與他兄弟至親，他又只聽從你的說話。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q14-b",
+              "index": "b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 你與兄弟感情很好，又聽從你的說話。",
+              "comment": "（「唯」非關鍵字詞，可以不譯，不扣分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q14-c",
+              "index": "c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 你與他情同手足，他又只聽從你。",
+              "comment": "（「言」非關鍵字詞，可以不譯，不扣分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q14-d",
+              "index": "d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "d. 你與他兄弟至親，又只你的說話聽從。",
+              "comment": "（文句不通，3-1分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-e",
+              "index": "e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "e. 你的兄弟與你感情很好，又聽從你的說話。",
+              "comment": "（「子」錯譯為「你的兄弟」即「季子禮」，3-1分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-f",
+              "index": "f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "f. 他又只聽從你的說話。",
+              "comment": "（欠第1個關鍵詞，3-1分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-g",
+              "index": "g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "g. 你的哥哥弟弟是一體的，而且只跟從你的話語。",
+              "comment": "（第1個關鍵詞錯譯，3-1分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-h",
+              "index": "h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "h. 你的兄弟很多，而他們也聽從你的說話。",
+              "comment": "（第1個關鍵詞錯譯；第2句主語錯，3-2分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-i",
+              "index": "i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "i. 季子禮的哥哥弟弟是一體的，而且只跟從你的話語。",
+              "comment": "（「子」及第1個關鍵詞錯譯，最多扣1分，3-1分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-j",
+              "index": "j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "j. 季子禮的兄弟獨自一人了，又承諾跟從你的說話做事。",
+              "comment": "（「子」及第1個關鍵詞錯譯，最多扣1分；第2句「唯」錯，3-2分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+            },
+            {
+              "id": "mark3-q14-k",
+              "index": "k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 你的兄弟眾多，但你只聽他的說話。",
+              "comment": "（第2句將「子」誤解為他，完全誤解文意，0分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q14-l",
+              "index": "l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 你的兄弟隻身一人，卻只有／只好／唯有聽從你的說話。",
+              "comment": "（第1個關鍵詞錯譯；第2句「又」和「唯」錯譯，3-3分）",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q14-a",
+          "index": "a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 你與他兄弟至親，他又只聽從你的說話。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q14-b",
+          "index": "b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 你與兄弟感情很好，又聽從你的說話。",
+          "comment": "（「唯」非關鍵字詞，可以不譯，不扣分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q14-c",
+          "index": "c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 你與他情同手足，他又只聽從你。",
+          "comment": "（「言」非關鍵字詞，可以不譯，不扣分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q14-d",
+          "index": "d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "d. 你與他兄弟至親，又只你的說話聽從。",
+          "comment": "（文句不通，3-1分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-e",
+          "index": "e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "e. 你的兄弟與你感情很好，又聽從你的說話。",
+          "comment": "（「子」錯譯為「你的兄弟」即「季子禮」，3-1分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-f",
+          "index": "f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "f. 他又只聽從你的說話。",
+          "comment": "（欠第1個關鍵詞，3-1分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-g",
+          "index": "g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "g. 你的哥哥弟弟是一體的，而且只跟從你的話語。",
+          "comment": "（第1個關鍵詞錯譯，3-1分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-h",
+          "index": "h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "h. 你的兄弟很多，而他們也聽從你的說話。",
+          "comment": "（第1個關鍵詞錯譯；第2句主語錯，3-2分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-i",
+          "index": "i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "i. 季子禮的哥哥弟弟是一體的，而且只跟從你的話語。",
+          "comment": "（「子」及第1個關鍵詞錯譯，最多扣1分，3-1分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-j",
+          "index": "j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "j. 季子禮的兄弟獨自一人了，又承諾跟從你的說話做事。",
+          "comment": "（「子」及第1個關鍵詞錯譯，最多扣1分；第2句「唯」錯，3-2分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分；個別分數依原括註3減扣分合計。"
+        },
+        {
+          "id": "mark3-q14-k",
+          "index": "k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 你的兄弟眾多，但你只聽他的說話。",
+          "comment": "（第2句將「子」誤解為他，完全誤解文意，0分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q14-l",
+          "index": "l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 你的兄弟隻身一人，卻只有／只好／唯有聽從你的說話。",
+          "comment": "（第1個關鍵詞錯譯；第2句「又」和「唯」錯譯，3-3分）",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q15": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "15. A",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2016-q16": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "16. C",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
     }
   },
   "generalPrinciples": [
-    "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+    "第一、二組（第1–12題）：本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
     "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
     "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
-    "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。"
+    "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+    "第三組（第13–20題）：第13及14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分；每組同一錯別字只扣一次分。Q14錯別字與文句不通合共最多只扣1分。"
   ],
   "sources": [
     {
@@ -7096,6 +8529,12 @@
       "driveId": "1r3LqYBms68CQIGrjI0z_vtrN6kSkxo3X",
       "title": "官方評分參考彙編",
       "sha256": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+    },
+    {
+      "file": "mark3.pdf",
+      "driveId": "1ThwUymrPovKGKj4vEmYPIB7pIJuW8UjI",
+      "title": "第三組19/4/2016修訂本",
+      "sha256": "552ad28d6cfb6f7b28606d07819badbf315ec7567b35b3e4a983f07add8ab699"
     }
   ],
   "verification": {
@@ -7141,9 +8580,15 @@
         2,
         3,
         10
+      ],
+      "mark3.pdf": [
+        2,
+        3,
+        4,
+        5
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片；文言第13–20題尚待本輪完整收錄。",
+    "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；文言第17–20題尚待本輪完整收錄。",
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -7210,6 +8655,24 @@
         "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
       },
       "excluded": "獨立考生試卷樣本、原頁圖片；文言第13–20題尚待本輪完整收錄。"
+    },
+    "batch5": {
+      "scannedVisualPages": {
+        "mark3.pdf": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "full.pdf": [
+          10
+        ]
+      },
+      "sourceHashes": {
+        "mark3.pdf": "552ad28d6cfb6f7b28606d07819badbf315ec7567b35b3e4a983f07add8ab699",
+        "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；文言第17–20題尚待本輪完整收錄。"
     }
   }
 }
