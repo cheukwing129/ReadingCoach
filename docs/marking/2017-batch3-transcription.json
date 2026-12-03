@@ -1,0 +1,2791 @@
+{
+  "questions": {
+    "dse2017-q11": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "11. 在第14段，作者寫到「這就是跑道：繁榮中有一種孤獨」。試綜合全文，說明句中的「繁榮」和「孤獨」分別指什麼。（6分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「繁榮」／「孤獨」的含意，各給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "綜合全文，指出跑道內外的所見所感如何呈現「繁榮」／「孤獨」，給2分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "每項說明1分，共2分；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如列出多於兩項說明，最高仍給2分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "含意",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "「繁榮」：跑道上及跑道外的熱鬧",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "• 在一番熱身的柔軟運動後，我便加入跑道中奔馳的腳步。開始的幾次總要為自己的速度羞赧，眼看着後面的人一個一個趕上、超越，不免興起放馬一搏的激動……（第4段）\n• 總是有些人已經先運行於跑道：有些看起來像上班族下班後來此活動筋骨一番……也有運動衫上繡着唯恐人不知的「臺大田徑隊」大字樣的校隊選手，在一旁練習起跑、接棒、衝刺；一些爸爸媽媽着他們的小朋友有一段沒一段地追逐……幾個男孩子在一起較力……（第7段）\n• 偶爾旁側旋過一個身影，丟下一句「加油」和陌生的背影，我跑得更加帶勁了，原不是孤零零的一個人呀！（第9段）\n• 一次跑步時幾個看起來頗為氣盛的男孩子從身邊呼嘯而過，……而兩、三圈後他們止步了，我還持續地跑上好幾圈，遠遠地聽到他們在一旁論道：「好耐力！」（第10段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道上有不同的競爭者一起跑，互相爭勝／也會彼此記掛、鼓勵。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "• 碰上星期天，整座「臺大公園」出落得更為繁榮，一枚枚綠意鬧得到處都是，其間穿梭着牙牙學語的幼兒，喧鬧嬉戲的孩童；有些家族組隊打棒球，比賽飛盤……（第6段）\n• 場外多的是旁觀的人……他們頂多跌倒時好心扶你一把……每次赴跑的路上總會遇到一些相識，大家雖是各跑各的，卻又默默地記掛彼此。（第14段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道外有其他遊人／旁觀者，他們會在你困難的時候扶持你。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "含意",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "「孤獨」：跑道上無可依附／獨自面對一切／不能靠別人",
+                "rowSpan": 3,
+                "colSpan": 1
+              },
+              {
+                "text": "• 我也愛坐在看臺上看別人跑……不過別人不見得就是好的、就是對的，看多了再加上自己確實下到場中才逐漸知道判斷。（第13段）\n• 場外多的是旁觀的人，卻又都是插不上手的，他們頂多跌倒時好心扶你一把，卻不能替代你跑這一遭。我只能自己做自己的裁判，自己為自己計時……每次赴跑的路上總會遇到一些相識，大家雖是各跑各的……（第14段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道外的人不能代替自己完成旅程。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "• 其實每個人打算奔赴的里程並不一致，各自的方向又未必相同……（第10段）\n• 真能跑出海闊天空來的，我才知道原來跑道並不限於那樣窄窄的一條，也沒有人規定你非得在畫好的線上循規蹈矩地跑……（第15段）\n• 每個人都有不同的起跑時間，有些人先跑，有些人則先退出跑道……（第16段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道內的人看似是競爭者，但目標各不相同。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "• 在能力許可的範圍內通常我會規定自己要達成的目標……到了第二、三圈無疑最為難挨，總覺得要完成的圈數那麼遙不可及，這時除了不斷給自己打氣外……而最後一圈更是最大的考驗，衝刺時固然要全力以赴，但卻不能自亂陣腳……（第12段）\n• 其實沒有人會跟我搶跑道，沒有人能真正打敗我……我慢慢活動出一股「旁若無人」的自在----原來要超越的只是昨天的自己！（第16段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "即使跑道內外有不同的人，但真正要打敗或超越的只有自己。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「繁榮」的含意，給1分：跑道上及跑道外的熱鬧／跑道內外有很多人。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "綜合全文，指出跑道內外的所見所感如何呈現「繁榮」，給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "跑道上有不同的競爭者一起跑，互相爭勝／也會彼此記掛、鼓勵；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "跑道外有其他遊人／旁觀者，他們會在你困難的時候扶持你。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「孤獨」的含意，給1分：跑道上無可依附／獨自面對一切／不能靠別人。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "綜合全文，指出跑道內外的所見所感如何呈現「孤獨」，給2分。以下為可能答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "跑道外的人不能代替自己完成旅程；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "跑道內的人看似是競爭者，但目標各不相同；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "即使跑道內外有不同的人，但真正要打敗或超越的只有自己。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q11-i-a",
+              "index": "i-a",
+              "sourceIndex": "a",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 繁榮是指跑道上及跑道外的熱鬧（1），有不少競爭者和旁觀者：跑道上有不同的競爭者，他們和你一起跑，過程中會互相爭勝，但也會彼此記掛、鼓勵（1）；跑道外也有其他旁觀者，他們會在你困難的時候扶持你（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-b",
+              "index": "i-b",
+              "sourceIndex": "b",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 繁榮是指跑道上人來人往，非常熱鬧（1）。有些人一直與你共同前進，也有些人與你競爭，一時超前，一時落後（1）。場外眾多的旁觀者，有時扶你一把，有時吶喊助威（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-c",
+              "index": "i-c",
+              "sourceIndex": "c",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 場內場外許許多多的人（1），有的在觀看你或陪你一起跑，有的在你跌倒時扶你一把（1），或默默記掛一起跑的你（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-d",
+              "index": "i-d",
+              "sourceIndex": "d",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "d. 跑道上遇到相識的人，雖各跑各的，卻默默記掛彼此，也有人跟你打氣（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-e",
+              "index": "i-e",
+              "sourceIndex": "e",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "e. 跑道上不同的人在跑步，例如：孩童、下班族，或對你鼓勵，甚至扶你一把，即使各有各跑，但心繫對方（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-f",
+              "index": "i-f",
+              "sourceIndex": "f",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "f. 跑道上和旁邊有多樣的人，例如：遊客、幼兒、家族、田徑隊、上班族（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-g",
+              "index": "i-g",
+              "sourceIndex": "g",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "g. 運動場上有很多人（1），有些人可能因此相識，或看見他人沒力氣時送上鼓勵（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-h",
+              "index": "i-h",
+              "sourceIndex": "h",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "h. 場內外的人，包括場外的觀眾、裁判、其他跑手等在歡呼，來來往往，熱鬧非常（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-i",
+              "index": "i-i",
+              "sourceIndex": "i",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "i. 跑道上和場外都有很多人在進行各種活動，令運動場十分熱鬧（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-j",
+              "index": "i-j",
+              "sourceIndex": "j",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "j. 身邊會有很多支持和鼓勵你的人（1），他們可能會在你受傷，遇難時陪伴你，幫助你，支持你（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-k",
+              "index": "i-k",
+              "sourceIndex": "k",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "k. 跑道上有很多人一起跑，跑道外也有很多旁觀的人（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-l",
+              "index": "i-l",
+              "sourceIndex": "l",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "l. 場外有很多旁觀者（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-i-m",
+              "index": "i-m",
+              "sourceIndex": "m",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 跑道上不只作者一人，還有其他跑手和場外的人。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-n",
+              "index": "i-n",
+              "sourceIndex": "n",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "n. 旁觀者支持打氣的動力。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-o",
+              "index": "i-o",
+              "sourceIndex": "o",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "o. 跑道外的人袖手旁觀。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-p",
+              "index": "i-p",
+              "sourceIndex": "p",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "p. 跑道的內圈窄窄的，非常擁擠。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-q",
+              "index": "i-q",
+              "sourceIndex": "q",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "q. 在實現目標的人生路上，很多人觀看着，鼓勵着自己。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-i-r",
+              "index": "i-r",
+              "sourceIndex": "r",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "r. 許多人做一樣的事，不論快慢、輸贏、各有各的目標。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q11-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 孤獨是指跑道上無可依附，跑步只是與自己競爭，向自己負責（1）：即使跑道內外有不同的人，但真正要打敗或超越的只有自己（1），跑道內的人看似是競爭者，但目標各不相同（1）；跑道外的人不能代替自己完成旅程。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 「孤獨」是指在跑步時自己沒有人可以倚靠（1）。人們會各有自己的目標（1），各自各的去完成。而且，旁觀人最多在你跌倒時好心一扶，但最後跑的也是自己，別人無法替你跑的（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "c. 在跑道上跑步，很多時候是孤身一人（1）。旁觀者無法代替你跑步（1），你仍是孤身一人在拼搏。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "d. 跑步其實是與自己競賽（1）。表面上四周都是人，但沒有能幫你跑一遭，你要自己去跑（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "e. 整個路程都要靠自己的努力和堅持（1），即使有困難，也需要自己站起來，繼續走下去。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "f. 「孤獨」是指在跑道上你沒有任何依靠，要自己一人承受一切（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "g. 雖然有不同的人在旁邉，但每個人的目標和志向都不同（1），可能會相識，最後仍會離開。比喻人生中有不同的際遇，但到最後的只有自己。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "h. 在跑道上只能自己做自己的裁判，大家各跑各的（1）。旁觀者頂多跌倒時扶你一把。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "i. 跑步的過程像人生，沒有人能代替自己完成（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q11-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 跑步的過程像人生，是只屬於自己的。（「屬於」指擁有者，未見無可依附之意）雖然在跑道上有交集，最終還是會分開。",
+              "comment": "（「屬於」指擁有者，未見無可依附之意）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 我們不能找別人代替你做事，說明了工作是要靠自己去完成，沒有人能幫你完成。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 跑步是孤獨一人在跑。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q11-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 我只能自己做自己的裁判，自己為自己計時（1）。但彷彿又不盡然如此，每次赴跑的路上總會遇到一些相識，大家雖是各跑各的，卻又默默地記掛彼此。（說明「繁榮」，屬冗文，-1）（0+1-1）",
+              "comment": "（說明「繁榮」，屬冗文，-1）\n（0+1-1）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q11-i-a",
+          "index": "i-a",
+          "sourceIndex": "a",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 繁榮是指跑道上及跑道外的熱鬧（1），有不少競爭者和旁觀者：跑道上有不同的競爭者，他們和你一起跑，過程中會互相爭勝，但也會彼此記掛、鼓勵（1）；跑道外也有其他旁觀者，他們會在你困難的時候扶持你（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-b",
+          "index": "i-b",
+          "sourceIndex": "b",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 繁榮是指跑道上人來人往，非常熱鬧（1）。有些人一直與你共同前進，也有些人與你競爭，一時超前，一時落後（1）。場外眾多的旁觀者，有時扶你一把，有時吶喊助威（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-c",
+          "index": "i-c",
+          "sourceIndex": "c",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 場內場外許許多多的人（1），有的在觀看你或陪你一起跑，有的在你跌倒時扶你一把（1），或默默記掛一起跑的你（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-d",
+          "index": "i-d",
+          "sourceIndex": "d",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "d. 跑道上遇到相識的人，雖各跑各的，卻默默記掛彼此，也有人跟你打氣（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-e",
+          "index": "i-e",
+          "sourceIndex": "e",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "e. 跑道上不同的人在跑步，例如：孩童、下班族，或對你鼓勵，甚至扶你一把，即使各有各跑，但心繫對方（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-f",
+          "index": "i-f",
+          "sourceIndex": "f",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "f. 跑道上和旁邊有多樣的人，例如：遊客、幼兒、家族、田徑隊、上班族（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-g",
+          "index": "i-g",
+          "sourceIndex": "g",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "g. 運動場上有很多人（1），有些人可能因此相識，或看見他人沒力氣時送上鼓勵（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-h",
+          "index": "i-h",
+          "sourceIndex": "h",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "h. 場內外的人，包括場外的觀眾、裁判、其他跑手等在歡呼，來來往往，熱鬧非常（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-i",
+          "index": "i-i",
+          "sourceIndex": "i",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "i. 跑道上和場外都有很多人在進行各種活動，令運動場十分熱鬧（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-j",
+          "index": "i-j",
+          "sourceIndex": "j",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "j. 身邊會有很多支持和鼓勵你的人（1），他們可能會在你受傷，遇難時陪伴你，幫助你，支持你（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-k",
+          "index": "i-k",
+          "sourceIndex": "k",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "k. 跑道上有很多人一起跑，跑道外也有很多旁觀的人（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-l",
+          "index": "i-l",
+          "sourceIndex": "l",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "l. 場外有很多旁觀者（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-i-m",
+          "index": "i-m",
+          "sourceIndex": "m",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 跑道上不只作者一人，還有其他跑手和場外的人。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-n",
+          "index": "i-n",
+          "sourceIndex": "n",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "n. 旁觀者支持打氣的動力。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-o",
+          "index": "i-o",
+          "sourceIndex": "o",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "o. 跑道外的人袖手旁觀。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-p",
+          "index": "i-p",
+          "sourceIndex": "p",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "p. 跑道的內圈窄窄的，非常擁擠。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-q",
+          "index": "i-q",
+          "sourceIndex": "q",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "q. 在實現目標的人生路上，很多人觀看着，鼓勵着自己。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-i-r",
+          "index": "i-r",
+          "sourceIndex": "r",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "r. 許多人做一樣的事，不論快慢、輸贏、各有各的目標。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 孤獨是指跑道上無可依附，跑步只是與自己競爭，向自己負責（1）：即使跑道內外有不同的人，但真正要打敗或超越的只有自己（1），跑道內的人看似是競爭者，但目標各不相同（1）；跑道外的人不能代替自己完成旅程。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 「孤獨」是指在跑步時自己沒有人可以倚靠（1）。人們會各有自己的目標（1），各自各的去完成。而且，旁觀人最多在你跌倒時好心一扶，但最後跑的也是自己，別人無法替你跑的（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "c. 在跑道上跑步，很多時候是孤身一人（1）。旁觀者無法代替你跑步（1），你仍是孤身一人在拼搏。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "d. 跑步其實是與自己競賽（1）。表面上四周都是人，但沒有能幫你跑一遭，你要自己去跑（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "e. 整個路程都要靠自己的努力和堅持（1），即使有困難，也需要自己站起來，繼續走下去。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "f. 「孤獨」是指在跑道上你沒有任何依靠，要自己一人承受一切（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "g. 雖然有不同的人在旁邉，但每個人的目標和志向都不同（1），可能會相識，最後仍會離開。比喻人生中有不同的際遇，但到最後的只有自己。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "h. 在跑道上只能自己做自己的裁判，大家各跑各的（1）。旁觀者頂多跌倒時扶你一把。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "i. 跑步的過程像人生，沒有人能代替自己完成（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q11-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 跑步的過程像人生，是只屬於自己的。（「屬於」指擁有者，未見無可依附之意）雖然在跑道上有交集，最終還是會分開。",
+          "comment": "（「屬於」指擁有者，未見無可依附之意）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 我們不能找別人代替你做事，說明了工作是要靠自己去完成，沒有人能幫你完成。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 跑步是孤獨一人在跑。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q11-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 我只能自己做自己的裁判，自己為自己計時（1）。但彷彿又不盡然如此，每次赴跑的路上總會遇到一些相識，大家雖是各跑各的，卻又默默地記掛彼此。（說明「繁榮」，屬冗文，-1）（0+1-1）",
+          "comment": "（說明「繁榮」，屬冗文，-1）\n（0+1-1）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "「孤獨」不是只指缺少跑伴，而是有旁人仍不能依附、須自己跑。可舉三項說明，但說明部分最高2分，連含意最高3分。",
+        "原表部分例子只列1–2分品第，未另印總分；本頁依原括註合計並明示。保留原例m的0＋1−1＝0，不把扣分前的1分當最後分數。"
+      ]
+    },
+    "dse2017-q12": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "12. 除了「繁榮中有一種孤獨」外，作者還提及跑道哪些特點？",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：A（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2017-q13": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "13. 本文以「跑道」為題，體悟卻不局限於跑道上。根據文中「跑道」的特點，就你個人對本文的體會，「跑道」可以比喻什麼？試說明你的看法。（4分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確指出「跑道」可比喻什麼：人生歷程／求學過程／其他。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "能綜合跑道的特點，具體說明與所選本體相似之處。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點及答案舉隅：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "跑道的特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比喻人生歷程答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比喻求學過程答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(1)繁榮中有一種孤獨",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 偶爾旁側旋過一個身影，丟下一句「加油」和陌生的背影，我跑得更加帶勁了，原不是孤零零的一個人呀！(第9段)\n• 場外多的是旁觀的人，卻又都是插不上手的，他們頂多跌倒時好心扶你一把，卻不能替代你跑這一遭。我只能自己做自己的裁判，自己為自己計時。但彷彿又不盡然如此，每次赴跑的路上總會遇到一些相識，大家雖是各跑各的，卻又默默地記掛彼此。（第14段）\n• 我慢慢活動出一股「旁若無人」的自在----原來要超越的只是昨天的自己！（第16段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "與人互動：跑道內有競爭者、跑道外有旁觀者，彼此記掛扶持，互相鼓勵加油；但在跑道上跑步卻只是各跑各的，沒人可以代你跑，你只能自己督促自己，與自己競爭，向自己負責。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "人生歷程中你會與許多人相知相交，有人與你競爭，互相競勝爭先，也有人陪你一程，彼此鼓勵扶持；但各人有各人的人生，你只能自己走自己的人生路，砥礪自己進步，為自己的人生負責。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "求學過程中你會遇上許多師友，有的同學會和你競爭成績，互相競勝爭先，也有老師同學會扶你一把，陪你一程；但各人有各人的職份和學習，沒人可以代你學習，你只能自己經歷每個學習階段，砥礪自己進步，為自己的學習負責。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "跑道的特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比喻人生歷程答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比喻求學過程答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(2)內圈和外圈各有不同",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 有時候內圈跑道太擠……我便自動地退到外圈的跑道，何必單走太多腳步踐踏的那一條呢？(內圈跑道)雖然距離較短，地勢也較平坦，可是太多人的結果反而常常害怕被絆倒；其實外圈也很不錯，那又是另外一種怡然自得，我知道我並未退出運動場，我仍保有一定的速度。（第8段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不爭：內圈平坦、路程較短，但多人競爭，容易跌倒；外圈路程較長，但較少人競爭，跑起來有一種怡然自得。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "人生目標反映不同的價值取向，有些目標看似輕鬆易達，但多人競逐，競爭難免較大，易被淘汰；有些目標看似費時難就，乏人問津，但競爭較小。人人一窩蜂追求的目標難免要與人相爭較量，只要辨清個人能力及需要，知所選擇，就可以參與其中，卻享受不爭的自得。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "學生升學出路選擇不少，價值取向各有不同，有些學系看似出路較好，容易平步青雲，例如醫學法律，但人人競逐入讀，競爭難免較大，易被淘汰；有些學系看似出路較窄，難以名成利就，例如理科及工程科，但收生分數較低，較易入學。人人一窩蜂追捧的學系難免要與人相爭較量，只要辨清個人能力及需要，知所選擇，就可以參與其中，卻享受不爭的自得。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(3)不限於畫好的線道，沒有規定的起點和終點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 看準了一個起點，我便兩袖兜着清風跑將起來……（第1段）\n• 其實每個人打算奔赴的里程並不一致，各自的方向又未必相同……（第10段）\n• 跑道並不限於那樣窄窄的一條，也沒有人規定你非得在畫好的線上循規蹈矩地跑。放假時回家在附近找個公園，就着空地我也就跑了起來，甚至自己界定兩個目標就可上路呢！（第15段）\n• 其實沒有人會跟我搶跑道……每個人都有不同的起跑時間，有些人先跑，有些人則先退出跑道……（第16段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "自決：比賽以外，沒有人規定一定要在畫好的線上跑，每個人的體能耐力不同，不必拘執一定要在運動場中跑，只要有空地便可以跑，甚至由自己界定跑道的起點和終點，何時起跑、路程遠近、何時結束，人人都可以不同，不必和人競勝。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "人生的目標不必隨眾隨俗，也不必拘執不變，每個人都可以按自己的能力、興趣選擇人生舞台，決定人生不同階段的努力範疇，自定人生的目標方向，自決何時開展、何時完成人生計劃，按自己的意願，個人的節奏達成人生目標，不必和人比較。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "升學的目標不必隨眾隨俗，服膺於主流價值，也不必拘執不變，每個人都可以按自己的能力、興趣選擇自己的升學路徑，決定不同學習階段的努力範疇，自定求學的目標方向，自決何時開展、何時完成學習計劃，按自己的意願，個人的節奏完成自己的學習規劃，不必和人比較。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，舉述跑道的兩項或以上特點，具體對應地說明跑道與本體相似之處，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，舉述跑道的一項特點，具體對應地說明跑道與本體相似之處，闡述清晰。／",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，舉述跑道的兩項或以上特點，準確說明跑道與本體相似之處，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，舉述跑道的一項特點，準確說明跑道與本體相似之處，闡述一般。／",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，略舉跑道的兩項或以上特點，概略含糊地說明跑道與本體相似之處，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "尚能理解文章主題，略舉跑道的一項或多項特點，概略含糊地說明跑道與本體相似之處，闡述粗疏。／",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "尚能理解文章主題，未能舉出跑道的特點，僅說明本體，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解文意／分析與文本內容有矛盾／列出錯誤的跑道特點／所選本體與跑道並無相似之處／未說明相似之處。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "質量互補。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題不扣冗文分。",
+          "bold": true,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道特點的文本依據（飽滿度）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "跑道與本體相似之處(相似度)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述(清晰度)",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品(4分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，舉述跑道的兩項或以上特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體對應",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品(3分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，舉述跑道的一項特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體對應",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章主題，舉述跑道的兩項或以上特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品(2分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，舉述跑道的一項特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章主題，略舉跑道的兩項或以上特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "概略含糊",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品(1分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能理解文章主題，略舉跑道的一項或多項特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "概略含糊",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "尚能理解文章主題，未能舉出跑道的特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "僅說明本體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷本體是否合理（對應文中提及跑道的特點），確定是否不入品；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷有沒有綜合全文的意識，能否舉述兩項或以上的跑道特點；如僅舉述一項特點，最高只列中上品；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷本體與跑道的相似之處是否具體對應、闡述是否清晰，從而判斷屬上／中／下品。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q13-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "a. 跑道可以比喻追求人生目標的過程。在定立人生目標時，我們必須考慮自己的能力、興趣和客觀條件，不能隨波逐流，處處與人比較。而在追求目標的過程中，我們必須靠個人的堅持、沉着去面對挫折和困難，即使朋友和家人給予你無限的支持和鼓勵，但他們不能代替你去完成。正如跑道一樣，起點、終點和路線是因人而異；而且跑道特點是繁榮中有一種孤獨，周遭參與者和旁觀者眾，但他們只能支持你，卻不能代替你跑。",
+              "comment": "• 舉述特點(1)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "b. 跑道可以比喻人生。跑道看似熱鬧，有跑步者和你競奔，有旁觀者替你打氣，但你只能自己跑自己的，沒人可以代替你跑，正如人生路上，旁人只能陪你一程，卻不能代你過你的人生。而你的人生也只能由你去決定，按個人能力條件決定人生的目標、努力的方向，正如跑者按自己的體力選擇在哪裏跑、往哪裏跑，自己決定跑道的起點和終點。",
+              "comment": "• 舉述特點(1)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "c. 跑道好像求職。跑道內圈地勢平坦、路程較短，但跑的人多，容易絆倒，退到外圈反而跑得自在。求職若能避開激烈的競爭，自然較為輕鬆容易，有些職業看似理想安穩，例如薪優糧準的公務員職位，但人人競逐入職，競爭難免較大，易被淘汰；有些職業看似耗費時日才能有成，例如科研工作，但求職競爭較小，容易入職，做得自在。此外，人可按個人體力選擇適合的跑道，自定起點和終點，求職也要按個人能力條件選擇適合的工作。",
+              "comment": "• 舉述特點(2)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "d. 跑道就像追求愛人，跑道上既有競跑者激勵你，跑道外又有旁觀者為你打氣，但你只能自己跑自己的，按個人體力選擇適合的跑道，決定路程的長短，人太擠、競爭大就不要跑內圈，退到外圈跑，人少反而跑得自在。追求異性也一樣，愛情路上難免遇上對手，又有旁觀者為你加油，但你只能親身追求，不能假手於人。人要有自知之明，按自己的條件來選擇匹配的對象，齊大非偶，追求太多人爭的對象自然容易失敗，退而求其次，反而樂得輕鬆自在。",
+              "comment": "• 舉述特點(1)、(2)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q13-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "e. 跑道可以比喻人生目標。在定立人生目標時，我們必須考慮自己的能力、興趣和客觀條件，不能隨波逐流，處處與人比較。正如跑道一樣，不必一定要跑畫好的跑道，起點、終點和路線可以因人而異，跑適合自己的路程。",
+              "comment": "• 舉述特點(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "f. 跑道比喻求學。你可以按體力決定起點和終點，沒人規定你一定要在畫好的線上跑，你也可以選擇在內圈與人較勁衝刺，也可以選擇在外圈自在地慢跑；求學路上你可以決定升學路徑，選甚麼科、讀甚麼系，你可以努力求學爭第一，也可以不爭第一，享受學習的樂趣。",
+              "comment": "• 舉述特點(2)、(3)\n• 相似之處合理準確\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "g. 跑道可以比喻人生。跑道有跑步者，也有旁觀者，大家只能精神上支持你，沒人可以代你跑，你可以按體力決定起點和終點，不必跑畫定的線道；人生路上，你只能自己過你的人生，沒人能代你過你的人生，但你可按個人能力決定人生目標，不必跟隨社會的主流價值。",
+              "comment": "• 舉述特點(1)、(3)\n• 相似之處合理準確\n• 特點(1)闡述一般、特點(3)闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "h. 跑步能比喻人生，在人生路上我們總會有不同的支持和幫助，例如在遇到挫折時，會有家人、老師「扶我們一把」，但他們卻不能替我們「跑這一遭」，為我們過我們的人生，替我們面對種種傷害，所以我們只能咬緊牙關面對，無論自己的目標「圈數」有多麼遙不可及，都要不斷為自己打氣。",
+              "comment": "• 舉述特點(1)，特點與本體混為一談，相似之處合理準確\n• 闡述清晰",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "i. 跑道可以比喻人生。你可以按體力決定起點和終點，不必跑畫定的線道，正如你可以自己決定人生目標，不必跟從別人。",
+              "comment": "• 舉述特點(3)\n• 相似之處合理準確\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "j. 跑道可比喻職場路。跑道的特點之一是每人都有不同起跑時間，有人先退出，有人後加入。這有如職場有人入職，卻有相識一會的人先退休或轉職。跑手在跑道外圈跑得更怡然自得，在職場上不和別人爭鋒、勾心，便能享受工作的樂趣。",
+              "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q13-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "k. 跑道可以比喻人生的道路。跑道沒有固定的起點和終點，就如人生目標人人不同；跑道要選少人競爭的外圈才跑得自在，就如人生要避免和人競爭，才能活得自在。",
+              "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "l. 跑道可以比喻求學。跑道有跑步者，也有旁觀者，求學路上也有很多人，你可以按體力決定起點和終點，不必跑畫定的線道；你可以按個人能力及興趣決定讀甚麼學科，不必理會別人。",
+              "comment": "• 舉述特點(3)\n• 相似之處合理準確\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "m. 跑道可以比喻就業。有些職業出路平坦、路程較短，但多人競爭，容易跌倒。但沒有人規定一定要在畫好的線上跑，我們可按自己的意願，選較少人競爭的出路，跑起來有一種怡然自得。",
+              "comment": "• 略舉特點(2)、(3)，特點與本體混為一談，相似之處概略含糊\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "n. 跑道內圈太多人跑，容易絆倒，工作太多人爭就容易失敗；跑道沒有固定的起點和終點，人生也不一定要成功。",
+              "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述粗疏",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "o. 跑道可比喻人生的道路，在跑道上，有很多跑步的人，可以超越自己，就像與他人競奔，但其實真正是要挑戰和超越昨天的自己。在人生的道路，自己或會跟身邊的人比較，最後真正要超越的是自己，最需要跟自己比較。（雖未回應跑道的特點，但未有誤解文意，且闡述一般。）",
+              "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "p. 跑道上有很多人和你競跑，別人超越你也要沉着平和地專注自己的步伐，要安於自己的速度，摒卻競奔的意念；正如工作也不要受人影響，別人升職你也要沉得住氣，專注自己的工作，安於自己的職位，不要和人作無謂的比較。",
+              "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "q. 跑道如人生，我們要按個人能力條件來選定人生目標，不要盲從隨眾。",
+              "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q13-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "r. 跑步能比喻人生，在人生路上遇到跌倒時，會有家人、老師好心扶我們一把，但他們卻不能替我們跑這一遭。",
+              "comment": "• 略舉特點(1)，特點與本體混為一談，相似之處概略含糊\n• 闡述粗疏",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-s",
+              "index": "answer-s",
+              "sourceIndex": "s",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "s. 跑道如中學階段，頭一圈最興致勃勃，但要堅持跑下去就不易，最後一圈更是最大的考驗，容易在接近終點時跌倒。升中之時最有興趣，但程度越深越難堅持，畢業考試是最大的難關，容易在考試時失手。",
+              "comment": "• 未舉出跑道的特點\n• 比附不合理",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-t",
+              "index": "answer-t",
+              "sourceIndex": "t",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "t. 可比喻人生，人生中有人追逐名利金錢，有人像作者般看得開，追求理想目標，不會隨波逐流，堅持個人清高的人格。",
+              "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 錯誤理解文意",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-u",
+              "index": "answer-u",
+              "sourceIndex": "u",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "u. 跑道如人生，跑道內圈外圈各有不同，不必只跑畫好的線道，可以自己決定起點和終點。",
+              "comment": "• 略舉跑道特點(3)\n• 列出本體，卻未指出相似之處",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-v",
+              "index": "answer-v",
+              "sourceIndex": "v",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "v. 比喻人生，跑道沒有固定的起點和終點，人人可以選擇自己的跑道，正如人也不會預知自己何時出生和死亡，人生無常，每一個人的人生都是獨特的，沒有人會完全相同。",
+              "comment": "• 比附不合理",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-w",
+              "index": "answer-w",
+              "sourceIndex": "w",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "w. 跑道是四百公尺的橢圓周一色沉穩的黑褐，委婉地鋪設眼前，就像我們的人生單調乏味，機械地周而復始，我們也只能委屈地接受。",
+              "comment": "• 錯誤理解文章主題",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-x",
+              "index": "answer-x",
+              "sourceIndex": "x",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "x. 跑道可比喻人生，跑道有內圈也有外圈，內圈多人跑容易跌倒，外圈就跑得怡然自得，跑道沒有規定的起點和終點，不一定要跑馬拉松，輕輕鬆鬆跑一百尺就可以了，人生但求輕輕鬆鬆，何必捨易取難，和人競爭，讀書不一定要考第一，升大學，但求畢業就可以了。",
+              "comment": "• 比附不合理",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q13-answer-y",
+              "index": "answer-y",
+              "sourceIndex": "y",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "y. 跑道可比喻人生，每個人都會有不同的起跑點，即使一刻的落後，也不能夠代表失敗，只要你繼續保持跑步，終有一日能夠比別人跑到更遠的終點，終點從來都不一樣，正如人生一樣，不到最後也沒有勝負的。",
+              "comment": "• 略舉特點(3)\n• 分析與文本內容有矛盾",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q13-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "a. 跑道可以比喻追求人生目標的過程。在定立人生目標時，我們必須考慮自己的能力、興趣和客觀條件，不能隨波逐流，處處與人比較。而在追求目標的過程中，我們必須靠個人的堅持、沉着去面對挫折和困難，即使朋友和家人給予你無限的支持和鼓勵，但他們不能代替你去完成。正如跑道一樣，起點、終點和路線是因人而異；而且跑道特點是繁榮中有一種孤獨，周遭參與者和旁觀者眾，但他們只能支持你，卻不能代替你跑。",
+          "comment": "• 舉述特點(1)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "b. 跑道可以比喻人生。跑道看似熱鬧，有跑步者和你競奔，有旁觀者替你打氣，但你只能自己跑自己的，沒人可以代替你跑，正如人生路上，旁人只能陪你一程，卻不能代你過你的人生。而你的人生也只能由你去決定，按個人能力條件決定人生的目標、努力的方向，正如跑者按自己的體力選擇在哪裏跑、往哪裏跑，自己決定跑道的起點和終點。",
+          "comment": "• 舉述特點(1)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "c. 跑道好像求職。跑道內圈地勢平坦、路程較短，但跑的人多，容易絆倒，退到外圈反而跑得自在。求職若能避開激烈的競爭，自然較為輕鬆容易，有些職業看似理想安穩，例如薪優糧準的公務員職位，但人人競逐入職，競爭難免較大，易被淘汰；有些職業看似耗費時日才能有成，例如科研工作，但求職競爭較小，容易入職，做得自在。此外，人可按個人體力選擇適合的跑道，自定起點和終點，求職也要按個人能力條件選擇適合的工作。",
+          "comment": "• 舉述特點(2)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "d. 跑道就像追求愛人，跑道上既有競跑者激勵你，跑道外又有旁觀者為你打氣，但你只能自己跑自己的，按個人體力選擇適合的跑道，決定路程的長短，人太擠、競爭大就不要跑內圈，退到外圈跑，人少反而跑得自在。追求異性也一樣，愛情路上難免遇上對手，又有旁觀者為你加油，但你只能親身追求，不能假手於人。人要有自知之明，按自己的條件來選擇匹配的對象，齊大非偶，追求太多人爭的對象自然容易失敗，退而求其次，反而樂得輕鬆自在。",
+          "comment": "• 舉述特點(1)、(2)、(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "e. 跑道可以比喻人生目標。在定立人生目標時，我們必須考慮自己的能力、興趣和客觀條件，不能隨波逐流，處處與人比較。正如跑道一樣，不必一定要跑畫好的跑道，起點、終點和路線可以因人而異，跑適合自己的路程。",
+          "comment": "• 舉述特點(3)\n• 相似之處合理，具體對應\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "f. 跑道比喻求學。你可以按體力決定起點和終點，沒人規定你一定要在畫好的線上跑，你也可以選擇在內圈與人較勁衝刺，也可以選擇在外圈自在地慢跑；求學路上你可以決定升學路徑，選甚麼科、讀甚麼系，你可以努力求學爭第一，也可以不爭第一，享受學習的樂趣。",
+          "comment": "• 舉述特點(2)、(3)\n• 相似之處合理準確\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "g. 跑道可以比喻人生。跑道有跑步者，也有旁觀者，大家只能精神上支持你，沒人可以代你跑，你可以按體力決定起點和終點，不必跑畫定的線道；人生路上，你只能自己過你的人生，沒人能代你過你的人生，但你可按個人能力決定人生目標，不必跟隨社會的主流價值。",
+          "comment": "• 舉述特點(1)、(3)\n• 相似之處合理準確\n• 特點(1)闡述一般、特點(3)闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "h. 跑步能比喻人生，在人生路上我們總會有不同的支持和幫助，例如在遇到挫折時，會有家人、老師「扶我們一把」，但他們卻不能替我們「跑這一遭」，為我們過我們的人生，替我們面對種種傷害，所以我們只能咬緊牙關面對，無論自己的目標「圈數」有多麼遙不可及，都要不斷為自己打氣。",
+          "comment": "• 舉述特點(1)，特點與本體混為一談，相似之處合理準確\n• 闡述清晰",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "i. 跑道可以比喻人生。你可以按體力決定起點和終點，不必跑畫定的線道，正如你可以自己決定人生目標，不必跟從別人。",
+          "comment": "• 舉述特點(3)\n• 相似之處合理準確\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "j. 跑道可比喻職場路。跑道的特點之一是每人都有不同起跑時間，有人先退出，有人後加入。這有如職場有人入職，卻有相識一會的人先退休或轉職。跑手在跑道外圈跑得更怡然自得，在職場上不和別人爭鋒、勾心，便能享受工作的樂趣。",
+          "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "k. 跑道可以比喻人生的道路。跑道沒有固定的起點和終點，就如人生目標人人不同；跑道要選少人競爭的外圈才跑得自在，就如人生要避免和人競爭，才能活得自在。",
+          "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "l. 跑道可以比喻求學。跑道有跑步者，也有旁觀者，求學路上也有很多人，你可以按體力決定起點和終點，不必跑畫定的線道；你可以按個人能力及興趣決定讀甚麼學科，不必理會別人。",
+          "comment": "• 舉述特點(3)\n• 相似之處合理準確\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "m. 跑道可以比喻就業。有些職業出路平坦、路程較短，但多人競爭，容易跌倒。但沒有人規定一定要在畫好的線上跑，我們可按自己的意願，選較少人競爭的出路，跑起來有一種怡然自得。",
+          "comment": "• 略舉特點(2)、(3)，特點與本體混為一談，相似之處概略含糊\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "n. 跑道內圈太多人跑，容易絆倒，工作太多人爭就容易失敗；跑道沒有固定的起點和終點，人生也不一定要成功。",
+          "comment": "• 略舉特點(2)、(3)\n• 概略說出相似之處\n• 闡述粗疏",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "o. 跑道可比喻人生的道路，在跑道上，有很多跑步的人，可以超越自己，就像與他人競奔，但其實真正是要挑戰和超越昨天的自己。在人生的道路，自己或會跟身邊的人比較，最後真正要超越的是自己，最需要跟自己比較。（雖未回應跑道的特點，但未有誤解文意，且闡述一般。）",
+          "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "p. 跑道上有很多人和你競跑，別人超越你也要沉着平和地專注自己的步伐，要安於自己的速度，摒卻競奔的意念；正如工作也不要受人影響，別人升職你也要沉得住氣，專注自己的工作，安於自己的職位，不要和人作無謂的比較。",
+          "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "q. 跑道如人生，我們要按個人能力條件來選定人生目標，不要盲從隨眾。",
+          "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 闡述一般",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "r. 跑步能比喻人生，在人生路上遇到跌倒時，會有家人、老師好心扶我們一把，但他們卻不能替我們跑這一遭。",
+          "comment": "• 略舉特點(1)，特點與本體混為一談，相似之處概略含糊\n• 闡述粗疏",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-s",
+          "index": "answer-s",
+          "sourceIndex": "s",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "s. 跑道如中學階段，頭一圈最興致勃勃，但要堅持跑下去就不易，最後一圈更是最大的考驗，容易在接近終點時跌倒。升中之時最有興趣，但程度越深越難堅持，畢業考試是最大的難關，容易在考試時失手。",
+          "comment": "• 未舉出跑道的特點\n• 比附不合理",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-t",
+          "index": "answer-t",
+          "sourceIndex": "t",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "t. 可比喻人生，人生中有人追逐名利金錢，有人像作者般看得開，追求理想目標，不會隨波逐流，堅持個人清高的人格。",
+          "comment": "• 未舉出跑道的特點\n• 僅說明本體\n• 錯誤理解文意",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-u",
+          "index": "answer-u",
+          "sourceIndex": "u",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "u. 跑道如人生，跑道內圈外圈各有不同，不必只跑畫好的線道，可以自己決定起點和終點。",
+          "comment": "• 略舉跑道特點(3)\n• 列出本體，卻未指出相似之處",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-v",
+          "index": "answer-v",
+          "sourceIndex": "v",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "v. 比喻人生，跑道沒有固定的起點和終點，人人可以選擇自己的跑道，正如人也不會預知自己何時出生和死亡，人生無常，每一個人的人生都是獨特的，沒有人會完全相同。",
+          "comment": "• 比附不合理",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-w",
+          "index": "answer-w",
+          "sourceIndex": "w",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "w. 跑道是四百公尺的橢圓周一色沉穩的黑褐，委婉地鋪設眼前，就像我們的人生單調乏味，機械地周而復始，我們也只能委屈地接受。",
+          "comment": "• 錯誤理解文章主題",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-x",
+          "index": "answer-x",
+          "sourceIndex": "x",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "x. 跑道可比喻人生，跑道有內圈也有外圈，內圈多人跑容易跌倒，外圈就跑得怡然自得，跑道沒有規定的起點和終點，不一定要跑馬拉松，輕輕鬆鬆跑一百尺就可以了，人生但求輕輕鬆鬆，何必捨易取難，和人競爭，讀書不一定要考第一，升大學，但求畢業就可以了。",
+          "comment": "• 比附不合理",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q13-answer-y",
+          "index": "answer-y",
+          "sourceIndex": "y",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "y. 跑道可比喻人生，每個人都會有不同的起跑點，即使一刻的落後，也不能夠代表失敗，只要你繼續保持跑步，終有一日能夠比別人跑到更遠的終點，終點從來都不一樣，正如人生一樣，不到最後也沒有勝負的。",
+          "comment": "• 略舉特點(3)\n• 分析與文本內容有矛盾",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "本題不扣冗文分。第11題(ii)m的冗文扣分不能搬到本題；但錯誤理解、與文本矛盾或比附不合理仍可判0分。",
+        "必須把跑道的特點與本體相似之處說清楚；列兩項不代表必4分，一項具體清晰可3分。只說自我超越等道理而未對應原稿的跑道特點，原例可只1分。",
+        "第11–12頁原參考表及c原例借學系、職業作比喻，屬2017原稿情境，不是現今升學或就業資料，不能用來判斷現時學科出路或競爭程度。",
+        "d例以追求愛人作本體，原稿按比喻結構與對應說明給4分；原分數不代表認同將感情視為競逐或退而求其次的價值判斷。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2017-q11": {
+      "focus": "兩部分各3分：含意1分、說明最多2分。先解實際跑道內外的情況；第13題才延伸本體比喻，不可把人生議論代替本題文意。",
+      "answer": "(i)繁榮指跑道內外人多、熱鬧：跑道上有競爭者一起跑、互相爭勝又彼此記掛鼓勵；跑道外有遊人和旁觀者，會在困難時扶持跑者。\n(ii)孤獨指跑道上無可依附、要獨自面對：旁人不能代跑，各人目標不同，而真正要打敗或超越的是自己。三項說明中取兩項即可。",
+      "examples": {
+        "i-a": {
+          "strength": "含意、內外兩類人物及其互動齊全。",
+          "judgement": "人多熱鬧1分，跑道內競爭記掛1分，場外扶持1分，原滿分3分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-b": {
+          "strength": "熱鬧含意、共同前進競爭及場外扶持助威都有交代。",
+          "judgement": "含意及兩項說明原各1分，合共3分；不是只列人名或活動。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-c": {
+          "strength": "場內外人多與跌倒扶持、默默記掛兩項相配。",
+          "judgement": "原括註三個1分共3分；具體互動補足對繁榮的說明。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-d": {
+          "strength": "指出相識跑者彼此記掛及打氣的互動。",
+          "judgement": "只有跑道內互相鼓勵這項說明，原1分；未概括熱鬧及場外扶持。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-e": {
+          "strength": "嘗試以不同跑者及鼓勵扶持說明。",
+          "judgement": "原只標1分：內外人物與互動混在跑道上，沒有分清兩項說明，也未明確點出人多熱鬧的含意。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-f": {
+          "strength": "列出跑道及旁邊多樣的人。",
+          "judgement": "列舉遊客、幼兒、田徑隊等能點出人多，原1分；沒有進一步交代競爭鼓勵或場外扶持。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-g": {
+          "strength": "明說運動場人多，並舉出給別人鼓勵。",
+          "judgement": "人多含意1分，鼓勵的說明1分，共2分；欠另一項具體互動。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-h": {
+          "strength": "用來往熱鬧及場內外眾人概括含意。",
+          "judgement": "含意原1分；雖列歡呼等人物活動，未完成內外兩項具體說明，不能以列多種人加分。原例提「裁判」，本文未交代正式賽事裁判，不宜照此補寫情節。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-i": {
+          "strength": "內外多人活動、十分熱鬧說出含意。",
+          "judgement": "原1分；活動仍籠統，欠互相爭勝記掛及困難時扶持的說明。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-j": {
+          "strength": "支持鼓勵與受傷遇難時幫助有具體內容。",
+          "judgement": "原兩處各標1分，合共2分；保留原判，不因只有支持二字自行補至滿分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-k": {
+          "strength": "跑道內很多人、場外很多旁觀者交代人多。",
+          "judgement": "只是繁榮含意的1分，沒有說人物之間如何競爭鼓勵或扶持。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-l": {
+          "strength": "場外很多旁觀者能點出人多的方向。",
+          "judgement": "原列1分；未進一步說跑道內外的互動，不足滿分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-m": {
+          "strength": "有區分跑手及場外的人，卻只說不只作者一人。",
+          "judgement": "原列0分，未準確概括很多人、熱鬧，也未具體說明互動；不能把提到其他人便一律當1分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-n": {
+          "strength": "提到旁觀者支持打氣，但表述過於簡略。",
+          "judgement": "只寫打氣的動力，沒有準確交代熱鬧含意或具體人物互動，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-o": {
+          "strength": "有提場外旁觀者，但把他們說成袖手旁觀。",
+          "judgement": "本文還寫跌倒扶持、默默記掛，不能把旁觀者概括為袖手旁觀，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-p": {
+          "strength": "描述內圈狹窄擁擠，卻未解繁榮的全文含意。",
+          "judgement": "把繁榮收窄成跑道內圈擠迫，欠內外人多熱鬧與互動，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-q": {
+          "strength": "嘗試用人生路上的鼓勵解釋。",
+          "judgement": "本題要求實際跑道的含意與全文所見，直接轉作人生比喻，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "i-r": {
+          "strength": "提很多人及各自目標，卻未對準繁榮。",
+          "judgement": "各人目標與不論輸贏偏向其他體悟，沒有準確說熱鬧與互動，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-a": {
+          "strength": "無可依附的含意與超越自己、各人目標不同兩項都準確。",
+          "judgement": "含意1分，說明任兩項共2分，原滿分3分；末句不能代跑不再另加分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-b": {
+          "strength": "不能倚靠、各自目標及旁人不能代跑三點完整。",
+          "judgement": "含意及兩項說明各1分，原3分；跌倒一扶不等於能替代完成。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-c": {
+          "strength": "孤身拼搏配合旁觀者不能代跑，已說明獨自承擔。",
+          "judgement": "原兩處各1分共2分；比只寫孤身一人的l例具體，仍欠第二項說明。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-d": {
+          "strength": "與自己競賽及沒人能幫跑一遭兩項有交代。",
+          "judgement": "原括註共2分；尚欠完整含意或另一項補充，按原合計保留。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-e": {
+          "strength": "靠自己的努力堅持說出獨自承擔的意思。",
+          "judgement": "原1分；沒有分別說明目標不同、不能代跑或超越自己等兩項全文依據。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-f": {
+          "strength": "直接解釋跑道上沒有依靠、要自己承受。",
+          "judgement": "含意準確原1分；未舉具體說明，不能單靠重複自己一人加分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-g": {
+          "strength": "各人目標志向不同符合一項說明。",
+          "judgement": "原只在目標不同標1分；相識離開及人生際遇未補足跑道上無可依附的含意與其他說明。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-h": {
+          "strength": "自己做裁判、各跑各的，觸及獨自負責。",
+          "judgement": "原1分；旁觀者跌倒扶持尚未指出不能代跑，不另給第二項說明分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-i": {
+          "strength": "雖引人生，仍說沒人能代自己完成。",
+          "judgement": "原可給不能代跑這項1分；不是完整含意加兩項說明，未足3分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-j": {
+          "strength": "想以只屬於自己解釋，但詞義方向不準。",
+          "judgement": "原註屬於只指擁有者，未見無可依附；相交後分開亦不足，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-k": {
+          "strength": "知道事情要靠自己，但只談一般工作。",
+          "judgement": "沒有解釋跑道上的含意及人物關係，直接泛談工作，原0分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-l": {
+          "strength": "只描述一個人在跑，未解有旁人仍無可依附。",
+          "judgement": "原列0分；孤獨在本文是獨自承擔，不是字面沒有跑伴。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        },
+        "ii-m": {
+          "strength": "自己做裁判計時本可取得一項說明分。",
+          "judgement": "後段默默記掛是在說繁榮，原註冗文扣1，0＋1−1＝0分；不能忽略原扣分仍列1分。",
+          "improve": "先用一句解釋繁榮或孤獨在跑道上的意思，再分別交代兩項人物互動或不能依附的情況；勿把本題直接轉作人生比喻，也不要只列人物、孤身或空泛感受。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "「孤獨」不是只指缺少跑伴，而是有旁人仍不能依附、須自己跑。可舉三項說明，但說明部分最高2分，連含意最高3分。",
+        "原表部分例子只列1–2分品第，未另印總分；本頁依原括註合計並明示。保留原例m的0＋1−1＝0，不把扣分前的1分當最後分數。",
+        "(i)m只說不只作者一人、還有其他人，原列0分；k明說內外很多人則1分。須看表述是否準確點明人多熱鬧，不宜只找有無「跑手」二字。",
+        "(ii)i雖提人生，仍就沒有人能代自己完成得到1分；k全轉到工作靠自己，原0分。不要把本題直接改成自由比喻題。"
+      ]
+    },
+    "dse2017-q12": {
+      "focus": "核對跑道可以自定起終點、起跑時間及內圈距離地勢；不把內外人數差異誤作景致截然不同。",
+      "answer": "A：（1）、（3）。",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "第15、16段可自定起終點及起跑時間，第8段說內圈距離較短、地勢較平坦，(1)、(3)都有據。",
+          "B": "第15段說除比賽外不用限於畫好的線；全文也未說跑道內外景致截然不同，兩項都不能成立。",
+          "C": "(1)有據，但(2)與不用限於畫線相反，(4)原文沒有；不能因一項正確就接受整組。",
+          "D": "(1)、(3)正確，(4)沒有文本支持；內外人數和用途的差別不等於景致截然不同。"
+        }
+      },
+      "notices": [
+        "客觀答案A按2017「選擇及判斷題」原PDF第1頁核對；逐選項分析由編者撰寫。"
+      ]
+    },
+    "dse2017-q13": {
+      "focus": "先選合理本體，再以文中跑道特點逐項對應。4分須兩項或以上特點、具體清晰；一項特點最多3分。本題不扣冗文分，仍須排除誤解、矛盾及不合理比附。",
+      "answer": "可比喻人生歷程：跑道內外有人相伴鼓勵，但不能替自己跑，正如人生有親友扶持，仍須自己承擔；跑道可按體力自定起終點與路線，正如人生可按能力興趣自定目標方向，不必盲目與人比較。",
+      "examples": {
+        "answer-a": {
+          "strength": "把自定路線與無人代跑兩項對應人生目標。",
+          "judgement": "特點(1)、(3)與人生的自定目標、親自承擔具體相應，原4分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-b": {
+          "strength": "熱鬧而須自己跑及自定起終點都對應人生。",
+          "judgement": "兩項特點各有清楚的本體對照，說明具體，原4分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-c": {
+          "strength": "內外圈競爭差異及按體力選路，對應求職。",
+          "judgement": "原按特點(2)、(3)具體對應列4分；職業競爭的例子屬當年原稿情境，不能當現時求職事實。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-d": {
+          "strength": "與人互動、內外圈不同、自決路線三項對應追求愛人。",
+          "judgement": "原評相似合理具體、闡述清晰4分；認可的是比喻分析結構，並非對其感情觀作推薦。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-e": {
+          "strength": "自定起終點與按能力興趣定人生目標對應具體。",
+          "judgement": "只用特點(3)，但具體清晰，原3分；一項特點並非最多2分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-f": {
+          "strength": "自決線路與內外圈的選擇對應求學路徑及學習取態。",
+          "judgement": "原評兩項特點合理準確、清晰，具體度未達4分標準，原3分；不能只數特點個數。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-g": {
+          "strength": "無人代跑及自定路線對應人生承擔與選擇。",
+          "judgement": "特點(1)說明一般，(3)較清晰，按質量互補原3分，未因兩項便給4分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-h": {
+          "strength": "親友扶持但不能替自己面對人生，與跑道互動相關。",
+          "judgement": "原評特點(1)與本體混談，但相似合理、闡述清晰，原3分；須改善兩邊界線。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-i": {
+          "strength": "用自定起終點連到自定人生目標，對應方向準確。",
+          "judgement": "只有特點(3)，說明一般而未具體展開，原2分；與e同一特點但質量有別。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-j": {
+          "strength": "先後加入退出及外圈自在對應入職退休與不爭。",
+          "judgement": "略舉特點(2)、(3)，但只概略說相似，原2分，不能以提到兩項升至4分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-k": {
+          "strength": "起終點及內外圈差異，嘗試連到人生目標與競爭。",
+          "judgement": "兩項對應概略，沒有具體說明按能力選路等，原2分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-l": {
+          "strength": "依能力興趣選學科能回應自決路線。",
+          "judgement": "開頭雖提跑者旁觀者，未解其與求學的相似；原實只評特點(3)、說明一般，2分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-m": {
+          "strength": "就業本體與內外圈、畫線選擇有初步聯繫。",
+          "judgement": "原評特點與本體混談、相似含糊，闡述一般2分，須分清跑道本身與就業情況。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-n": {
+          "strength": "提內圈人多易倒及沒有固定起終點兩項。",
+          "judgement": "工作競爭、人生不一定成功的對應粗疏，原1分；後一句並未說清可自定目標的相似。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-o": {
+          "strength": "能掌握超越自己的道理，未誤解文意。",
+          "judgement": "原註未回應跑道特點、僅說本體，說明一般1分；不能把主題正確直接當完整比喻。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-p": {
+          "strength": "工作中沉着專注、不作無謂比較，方向相關。",
+          "judgement": "原評未舉題目要求的跑道特點，只有本體議論，原1分；寫很多跑步動作不等於特點對應。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-q": {
+          "strength": "按能力選人生目標、不盲從是合理取態。",
+          "judgement": "只說本體，未舉跑道特點及解釋相似，原列1分；完整句子仍缺比喻論證。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-r": {
+          "strength": "親友扶持不能代跑，略見互動而獨自承擔的方向。",
+          "judgement": "特點(1)與本體混談、相似含糊、闡述粗疏，原1分；與h的清晰說明不同。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-s": {
+          "strength": "把跑圈分段套在升中畢業，嘗試作對應。",
+          "judgement": "原評未舉跑道特點、比附不合理，0分；跑步歷程不等於本題指定跑道特點。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-t": {
+          "strength": "以人生理想清高作議論，但未對應跑道。",
+          "judgement": "原評未舉特點、只說本體且誤解文意，0分；不能把作者提升為追求清高人格。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-u": {
+          "strength": "列人生本體與內外圈、自定起終點等特點。",
+          "judgement": "只有列名與列特點，沒有說明人生哪方面相似，原0分，不能因有多個關鍵詞而加分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-v": {
+          "strength": "把自定起終點拿來比出生與死亡。",
+          "judgement": "跑道起終點可以自主選擇，出生死亡卻不能如此自決，相似關係不成立，原0分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-w": {
+          "strength": "以跑道顏色形狀聯想到單調人生。",
+          "judgement": "把主題解成只能委屈接受機械人生，與自在、自決、超越勝敗相反，原0分。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-x": {
+          "strength": "雖提內外圈及自定目標，卻推成捨難取易。",
+          "judgement": "原評比附不合理0分；文中按自身能力自決不等於只求輕鬆、畢業即可的退縮。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        },
+        "answer-y": {
+          "strength": "有提不同起跑點，卻仍以最後勝負衡量。",
+          "judgement": "最後跑得比別人遠、到最後才分勝負，與不必爭勝的文本核心矛盾，原0分，不是另扣冗文。",
+          "improve": "先把跑道本身的特點說清楚，再逐項說本體相似的情況；優先選兩項作具體對照，不把比喻變成只談人生道理，也不把自主選擇曲解成逃避努力或最後爭勝。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "本題不扣冗文分。第11題(ii)m的冗文扣分不能搬到本題；但錯誤理解、與文本矛盾或比附不合理仍可判0分。",
+        "必須把跑道的特點與本體相似之處說清楚；列兩項不代表必4分，一項具體清晰可3分。只說自我超越等道理而未對應原稿的跑道特點，原例可只1分。",
+        "第11–12頁原參考表及c原例借學系、職業作比喻，屬2017原稿情境，不是現今升學或就業資料，不能用來判斷現時學科出路或競爭程度。",
+        "d例以追求愛人作本體，原稿按比喻結構與對應說明給4分；原分數不代表認同將感情視為競逐或退而求其次的價值判斷。"
+      ]
+    }
+  },
+  "verification": {
+    "nativeTextAndVisualPages": {
+      "mark1.pdf": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "objective.pdf": [
+        1
+      ]
+    },
+    "sourceHashes": {
+      "mark1.pdf": "6e6807dd5682b2988150ed4697e3fed722687b4a61fd780c3c9c4ef1a754a4f2",
+      "objective.pdf": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67"
+    },
+    "excluded": "獨立考生樣本、原頁圖片；第14–21題文言尚待本輪完整答案頁。",
+    "scope": "完成第一篇〈跑道〉第1–13題57分；全文言第14–21題33分待整理。"
+  }
+}
