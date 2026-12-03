@@ -3,7 +3,7 @@
   "wordAvailable": false,
   "year": 2014,
   "verifiedAt": "2026-12-04",
-  "scope": "第1–12題白話文12題54分已完整整理；第13–20題文言8題32分待整理",
+  "scope": "第1–16題16題72分已完整整理（白話文12題54分、文言已收4題18分）；第17–20題文言4題14分待整理",
   "status": "partial",
   "completedQuestions": [
     1,
@@ -17,13 +17,13 @@
     9,
     10,
     11,
-    12
-  ],
-  "pendingQuestions": [
+    12,
     13,
     14,
     15,
-    16,
+    16
+  ],
+  "pendingQuestions": [
     17,
     18,
     19,
@@ -53,6 +53,12 @@
       "driveId": "1EJUwCrs05i5d5LpqkpYtwClT0MbYzdkU",
       "title": "第二組參考答案增補",
       "sha256": "c6a2bb97a097a051001eec9bead7d0e7ed4ab52323cbbd3a0a151586b8236766"
+    },
+    {
+      "file": "mark3.pdf",
+      "driveId": "14z33awuu4SfG1L4jztFra_h1TCK6w4bc",
+      "title": "第三組評卷參考（檔案未印修訂日期）",
+      "sha256": "f36ae1301aab79ff0790fe5dd34a85056780b3f609254b953ca29729d049fc68"
     }
   ],
   "questions": {
@@ -11188,6 +11194,3989 @@
         "原稿第17頁最後四格共用「錯誤理解第九味」評語，已完整配回並記錄來源；原字如「體諒到」均保留。",
         "第10題B／D等選項的判斷只針對該題引文；主次互補、均衡中庸不能直接移作本題所問第九味的結論。"
       ]
+    },
+    "dse2014-q13": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（第13、14題另有錯別字扣分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13、14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "13. 試解釋以下文句中的粗體字，並把答案寫在橫線上。（10分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下每道分題，答對給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生答多於一個答案，而答案包含正確及錯誤答案，給0分；若答案不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個錯字扣1分，每道分題最多只扣一個錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "題號",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "① 與",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "嗎",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "歟／語氣助詞",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "② 使",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "假使／假如／假若／如果／倘若／若果",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "若是／如若",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "即使／若使／命令／使用／縱使",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "③ 安",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "怎會／怎麼（會）／哪裡（會）／哪（會）／豈會／為什麼（會）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "豈",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "怎敢／怎樣／怎有／如何",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "④ 醜",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "羞恥／羞愧／恥辱",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤／缺失／問題",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "醜態／不足／不當／惡行／失禮／醜陋／慚愧／缺點／損失",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "⑤ 爾",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "你／顏淵／顏回",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "閣下",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "我／國家",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-i-word-1",
+              "index": "i-word-1",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "嗎",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-word-2",
+              "index": "i-word-2",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "歟",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-word-3",
+              "index": "i-word-3",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "語氣助詞",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-4",
+              "index": "ii-word-4",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "假使",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-5",
+              "index": "ii-word-5",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "假如",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-6",
+              "index": "ii-word-6",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "假若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-7",
+              "index": "ii-word-7",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "如果",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-8",
+              "index": "ii-word-8",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "倘若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-9",
+              "index": "ii-word-9",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "若果",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-10",
+              "index": "ii-word-10",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "若是",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-11",
+              "index": "ii-word-11",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "如若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-12",
+              "index": "ii-word-12",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "即使",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-13",
+              "index": "ii-word-13",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "若使",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-14",
+              "index": "ii-word-14",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "命令",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-15",
+              "index": "ii-word-15",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "使用",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-word-16",
+              "index": "ii-word-16",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "縱使",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-17",
+              "index": "iii-word-17",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "怎會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-18",
+              "index": "iii-word-18",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "怎麼",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-19",
+              "index": "iii-word-19",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "怎麼會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-20",
+              "index": "iii-word-20",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "哪裡",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-21",
+              "index": "iii-word-21",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "哪裡會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-22",
+              "index": "iii-word-22",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "哪",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-23",
+              "index": "iii-word-23",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "哪會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-24",
+              "index": "iii-word-24",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "豈會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-25",
+              "index": "iii-word-25",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "為什麼",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-26",
+              "index": "iii-word-26",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "為什麼會",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-27",
+              "index": "iii-word-27",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "豈",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-28",
+              "index": "iii-word-28",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "怎敢",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-29",
+              "index": "iii-word-29",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "怎樣",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-30",
+              "index": "iii-word-30",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "怎有",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-word-31",
+              "index": "iii-word-31",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "如何",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-32",
+              "index": "iv-word-32",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "羞恥",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-33",
+              "index": "iv-word-33",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "羞愧",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-34",
+              "index": "iv-word-34",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "恥辱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-35",
+              "index": "iv-word-35",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "錯誤",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-36",
+              "index": "iv-word-36",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "缺失",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-37",
+              "index": "iv-word-37",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "問題",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-38",
+              "index": "iv-word-38",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "醜態",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-39",
+              "index": "iv-word-39",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不足",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-40",
+              "index": "iv-word-40",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不當",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-41",
+              "index": "iv-word-41",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "惡行",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-42",
+              "index": "iv-word-42",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "失禮",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-43",
+              "index": "iv-word-43",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "醜陋",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-44",
+              "index": "iv-word-44",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "慚愧",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-45",
+              "index": "iv-word-45",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "缺點",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-word-46",
+              "index": "iv-word-46",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "損失",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-47",
+              "index": "v-word-47",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "你",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-48",
+              "index": "v-word-48",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "顏淵",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-49",
+              "index": "v-word-49",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "顏回",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-50",
+              "index": "v-word-50",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "閣下",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-51",
+              "index": "v-word-51",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "我",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-word-52",
+              "index": "v-word-52",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "國家",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q13-i-word-1",
+          "index": "i-word-1",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "嗎",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-word-2",
+          "index": "i-word-2",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "歟",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-word-3",
+          "index": "i-word-3",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "語氣助詞",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-4",
+          "index": "ii-word-4",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "假使",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-5",
+          "index": "ii-word-5",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "假如",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-6",
+          "index": "ii-word-6",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "假若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-7",
+          "index": "ii-word-7",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "如果",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-8",
+          "index": "ii-word-8",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "倘若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-9",
+          "index": "ii-word-9",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "若果",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-10",
+          "index": "ii-word-10",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "若是",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-11",
+          "index": "ii-word-11",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "如若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-12",
+          "index": "ii-word-12",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "即使",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-13",
+          "index": "ii-word-13",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "若使",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-14",
+          "index": "ii-word-14",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "命令",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-15",
+          "index": "ii-word-15",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "使用",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-word-16",
+          "index": "ii-word-16",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "縱使",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-17",
+          "index": "iii-word-17",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "怎會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-18",
+          "index": "iii-word-18",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "怎麼",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-19",
+          "index": "iii-word-19",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "怎麼會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-20",
+          "index": "iii-word-20",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "哪裡",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-21",
+          "index": "iii-word-21",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "哪裡會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-22",
+          "index": "iii-word-22",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "哪",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-23",
+          "index": "iii-word-23",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "哪會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-24",
+          "index": "iii-word-24",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "豈會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-25",
+          "index": "iii-word-25",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "為什麼",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-26",
+          "index": "iii-word-26",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "為什麼會",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-27",
+          "index": "iii-word-27",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "豈",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-28",
+          "index": "iii-word-28",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "怎敢",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-29",
+          "index": "iii-word-29",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "怎樣",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-30",
+          "index": "iii-word-30",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "怎有",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-word-31",
+          "index": "iii-word-31",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "如何",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-32",
+          "index": "iv-word-32",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "羞恥",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-33",
+          "index": "iv-word-33",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "羞愧",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-34",
+          "index": "iv-word-34",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "恥辱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-35",
+          "index": "iv-word-35",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "錯誤",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-36",
+          "index": "iv-word-36",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "缺失",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-37",
+          "index": "iv-word-37",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "問題",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-38",
+          "index": "iv-word-38",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "醜態",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-39",
+          "index": "iv-word-39",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不足",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-40",
+          "index": "iv-word-40",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不當",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-41",
+          "index": "iv-word-41",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "惡行",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-42",
+          "index": "iv-word-42",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "失禮",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-43",
+          "index": "iv-word-43",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "醜陋",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-44",
+          "index": "iv-word-44",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "慚愧",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-45",
+          "index": "iv-word-45",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "缺點",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-word-46",
+          "index": "iv-word-46",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "損失",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-47",
+          "index": "v-word-47",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "你",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-48",
+          "index": "v-word-48",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "顏淵",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-49",
+          "index": "v-word-49",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "顏回",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-50",
+          "index": "v-word-50",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "閣下",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-51",
+          "index": "v-word-51",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "我",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-word-52",
+          "index": "v-word-52",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "國家",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "「與」原表只有「嗎」2分及「歟／語氣助詞」0分，沒有1分原例，未補造。",
+        "「安」的括號（會）按原稿展開為可接受的完整表述，不是新增評分例句。",
+        "本組第13、14題有錯別字扣分，不沿用白話文組的錯字不扣分。"
+      ]
+    },
+    "dse2014-q14": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（第13、14題另有錯別字扣分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13、14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "14. 試根據文意把以下文句譯為白話文。（3分）所刺譏皆中諸侯之疾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "句譯無誤，給3分；關鍵詞譯錯，每個扣1分；非關鍵詞可不譯，如誤譯，每個扣1分；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字扣1分；重錯不扣分；請以「o」標示扣分處；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通、錯別字，最多只扣1分；如完全誤解原句文意，給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "關鍵字詞",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不扣分答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "扣分答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "所刺譏",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "（孔子）所譏諷／批評／諷刺的",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "（所）說的／刺殺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "皆中",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "針對／說中／刺中／切中／言中／正中",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "正是／命中／點中／擊中／講中",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "諸侯之疾",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "諸侯的缺失／毛病／弊病／問題／惡行／缺點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "諸侯的擔憂／不足／弱點／痛處／壞處／通病／要害",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "正式彙編：關鍵字詞",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不扣分答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "所刺譏",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "（孔子）所譏諷／批評／諷刺的／譏笑",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "皆中",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "針對／說中／刺中／切中／言中／準確指出／一矢中的，指出",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "諸侯之疾",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "諸侯的缺失／毛病／弊病／問題／惡行／缺點",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "examples": [
+            {
+              "id": "mark3-q14-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第3頁·answer-1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "所譏諷的皆能針對諸侯的缺失。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第3頁·answer-2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子所譏諷的均切中諸侯的毛病。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第3頁·answer-3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子譏諷的都說中了諸侯的弊病。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第3頁·answer-4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "所譏刺及譏諷的全部都中了諸侯的毛病。",
+              "comment": "「中」字未譯",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第3頁·answer-5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "孔子所有的諷刺、譏笑都說中了各位諸侯的毛病。",
+              "comment": "誤解「所」字",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第3頁·answer-6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "孔子所諷刺的話都是針對諸侯不好的地方。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第3頁·answer-7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "其所譏言刺中眾諸侯的痛處。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第3頁·answer-8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "所說的皆說中君臣的缺點。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第3頁·answer-9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "諷刺我們諸侯的弊病。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第3頁·answer-10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "譏諷的是諸侯的眼中釘。",
+              "comment": "誤解文意",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q14-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第3頁·answer-11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "子貢譏諷的都說中了諸侯的弊病。",
+              "comment": "誤解文意",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q14-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第3頁·answer-1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "所譏諷的皆能針對諸侯的缺失。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第3頁·answer-2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子所譏諷的均切中諸侯的毛病。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第3頁·answer-3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子譏諷的都說中了諸侯的弊病。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第3頁·answer-4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "所譏刺及譏諷的全部都中了諸侯的毛病。",
+          "comment": "「中」字未譯",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第3頁·answer-5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "孔子所有的諷刺、譏笑都說中了各位諸侯的毛病。",
+          "comment": "誤解「所」字",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第3頁·answer-6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "孔子所諷刺的話都是針對諸侯不好的地方。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第3頁·answer-7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "其所譏言刺中眾諸侯的痛處。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第3頁·answer-8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "所說的皆說中君臣的缺點。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第3頁·answer-9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "諷刺我們諸侯的弊病。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第3頁·answer-10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "譏諷的是諸侯的眼中釘。",
+          "comment": "誤解文意",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q14-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第3頁·answer-11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "子貢譏諷的都說中了諸侯的弊病。",
+          "comment": "誤解文意",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "共11則原例；原稿沒有另印評語的例答保留空欄，扣分分析另列，不冒充原評語。",
+        "第三組與正式彙編的接受詞表有補充差異，兩表各標來源；「譏笑」本身不是第二則2分例的失分點。",
+        "本題原為短答語譯，例卡仍按全句3分顯示；字詞比較不是前後分句各1分的規則。"
+      ]
+    },
+    "dse2014-q15": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "15. C（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2014-q16": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（第13、14題另有錯別字扣分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13、14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "16. 孔子被困於陳蔡之間，他有何表現？試舉一例說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "孔子的表現：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 準確說明孔子的表現，給1分；II. 孔子的態度欠準確，不給分；III. 錯誤理解孔子的態度，整題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "滿分答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤答案：整題不給分",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "泰然自若／淡然處之／從容不迫／態度從容／氣定神閒\n鎮定／冷靜／平靜／淡定／坦然面對\n豁達／達觀／樂觀",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "處變不驚／不急躁／不慌不忙／不緊張／沒有驚惶失措／沒有懼色／不驚慌\n沒有擔心／不害怕／不介意\n平淡／悠然自得／輕鬆",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "靜觀其變／強裝鎮定\n驚惶失措／雀躍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "相關事例：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 舉事例恰當，如非摘錄原文，2分；II. 舉事例恰當，如只摘錄原文，或事例過略，給1分；III. 錯誤引用事例，整題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "講誦學問\n講誦學問、弦歌不絕\n開解學生困惑，表達個人對理想的堅持／教導弟子",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "講誦弦歌不衰／不絕\n讀書、彈琴演奏\n講誦撫琴\n講誦弦歌",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "使子貢至楚",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "examples": [
+            {
+              "id": "mark3-q16-attitude-word-1",
+              "index": "attitude-word-1",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "泰然自若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-2",
+              "index": "attitude-word-2",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "淡然處之",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-3",
+              "index": "attitude-word-3",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "從容不迫",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-4",
+              "index": "attitude-word-4",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "態度從容",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-5",
+              "index": "attitude-word-5",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "氣定神閒",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-6",
+              "index": "attitude-word-6",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "鎮定",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-7",
+              "index": "attitude-word-7",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "冷靜",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-8",
+              "index": "attitude-word-8",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "平靜",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-9",
+              "index": "attitude-word-9",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "淡定",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-10",
+              "index": "attitude-word-10",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "坦然面對",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-11",
+              "index": "attitude-word-11",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "豁達",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-12",
+              "index": "attitude-word-12",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "達觀",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-13",
+              "index": "attitude-word-13",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 1,
+              "band": "表現單項1分",
+              "text": "樂觀",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-14",
+              "index": "attitude-word-14",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "處變不驚",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-15",
+              "index": "attitude-word-15",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不急躁",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-16",
+              "index": "attitude-word-16",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不慌不忙",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-17",
+              "index": "attitude-word-17",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不緊張",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-18",
+              "index": "attitude-word-18",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "沒有驚惶失措",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-19",
+              "index": "attitude-word-19",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "沒有懼色",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-20",
+              "index": "attitude-word-20",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不驚慌",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-21",
+              "index": "attitude-word-21",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "沒有擔心",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-22",
+              "index": "attitude-word-22",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不害怕",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-23",
+              "index": "attitude-word-23",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "不介意",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-24",
+              "index": "attitude-word-24",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "平淡",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-25",
+              "index": "attitude-word-25",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "悠然自得",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-26",
+              "index": "attitude-word-26",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "用詞欠準確·此項0分",
+              "text": "輕鬆",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-27",
+              "index": "attitude-word-27",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "錯誤態度·整題0分",
+              "text": "靜觀其變",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-28",
+              "index": "attitude-word-28",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "錯誤態度·整題0分",
+              "text": "強裝鎮定",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-29",
+              "index": "attitude-word-29",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "錯誤態度·整題0分",
+              "text": "驚惶失措",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-attitude-word-30",
+              "index": "attitude-word-30",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "attitude",
+              "score": 0,
+              "band": "錯誤態度·整題0分",
+              "text": "雀躍",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q16-evidence-word-31",
+              "index": "evidence-word-31",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 2,
+              "band": "事例單項2分",
+              "text": "講誦學問",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-32",
+              "index": "evidence-word-32",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 2,
+              "band": "事例單項2分",
+              "text": "講誦學問、弦歌不絕",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-33",
+              "index": "evidence-word-33",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 2,
+              "band": "事例單項2分",
+              "text": "開解學生困惑，表達個人對理想的堅持",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-34",
+              "index": "evidence-word-34",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 2,
+              "band": "事例單項2分",
+              "text": "教導弟子",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-35",
+              "index": "evidence-word-35",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 1,
+              "band": "事例單項1分",
+              "text": "講誦弦歌不衰",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-36",
+              "index": "evidence-word-36",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 1,
+              "band": "事例單項1分",
+              "text": "講誦弦歌不絕",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-37",
+              "index": "evidence-word-37",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 1,
+              "band": "事例單項1分",
+              "text": "讀書、彈琴演奏",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-38",
+              "index": "evidence-word-38",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 1,
+              "band": "事例單項1分",
+              "text": "講誦撫琴",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-39",
+              "index": "evidence-word-39",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 1,
+              "band": "事例單項1分",
+              "text": "講誦弦歌",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-evidence-word-40",
+              "index": "evidence-word-40",
+              "sourceIndex": "原分類表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "evidence",
+              "score": 0,
+              "band": "錯誤事例·整題0分",
+              "text": "使子貢至楚",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "examples": [
+            {
+              "id": "mark3-q16-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第5頁·answer-1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子仍然講誦學問和弦歌不絕，泰然自若。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第5頁·answer-2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子毫無懼色、意態從容，仍繼續講道，教化弟子。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第5頁·answer-3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子被雖困於陳蔡之間，表現冷靜，仍然在講誦詩書。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第5頁·answer-4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "孔子十分鎮定，他沒有慌張，見弟子有慍怒之心，便開解他們，並加以教化。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第5頁·answer-5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "孔子仍講誦撫琴(1)，表現冷靜。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第5頁·answer-6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "孔子十分冷靜(1)，他甚至朗誦和高歌(1)，可見他對於被困一事毫不擔憂。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第5頁·answer-7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "孔子毫不擔憂(0)，仍然講誦學問和弦歌不絕。(2)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第5頁·answer-8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "孔子沒有驚惶失措(0)，仍然講誦弦歌不衰。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第5頁·answer-9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "他並不感到害怕和擔憂(0)，仍然唱歌和撫琴。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第5頁·answer-10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "楚國使人來聘請孔子，孔子依然前往拜禮，並接受對方建議，絲毫沒有懼怕陳蔡之意，可見他十分冷靜。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第5頁·answer-11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "孔子表現得十分高興和雀躍，仍然講誦學絕問和弦歌不絕",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q16-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第5頁·answer-12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "孔子被困於陳蔡之間，他和弟子一起逃到曠野之中，他兩邊都不投靠。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q16-attitude-word-1",
+          "index": "attitude-word-1",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "泰然自若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-2",
+          "index": "attitude-word-2",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "淡然處之",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-3",
+          "index": "attitude-word-3",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "從容不迫",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-4",
+          "index": "attitude-word-4",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "態度從容",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-5",
+          "index": "attitude-word-5",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "氣定神閒",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-6",
+          "index": "attitude-word-6",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "鎮定",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-7",
+          "index": "attitude-word-7",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "冷靜",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-8",
+          "index": "attitude-word-8",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "平靜",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-9",
+          "index": "attitude-word-9",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "淡定",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-10",
+          "index": "attitude-word-10",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "坦然面對",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-11",
+          "index": "attitude-word-11",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "豁達",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-12",
+          "index": "attitude-word-12",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "達觀",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-13",
+          "index": "attitude-word-13",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 1,
+          "band": "表現單項1分",
+          "text": "樂觀",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-14",
+          "index": "attitude-word-14",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "處變不驚",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-15",
+          "index": "attitude-word-15",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不急躁",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-16",
+          "index": "attitude-word-16",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不慌不忙",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-17",
+          "index": "attitude-word-17",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不緊張",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-18",
+          "index": "attitude-word-18",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "沒有驚惶失措",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-19",
+          "index": "attitude-word-19",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "沒有懼色",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-20",
+          "index": "attitude-word-20",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不驚慌",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-21",
+          "index": "attitude-word-21",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "沒有擔心",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-22",
+          "index": "attitude-word-22",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不害怕",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-23",
+          "index": "attitude-word-23",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "不介意",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-24",
+          "index": "attitude-word-24",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "平淡",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-25",
+          "index": "attitude-word-25",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "悠然自得",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-26",
+          "index": "attitude-word-26",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "用詞欠準確·此項0分",
+          "text": "輕鬆",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-27",
+          "index": "attitude-word-27",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "錯誤態度·整題0分",
+          "text": "靜觀其變",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-28",
+          "index": "attitude-word-28",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "錯誤態度·整題0分",
+          "text": "強裝鎮定",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-29",
+          "index": "attitude-word-29",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "錯誤態度·整題0分",
+          "text": "驚惶失措",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-attitude-word-30",
+          "index": "attitude-word-30",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "attitude",
+          "score": 0,
+          "band": "錯誤態度·整題0分",
+          "text": "雀躍",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q16-evidence-word-31",
+          "index": "evidence-word-31",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 2,
+          "band": "事例單項2分",
+          "text": "講誦學問",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-32",
+          "index": "evidence-word-32",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 2,
+          "band": "事例單項2分",
+          "text": "講誦學問、弦歌不絕",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-33",
+          "index": "evidence-word-33",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 2,
+          "band": "事例單項2分",
+          "text": "開解學生困惑，表達個人對理想的堅持",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-34",
+          "index": "evidence-word-34",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 2,
+          "band": "事例單項2分",
+          "text": "教導弟子",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-35",
+          "index": "evidence-word-35",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 1,
+          "band": "事例單項1分",
+          "text": "講誦弦歌不衰",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-36",
+          "index": "evidence-word-36",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 1,
+          "band": "事例單項1分",
+          "text": "講誦弦歌不絕",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-37",
+          "index": "evidence-word-37",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 1,
+          "band": "事例單項1分",
+          "text": "讀書、彈琴演奏",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-38",
+          "index": "evidence-word-38",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 1,
+          "band": "事例單項1分",
+          "text": "講誦撫琴",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-39",
+          "index": "evidence-word-39",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 1,
+          "band": "事例單項1分",
+          "text": "講誦弦歌",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-evidence-word-40",
+          "index": "evidence-word-40",
+          "sourceIndex": "原分類表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "evidence",
+          "score": 0,
+          "band": "錯誤事例·整題0分",
+          "text": "使子貢至楚",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第5頁·answer-1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子仍然講誦學問和弦歌不絕，泰然自若。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第5頁·answer-2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子毫無懼色、意態從容，仍繼續講道，教化弟子。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第5頁·answer-3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子被雖困於陳蔡之間，表現冷靜，仍然在講誦詩書。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第5頁·answer-4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "孔子十分鎮定，他沒有慌張，見弟子有慍怒之心，便開解他們，並加以教化。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第5頁·answer-5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "孔子仍講誦撫琴(1)，表現冷靜。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第5頁·answer-6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "孔子十分冷靜(1)，他甚至朗誦和高歌(1)，可見他對於被困一事毫不擔憂。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第5頁·answer-7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "孔子毫不擔憂(0)，仍然講誦學問和弦歌不絕。(2)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第5頁·answer-8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "孔子沒有驚惶失措(0)，仍然講誦弦歌不衰。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第5頁·answer-9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "他並不感到害怕和擔憂(0)，仍然唱歌和撫琴。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第5頁·answer-10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "楚國使人來聘請孔子，孔子依然前往拜禮，並接受對方建議，絲毫沒有懼怕陳蔡之意，可見他十分冷靜。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第5頁·answer-11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "孔子表現得十分高興和雀躍，仍然講誦學絕問和弦歌不絕",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q16-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第5頁·answer-12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "孔子被困於陳蔡之間，他和弟子一起逃到曠野之中，他兩邊都不投靠。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "短卡分數是原表的單項分數，表現滿分1分、事例滿分2分；下方完整例答才是整題3分。",
+        "態度欠準確只使該部分0分，例子仍可2分；錯誤態度或錯誤引用事例才觸發整題0分。",
+        "原表「講誦弦歌不衰／不絕」展開為兩個完整表述，並非把不絕單獨當作答案。",
+        "12則完整原例保留原括註及原字如「被雖」「學絕問」，新增分析另列。"
+      ]
     }
   },
   "generalPrinciples": [
@@ -11227,7 +15216,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "mark2.pdf": [
         1,
@@ -11251,14 +15241,21 @@
       "mark2supp.pdf": [
         1,
         2
+      ],
+      "mark3.pdf": [
+        1,
+        2,
+        3,
+        4,
+        5
       ]
     },
     "excluded": [
       "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
     ],
     "totalMarks": 86,
-    "completedMarks": 54,
-    "pendingMarks": 32,
+    "completedMarks": 72,
+    "pendingMarks": 14,
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -11341,6 +15338,24 @@
       ],
       "completedVernacular": true,
       "newSourceRecords": 36
+    },
+    "batch5": {
+      "scannedVisualPages": {
+        "mark3.pdf": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "official-full.pdf": [
+          9,
+          10
+        ]
+      },
+      "excluded": [
+        "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
+      ]
     },
     "completedVernacular": true
   }
