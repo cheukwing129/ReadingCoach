@@ -1,0 +1,883 @@
+{
+  "checkedAt": "2026-12-03",
+  "description": "第二組修訂版PDF第12–16頁，原生文字、原頁圖及a/n例放大核對；不含獨立樣本卷。",
+  "questions": {
+    "dse2018-q19": {
+      "group": 2,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "19.本篇名為《孤獨的理由》，除了「孤獨是人生的宿命和基調」之外，「他」之所以孤獨，最主要的理由是什麼？試綜合全文分析說明。(4分)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確理解文意；並綜合全文，指出「他」孤獨的一個最主要的理由；能結合文中事例加以說明。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "孤獨的最主要理由",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "為人孤僻，不擅表達情感",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "他重視兒子媳婦，卻表示不出席兒子婚禮。婚禮當天他改變主意，一大早轉車趕赴婚宴，途中又擔心不知如何面對親人，不想破壞喜慶氣氛而再次改變主意，折返家中，缺席婚禮。\n他很在意媳婦，很樂意和她散步，但散步時，卻不發一言，只是獨自沉思冥想，令媳婦感到尷尬，不知所措。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "外冷內熱，即使心裏對別人好，卻不懂得表達，把自己的感情收藏，令人感到難以接近，自然造成人際的疏離。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "媳婦第一次到訪他的農家時，他只是呆坐在藤椅上瞪著電視螢幕，沒有和媳婦打招呼，令她感到奇怪。\n結縭三十多年的妻子要追求自己的人生而離開他，弟妹及兒子相繼成家而離開他，他就一個人孤單生活於荒僻的農村，終日窩坐簡陋的農舍，獨個兒吃外賣便當，看老舊的黑白電視機。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "性格內向，沉默寡言，習慣單調寂寞的生活，不懂與人相處，不擅表達情感，即使身邊親人也難以與他建立親厚的關係。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "自尊心重，不能承受人生目標的失落",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "年輕時他為照顧弟妹而放棄升學，辛勤務農令家人各自成家，生活安穩，完成身為長子的責任後，他想建立個人事業，卻一再失敗，反過來需要弟妹接濟幫忙，要靠弟弟賞他差事。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一直以照顧家人為己任，當家人不需要他照顧時，他的人生就失去寄托，要以建立事業為新目標，卻又一再失敗，自尊受挫，感到失落，遂把自己孤立起來。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理由",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品(4分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理解準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "從性情或不能承受人生目標失落說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述事例具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品(3分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "從性情或不能承受人生目標失落說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品(2分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能理解",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能從性情或不能承受人生目標失落說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "略舉事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "未能從性情或不能承受人生目標失落來分析，只從人生際遇／個人處境說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品(1分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚能理解",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "從性情或不能承受人生目標失落說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "未舉事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "未能從性情或不能承受人生目標失落來分析，只從人生際遇／個人處境說明孤獨的理由。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "略舉事例",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品(0分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "分析與文本內容有矛盾／未說明孤獨的理由／解釋不合理",
+                "rowSpan": 1,
+                "colSpan": 4
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生可只舉一個事例闡述，也可舉多個事例，質量互補說明。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題不扣冗文分。",
+          "bold": true,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷孤獨的理由是否合理，確定是否不入品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷理由是否扣緊性情，只從人生際遇／個人處境說明「他」孤獨的理由，最高只列中下品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷事例是否具體對應、闡述是否飽滿清晰，從而判斷品第。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q19-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "a. 「他」孤獨的最主要理由，就是性情內斂，不擅於表達情感。媳婦第一次到訪「他」的農家時，「他」只是呆坐在藤椅上木無表情地瞪著電視螢幕，不和來客打招呼，令媳婦感到奇怪，覺得他拒人千里，難以接近。",
+              "comment": "從性情說明孤獨的理由\n具體舉述一個事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "b. 「他」沉默寡言，不擅與人交際，不懂得表達個人情感。他明明一大早就趕路要赴兒子的婚禮，心中想出席婚宴，卻又矛盾遲疑，害怕面對親人，不知如何應對，竟在半路上改變主意，缺席兒子的婚宴，難免令人覺得冷漠，不易親近。",
+              "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "c. 媳婦節日來訪，為他打點起居，又提議和他散步，他內心是高興的，卻沿途一言不發，默默前行，令相伴的媳婦感到緊張，很不自在，想早點回程，可見他不懂得與人相處，不擅表達，自然難以與人交流感情。",
+              "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "d. 「他」結婚三十多年的妻子也要離開他，他獨居偏遠的農村，居住簡陋的農舍，過著原始的農家生活，自給自足，不與人交往，生活單調寂寞，即使兒子帶女朋友來訪，他也不打招呼，視若無睹，可見他性情孤僻，不擅社交，難與身邊的人建立親密的關係。",
+              "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "e. 「他」早年他為了照顧弟妹而放棄升學，當弟妹都已自立，他就想開創事業証明自己的能力，卻屢試屢敗，需要弟妹接濟。他自尊心強，無法承受失敗而失落消沉，遂將自己封閉起來，變得孤獨。",
+              "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "f. 「他」孤獨的最主要理由，就是不擅於表達情感。媳婦初次探望他時，他只是坐著看電視，不和人打招呼，這種冷漠的表現，令媳婦感到詫異。",
+              "comment": "從性情說明孤獨的理由\n舉述事例\n闡述一般，未能闡述不擅表達情感與孤獨的關係。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "g. 「他」孤獨的最主要理由，就是事業失敗。年輕時，為家人犧牲自己，拉拔弟妹成長，到了不需照顧家人時，就寄望建立個人事業來肯定自己，卻以失敗告終，他自尊不能承受，就活在孤獨之中。",
+              "comment": "從性情說明孤獨的理由\n舉述事例\n闡述一般，未能說明為何自尊受挫就會活在孤獨之中。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "h. 「他」個性內向，不懂和人相處，連兒子的婚禮他也不出席，不知如何面對離婚的妻子，也不懂得和媳婦相處，家人先後離開他，他只得一個人獨居，生意又失敗，種種的不如意令他失落，所以變得孤獨。",
+              "comment": "從性情說明孤獨的理由\n略舉多個事例(質量互補)\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "i. 「他」不懂和人相處，不知如何表達個人感受，即使兒子的女朋友初次來訪，他也不理不睬。",
+              "comment": "從性情說明孤獨的理由\n略舉事例\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "j. 「他」身為家中長子，努力務農拉拔幾個弟妹長大，卻因為事業失敗，反過來需要弟妹幫忙，令他慚愧難過，變得孤獨。",
+              "comment": "只從人生際遇說明孤獨的理由\n舉述事例\n闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "k. 「他」的處境孤單寂寞，結縭三十多年的妻子跟他離婚，弟妹及兒子又相繼成家而離開他，他只好一個人生活於荒僻的農村，過著自耕自足的生活，終日一個人窩坐破敗的農舍中，獨個兒吃外賣便當，看老舊的黑白電視機。",
+              "comment": "只從人生際遇及個人處境說明孤獨的理由\n舉述具體事例\n闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "l. 「他」不懂得如何表達個人情感，不擅與人交際相處。",
+              "comment": "從性情說明孤獨的理由\n沒有事例",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "m. 「他」妻子離開他，家人一一搬走，事業一再失敗，需要家人接濟，賞他差事；他個性內向，所以變得孤獨。",
+              "comment": "從性情說明孤獨的理由\n事例與理由不對應\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "n. 他一個人住，家人都向自有自己的家庭，太太也離婚了。",
+              "comment": "只從個人處境說明孤獨的理由\n略舉事例\n闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "o. 不喜歡與人交往，性格令人難以捉摸。",
+              "comment": "理解文本有偏差",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "p. 他年事已高，活在自己的回憶中。",
+              "comment": "理解文本有偏差",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "q. 因為他為人設想，為照顧弟妹而放棄理想，事業失敗後不想麻煩弟弟照顧，不想令前妻尷尬而不做主婚人。",
+              "comment": "為人設想不是孤獨的理由",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "r. 他年輕時為了照顧弟妹放棄學業和夢想，後來事業失敗，妻子更和他離婚，兒子又成家立室。",
+              "comment": "沒有提出孤獨的理由",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-s",
+              "index": "answer-s",
+              "sourceIndex": "s",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "s. 他心比天高，又沉潛自求，離群索居，加上眾叛親離，孤苦無依。",
+              "comment": "只抄錄第17段文句為理由，沒有解釋",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q19-answer-t",
+              "index": "answer-t",
+              "sourceIndex": "t",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "t. 他失去了結婚三十多年的妻子，世上再也沒有如此了解他、安慰他的人，他獨自承受喪妻之痛，獨自面對生活中的一切，這都令他變得孤獨。",
+              "comment": "曲解文意",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q19-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "a. 「他」孤獨的最主要理由，就是性情內斂，不擅於表達情感。媳婦第一次到訪「他」的農家時，「他」只是呆坐在藤椅上木無表情地瞪著電視螢幕，不和來客打招呼，令媳婦感到奇怪，覺得他拒人千里，難以接近。",
+          "comment": "從性情說明孤獨的理由\n具體舉述一個事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "b. 「他」沉默寡言，不擅與人交際，不懂得表達個人情感。他明明一大早就趕路要赴兒子的婚禮，心中想出席婚宴，卻又矛盾遲疑，害怕面對親人，不知如何應對，竟在半路上改變主意，缺席兒子的婚宴，難免令人覺得冷漠，不易親近。",
+          "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "c. 媳婦節日來訪，為他打點起居，又提議和他散步，他內心是高興的，卻沿途一言不發，默默前行，令相伴的媳婦感到緊張，很不自在，想早點回程，可見他不懂得與人相處，不擅表達，自然難以與人交流感情。",
+          "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "d. 「他」結婚三十多年的妻子也要離開他，他獨居偏遠的農村，居住簡陋的農舍，過著原始的農家生活，自給自足，不與人交往，生活單調寂寞，即使兒子帶女朋友來訪，他也不打招呼，視若無睹，可見他性情孤僻，不擅社交，難與身邊的人建立親密的關係。",
+          "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "e. 「他」早年他為了照顧弟妹而放棄升學，當弟妹都已自立，他就想開創事業証明自己的能力，卻屢試屢敗，需要弟妹接濟。他自尊心強，無法承受失敗而失落消沉，遂將自己封閉起來，變得孤獨。",
+          "comment": "從性情說明孤獨的理由\n具體舉述事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "f. 「他」孤獨的最主要理由，就是不擅於表達情感。媳婦初次探望他時，他只是坐著看電視，不和人打招呼，這種冷漠的表現，令媳婦感到詫異。",
+          "comment": "從性情說明孤獨的理由\n舉述事例\n闡述一般，未能闡述不擅表達情感與孤獨的關係。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "g. 「他」孤獨的最主要理由，就是事業失敗。年輕時，為家人犧牲自己，拉拔弟妹成長，到了不需照顧家人時，就寄望建立個人事業來肯定自己，卻以失敗告終，他自尊不能承受，就活在孤獨之中。",
+          "comment": "從性情說明孤獨的理由\n舉述事例\n闡述一般，未能說明為何自尊受挫就會活在孤獨之中。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "h. 「他」個性內向，不懂和人相處，連兒子的婚禮他也不出席，不知如何面對離婚的妻子，也不懂得和媳婦相處，家人先後離開他，他只得一個人獨居，生意又失敗，種種的不如意令他失落，所以變得孤獨。",
+          "comment": "從性情說明孤獨的理由\n略舉多個事例(質量互補)\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "i. 「他」不懂和人相處，不知如何表達個人感受，即使兒子的女朋友初次來訪，他也不理不睬。",
+          "comment": "從性情說明孤獨的理由\n略舉事例\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "j. 「他」身為家中長子，努力務農拉拔幾個弟妹長大，卻因為事業失敗，反過來需要弟妹幫忙，令他慚愧難過，變得孤獨。",
+          "comment": "只從人生際遇說明孤獨的理由\n舉述事例\n闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "k. 「他」的處境孤單寂寞，結縭三十多年的妻子跟他離婚，弟妹及兒子又相繼成家而離開他，他只好一個人生活於荒僻的農村，過著自耕自足的生活，終日一個人窩坐破敗的農舍中，獨個兒吃外賣便當，看老舊的黑白電視機。",
+          "comment": "只從人生際遇及個人處境說明孤獨的理由\n舉述具體事例\n闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "l. 「他」不懂得如何表達個人情感，不擅與人交際相處。",
+          "comment": "從性情說明孤獨的理由\n沒有事例",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "m. 「他」妻子離開他，家人一一搬走，事業一再失敗，需要家人接濟，賞他差事；他個性內向，所以變得孤獨。",
+          "comment": "從性情說明孤獨的理由\n事例與理由不對應\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "n. 他一個人住，家人都向自有自己的家庭，太太也離婚了。",
+          "comment": "只從個人處境說明孤獨的理由\n略舉事例\n闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "o. 不喜歡與人交往，性格令人難以捉摸。",
+          "comment": "理解文本有偏差",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "p. 他年事已高，活在自己的回憶中。",
+          "comment": "理解文本有偏差",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "q. 因為他為人設想，為照顧弟妹而放棄理想，事業失敗後不想麻煩弟弟照顧，不想令前妻尷尬而不做主婚人。",
+          "comment": "為人設想不是孤獨的理由",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "r. 他年輕時為了照顧弟妹放棄學業和夢想，後來事業失敗，妻子更和他離婚，兒子又成家立室。",
+          "comment": "沒有提出孤獨的理由",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-s",
+          "index": "answer-s",
+          "sourceIndex": "s",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "s. 他心比天高，又沉潛自求，離群索居，加上眾叛親離，孤苦無依。",
+          "comment": "只抄錄第17段文句為理由，沒有解釋",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q19-answer-t",
+          "index": "answer-t",
+          "sourceIndex": "t",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "t. 他失去了結婚三十多年的妻子，世上再也沒有如此了解他、安慰他的人，他獨自承受喪妻之痛，獨自面對生活中的一切，這都令他變得孤獨。",
+          "comment": "曲解文意",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "放大原頁確認a例「木無表情」、n例「家人都向自有自己的家庭」確為原稿字樣，連同e例「「他」早年他」重字均照錄。此處轉錄不作語文潤飾。",
+        "第19題不扣冗文分；只從人生際遇／個人處境解釋，最高只列中下品2分，不能移用第13題原例的扣冗文規則。"
+      ]
+    }
+  }
+}
