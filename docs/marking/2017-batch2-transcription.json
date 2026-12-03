@@ -1,0 +1,2603 @@
+{
+  "questions": {
+    "dse2017-q7": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "7. 作者多次記述自己在跑道上的經歷。試根據有關內容，概括作者在以下情況的表現。（每道分題的答案不得多於20字，標點符號包括在內。）（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案不得多於20字（包括標點符號），多出的文字無須評閱。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出作者的表現，每項表現給1分，最高2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "回應「大隊人擠在跑道內圈」的情況，指出作者的表現，每項給1分，最高給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "退到外圈的跑道；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "保持一定的速度。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "回應「幾個男孩子從身邊呼嘯而過」的情況，指出作者的表現，每項給1分，最高給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "保持原有步伐／依舊慢慢的跑／安於自己的速度；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "比男孩子多跑了幾圈。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "可辨手寫補註：題(i)「保持一定的速度」旁補「安於自己的速度」；頁旁註「表現：外顯行為」及「內心感受」叉號。與原印文字分開記錄。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "可辨手寫補註：題(ii)「保持原有步伐／依舊慢慢的跑／安於自己的速度」旁補「步調／節奏」。與原印文字分開記錄。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q7-i-a",
+              "index": "i-a",
+              "sourceIndex": "a",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "a. 退到外圈的跑道（1），保持一定的速度（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-b",
+              "index": "i-b",
+              "sourceIndex": "b",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "b. 不必為走少幾步跑內圈，選跑外圈（1），保持速度（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-c",
+              "index": "i-c",
+              "sourceIndex": "c",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "c. 自動退到外圈的跑道（1），恰然自得地繼續跑步。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-d",
+              "index": "i-d",
+              "sourceIndex": "d",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "d. 先從競爭中的內圈抽離（0），再在外圈（1）怡然自得。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-e",
+              "index": "i-e",
+              "sourceIndex": "e",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "e. 未退出運動場（0），依舊保持一定速度（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-f",
+              "index": "i-f",
+              "sourceIndex": "f",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "f. 放棄與他人競爭，但並不會消極並完成。",
+              "comment": "（只有心理分析，沒有具體表現）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-i-g",
+              "index": "i-g",
+              "sourceIndex": "g",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "g. 相信自己的跑步速度。",
+              "comment": "（並非描述外在的表象）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q7-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "a. 保持原有步伐（1），比男孩子多跑了幾圈（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "b. 維持原有步調（1），保持耐力跑圈（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "c. 保持既有速度（1），依舊有在慢慢跑步（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "d. 見男孩們的速度比自己快（0），但跑得久於男孩（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "e. 維持原有的速度（1），安於本份享受著跑步。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "f. 保持自己的節奏（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "g. 保持既有速度（1），持續地跑。",
+              "comment": "（未強調多跑幾圈）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "h. 持續跑上好幾圈（0）。",
+              "comment": "（未強調多跑幾圈）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 高速跑步超越他人。",
+              "comment": "（誤解文意）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 均速跑步，堅持跑步（0）。",
+              "comment": "（「均速」並非指「保持原有步伐」）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 不以為然，不為所動（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q7-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 不理會幾名男孩子（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q7-i-a",
+          "index": "i-a",
+          "sourceIndex": "a",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "a. 退到外圈的跑道（1），保持一定的速度（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-b",
+          "index": "i-b",
+          "sourceIndex": "b",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "b. 不必為走少幾步跑內圈，選跑外圈（1），保持速度（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-c",
+          "index": "i-c",
+          "sourceIndex": "c",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "c. 自動退到外圈的跑道（1），恰然自得地繼續跑步。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-d",
+          "index": "i-d",
+          "sourceIndex": "d",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "d. 先從競爭中的內圈抽離（0），再在外圈（1）怡然自得。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-e",
+          "index": "i-e",
+          "sourceIndex": "e",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "e. 未退出運動場（0），依舊保持一定速度（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-f",
+          "index": "i-f",
+          "sourceIndex": "f",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "f. 放棄與他人競爭，但並不會消極並完成。",
+          "comment": "（只有心理分析，沒有具體表現）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-i-g",
+          "index": "i-g",
+          "sourceIndex": "g",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "g. 相信自己的跑步速度。",
+          "comment": "（並非描述外在的表象）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "a. 保持原有步伐（1），比男孩子多跑了幾圈（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "b. 維持原有步調（1），保持耐力跑圈（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "c. 保持既有速度（1），依舊有在慢慢跑步（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "d. 見男孩們的速度比自己快（0），但跑得久於男孩（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "e. 維持原有的速度（1），安於本份享受著跑步。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "f. 保持自己的節奏（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "g. 保持既有速度（1），持續地跑。",
+          "comment": "（未強調多跑幾圈）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "h. 持續跑上好幾圈（0）。",
+          "comment": "（未強調多跑幾圈）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 高速跑步超越他人。",
+          "comment": "（誤解文意）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 均速跑步，堅持跑步（0）。",
+          "comment": "（「均速」並非指「保持原有步伐」）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 不以為然，不為所動（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q7-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 不理會幾名男孩子（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "只評每欄首20字，標點包括在內；超出部分不評，不是整欄自動0分。以下保留原評分括註，括註數字是閱卷標記，並非考生答案字數。"
+      ]
+    },
+    "dse2017-q8": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "8. 承上題，綜合上述經歷，作者對於競奔爭勝有什麼體悟？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確歸納作者在三種經歷中所得的體悟，體悟須與「競奔爭勝」有關，每項2分，共4分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容及評分重點：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "情況",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "體悟",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "後面的人一個一個趕上",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "於是漸漸地我衡量自己的體力，斟酌出要跑的圈數，任憑旁人驅馳如電，或慢行蝸步，我依然安於自己的速度。\n而摒卻了競奔的意念後，平和的心境使我更能專注於踏穩自己的腳步，甚至有餘興覽視周遭的景致。",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "（1）勝敗亦非定於一時／超越勝敗／不必與別人爭勝：\n每個人的力量、目標均不相同，勝敗亦非定於一時的競賽。／只要安於自己的速度和跑道，向自己定下的目標前進即可，根本不必與別人爭勝。\n（2）只在乎參與／享受當中的過程：\n能從勝敗中抽離，在跑道外圈跑也很不錯，是另一種怡然自得。／超越勝敗，才能真正享受跑道上的旅程，以平和的心境，專注於自己的腳步，可有餘興覽視周遭的景致。",
+                "rowSpan": 3,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "大隊人擠在跑道內圈",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "要是置身在跑道中我也不認為自己是別人的對手，於是很奇妙地，我從一種競爭中抽離出來。\n其實外圈也很不錯，那又是另外一種怡然自得，我知道我並未退出運動場，我仍保有一定的速度。",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "幾個男孩子從身邊呼嘯而過",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "其實每個人打算奔赴的里程並不一致，各自的方向又未必相同，其中的勝負快慢豈能定於一時？",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案包含其他文本提及的體悟，屬可包容冗文，不扣分；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案包含的體悟與文意不符，屬冗文，扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q8-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "a. 每個人的力量、目標均不相同，勝敗非定於一時；我們只要安於自己的速度和跑道，向自己定下的目標前進即可，根本不必與別人爭勝（2）。只在乎參與，以平和的心境，安於自己的腳步，超越勝敗，享受跑道上的怡然自得（2）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q8-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "b. 每個人的力量、目標均不相同，不必與別人爭勝（2）；在跑道外圈跑也很不錯，是另一種怡然自得，不必在乎勝敗，只在乎參與（2）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q8-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "c. 我們只要安於自己的速度和跑道，向自己定下的目標前進即可，勝敗非定於一時（2）。以平和的心境，專注於自己的腳步，才能超越勝敗，享受跑道上的旅程（2）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q8-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1–3分）；依原括註合計為2分",
+              "text": "d. 作者認為無論身邊有甚麼事物發生，只要安於自己，選擇對自己為最好的路便對了，不用介意別人看法。當有人從作者身邊經過，例如是為了超越她的人，甚至是故意挑釁的男孩也好，作者也無所動容，因為她認為那種速度對自己來說是最好（1），即使被人超越，亦不會有一種競爭的心（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q8-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1–3分）；依原括註合計為2分",
+              "text": "e. 不用在意輸贏（1），要享受過程（1）。如作者被人超過也沒有追上反超，繼續跑自己的。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q8-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1–3分）；依原括註合計為2分",
+              "text": "f. 作者跑了幾圈後，認為爭勝是不必要的（1），既然人人能力、速度都不同，強求速度不可取（1），反而藉跑步梳理思緒，腳踏實地，不徐不疾，更能保持速度，堅持到底，成為自己的贏家。",
+              "comment": "（不扣分冗文）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q8-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1–3分）；依原括註合計為1分",
+              "text": "g. 不必計較輸贏或搶跑道（1），真正的競爭者只有自己，昨天的自己，因為挑戰的終點線總會在更遠，突破自己就已經足夠。",
+              "comment": "可辨手寫補註：不扣分冗文。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q8-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1–3分）；依原括註合計為1分",
+              "text": "h. 不必計較一些輸贏（1），輸贏只是一時的，並不重要，並不影響你一生的，人生的事有很多，無謂計較太多。",
+              "comment": "（只重複一種體悟）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q8-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 作者明白到一時間的快與慢是不能訂立一個人的力量，有的人喜歡短途衝刺的快感，有的人喜歡慢跑感受身邊的事物，只是每個人的目標不相同，不能以速度一概而論（0）。",
+              "comment": "（與「競爭爭勝」無關）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q8-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 作者在競賽中不追求勝利（1），只著重過程及自我。作者以超越自我為目標，認為競奔爭勝，只是人為追求自己的慾望，但卻忽略身邊的事情。",
+              "comment": "（錯誤理解文意，−1）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q8-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 作者一開始嘗試超越別人，加速奔跑，但很快精疲力竭，於是作者放棄了與別人競賽，保持自己的步伐，後來見內圈太擠便退向外圈，最後不為所動，就算有人超越自己。由此可見，作者原本有與人競奔爭勝的心，但後來發現體力不繼，開始明白到並非一定要與人爭勝（1），只要保持自己的速度（1），也是在競奔，也能享受過程（1）。以及，一開始的優勢，只會令自己精疲力竭，不如安於自己步伐，不到最後亦不知鹿死誰手。",
+              "comment": "（與文意矛盾，本分題0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q8-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "a. 每個人的力量、目標均不相同，勝敗非定於一時；我們只要安於自己的速度和跑道，向自己定下的目標前進即可，根本不必與別人爭勝（2）。只在乎參與，以平和的心境，安於自己的腳步，超越勝敗，享受跑道上的怡然自得（2）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q8-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "b. 每個人的力量、目標均不相同，不必與別人爭勝（2）；在跑道外圈跑也很不錯，是另一種怡然自得，不必在乎勝敗，只在乎參與（2）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q8-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "c. 我們只要安於自己的速度和跑道，向自己定下的目標前進即可，勝敗非定於一時（2）。以平和的心境，專注於自己的腳步，才能超越勝敗，享受跑道上的旅程（2）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q8-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1–3分）；依原括註合計為2分",
+          "text": "d. 作者認為無論身邊有甚麼事物發生，只要安於自己，選擇對自己為最好的路便對了，不用介意別人看法。當有人從作者身邊經過，例如是為了超越她的人，甚至是故意挑釁的男孩也好，作者也無所動容，因為她認為那種速度對自己來說是最好（1），即使被人超越，亦不會有一種競爭的心（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q8-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1–3分）；依原括註合計為2分",
+          "text": "e. 不用在意輸贏（1），要享受過程（1）。如作者被人超過也沒有追上反超，繼續跑自己的。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q8-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1–3分）；依原括註合計為2分",
+          "text": "f. 作者跑了幾圈後，認為爭勝是不必要的（1），既然人人能力、速度都不同，強求速度不可取（1），反而藉跑步梳理思緒，腳踏實地，不徐不疾，更能保持速度，堅持到底，成為自己的贏家。",
+          "comment": "（不扣分冗文）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q8-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1–3分）；依原括註合計為1分",
+          "text": "g. 不必計較輸贏或搶跑道（1），真正的競爭者只有自己，昨天的自己，因為挑戰的終點線總會在更遠，突破自己就已經足夠。",
+          "comment": "可辨手寫補註：不扣分冗文。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q8-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1–3分）；依原括註合計為1分",
+          "text": "h. 不必計較一些輸贏（1），輸贏只是一時的，並不重要，並不影響你一生的，人生的事有很多，無謂計較太多。",
+          "comment": "（只重複一種體悟）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–3分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q8-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 作者明白到一時間的快與慢是不能訂立一個人的力量，有的人喜歡短途衝刺的快感，有的人喜歡慢跑感受身邊的事物，只是每個人的目標不相同，不能以速度一概而論（0）。",
+          "comment": "（與「競爭爭勝」無關）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q8-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 作者在競賽中不追求勝利（1），只著重過程及自我。作者以超越自我為目標，認為競奔爭勝，只是人為追求自己的慾望，但卻忽略身邊的事情。",
+          "comment": "（錯誤理解文意，−1）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q8-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 作者一開始嘗試超越別人，加速奔跑，但很快精疲力竭，於是作者放棄了與別人競賽，保持自己的步伐，後來見內圈太擠便退向外圈，最後不為所動，就算有人超越自己。由此可見，作者原本有與人競奔爭勝的心，但後來發現體力不繼，開始明白到並非一定要與人爭勝（1），只要保持自己的速度（1），也是在競奔，也能享受過程（1）。以及，一開始的優勢，只會令自己精疲力竭，不如安於自己步伐，不到最後亦不知鹿死誰手。",
+          "comment": "（與文意矛盾，本分題0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原稿只列4、2、1、0分原例，沒有獨立3分原例，未另仿寫補足。",
+        "原j例雖有不追求勝利的1分，卻加入忽略身邊事情，原扣1分後為0分；k例前面已有相關體悟，結尾仍期待勝過別人，與超越勝敗矛盾，原判全題0分。"
+      ]
+    },
+    "dse2017-q9": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "9. 假若把以下句子中的「繞出」改為「領略」，你認為表達效果會否更佳？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "心中充溢著對人事的不滿、對現世的埋怨時，我會從一圈圈的跑道中繞出屬於我的寧靜。（第11段）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解兩個詞語的含意及在句中的表達效果：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "「繞出」有走彎曲迂迴的路、圍着轉的意思，特點在：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "以「繞出」扣連橢圓形的「跑道」／指「繞圈跑」，令跑道的形狀更具體形象；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "在跑步的過程中，透過一圈一圈地跑，慢慢地、一步一步地帶出心中的寧靜，用「繞出」使「寧靜」更形象化。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "「領略」有領會、曉悟之意，特點在：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "泛指一般事物，可用於與「跑道」有關或其他事物上；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "直接交代由事物或活動而得體會，清晰明確。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "比較分析「繞出」和「領略」在表達效果上之優劣，以說明改為「領略」會否更佳。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生認為「領略」比「繞出」更佳，則對於兩詞的含意、作者遣詞用字及文意的理解略有不足，不宜列為中上品或上品。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "扣緊表達效果分析，具比較意識；能正確分析兩個詞語在回應「跑道」及「寧靜」上之優劣；分析合理，闡述具體清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "就表達效果分析，具比較意識；能正確分析兩個詞語在回應「跑道」及「寧靜」上之優劣；分析合理，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "扣緊表達效果分析；能正確分析「繞出」在回應「跑道」和「寧靜」的優勝之處；分析合理，闡述具體清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "就表達效果分析，具比較意識；能分析兩個詞語在回應「跑道」及「寧靜」上之優劣，惟角度單一／未回應「跑道」及「寧靜」；分析恰當，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "就表達效果分析，能正確分析「繞出」或「領略」在回應「跑道」及「寧靜」上的優勝之處；分析恰當，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "未能緊扣表達效果分析；說明「繞出」或「領略」的優勝之處，角度單一／未回應「跑道」及「寧靜」，分析粗疏；完全沒有比較意識。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解「繞出」和「領略」的意思，或分析與文本內容矛盾，或討論與表達效果無關。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "比較表達效果",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "回應「跑道」和「寧靜」",
+                "colSpan": 2,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 2,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "繞出",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "領略",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（4分）",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "扣緊表達效果分析，具比較意識",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "具體清晰",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品（3分）",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "能就表達效果分析，具比較意識",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "清晰",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "扣緊表達效果分析「繞出」的優勝之處",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "--",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "具體清晰",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品（2分）",
+                "rowSpan": 5,
+                "colSpan": 1
+              },
+              {
+                "text": "能就表達效果分析，具比較意識",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 5,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "就表達效果分析「繞出」的優勝之處",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "--",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "就表達效果分析「領略」的優勝之處",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "--",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "兩項兼備",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "能就表達效果分析，具比較意識",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "未回應「跑道」或「寧靜」",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1分）",
+                "rowSpan": 3,
+                "colSpan": 1
+              },
+              {
+                "text": "未能緊扣表達效果，僅就「繞出」分析",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "--",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 3,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "未能緊扣表達效果，僅就「領略」分析",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "--",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "僅得一項",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "未能緊扣表達效果，僅就「繞出」／「領略」分析",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "未回應「跑道」或「寧靜」",
+                "colSpan": 2,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷對詞意與句意的理解是否準確，確定是否不入品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷是否具比較意識，確定是否可達上品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "再就分析是否全面，闡述是否清晰，判斷屬上品／中品／下品。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "a. 「繞出」有圍着轉的意思，與跑道的特點有關，生動地寫出作者沿着跑道一圈圈奔跑時，變得寧靜並梳理自己思緒的過程。改為「領略」則僅有領會、曉悟之意，不與跑道相呼應，亦未能刻劃一步一步地帶出寧靜之意，較為平鋪直敘，失去動態。",
+              "comment": "• 具比較意識\n• 能回應與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述具體清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "b. 不會更佳。原句中的「繞出」一詞，表達出作者從環繞跑道的過程中同時得到一片寧靜，「繞出」有一種將思考過程形象化的效果，而改寫句轉為「領略」，則直接點明自己得出一個平靜的思緒，而缺乏了那個形象化，連接跑步和思考的效果，所以不會更佳。",
+              "comment": "• 具比較意識\n• 能回應與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述具體清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "c. 「繞出」有圍着轉的意思，與跑道的特點有關，生動地寫出作者沿着跑道一圈圈奔跑時，變得寧靜並梳理自己思緒的過程。「領略」僅有欣賞品味之意，則較為平鋪直敘。",
+              "comment": "• 具比較意識\n• 能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 對「領略」的分析較簡略，闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "d. 不會更佳，因為作者是在一圈圈的跑道中不斷跑才找到屬於作者的寧靜，而繞出更能帶出作者跑步的意味，相反領略則屬於較思考的意味，所以繞出不能改為領略。",
+              "comment": "• 具比較意識\n• 能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 對「領略」的分析較簡略，闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "e. 不會更佳。作者在運動場上跑步，而運動場的跑道是一圈一圈的，當人在跑道上跑步時，便仿如繞圈一樣。而作者用「繞出」這詞，便是說明他透過自己在跑道上繞圈跑步，而得到一番體會。這詞用法含有語帶相關，故此使用「領略」不會有較佳效果。",
+              "comment": "• 僅能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述清晰",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "f. 「繞出」有圍着轉的意思，與跑道有關；若改為「領略」則僅有領會、曉悟之意，不與跑道呼應。",
+              "comment": "• 具比較意識\n• 僅就「跑道」分析，角度單一\n• 闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "g. 「領略」能表達作者跑步後變得寧靜，簡單直接，「繞出」則描寫跑步的過程，與寧靜的關係較間接。",
+              "comment": "• 具比較意識\n• 以直接與否作為分析，回應與「寧靜」的關係，角度單一\n• 闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "h. 不會，作者如此寫是想表達出從跑道的圈子，慢慢梳理自己對現實社會的不滿，而且像梳理頭髮般慢慢來有次序的而且按部就班，因此選用繞出，如果改寫「領略」是突然從一些事中明白了一些道理，在文中作者是逐漸明白不必爭勝，並非突如其來。因此，繞出表達效果更佳。",
+              "comment": "• 具比較意識\n• 提及與「跑道」及其漸得「寧靜」的關係\n• 闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "i. 我並不認同。首先，以「領略」作替代效果會太直接，在一篇以「跑道」喻「人生」的篇章中，如此直接表達將顯突兀；反而以「繞出」入文，可以留有一份思考的空間，讀過，想了，更留有一份餘韻。",
+              "comment": "• 具比較意識\n• 以直接與否作為分析，雖未回應與「跑道」及「寧靜」的關係，分析合理\n• 闡述一般",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "j. 我認為不會有更佳效果。作者在跑道中運動時尋找到自己的寧靜，利用「繞出」一詞可以更貼切和生動地表達；反之如用領略一詞則顯得較為生硬和失去動感。",
+              "comment": "• 僅能回應「繞出」與「跑道」的關係，分析角度單一\n• 闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "k. 我認為表達效果不會更佳。「繞出」描述了作者從跑了幾圈的跑道上找到的心情，仔細地記錄作者如何找到自己的寧靜，綜合了11段以上的數個段落。相反，「領略」沒那麼仔細記敘，不能成為綜合的作用。",
+              "comment": "• 提及「繞出」與跑步相關，但以仔細與否分析「繞出」與「領略」的優劣，對詞意的理解稍有偏差\n• 闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "colSpan": 1,
+                "rowSpan": 1
+              },
+              {
+                "text": "說明",
+                "colSpan": 1,
+                "rowSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "l. 「領略」與跑道沒有關係，所以效果不會較佳。",
+              "comment": "• 僅能回應「繞出」與「跑道」的關係，分析角度單一\n• 闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "m. 不會，首先「繞出」一詞正好符合跑步的動作，比起「領略」更為生動有趣，吸引讀者注意。其次，「繞出」可突出作者和前文中「退出外圈」一事呼應，前句不受世俗之事煩擾，不跑內圈，不跟隨世人，更怡然自得，配合後句(中所指的寧靜。",
+              "comment": "• 僅能回應「繞出」與跑步的關係\n• 把「繞出」理解為「繞出外圈」，對詞意、文意理解稍有偏差\n• 分析角度單一，闡述粗疏",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "n. 不會。因為作者提及跑內圈時不及人快，而且還要小心被人碰撞。好像跟着大部份人的節奏，因此繞出外圈，才能突顯作者的寧靜，如改寫為領略便不能突出作者提及的感受。",
+              "comment": "• 僅把「繞出」理解為「繞出外圈」\n• 誤解文意",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "o. 我認為效果不會更佳，因為「繞出」是有逃避的意思，表達作者想要逃避生活的煩擾，從而感到內心寧靜，而「領略」卻帶有作者已經接受生活中的不滿、埋怨，從而領悟到內心平靜的重要，而在文中，作者是要藉跑步而忘掉煩憂，而不是已經坦然接受生活上的一切，所以認為「領略」表達效果不會更佳。",
+              "comment": "• 把「繞出」理解為「逃避生活的煩擾」，「領略」理解為「接受生活中的不滿、埋怨」\n• 誤解詞意、文意",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "p. 我認為表達效果會更佳，因為在跑道上，隨着汗水的流出會慢慢暫時忘記對人事的不滿，對現世的埋怨，看着身邊的風景，慢慢會因大自然的生物來領略到我的寧靜。",
+              "comment": "• 誤解文意",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q9-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "q. 我認為表達效果會更佳，「領略」能突顯出當時作者享受寧靜的心境。",
+              "comment": "• 分析不合理",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q9-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "a. 「繞出」有圍着轉的意思，與跑道的特點有關，生動地寫出作者沿着跑道一圈圈奔跑時，變得寧靜並梳理自己思緒的過程。改為「領略」則僅有領會、曉悟之意，不與跑道相呼應，亦未能刻劃一步一步地帶出寧靜之意，較為平鋪直敘，失去動態。",
+          "comment": "• 具比較意識\n• 能回應與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述具體清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "b. 不會更佳。原句中的「繞出」一詞，表達出作者從環繞跑道的過程中同時得到一片寧靜，「繞出」有一種將思考過程形象化的效果，而改寫句轉為「領略」，則直接點明自己得出一個平靜的思緒，而缺乏了那個形象化，連接跑步和思考的效果，所以不會更佳。",
+          "comment": "• 具比較意識\n• 能回應與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述具體清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "c. 「繞出」有圍着轉的意思，與跑道的特點有關，生動地寫出作者沿着跑道一圈圈奔跑時，變得寧靜並梳理自己思緒的過程。「領略」僅有欣賞品味之意，則較為平鋪直敘。",
+          "comment": "• 具比較意識\n• 能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 對「領略」的分析較簡略，闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "d. 不會更佳，因為作者是在一圈圈的跑道中不斷跑才找到屬於作者的寧靜，而繞出更能帶出作者跑步的意味，相反領略則屬於較思考的意味，所以繞出不能改為領略。",
+          "comment": "• 具比較意識\n• 能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 對「領略」的分析較簡略，闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "e. 不會更佳。作者在運動場上跑步，而運動場的跑道是一圈一圈的，當人在跑道上跑步時，便仿如繞圈一樣。而作者用「繞出」這詞，便是說明他透過自己在跑道上繞圈跑步，而得到一番體會。這詞用法含有語帶相關，故此使用「領略」不會有較佳效果。",
+          "comment": "• 僅能回應「繞出」與「跑道」及「寧靜」的關係，分析全面合理\n• 闡述清晰",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "f. 「繞出」有圍着轉的意思，與跑道有關；若改為「領略」則僅有領會、曉悟之意，不與跑道呼應。",
+          "comment": "• 具比較意識\n• 僅就「跑道」分析，角度單一\n• 闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "g. 「領略」能表達作者跑步後變得寧靜，簡單直接，「繞出」則描寫跑步的過程，與寧靜的關係較間接。",
+          "comment": "• 具比較意識\n• 以直接與否作為分析，回應與「寧靜」的關係，角度單一\n• 闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "h. 不會，作者如此寫是想表達出從跑道的圈子，慢慢梳理自己對現實社會的不滿，而且像梳理頭髮般慢慢來有次序的而且按部就班，因此選用繞出，如果改寫「領略」是突然從一些事中明白了一些道理，在文中作者是逐漸明白不必爭勝，並非突如其來。因此，繞出表達效果更佳。",
+          "comment": "• 具比較意識\n• 提及與「跑道」及其漸得「寧靜」的關係\n• 闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "i. 我並不認同。首先，以「領略」作替代效果會太直接，在一篇以「跑道」喻「人生」的篇章中，如此直接表達將顯突兀；反而以「繞出」入文，可以留有一份思考的空間，讀過，想了，更留有一份餘韻。",
+          "comment": "• 具比較意識\n• 以直接與否作為分析，雖未回應與「跑道」及「寧靜」的關係，分析合理\n• 闡述一般",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "j. 我認為不會有更佳效果。作者在跑道中運動時尋找到自己的寧靜，利用「繞出」一詞可以更貼切和生動地表達；反之如用領略一詞則顯得較為生硬和失去動感。",
+          "comment": "• 僅能回應「繞出」與「跑道」的關係，分析角度單一\n• 闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "k. 我認為表達效果不會更佳。「繞出」描述了作者從跑了幾圈的跑道上找到的心情，仔細地記錄作者如何找到自己的寧靜，綜合了11段以上的數個段落。相反，「領略」沒那麼仔細記敘，不能成為綜合的作用。",
+          "comment": "• 提及「繞出」與跑步相關，但以仔細與否分析「繞出」與「領略」的優劣，對詞意的理解稍有偏差\n• 闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "l. 「領略」與跑道沒有關係，所以效果不會較佳。",
+          "comment": "• 僅能回應「繞出」與「跑道」的關係，分析角度單一\n• 闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "m. 不會，首先「繞出」一詞正好符合跑步的動作，比起「領略」更為生動有趣，吸引讀者注意。其次，「繞出」可突出作者和前文中「退出外圈」一事呼應，前句不受世俗之事煩擾，不跑內圈，不跟隨世人，更怡然自得，配合後句(中所指的寧靜。",
+          "comment": "• 僅能回應「繞出」與跑步的關係\n• 把「繞出」理解為「繞出外圈」，對詞意、文意理解稍有偏差\n• 分析角度單一，闡述粗疏",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "n. 不會。因為作者提及跑內圈時不及人快，而且還要小心被人碰撞。好像跟着大部份人的節奏，因此繞出外圈，才能突顯作者的寧靜，如改寫為領略便不能突出作者提及的感受。",
+          "comment": "• 僅把「繞出」理解為「繞出外圈」\n• 誤解文意",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "o. 我認為效果不會更佳，因為「繞出」是有逃避的意思，表達作者想要逃避生活的煩擾，從而感到內心寧靜，而「領略」卻帶有作者已經接受生活中的不滿、埋怨，從而領悟到內心平靜的重要，而在文中，作者是要藉跑步而忘掉煩憂，而不是已經坦然接受生活上的一切，所以認為「領略」表達效果不會更佳。",
+          "comment": "• 把「繞出」理解為「逃避生活的煩擾」，「領略」理解為「接受生活中的不滿、埋怨」\n• 誤解詞意、文意",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "p. 我認為表達效果會更佳，因為在跑道上，隨着汗水的流出會慢慢暫時忘記對人事的不滿，對現世的埋怨，看着身邊的風景，慢慢會因大自然的生物來領略到我的寧靜。",
+          "comment": "• 誤解文意",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q9-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "q. 我認為表達效果會更佳，「領略」能突顯出當時作者享受寧靜的心境。",
+          "comment": "• 分析不合理",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "認為「領略」更佳，原則最高2分；只分析「繞出」而能扣緊表達效果、兼顧跑道與寧靜、說明具體清晰，原稿仍容許3分。",
+        "說「生動」「形象」「直接」本身不等於完整分析；須解釋兩詞如何回應跑道與寧靜。把繞出誤作退到外圈、逃避生活，會誤解本句。"
+      ]
+    },
+    "dse2017-q10": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "10. 在第12段中，作者認為要達成目標，需要具備什麼素質？",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：D（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "D"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2017-q7": {
+      "focus": "概括外在行為，每欄兩項各1分；只批首20字（標點也計），心理感受不能代替行動。",
+      "answer": "(i)退到外圈的跑道，保持一定的速度。\n(ii)保持原有步伐，比男孩子多跑幾圈。",
+      "examples": {},
+      "shortAnswers": [
+        {
+          "part": "i",
+          "text": "退到外圈的跑道（1），保持一定的速度（1）。",
+          "score": 2,
+          "sourceId": "mark2-q7-i-a",
+          "sourceIndex": "a",
+          "sourceText": "a. 退到外圈的跑道（1），保持一定的速度（1）。",
+          "sourceCategory": "滿分答案（2分）",
+          "sourceComment": "",
+          "sourceNote": "原例 a；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "外圈與維持速度兩項均有概括，各1分，原滿分2分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "不必為走少幾步跑內圈，選跑外圈（1），保持速度（1）。",
+          "score": 2,
+          "sourceId": "mark2-q7-i-b",
+          "sourceIndex": "b",
+          "sourceText": "b. 不必為走少幾步跑內圈，選跑外圈（1），保持速度（1）。",
+          "sourceCategory": "滿分答案（2分）",
+          "sourceComment": "",
+          "sourceNote": "原例 b；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "選外圈、保持速度兩項齊備；前半補充未代替重點，原2分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "自動退到外圈的跑道（1），恰然自得地繼續跑步。",
+          "score": 1,
+          "sourceId": "mark2-q7-i-c",
+          "sourceIndex": "c",
+          "sourceText": "c. 自動退到外圈的跑道（1），恰然自得地繼續跑步。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 c；原括註為評分標記，與考生作答文字分開理解。原印「恰然自得」照錄，分析按怡然自得的心理感受理解。",
+          "analysis": "退外圈得1分；怡然自得是心理狀態，繼續跑也未準確交代保持速度，原1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "先從競爭中的內圈抽離（0），再在外圈（1）怡然自得。",
+          "score": 1,
+          "sourceId": "mark2-q7-i-d",
+          "sourceIndex": "d",
+          "sourceText": "d. 先從競爭中的內圈抽離（0），再在外圈（1）怡然自得。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 d；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "外圈可得1分；抽離競爭偏心理、怡然自得是感受，未說維持速度，原1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "未退出運動場（0），依舊保持一定速度（1）。",
+          "score": 1,
+          "sourceId": "mark2-q7-i-e",
+          "sourceIndex": "e",
+          "sourceText": "e. 未退出運動場（0），依舊保持一定速度（1）。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 e；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "維持速度1分；未退出運動場沒有交代退到哪條跑道，欠外圈這項，原1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "放棄與他人競爭，但並不會消極並完成。",
+          "score": 0,
+          "sourceId": "mark2-q7-i-f",
+          "sourceIndex": "f",
+          "sourceText": "f. 放棄與他人競爭，但並不會消極並完成。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "（只有心理分析，沒有具體表現）",
+          "sourceNote": "原例 f；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "放棄競爭、並不消極都是心理態度，未具體說退外圈及保持速度，原0分；原句不順按原文保留。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "i",
+          "text": "相信自己的跑步速度。",
+          "score": 0,
+          "sourceId": "mark2-q7-i-g",
+          "sourceIndex": "g",
+          "sourceText": "g. 相信自己的跑步速度。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "（並非描述外在的表象）",
+          "sourceNote": "原例 g；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "相信是內心想法，未寫實際如何跑；即使有速度一詞也不能取代維持速度的行動，原0分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "保持原有步伐（1），比男孩子多跑了幾圈（1）。",
+          "score": 2,
+          "sourceId": "mark2-q7-ii-a",
+          "sourceIndex": "a",
+          "sourceText": "a. 保持原有步伐（1），比男孩子多跑了幾圈（1）。",
+          "sourceCategory": "滿分答案（2分）",
+          "sourceComment": "",
+          "sourceNote": "原例 a；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "維持步伐與比男孩子多跑兩項俱全，各1分，原2分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "維持原有步調（1），保持耐力跑圈（0）。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-b",
+          "sourceIndex": "b",
+          "sourceText": "b. 維持原有步調（1），保持耐力跑圈（0）。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 b；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "原有步調得1分；保持耐力未明說比男孩子多跑幾圈，後半不給分，原共1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "保持既有速度（1），依舊有在慢慢跑步（0）。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-c",
+          "sourceIndex": "c",
+          "sourceText": "c. 保持既有速度（1），依舊有在慢慢跑步（0）。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 c；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "兩分句都說原有速度，只有一項表現；沒有比男孩子多跑的比較，原1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "見男孩們的速度比自己快（0），但跑得久於男孩（1）。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-d",
+          "sourceIndex": "d",
+          "sourceText": "d. 見男孩們的速度比自己快（0），但跑得久於男孩（1）。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 d；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "跑得比男孩久已回應持續較多的表現，原給1分；前半只是看見對方快，沒有寫自己保持步伐。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "維持原有的速度（1），安於本份享受著跑步。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-e",
+          "sourceIndex": "e",
+          "sourceText": "e. 維持原有的速度（1），安於本份享受著跑步。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 e；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "維持原速1分；安於本份及享受屬心理感受，沒有另說比男孩子多跑，原1分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "保持自己的節奏（1）。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-f",
+          "sourceIndex": "f",
+          "sourceText": "f. 保持自己的節奏（1）。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "",
+          "sourceNote": "原例 f；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "自己的節奏可概括原有步伐，原1分；只答一項，欠與男孩子圈數的比較。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "保持既有速度（1），持續地跑。",
+          "score": 1,
+          "sourceId": "mark2-q7-ii-g",
+          "sourceIndex": "g",
+          "sourceText": "g. 保持既有速度（1），持續地跑。",
+          "sourceCategory": "不完備答案（1分）",
+          "sourceComment": "（未強調多跑幾圈）",
+          "sourceNote": "原例 g；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "既有速度1分；持續地跑未明說比男孩子多跑幾圈，不能補第二分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "持續跑上好幾圈（0）。",
+          "score": 0,
+          "sourceId": "mark2-q7-ii-h",
+          "sourceIndex": "h",
+          "sourceText": "h. 持續跑上好幾圈（0）。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "（未強調多跑幾圈）",
+          "sourceNote": "原例 h；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "只說跑了幾圈，沒有指出比男孩子多，亦無原有步伐，原0分；原頁旁手加「再」另作註記。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "高速跑步超越他人。",
+          "score": 0,
+          "sourceId": "mark2-q7-ii-i",
+          "sourceIndex": "i",
+          "sourceText": "i. 高速跑步超越他人。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "（誤解文意）",
+          "sourceNote": "原例 i；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "作者不為所動、維持慣有步伐，沒有加速超人；把先前逞強經驗移到本情況，原0分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "均速跑步，堅持跑步（0）。",
+          "score": 0,
+          "sourceId": "mark2-q7-ii-j",
+          "sourceIndex": "j",
+          "sourceText": "j. 均速跑步，堅持跑步（0）。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "（「均速」並非指「保持原有步伐」）",
+          "sourceNote": "原例 j；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "均速只表示速度均勻，未說維持自己原有步伐；堅持也未與男孩子比較，原0分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "不以為然，不為所動（0）。",
+          "score": 0,
+          "sourceId": "mark2-q7-ii-k",
+          "sourceIndex": "k",
+          "sourceText": "k. 不以為然，不為所動（0）。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "sourceNote": "原例 k；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "只概括心理態度，沒有具體交代維持步伐與較多圈數，原0分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        },
+        {
+          "part": "ii",
+          "text": "不理會幾名男孩子（0）。",
+          "score": 0,
+          "sourceId": "mark2-q7-ii-l",
+          "sourceIndex": "l",
+          "sourceText": "l. 不理會幾名男孩子（0）。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "sourceNote": "原例 l；原括註為評分標記，與考生作答文字分開理解。",
+          "analysis": "不理會只說態度，未指出跑步的外在行動；缺兩項指定表現，原0分。",
+          "improve": "先確定題問外在表現，用兩個短分句概括行動；把關鍵兩項放在首20字內，保留比較對象，刪去重複速度及籠統心理詞。"
+        }
+      ],
+      "choices": {},
+      "notices": [
+        "只評每欄首20字，標點包括在內；超出部分不評，不是整欄自動0分。以下保留原評分括註，括註數字是閱卷標記，並非考生答案字數。",
+        "「維持原有步調」「保持自己的節奏」可得維持步伐的1分；「均速」未必是原有步伐，原j例0分。只說多跑幾圈而未與男孩子比較，也未足該1分。",
+        "同一意思重複不加分，如(ii)c既寫保持既有速度，又寫依舊慢慢跑，仍只有一項表現。"
+      ]
+    },
+    "dse2017-q8": {
+      "focus": "兩項體悟各2分：體悟1分、說明1分。分開「不必與人爭勝」及「只在乎參與、享受過程」，同一體悟重複不加分。",
+      "answer": "不必與別人爭勝：各人的力量和目標不同，勝負不能只看一時，安於自己的速度和跑道，向自定目標前進即可。\n只在乎參與、享受過程：放下輸贏，以平和心境專注自己的腳步，才能享受外圈跑步的怡然自得，甚至欣賞周遭景致。",
+      "examples": {
+        "answer-a": {
+          "strength": "各自力量目標、不必爭勝及平和參與兩方面具體。",
+          "judgement": "兩項體悟各有說明，原各2分，合共滿分4分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-b": {
+          "strength": "不必爭勝連到力量目標不同，參與連到外圈怡然自得。",
+          "judgement": "兩項各2分；外圈不是放棄，而是享受參與，原4分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-c": {
+          "strength": "自定目標與平和享受旅程，兩方面均有內容。",
+          "judgement": "各自目標、不定於一時及享受過程互相配合，原兩項各2分，共4分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-d": {
+          "strength": "末段把自己的速度與沒有競爭之心連起來。",
+          "judgement": "只完整說明不必與人爭勝這一項，原1＋1共2分；沒有另寫享受參與的第二項。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-e": {
+          "strength": "兩項體悟都有點出，例子也嘗試回應被超越。",
+          "judgement": "原只在兩項體悟各標1分；例子未充分解釋力量目標不同及平和享受過程，故2分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-f": {
+          "strength": "不必爭勝及人人能力速度不同，組成一項完整體悟。",
+          "judgement": "原1＋1共2分；成為自己的贏家等附帶內容原註不扣分冗文，沒有因此得第二項享受過程的分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-g": {
+          "strength": "點出不必計較輸贏，可得一項體悟分。",
+          "judgement": "原只標1分；挑戰昨天自己未完整說明原稿兩項體悟，旁手註不扣分冗文，不代表可加分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-h": {
+          "strength": "有不必計較輸贏的方向。",
+          "judgement": "後面不重要、無謂計較都在重複同一體悟，沒有具體說明或第二項參與享受，原1分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-i": {
+          "strength": "提到目標和快慢差異，但重點落在個人喜好。",
+          "judgement": "原註與競奔爭勝無關，沒有準確帶出不必爭勝及享受參與的體悟，原列0分，不能見目標不同便改判。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-j": {
+          "strength": "不追求勝利原可得體悟1分。",
+          "judgement": "末句忽略身邊事情不符放下競奔後可欣賞周遭景色的文意，原扣1分，最後1−1＝0分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        },
+        "answer-k": {
+          "strength": "前面不必爭勝、維持步伐及享受過程有相關得分標記。",
+          "judgement": "結尾仍以最後誰勝為重點，與超越勝敗核心矛盾，原直接判0分，不能把前面三個1分相加當3分。",
+          "improve": "分開不必爭勝與享受參與，各用經歷或原因作說明；不要重複同一體悟，也不要在結尾回到擊敗他人的勝負心。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿只列4、2、1、0分原例，沒有獨立3分原例，未另仿寫補足。",
+        "原j例雖有不追求勝利的1分，卻加入忽略身邊事情，原扣1分後為0分；k例前面已有相關體悟，結尾仍期待勝過別人，與超越勝敗矛盾，原判全題0分。",
+        "原g例旁有可辨手寫「不扣分冗文」，與印刷的1分原標記分開保留；不能把附帶挑戰自我等內容另當作第二項完整體悟。"
+      ]
+    },
+    "dse2017-q9": {
+      "focus": "換詞題要比較表達效果，兼顧跑道及寧靜。「繞出」把繞圈跑及逐步梳理思緒形象化；不能只各自解字。",
+      "answer": "不會更佳。「繞出」既呼應一圈圈跑道及圍圈跑的動態，也把一圈一圈、慢慢梳理思緒而獲寧靜的過程具體呈現。「領略」只直接說領會、體悟，較泛且靜態，失去與跑道的密切呼應及寧靜逐步形成的形象。",
+      "examples": {
+        "answer-a": {
+          "strength": "從圍圈跑與逐步得寧靜兩方面比較兩詞。",
+          "judgement": "繞出兼顧實景及心理過程，領略失去兩層呼應，分析具體清晰，原4分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-b": {
+          "strength": "把環繞跑道、思考過程形象化與領略的直接作比較。",
+          "judgement": "說清原詞連結跑步及寧靜思考的具體效果，並指出換詞損失，原4分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-c": {
+          "strength": "繞出對跑道、寧靜的作用分析完整。",
+          "judgement": "領略只粗略說欣賞品味、平鋪直敘，欠兩層呼應的具體比較，原3分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-d": {
+          "strength": "不斷圍圈跑找到寧靜，原詞兩方面俱有。",
+          "judgement": "對領略只概括思考意味，較原詞的說明簡略，故原3分，未達全面4分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-e": {
+          "strength": "把跑道繞圈與得到體會連起，原詞分析具體。",
+          "judgement": "原評只分析繞出仍列3分，不能一見欠完整兩詞比較便封頂2分；「語帶相關」按原字保留。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-f": {
+          "strength": "兩詞是否呼應跑道有比較。",
+          "judgement": "只有實際跑道一面，欠寧靜逐步形成的心理過程，原2分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-g": {
+          "strength": "比較直接、間接，回應寧靜。",
+          "judgement": "角度較單一，且認為領略直接較佳，原只2分；缺少原詞與跑道及逐步心境的優勢分析。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-h": {
+          "strength": "有跑道圈子與慢慢梳理思緒的對應，並嘗試比較。",
+          "judgement": "把領略過度說成突然，又混入不必爭勝，表達效果說明一般，原2分，不能只看有兩個角度便給4分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-i": {
+          "strength": "以直接與留白餘韻作表達效果比較。",
+          "judgement": "原評比較合理但未回應兩項具體關係，仍列2分；不是有無關鍵詞的機械判分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-j": {
+          "strength": "嘗試指出繞出動態與領略生硬的分別。",
+          "judgement": "只用生動、動感等概括評語，沒有具體說如何形象化寧靜的過程，原1分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-k": {
+          "strength": "有連到跑步找寧靜，但比較重點落在記敘仔細。",
+          "judgement": "把詞語當成綜合數段內容的作用，偏離句中表達效果，原1分；不能以提及11段當足夠分析。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-l": {
+          "strength": "能指出換詞欠跑道的關聯。",
+          "judgement": "只有結論，沒有解釋繞圈或寧靜形成的具體效果，原1分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-m": {
+          "strength": "第一點還能連到跑步動作。",
+          "judgement": "第二點誤把繞出當退外圈，原只留粗略跑步關聯的1分；原句未合括號照錄，不能當推薦寫法。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-n": {
+          "strength": "嘗試用內外圈解釋寧靜，卻錯置本句意思。",
+          "judgement": "全段立足繞出外圈的誤解，沒有本句逐圈得寧靜的分析，原0分；與m例仍有粗略跑步關聯不同。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-o": {
+          "strength": "有比較兩詞的形式，但核心釋義失準。",
+          "judgement": "繞出不是逃避生活，領略也不表示已接受不滿；兩詞理解均錯，原0分，篇幅長不能補救。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-p": {
+          "strength": "嘗試以跑步忘煩惱說明，但另加自然生物的作用。",
+          "judgement": "沒有比較兩詞表達效果，且把寧靜歸因自然生物，原註誤解文意0分；選領略更佳不代表必有2分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        },
+        "answer-q": {
+          "strength": "只提出領略能寫寧靜的結論。",
+          "judgement": "未解詞義及具體效果，也沒有比較為何比繞出更佳，原分析不合理0分。",
+          "improve": "先解兩詞在句中的意思，再逐一比較對實際跑道及逐步獲得寧靜的效果；用具體過程支持生動、形象等評語，避免把繞出誤作繞出外圈。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "認為「領略」更佳，原則最高2分；只分析「繞出」而能扣緊表達效果、兼顧跑道與寧靜、說明具體清晰，原稿仍容許3分。",
+        "說「生動」「形象」「直接」本身不等於完整分析；須解釋兩詞如何回應跑道與寧靜。把繞出誤作退到外圈、逃避生活，會誤解本句。",
+        "原i例雖未回應跑道及寧靜，仍因直接與否的表達效果比較合理列2分；不能把未寫兩個關鍵詞機械地一律判0分。"
+      ]
+    },
+    "dse2017-q10": {
+      "focus": "逐項核對第12段的表現：堅持、沉着及自我鼓勵均有據；躊躇滿志與不可志得意滿的提醒相反。",
+      "answer": "D：（1）持之以恆、（3）從容沉着、（4）自我砥礪。",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "持之以恆及從容沉着成立，但漏了作者不斷給自己打氣的自我砥礪，未涵蓋所需素質。",
+          "B": "自我砥礪有據，但躊躇滿志與不可志得意滿、高興過早相反，亦欠持之以恆及從容沉着。",
+          "C": "堅持及自我鼓勵有據，躊躇滿志卻與結尾提醒相反；此項也漏了最後衝刺不可自亂陣腳的沉着。",
+          "D": "難捱仍堅持是持之以恆，衝刺不亂陣腳是從容沉着，不斷給自己打氣是自我砥礪，三項都有據。"
+        }
+      },
+      "notices": [
+        "客觀答案已重新以2017「選擇及判斷題」答案PDF原頁核對；逐選項解說為編者分析，與原評分參考分開展示。"
+      ]
+    }
+  },
+  "verification": {
+    "scannedVisualPages": {
+      "mark2.pdf": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "nativeTextAndVisualPages": {
+      "objective.pdf": [
+        1
+      ]
+    },
+    "sourceHashes": {
+      "mark2.pdf": "398157c0686bd87f46c7b9636aed11f4a1c203e8a6077839fccbe5bfbebdc1f5",
+      "objective.pdf": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67"
+    },
+    "excluded": "獨立考生樣本、原頁圖片；Q11–21尚待製作本輪答案頁。",
+    "handwritten": "保留可辨速度、步調／節奏補充及Q8 g「不扣分冗文」；其餘重申或不清楚邊註不當作新增獨立評分規則。",
+    "originalWording": "放大核對Q7(i)c原印「恰然自得」、Q8 k「鹿死誰手」，保留原字；Q9 m未合括號與e「語帶相關」照錄。"
+  }
+}
