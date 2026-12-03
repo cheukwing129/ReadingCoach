@@ -109,4 +109,14 @@ Q15須由性格或角色轉變，結合說話情景及內心感受；其中一�
 
 恢復位置：下一批Q21–26《命解》20分。第四組簡本Drive `1nmeaF9AGx7KiovIPQmzJ5pMzPEUNnTgk` 可讀文字含Q21語譯規則及滿分／不完備表述、Q22兩點及三組滿分表述、Q23三分題不同分數表述、Q26兩份4分原例與評語；Q24、Q25及Q26(i)客觀鍵並不在此簡本，須保留來源限制或取得原頁，不能自行補造來源或低分示例。先核對原docx表格／樣式及既有文言manifest，僅按實際簡本內容收錄；不把簡本稱完整定稿。
 
-本批發布及正式站核對待推送後補記。
+第三批已發布main `5ed3fbe6fd5fea21407fab129da98f1d9f96736d`，tree `2512f24c852f509efb720e896e65ca8ba0890d60` 與本地驗證內容一致。正式站初次仍是第二批部署，等待後重取，下列5項SHA-256全部一致：
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 3a3ff15619e793908c7d162f226764309675e0a72868a5c953d36e5192d6f000 |
+| dist/index.html | 16ade50f80ce9bcb49ce324c92d524317d295273f815235038d3a75b087bac5a |
+| dist/dse2018-marking-reference.js | c69459d4dde275c3e6e780a2f6669e4644531d5e1e6fd0be753a2ccab6ca3949 |
+| dist/dse2018-answer-analysis.js | 647183445987aad0ed9e88693f60fd058fcca795a3c46d5fa3c471e927dd0375 |
+| dist/marking/2018/reference-text.json | 06c3415d2bafd237c647d09143a426ef3352acdeb4da72d7efede12660965a23 |
+
+494項測試通過。第一篇第9–20題答案頁及整卷答案表已更新，客觀鍵來源限制仍保留。工作樹同步發布內容；全年仍待文言Q21–26，下一批由Q21開始。
