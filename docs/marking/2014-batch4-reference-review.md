@@ -43,4 +43,10 @@
 
 ## 發佈狀態
 
-待推送；部署成功後補記提交及Cloudflare結果。
+已推送main：`d4d07a2026c3df58cf33e425042e89fe2343c2e2`。
+
+資料樹：`fda809291b722269d6234cfae94700113be981d4`，與本機測試版本一致。
+
+Cloudflare Pages檢查 `144644992921`：success，完成於2026-12-04 06:17:50（香港）。
+
+正式老師答案頁：https://readingcoach.pages.dev/#answers/2014/11 。
