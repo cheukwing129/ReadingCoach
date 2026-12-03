@@ -4,7 +4,7 @@ const c={window:{}};vm.createContext(c);for(const m of fs.readFileSync('index.ht
 test('2018 available-material collection exposes all eighteen answer pages with explicit source limitations',()=>{
  assert.deepEqual(R.completedQuestions,Array.from({length:18},(_,i)=>9+i));assert.equal(R.status,'complete');assert.equal(Object.keys(A.questions).length,18);assert.deepEqual(R.pendingQuestions,[]);
  assert.match(T.pageHTML(D,2018,9,{teacher:true}),/18題 · 70分/);assert.match(T.pageHTML(D,2018,27,{teacher:true}),/找不到/);assert.match(T.pageHTML(D,2018,9),/只供老師/);assert.doesNotMatch(T.pageHTML(D,2018,12),/data-short-example/);
- assert.equal(T.hasYear(2018),true);assert.equal(T.hasYear(2017),false);assert.equal(R.questions['dse2018-q1'],undefined);
+ assert.equal(T.hasYear(2018),true);assert.equal(T.hasYear(2016),false);assert.equal(R.questions['dse2018-q1'],undefined);
 });
 test('2018 Q12 retains all 24 source groups and individual scoring explanations',()=>{
  const r=R.questions['dse2018-q12'],a=A.questions['dse2018-q12'],html=T.pageHTML(D,2018,12,{teacher:true});assert.equal(r.examples.length,24);assert.equal(a.shortAnswers.length,24);

@@ -1,0 +1,2270 @@
+{
+  "year": 2017,
+  "verifiedAt": "2026-12-03",
+  "scope": "第一篇〈跑道〉第1–6題；首批6題31分；第7–21題待整理",
+  "status": "partial",
+  "sourceFormat": "text-only",
+  "wordAvailable": false,
+  "completedQuestions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "pendingQuestions": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "questions": {
+    "dse2017-q1": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "1. 第一篇共有16個段落，如按內容大意分成四個部分，試指出各部分由哪些段落組成（4分），然後概述第二及第四部分的內容大意，並把答案填寫在下表內。（6分）",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "一般原則：",
+          "bold": false,
+          "sourcePage": 2,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+          "bold": false,
+          "sourcePage": 2,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourcePage": 2,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourcePage": 2,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourcePage": 2,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷第一至四部分的分段是否正確，若題(ii)／(iv)錯誤，有關部分的內容大意題(v)／(vi)不給分。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生漏空不答題(ii)／(iv)，無須評改有關部分的內容大意題(v)／(vi)，在題(v)／(vi)用IR標示。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "寫出四部分的分段，每道分題給1分：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)：第1至2段；(ii)：第3至7段；(iii)：第8至13段；(iv)：第14至16段。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(v)評分原則：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確概括內容，給2分；指出所表達的主題，給1分。最高給3分。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確概括內容給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "記述出發去跑步，並點出時間（黃昏／星期天）／地點（運動場／運動場邊／「臺大公園」）／記述作者跑步的習性；",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "記述見聞／經歷／景色／人物活動。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出所表達的主題給1分。以下為可能答案：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "流露出閑適之意／悠閒暢快之情／輕鬆自在之意／怡然自得／享受跑步。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "如答案包含第3–7段以外的內容，屬冗文，扣1分。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(vi)評分原則：",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確概括內容，給1分；指出所表達的主題，給2分。最高給3分。",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確概括內容給1分。以下為可能答案：",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "總結跑道的特點；",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "從跑步／跑道中領悟人生／成敗。（有從「跑步／跑道」而生「道理」之意，即可接受。）",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出所表達的主題給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "抒發作者超越成敗的體會；",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "體悟到每個人都有自己的目標／道路。",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "如答案包含第14–16段以外的內容，屬冗文，扣1分。",
+          "bold": false,
+          "sourcePage": 5,
+          "sourceFile": "mark1.pdf"
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q1-v-a",
+              "index": "v-a",
+              "sourceIndex": "a",
+              "part": "v",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 記述平日黃昏和星期天出發去跑步(1)，在運動場邊和「臺大公園」的見聞和經歷(1)，流露出閑適之意(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-v-b",
+              "index": "v-b",
+              "sourceIndex": "b",
+              "part": "v",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 指作者非常享受慢跑(1)，亦十分渴望，描述跑步的情景，及黃昏、晚霞時的景色，寫出各家庭於臺大公園中的安和幸福，各人的活動情況(1+1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-v-c",
+              "index": "v-c",
+              "sourceIndex": "c",
+              "part": "v",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 記述作者黃昏出發慢跑時(1)所見景象(1)，描述出一種自在享受的心情(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-v-d",
+              "index": "v-d",
+              "sourceIndex": "d",
+              "part": "v",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "d. 記述作者喜歡在夕日未謝幕前跑步(1)，並欣賞沿途風景(1)，說明了作者因沿途風景而感到了心境平和(1)及安和幸福，因此愛上跑步。亦記述他曾和人競跑卻敗下陣來，因而放棄和人競跑的念頭，享受風景。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-v-e",
+              "index": "v-e",
+              "sourceIndex": "e",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "e. 描述作者在黃昏到運動場跑步(1)，期間會留意附近的人和事(1)，帶出跑步四周的熱鬧。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-f",
+              "index": "v-f",
+              "sourceIndex": "f",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "f. 描寫在運動場的各種人和風景(1)，指他喜歡在平日抽空出去慢跑(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-g",
+              "index": "v-g",
+              "sourceIndex": "g",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "g. 記述作者在跑步時看見的風景以及各種人的活動情況(1)，十分享受跑步的過程(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-h",
+              "index": "v-h",
+              "sourceIndex": "h",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "h. 記述作者喜歡在夕陽時跑步(1)，帶出作者喜歡跑步及原因及快感(表達主題欠準確)。描寫在運動場的各種人和風景(1)，指他喜歡在平日抽空出去慢跑。",
+              "comment": "(表達主題欠準確)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-i",
+              "index": "v-i",
+              "sourceIndex": "i",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "i. 描寫作者喜歡在黃昏慢跑(1)，享受當中的黃昏景色(1)(表達主題欠準確)。",
+              "comment": "(表達主題欠準確)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-j",
+              "index": "v-j",
+              "sourceIndex": "j",
+              "part": "v",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "j. 描寫作者於黃昏中前往運動場附近的景色(1)，帶出春天的景象帶給作者的安和幸福(表達主題欠準確)。",
+              "comment": "(表達主題欠準確)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-k",
+              "index": "v-k",
+              "sourceIndex": "k",
+              "part": "v",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "k. 記述作者常在課餘時慢跑(1)及沿途的景色(1)，帶出對跑步的感受(未能具體點明感受)。",
+              "comment": "(未能具體點明感受)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-l",
+              "index": "v-l",
+              "sourceIndex": "l",
+              "part": "v",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "l. 描寫在跑道上看到的風景和遇到不同的人(1)，抒發不要與人競爭，保持自己步伐的怡然自得的樂趣(表達主題欠準確)。",
+              "comment": "(表達主題欠準確)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-v-m",
+              "index": "v-m",
+              "sourceIndex": "m",
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 描寫對跑步時的態度，不應在乎外界的影響，跟從自我目標。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 4,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q1-vi-a",
+              "index": "vi-a",
+              "sourceIndex": "a",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 總結跑道的特點，並從跑步中領悟人生(1)，抒發作者超越成敗(1)、明白每個人都有自己的目標和道路的體會(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-b",
+              "index": "vi-b",
+              "sourceIndex": "b",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 總結在跑道上得出的感悟(1)，帶出每個人都有屬於自己的跑道(1)，不需計較與他人的輸贏(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-c",
+              "index": "vi-c",
+              "sourceIndex": "c",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 以跑道帶出人生道理(1)，帶出每個人都有屬於自己的跑道(1)，比起輸贏最重要的是挑戰自我(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-d",
+              "index": "vi-d",
+              "sourceIndex": "d",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "d. 作者作出反思，指出人生如跑道(1)，每個人目標不同(1)，不需去與他人計輸贏(1)，而是超越自己，回應了首段的「起跑」對此作出感悟。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-e",
+              "index": "vi-e",
+              "sourceIndex": "e",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "e. 總結全文，以跑道上的人的特性和自身經歷後，帶出人的目標不同(1+1)，無需與人競賽(1)，應為自己目標而前進。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-f",
+              "index": "vi-f",
+              "sourceIndex": "f",
+              "part": "vi",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "f. 講述從跑步中悟出跑步不一定要與人比較(1+1)，因每人都只可各跑各，只要自己有目標就可以(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q1-vi-g",
+              "index": "vi-g",
+              "sourceIndex": "g",
+              "part": "vi",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "g. 總結了作者跑步的心得和道理，作者明白了不能在乎輸贏(1+1)，只去努力做便更好，永不放棄地去堅持。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-h",
+              "index": "vi-h",
+              "sourceIndex": "h",
+              "part": "vi",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "h. 記述作者領悟到跑步的意義，帶出跑步令作者明白到不計較輸贏(1+1)而要超越自己的道理。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-i",
+              "index": "vi-i",
+              "sourceIndex": "i",
+              "part": "vi",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "i. 說明作者感受到自己一個人跑時並不是孤獨的，因為場外還有很多人支持，並說明不再理會輸贏只盡力跑(1+1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-j",
+              "index": "vi-j",
+              "sourceIndex": "j",
+              "part": "vi",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "j. 總結作者在跑道上跑步收獲到的經驗和心得，藉着自己的感悟告訴讀者做人處世的態度(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-k",
+              "index": "vi-k",
+              "sourceIndex": "k",
+              "part": "vi",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "k. 記述作者找到跑道中所表達的道理(1)：繁榮中有種孤獨，從而反思到人生與跑道無異。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-l",
+              "index": "vi-l",
+              "sourceIndex": "l",
+              "part": "vi",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "l. 記述作者在旁觀的過程領悟到人生就如跑道一樣(1)，只要有目標便可跑出一片天。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-m",
+              "index": "vi-m",
+              "sourceIndex": "m",
+              "part": "vi",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "m. 作者對於跑道的看法，其實是觀點與角度的問題，從而帶出作者將跑道寄遇為自己的人生路(1)，不同的人會對「跑道」有不同的演繹。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-n",
+              "index": "vi-n",
+              "sourceIndex": "n",
+              "part": "vi",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "n. 描寫在繁榮卻孤獨及跑道上沒有規限的特徵，表達出活出自在的好處(1)。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark1-q1-vi-o",
+              "index": "vi-o",
+              "sourceIndex": "o",
+              "part": "vi",
+              "score": 0,
+              "band": "0分答案",
+              "text": "o. 表達作者對跑道的感覺，帶出文中描述的人和作者的差別，表達和突顯作者對「跑道」的態度。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q1-v-a",
+          "index": "v-a",
+          "sourceIndex": "a",
+          "part": "v",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 記述平日黃昏和星期天出發去跑步(1)，在運動場邊和「臺大公園」的見聞和經歷(1)，流露出閑適之意(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-v-b",
+          "index": "v-b",
+          "sourceIndex": "b",
+          "part": "v",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 指作者非常享受慢跑(1)，亦十分渴望，描述跑步的情景，及黃昏、晚霞時的景色，寫出各家庭於臺大公園中的安和幸福，各人的活動情況(1+1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-v-c",
+          "index": "v-c",
+          "sourceIndex": "c",
+          "part": "v",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 記述作者黃昏出發慢跑時(1)所見景象(1)，描述出一種自在享受的心情(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-v-d",
+          "index": "v-d",
+          "sourceIndex": "d",
+          "part": "v",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "d. 記述作者喜歡在夕日未謝幕前跑步(1)，並欣賞沿途風景(1)，說明了作者因沿途風景而感到了心境平和(1)及安和幸福，因此愛上跑步。亦記述他曾和人競跑卻敗下陣來，因而放棄和人競跑的念頭，享受風景。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-v-e",
+          "index": "v-e",
+          "sourceIndex": "e",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "e. 描述作者在黃昏到運動場跑步(1)，期間會留意附近的人和事(1)，帶出跑步四周的熱鬧。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-f",
+          "index": "v-f",
+          "sourceIndex": "f",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "f. 描寫在運動場的各種人和風景(1)，指他喜歡在平日抽空出去慢跑(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-g",
+          "index": "v-g",
+          "sourceIndex": "g",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "g. 記述作者在跑步時看見的風景以及各種人的活動情況(1)，十分享受跑步的過程(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-h",
+          "index": "v-h",
+          "sourceIndex": "h",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "h. 記述作者喜歡在夕陽時跑步(1)，帶出作者喜歡跑步及原因及快感(表達主題欠準確)。描寫在運動場的各種人和風景(1)，指他喜歡在平日抽空出去慢跑。",
+          "comment": "(表達主題欠準確)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-i",
+          "index": "v-i",
+          "sourceIndex": "i",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "i. 描寫作者喜歡在黃昏慢跑(1)，享受當中的黃昏景色(1)(表達主題欠準確)。",
+          "comment": "(表達主題欠準確)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-j",
+          "index": "v-j",
+          "sourceIndex": "j",
+          "part": "v",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "j. 描寫作者於黃昏中前往運動場附近的景色(1)，帶出春天的景象帶給作者的安和幸福(表達主題欠準確)。",
+          "comment": "(表達主題欠準確)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-k",
+          "index": "v-k",
+          "sourceIndex": "k",
+          "part": "v",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "k. 記述作者常在課餘時慢跑(1)及沿途的景色(1)，帶出對跑步的感受(未能具體點明感受)。",
+          "comment": "(未能具體點明感受)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-l",
+          "index": "v-l",
+          "sourceIndex": "l",
+          "part": "v",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "l. 描寫在跑道上看到的風景和遇到不同的人(1)，抒發不要與人競爭，保持自己步伐的怡然自得的樂趣(表達主題欠準確)。",
+          "comment": "(表達主題欠準確)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-v-m",
+          "index": "v-m",
+          "sourceIndex": "m",
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 描寫對跑步時的態度，不應在乎外界的影響，跟從自我目標。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 4,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-a",
+          "index": "vi-a",
+          "sourceIndex": "a",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 總結跑道的特點，並從跑步中領悟人生(1)，抒發作者超越成敗(1)、明白每個人都有自己的目標和道路的體會(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-b",
+          "index": "vi-b",
+          "sourceIndex": "b",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 總結在跑道上得出的感悟(1)，帶出每個人都有屬於自己的跑道(1)，不需計較與他人的輸贏(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-c",
+          "index": "vi-c",
+          "sourceIndex": "c",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 以跑道帶出人生道理(1)，帶出每個人都有屬於自己的跑道(1)，比起輸贏最重要的是挑戰自我(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-d",
+          "index": "vi-d",
+          "sourceIndex": "d",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "d. 作者作出反思，指出人生如跑道(1)，每個人目標不同(1)，不需去與他人計輸贏(1)，而是超越自己，回應了首段的「起跑」對此作出感悟。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-e",
+          "index": "vi-e",
+          "sourceIndex": "e",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "e. 總結全文，以跑道上的人的特性和自身經歷後，帶出人的目標不同(1+1)，無需與人競賽(1)，應為自己目標而前進。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-f",
+          "index": "vi-f",
+          "sourceIndex": "f",
+          "part": "vi",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "f. 講述從跑步中悟出跑步不一定要與人比較(1+1)，因每人都只可各跑各，只要自己有目標就可以(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q1-vi-g",
+          "index": "vi-g",
+          "sourceIndex": "g",
+          "part": "vi",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "g. 總結了作者跑步的心得和道理，作者明白了不能在乎輸贏(1+1)，只去努力做便更好，永不放棄地去堅持。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-h",
+          "index": "vi-h",
+          "sourceIndex": "h",
+          "part": "vi",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "h. 記述作者領悟到跑步的意義，帶出跑步令作者明白到不計較輸贏(1+1)而要超越自己的道理。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-i",
+          "index": "vi-i",
+          "sourceIndex": "i",
+          "part": "vi",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "i. 說明作者感受到自己一個人跑時並不是孤獨的，因為場外還有很多人支持，並說明不再理會輸贏只盡力跑(1+1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-j",
+          "index": "vi-j",
+          "sourceIndex": "j",
+          "part": "vi",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "j. 總結作者在跑道上跑步收獲到的經驗和心得，藉着自己的感悟告訴讀者做人處世的態度(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-k",
+          "index": "vi-k",
+          "sourceIndex": "k",
+          "part": "vi",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "k. 記述作者找到跑道中所表達的道理(1)：繁榮中有種孤獨，從而反思到人生與跑道無異。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-l",
+          "index": "vi-l",
+          "sourceIndex": "l",
+          "part": "vi",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "l. 記述作者在旁觀的過程領悟到人生就如跑道一樣(1)，只要有目標便可跑出一片天。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-m",
+          "index": "vi-m",
+          "sourceIndex": "m",
+          "part": "vi",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "m. 作者對於跑道的看法，其實是觀點與角度的問題，從而帶出作者將跑道寄遇為自己的人生路(1)，不同的人會對「跑道」有不同的演繹。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-n",
+          "index": "vi-n",
+          "sourceIndex": "n",
+          "part": "vi",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "n. 描寫在繁榮卻孤獨及跑道上沒有規限的特徵，表達出活出自在的好處(1)。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark1-q1-vi-o",
+          "index": "vi-o",
+          "sourceIndex": "o",
+          "part": "vi",
+          "score": 0,
+          "band": "0分答案",
+          "text": "o. 表達作者對跑道的感覺，帶出文中描述的人和作者的差別，表達和突顯作者對「跑道」的態度。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "分段(ii)／(iv)錯誤，相應的(v)／(vi)不給分；漏填分段則標IR、無須評改。下列分數示例以相應分段正確為前提。",
+        "原表「不完備答案（1–2分）」未逐例另印總分，此處依各例原括註合計並標示；原表滿分與0分欄依原分類保留，不另行改判。",
+        "(v)原例d列在滿分3分欄，卻附有第8段以後競跑的內容；與同頁「第3–7段以外扣1分」原則有表面不一致。保留原列3分並提示老師覆核，不把尾段競跑當作第二部分的推薦寫法。"
+      ]
+    },
+    "dse2017-q2": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "2.(i) B（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "2.(ii) 作者在「拋在腦後」一詞加上引號，有什麼作用？試根據文章略加說明。（3分）",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "一般原則：",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourcePage": 3,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出加上引號的作用，給1分；說明加上引號帶出的含意，給2分。最高給3分。",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "加上引號的作用，給1分：語帶雙關／有雙重意思。",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明加上引號帶出的含意，給2分。以下各項，每項給1分：",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "表示跑步時頭髮被風吹到腦後；",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "表示跑步時能暫時拋卻煩惱。",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案包含其他作用，如強調／加強語氣／比喻，屬可包容冗文，不扣分；",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案包含與結構有關的作用，如開門見山／承上啟下等，扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourcePage": 4,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q2-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 引號令「拋在腦後」一詞語帶雙關（1），既表示跑步時頭髮被風吹到腦後（1），亦表示跑步時能暫時拋卻煩惱（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 加上引號便能產生兩種意思（1），除了意指把牽掛忘卻（1），更能表達出髮絲向腦後飄的景象。（1）",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 引號令「拋在腦後」一詞既表示跑步時能暫時拋卻煩惱（1），亦表示跑步時頭髮被風吹到腦後（1）。",
+              "comment": "（「既」與「亦」有語帶雙關之意，1分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "d. 作者以「拋在腦後」一詞同時形容頭髮與牽掛（1），把抽象的牽掛與有形的頭髮作聯繫。因作者會藉著跑步來紓解心中的思緒，而頭髮的動態正好符合作者希望忘掉牽掛的寄望（1）。因此以頭髮被「拋在腦後」聯繫牽掛。",
+              "comment": "（「同時」有語帶雙關之意，1分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "e. 引號的作用既有強調跑步可令作者拋卻煩惱（不扣分冗文），也語帶雙關（1），指作者將頭髮（1）與煩惱（1）都拋在腦後。",
+              "comment": "（不扣分冗文）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "f. 引號有強調的作用，本文以彷如思慮「拋在腦後」，說明牽掛和思慮都不再放在腦裡。同時引號引出有特別的意義的詞，承接前句，髮在腦後（1），當風吹過便令作者牽掛比喻成髮，拋在腦後的位置（1），一詞雙關（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q2-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "g. 作者在「拋在腦後」一詞加上引號，能為字詞加上額外的意思（1），如在文中除了解作忘卻煩惱（1），亦能解作在跑步時超越他人。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "h. 作者的「拋在腦後」是語帶雙關（1）。從字面看就是在寫頭髮被吹到頭後（1），但同時亦是在指生活上的其他大小事都能忘記，只是單純的去跑步，這裡有雙重意思。",
+              "comment": "（未能準確表達「煩惱」之意）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "i. 引號的作用指將煩惱比作頭髮之意，指作者將頭髮拋到身後（1）和將煩惱忘卻（1）。",
+              "comment": "（未清晰表達雙關之意）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "j. 在「拋在腦後」一詞加上引號，表達當時作者頭髮被風吹後，頭髮看似往後移動（1），把「拋在腦後」一詞表達消除煩惱之意（1），引起讀者想像，使內容更生動。",
+              "comment": "（未清晰表達雙關之意）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "k. 作者跑步時頭髮都飛在頭髮後（1），寓意牽掛、思慮都如頭髮般，在跑步時能夠拋開，拋諸腦後（1），這樣能夠把這心態更具體地說出來，吸引讀者。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "l. 當作者跑步的時候，她一切的煩惱都能拋開，同時間，作者以頭髮比喻一切的牽掛和思慮，跑步時頭髮會向後飄（1），就像會暫時忘記煩惱（1），因此作者表達是頭髮會拋在腦後，因此加上引號。",
+              "comment": "（「同時間」未能表達雙關之意）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1–2分）；依原括註合計為1分",
+              "text": "m. 雙關（1）。作者指煩惱拋不掉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q2-ii-n",
+              "index": "ii-n",
+              "sourceIndex": "n",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "n. 強調跑步令作者可以拋卻煩惱，因此感到輕鬆和無憂無慮。",
+              "comment": "（作用錯誤，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q2-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 引號令「拋在腦後」一詞語帶雙關（1），既表示跑步時頭髮被風吹到腦後（1），亦表示跑步時能暫時拋卻煩惱（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 加上引號便能產生兩種意思（1），除了意指把牽掛忘卻（1），更能表達出髮絲向腦後飄的景象。（1）",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 引號令「拋在腦後」一詞既表示跑步時能暫時拋卻煩惱（1），亦表示跑步時頭髮被風吹到腦後（1）。",
+          "comment": "（「既」與「亦」有語帶雙關之意，1分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "d. 作者以「拋在腦後」一詞同時形容頭髮與牽掛（1），把抽象的牽掛與有形的頭髮作聯繫。因作者會藉著跑步來紓解心中的思緒，而頭髮的動態正好符合作者希望忘掉牽掛的寄望（1）。因此以頭髮被「拋在腦後」聯繫牽掛。",
+          "comment": "（「同時」有語帶雙關之意，1分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "e. 引號的作用既有強調跑步可令作者拋卻煩惱（不扣分冗文），也語帶雙關（1），指作者將頭髮（1）與煩惱（1）都拋在腦後。",
+          "comment": "（不扣分冗文）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "f. 引號有強調的作用，本文以彷如思慮「拋在腦後」，說明牽掛和思慮都不再放在腦裡。同時引號引出有特別的意義的詞，承接前句，髮在腦後（1），當風吹過便令作者牽掛比喻成髮，拋在腦後的位置（1），一詞雙關（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q2-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "g. 作者在「拋在腦後」一詞加上引號，能為字詞加上額外的意思（1），如在文中除了解作忘卻煩惱（1），亦能解作在跑步時超越他人。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "h. 作者的「拋在腦後」是語帶雙關（1）。從字面看就是在寫頭髮被吹到頭後（1），但同時亦是在指生活上的其他大小事都能忘記，只是單純的去跑步，這裡有雙重意思。",
+          "comment": "（未能準確表達「煩惱」之意）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "i. 引號的作用指將煩惱比作頭髮之意，指作者將頭髮拋到身後（1）和將煩惱忘卻（1）。",
+          "comment": "（未清晰表達雙關之意）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "j. 在「拋在腦後」一詞加上引號，表達當時作者頭髮被風吹後，頭髮看似往後移動（1），把「拋在腦後」一詞表達消除煩惱之意（1），引起讀者想像，使內容更生動。",
+          "comment": "（未清晰表達雙關之意）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "k. 作者跑步時頭髮都飛在頭髮後（1），寓意牽掛、思慮都如頭髮般，在跑步時能夠拋開，拋諸腦後（1），這樣能夠把這心態更具體地說出來，吸引讀者。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "l. 當作者跑步的時候，她一切的煩惱都能拋開，同時間，作者以頭髮比喻一切的牽掛和思慮，跑步時頭髮會向後飄（1），就像會暫時忘記煩惱（1），因此作者表達是頭髮會拋在腦後，因此加上引號。",
+          "comment": "（「同時間」未能表達雙關之意）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1–2分）；依原括註合計為1分",
+          "text": "m. 雙關（1）。作者指煩惱拋不掉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q2-ii-n",
+          "index": "ii-n",
+          "sourceIndex": "n",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "n. 強調跑步令作者可以拋卻煩惱，因此感到輕鬆和無憂無慮。",
+          "comment": "（作用錯誤，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第二組是掃描修訂本，以下保留原印答案、括註及原分數分類；手寫重申第n例0分另作核對，未以獨立考生樣本補例。"
+      ]
+    },
+    "dse2017-q3": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（16/04/2017修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "3. 在第2段，作者以什麼事物比喻跑步的節奏？（1分）又這事物與跑步的節奏有什麼相似之處？試略加說明。（3分）",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷題(i)的答案是否正確，題(ii)的相似之處必須能回應題(i)所提出的事物。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "若題(i)的答案正確，但題(ii)未有作答／錯誤，題(i)亦給分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)的答案只是用詞不準確，即使給0分，仍須評改題(ii)，若說明準確，仍可給3分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)未有作答／錯誤，給0分；題(ii)也不須評改，在題(ii)用IR標示。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出比喻跑步節奏的事物，給1分：交響曲／交響樂／協奏曲。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案不是三個字，給0分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷相似點是否正確，若相似點錯誤／未有交代，說明不給分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出兩者相似點，給1分；就相似點分別說明事物與跑步的特點，給2分。最高給3分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "相似點，給1分：需要調和／配合／協調（才能產生具規律的節奏）。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明二者的特點，給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "交響曲必須各種樂器（銅管樂器、弦樂器、打擊樂器）之間互相配合，才能奏出不疾不徐的音韻；",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "跑步時身體的各部分（呼吸、脈搏、腳步）必須互相配合，才能調和成有規則的節奏。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "如「二者的特點」均與「相似點」有矛盾，該分題不給分。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "列舉文中未有提及的特點，嚴重影響答案的準確度，屬冗文，扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "可辨手寫補充：題(i)原印「交響曲／交響樂／協奏曲」旁另加「管弦樂」。此為手寫註記，與原印文字分開記錄。",
+          "bold": false,
+          "sourcePage": 6,
+          "sourceFile": "mark2.pdf"
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第"
+              },
+              {
+                "text": "答案舉隅"
+              },
+              {
+                "text": "說明"
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q3-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 兩者均需要調和、配合（1）；交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻（1），同樣跑步時呼吸、脈搏和腳步亦必須互相配合，才能調和成有規則的節奏（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻（1），同樣跑步時呼吸、脈搏和腳步亦必須互相配合，才能調和成有規則的節奏（1）。",
+              "comment": "（二者均提到「配合」、「調和」，見相似點，給1分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. （西樂器）文中提及作者跑步時讓呼吸、脈搏和腳步調和成一氣規則的節奏（1），如同一班演奏不同西樂器的演奏者一起交響同一個節奏，才演奏出美妙的樂曲（1），這是跑步的節奏和西樂器的相似之處。",
+              "comment": "（二者均提到「調和」、「同一節奏」，見相似點，給1分）\n（考生對「西樂器」的理解與「交響樂」相同，題(i)不準確，題(ii)仍須評改。）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "d. 兩者均需要調和、配合（1）；交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻，（1）跑步的節奏也有規律。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q3-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "e. 交響樂與跑步的節奏均需連成一氣，才能互相協調、配合（1）。跑步的節奏需要讓呼吸、脈搏與腳步的節奏連成一氣，才能調和成一氣規則的節奏，互相配合（1）。而交響樂的節奏亦像跑步的節奏一樣，要經由呼息的銅管樂、與脈搏的弦樂器，搭配足部動作的打擊樂器，才能互相協調、配合，形成樂曲。",
+              "comment": "（抄錄原文，混淆跑步與交響樂特點）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q3-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "f. 兩者的節奏皆是一節一拍，跑步的一步一步與交響樂一樣，都是需要整體，全身上下配合（1）。",
+              "comment": "（見相似點「配合」）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q3-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "g. 交響曲由不同的樂器的音色如銅管、弦和打擊樂器交織而成，有如跑步時的呼息、脈搏和足部不同部分的調和而組成跑步的節奏（1）。",
+              "comment": "（「交織」未見「調和、配合」的完整意思，不準確）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q3-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1–2分）；依原括註合計為2分",
+              "text": "h. 兩者均需要調和、配合（1）；交響曲由不同的樂器如銅管、弦和打擊樂器合奏，有如跑步時的呼息、脈搏和足部不同部分的調和而組成跑步的節奏（1）。",
+              "comment": "（「合奏」未見「調和、配合」的完整意思，不準確）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+            },
+            {
+              "id": "mark2-q3-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 交響曲必須各種樂器之間互相配合，而跑步的節奏也有規律。",
+              "comment": "（前者提到「配合」、後者提及「規律」，未有相似點，二者特點亦不給分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 交響曲的特質為很多種不同的樂器組成的，例如銅管樂器、弦樂器及打擊樂器等，而跑步的特質亦是由不同的部位組成，可以演奏出樂章。",
+              "comment": "（相似點錯誤：多種事物組成）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 交響樂曲不同樂器組成，各有不同的節拍和規律，就如跑步節奏中呼吸、脈搏和腳步都各有自己的規律，而組成一體。",
+              "comment": "（相似點錯誤：各有不同規律）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 都是由不同的聲音調和成一氣規則的節奏，脈搏像弦樂器，足部運動像打擊樂器，呼吸像銅管樂器，加起來成了美妙的交響曲，而且演奏的，也十分享受其中。",
+              "comment": "（相似點錯誤：只關乎音樂）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 跑步時呼吸和脈搏都會互相協調和成一氣規則的節奏，至於交響曲亦是需要透過呼息的銅管樂器與脈搏的弦樂器，搭配上足部運作的打擊樂器，由此可見兩者皆需呼息、脈搏和足部的合作才能做到。",
+              "comment": "（相似點錯誤：身體協調）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q3-ii-n",
+              "index": "ii-n",
+              "sourceIndex": "n",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "n. 因為跑步時呼聲、脈搏及足部運作的打擊樂器，就如銅管樂器及弦樂器一樣能奏出不疾不徐的音韻。而且需要互相配合才能奏出好的音韻。",
+              "comment": "（照抄原文）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q3-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 兩者均需要調和、配合（1）；交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻（1），同樣跑步時呼吸、脈搏和腳步亦必須互相配合，才能調和成有規則的節奏（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻（1），同樣跑步時呼吸、脈搏和腳步亦必須互相配合，才能調和成有規則的節奏（1）。",
+          "comment": "（二者均提到「配合」、「調和」，見相似點，給1分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. （西樂器）文中提及作者跑步時讓呼吸、脈搏和腳步調和成一氣規則的節奏（1），如同一班演奏不同西樂器的演奏者一起交響同一個節奏，才演奏出美妙的樂曲（1），這是跑步的節奏和西樂器的相似之處。",
+          "comment": "（二者均提到「調和」、「同一節奏」，見相似點，給1分）\n（考生對「西樂器」的理解與「交響樂」相同，題(i)不準確，題(ii)仍須評改。）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "d. 兩者均需要調和、配合（1）；交響曲必須各類樂器之間互相配合，才能奏出不疾不徐的音韻，（1）跑步的節奏也有規律。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q3-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "e. 交響樂與跑步的節奏均需連成一氣，才能互相協調、配合（1）。跑步的節奏需要讓呼吸、脈搏與腳步的節奏連成一氣，才能調和成一氣規則的節奏，互相配合（1）。而交響樂的節奏亦像跑步的節奏一樣，要經由呼息的銅管樂、與脈搏的弦樂器，搭配足部動作的打擊樂器，才能互相協調、配合，形成樂曲。",
+          "comment": "（抄錄原文，混淆跑步與交響樂特點）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q3-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "f. 兩者的節奏皆是一節一拍，跑步的一步一步與交響樂一樣，都是需要整體，全身上下配合（1）。",
+          "comment": "（見相似點「配合」）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q3-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "g. 交響曲由不同的樂器的音色如銅管、弦和打擊樂器交織而成，有如跑步時的呼息、脈搏和足部不同部分的調和而組成跑步的節奏（1）。",
+          "comment": "（「交織」未見「調和、配合」的完整意思，不準確）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q3-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1–2分）；依原括註合計為2分",
+          "text": "h. 兩者均需要調和、配合（1）；交響曲由不同的樂器如銅管、弦和打擊樂器合奏，有如跑步時的呼息、脈搏和足部不同部分的調和而組成跑步的節奏（1）。",
+          "comment": "（「合奏」未見「調和、配合」的完整意思，不準確）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案（1–2分）；本例分數依原括註合計，未另行改判。"
+        },
+        {
+          "id": "mark2-q3-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 交響曲必須各種樂器之間互相配合，而跑步的節奏也有規律。",
+          "comment": "（前者提到「配合」、後者提及「規律」，未有相似點，二者特點亦不給分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 交響曲的特質為很多種不同的樂器組成的，例如銅管樂器、弦樂器及打擊樂器等，而跑步的特質亦是由不同的部位組成，可以演奏出樂章。",
+          "comment": "（相似點錯誤：多種事物組成）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 交響樂曲不同樂器組成，各有不同的節拍和規律，就如跑步節奏中呼吸、脈搏和腳步都各有自己的規律，而組成一體。",
+          "comment": "（相似點錯誤：各有不同規律）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 都是由不同的聲音調和成一氣規則的節奏，脈搏像弦樂器，足部運動像打擊樂器，呼吸像銅管樂器，加起來成了美妙的交響曲，而且演奏的，也十分享受其中。",
+          "comment": "（相似點錯誤：只關乎音樂）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 跑步時呼吸和脈搏都會互相協調和成一氣規則的節奏，至於交響曲亦是需要透過呼息的銅管樂器與脈搏的弦樂器，搭配上足部運作的打擊樂器，由此可見兩者皆需呼息、脈搏和足部的合作才能做到。",
+          "comment": "（相似點錯誤：身體協調）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q3-ii-n",
+          "index": "ii-n",
+          "sourceIndex": "n",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "n. 因為跑步時呼聲、脈搏及足部運作的打擊樂器，就如銅管樂器及弦樂器一樣能奏出不疾不徐的音韻。而且需要互相配合才能奏出好的音韻。",
+          "comment": "（照抄原文）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "(i)只可填三個字；漏答或答錯事物，(ii)標IR不予評閱。若只是用詞不準，如原例c「西樂器」，(i)雖0分仍須評改(ii)，說明可得3分。",
+        "原(ii)示例只列3分、2分及0分，沒有獨立1分原例；未另造低分示例。"
+      ]
+    },
+    "dse2017-q4": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "4. 在第3段，作者寫到在黃昏出發去慢跑。試根據文意，判斷以下陳述。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i) 正確（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii) 錯誤（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "正確",
+        "錯誤"
+      ]
+    },
+    "dse2017-q5": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "5. 以下哪一項是作者在第5段曾描寫的景象？",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(answer) C（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2017-q6": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "6. 作者在文中提及不同人物，他們流露了怎樣的情意？試分別指出以下哪一個選項最能描述該類人物的情意。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i) B（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii) E（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        },
+        {
+          "kind": "paragraph",
+          "text": "(iii) C（2分）。",
+          "bold": false,
+          "sourcePage": 1,
+          "sourceFile": "objective.pdf"
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B",
+        "E",
+        "C"
+      ]
+    }
+  },
+  "generalPrinciples": [
+    "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+    "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+    "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+    "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。"
+  ],
+  "sources": [
+    {
+      "file": "mark1.pdf",
+      "driveId": "1713YKZW7iLqba0HsMWXF1n_o0bozhX2M",
+      "title": "第一組（第1、11、13題）16/04/2017修訂本",
+      "sha256": "6e6807dd5682b2988150ed4697e3fed722687b4a61fd780c3c9c4ef1a754a4f2",
+      "pdfPages": 18
+    },
+    {
+      "file": "mark2.pdf",
+      "driveId": "1pbUyse5G2JD3E904nj5NdP9-TEOV8lNL",
+      "title": "第二組（第2、3、7、8、9題）16/04/2017修訂本",
+      "sha256": "398157c0686bd87f46c7b9636aed11f4a1c203e8a6077839fccbe5bfbebdc1f5",
+      "pdfPages": 18
+    },
+    {
+      "file": "objective.pdf",
+      "driveId": "1rP1h1pyNBbs3plg8mssKggxs0sz7MQQc",
+      "title": "選擇及判斷題答案",
+      "sha256": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67",
+      "pdfPages": 1
+    }
+  ],
+  "verification": {
+    "nativeTextAndVisualPages": {
+      "mark1.pdf": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "objective.pdf": [
+        1
+      ]
+    },
+    "scannedVisualPages": {
+      "mark2.pdf": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "pageConvention": "PDF由封面算起；第二組PDF頁碼比印頁多1。第一組PDF與印頁相同。",
+    "excluded": "獨立考生樣本、原頁圖片；第7–21題尚待整理。",
+    "scoreConversion": "原印滿分及0分欄依分類；不完備欄依原括註合計，另明示未逐例印總分。",
+    "handwritten": "僅記錄可辨「管弦樂」及例n重申0分；不將不清楚的鉛筆邊註當作確定評分規則。"
+  }
+}
