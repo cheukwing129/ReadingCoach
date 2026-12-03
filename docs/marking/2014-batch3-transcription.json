@@ -1,0 +1,951 @@
+{
+  "questions": {
+    "dse2014-q7": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "7. B（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2014-q9": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "9. C（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2014-q10": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "10. D（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "D"
+      ]
+    },
+    "dse2014-q8": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "8. 試把下文中運用比喻的部分（粗體字）改為直接敍述，並須保留原意。（答案須是兩字詞）（2分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "「……但曾先生當晚卻不見人影，一陣雞飛狗跳，本來父親要退羅中將的錢，但趙胖子硬說不可……」（第8段）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案須是兩字詞；多於或少於兩字，不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案須有「慌張而混亂」的意思，並可與「一陣」配對：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "慌亂／慌忙／忙亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "驚慌／恐慌\n混亂／擾攘／急忙\n驚亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "忐忑／不安／騷動／不滿\n忙碌\n吵鬧／爭執／鬧騰／折騰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "8. 慌亂／慌忙／忙亂（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "examples": [
+            {
+              "id": "mark1-q8-word-1",
+              "index": "word-1",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "慌亂",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-2",
+              "index": "word-2",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "慌忙",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-3",
+              "index": "word-3",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "忙亂",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-4",
+              "index": "word-4",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "驚慌",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-5",
+              "index": "word-5",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "恐慌",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-6",
+              "index": "word-6",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "混亂",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-7",
+              "index": "word-7",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "擾攘",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-8",
+              "index": "word-8",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "急忙",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-9",
+              "index": "word-9",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "驚亂",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-10",
+              "index": "word-10",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "忐忑",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-11",
+              "index": "word-11",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不安",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-12",
+              "index": "word-12",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "騷動",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-13",
+              "index": "word-13",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不滿",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-14",
+              "index": "word-14",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "忙碌",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-15",
+              "index": "word-15",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "吵鬧",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-16",
+              "index": "word-16",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "爭執",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-17",
+              "index": "word-17",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "鬧騰",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q8-word-18",
+              "index": "word-18",
+              "sourceIndex": "分類表逐詞展開",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "折騰",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q8-word-1",
+          "index": "word-1",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "慌亂",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-2",
+          "index": "word-2",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "慌忙",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-3",
+          "index": "word-3",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "忙亂",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-4",
+          "index": "word-4",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "驚慌",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-5",
+          "index": "word-5",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "恐慌",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-6",
+          "index": "word-6",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "混亂",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-7",
+          "index": "word-7",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "擾攘",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-8",
+          "index": "word-8",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "急忙",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-9",
+          "index": "word-9",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "驚亂",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-10",
+          "index": "word-10",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "忐忑",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-11",
+          "index": "word-11",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不安",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-12",
+          "index": "word-12",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "騷動",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-13",
+          "index": "word-13",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不滿",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-14",
+          "index": "word-14",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "忙碌",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-15",
+          "index": "word-15",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "吵鬧",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-16",
+          "index": "word-16",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "爭執",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-17",
+          "index": "word-17",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "鬧騰",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q8-word-18",
+          "index": "word-18",
+          "sourceIndex": "分類表逐詞展開",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "折騰",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    }
+  },
+  "analyses": {
+    "dse2014-q7": {
+      "focus": "把兩半句分開對應：自出機杼是獨創，得心忘形是不拘形式。",
+      "answer": "B（2分）",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "「心無旁騖」偏重專注，「技藝精湛」偏重熟練；未能扣緊自出機杼的獨創，以及忘形而不拘成法，故不選。",
+          "B": "自出機杼指自行創造新意，對應匠心獨運；得於心而忘於形強調領會精神而不拘形式，對應不拘法度，兩層均切合，正確。",
+          "C": "「推陳出新」涉及創新，但「專心致志」仍只說專注，未對應忘於形、不拘形式，因此不及B完整。",
+          "D": "「隨心而為」未準確表達領會烹調精神，「循序漸進」又不見於這句體會；兩者不能概括原句，故不選。"
+        }
+      },
+      "notices": [
+        "正確選項據正式彙編核對；逐選項分析為編者撰寫，與原評分參考分開。"
+      ]
+    },
+    "dse2014-q9": {
+      "focus": "結合受壓語境，辨認「清廉」字面讚賞背後的反向諷刺。",
+      "answer": "C（2分）",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "句子沒有把程度刻意放大來突出形象；「清廉得不尋常」的重點是字面讚語與實際批評相反，故不選誇張。",
+          "B": "雖可從前後境況讀出弦外之音，但本題所問這句主要用字面清廉反說不清廉，不是用兩項事物對比，故不選。",
+          "C": "「清廉」字面是讚賞，連同衛生局經常上門噪囉、健樂園受壓的語境，實含諷刺不清廉之意，正話反說，屬反語。",
+          "D": "句子沒有以另一事物比擬衛生局或其作風；清廉是反向諷刺的用詞，並非喻體，故不選比喻。"
+        }
+      },
+      "notices": [
+        "正確選項據正式彙編核對；逐選項分析為編者撰寫，與原評分參考分開。"
+      ]
+    },
+    "dse2014-q10": {
+      "focus": "以本段的主賓、正偏及相生相剋為據，歸納成分互相配合的道理。",
+      "answer": "D（2分）",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "「處世不宜堅執、應物變通」偏重個人處事態度；引文談主賓、正偏及相生相剋的配合，未直接勸人放下堅執。",
+          "B": "引文沒有以順逆或命運得失作重心；不能把全文滄桑經歷移作這段味道配合道理的答案，故不選。",
+          "C": "「正」「偏」在此是味道的主賓分類，不能直接換成善惡；引文也沒有說成敗轉眼成空，故不選。",
+          "D": "正味與偏味、主菜與小菜各有位置，正奇又相生相剋，透過不同成分配合成就好的筵席，最切合萬物相濟、變化歸於和諧，正確。"
+        }
+      },
+      "notices": [
+        "正確選項據正式彙編核對；逐選項分析為編者撰寫，與原評分參考分開。"
+      ]
+    },
+    "dse2014-q8": {
+      "focus": "把比喻還原成慌張而混亂的場面，須用兩字詞，並能與「一陣」配搭。",
+      "answer": "慌亂／慌忙／忙亂（2分）。",
+      "examples": {},
+      "shortAnswers": [
+        {
+          "part": "answer",
+          "text": "慌亂",
+          "score": 2,
+          "sourceId": "mark1-q8-word-1",
+          "sourceCategory": "原表2分類",
+          "sourceComment": "",
+          "analysis": "「慌亂」：同時呈現慌張與場面混亂，能接「一陣」，原表列2分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "慌忙",
+          "score": 2,
+          "sourceId": "mark1-q8-word-2",
+          "sourceCategory": "原表2分類",
+          "sourceComment": "",
+          "analysis": "「慌忙」：原表接受為2分；須放回曾先生失蹤、宴席失去大廚的慌張混亂情境理解。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "忙亂",
+          "score": 2,
+          "sourceId": "mark1-q8-word-3",
+          "sourceCategory": "原表2分類",
+          "sourceComment": "",
+          "analysis": "「忙亂」：能表達突發情況下忙而混亂的場面，並可接「一陣」，原列2分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "驚慌",
+          "score": 1,
+          "sourceId": "mark1-q8-word-4",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「驚慌」：側重驚恐慌張，未完整交代混亂層面，原列1分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "恐慌",
+          "score": 1,
+          "sourceId": "mark1-q8-word-5",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「恐慌」：側重恐懼情緒，混亂層面不夠完整，原列1分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "混亂",
+          "score": 1,
+          "sourceId": "mark1-q8-word-6",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「混亂」：有場面紊亂，但慌張情緒不夠明確，原列1分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "擾攘",
+          "score": 1,
+          "sourceId": "mark1-q8-word-7",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「擾攘」：偏重紛擾場面，未完整表達慌張而混亂，原列1分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "急忙",
+          "score": 1,
+          "sourceId": "mark1-q8-word-8",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「急忙」：偏重行動急迫，未完整概括混亂場面，原列1分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "驚亂",
+          "score": 1,
+          "sourceId": "mark1-q8-word-9",
+          "sourceCategory": "原表1分類",
+          "sourceComment": "",
+          "analysis": "「驚亂」：原表列不完備答案1分，不能只因帶有驚與亂便自行重判滿分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "忐忑",
+          "score": 0,
+          "sourceId": "mark1-q8-word-10",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「忐忑」：指內心不安，未表達現場慌張混亂的完整意思，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "不安",
+          "score": 0,
+          "sourceId": "mark1-q8-word-11",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「不安」：只表情緒不穩，未把具體場面直接敘述清楚，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "騷動",
+          "score": 0,
+          "sourceId": "mark1-q8-word-12",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「騷動」：偏重人群不平靜，未準確保留此處的慌張混亂，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "不滿",
+          "score": 0,
+          "sourceId": "mark1-q8-word-13",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「不滿」：表示不滿意，與失去大廚時的慌張混亂不同，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "忙碌",
+          "score": 0,
+          "sourceId": "mark1-q8-word-14",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「忙碌」：可指正常繁忙，不能準確表達突發慌亂，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "吵鬧",
+          "score": 0,
+          "sourceId": "mark1-q8-word-15",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「吵鬧」：偏重聲音及喧鬧，沒有準確保留原來慌張混亂之意，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "爭執",
+          "score": 0,
+          "sourceId": "mark1-q8-word-16",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「爭執」：擅加互相爭論的情節，原句未必指爭吵，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "鬧騰",
+          "score": 0,
+          "sourceId": "mark1-q8-word-17",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「鬧騰」：泛指吵鬧折騰，未準確概括此處突發慌亂，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        },
+        {
+          "part": "answer",
+          "text": "折騰",
+          "score": 0,
+          "sourceId": "mark1-q8-word-18",
+          "sourceCategory": "原表0分類",
+          "sourceComment": "",
+          "analysis": "「折騰」：偏重反覆弄作或受擾，未準確保留原句意思，原列0分。",
+          "improve": "先保留慌張與混亂兩層，再把兩字詞接在「一陣」後試讀；不足或超過兩字均0分。"
+        }
+      ],
+      "choices": {},
+      "notices": [
+        "全部18項詞語按修訂原分類保留；未補造原稿以外的分數示例。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark1.pdf": [
+        11
+      ],
+      "official-full.pdf": [
+        5,
+        6
+      ]
+    },
+    "excluded": [
+      "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
+    ]
+  }
+}
