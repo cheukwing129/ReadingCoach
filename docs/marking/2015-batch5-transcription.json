@@ -1,0 +1,445 @@
+{
+  "questions": {
+    "dse2015-q10": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "10. 作者在篇末寫到「女兒笑之，我亦笑之」。你認為兩人「笑」的原因有什麼不同？試略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確說明女兒「笑」的原因，給1分：因石片兒重回河灘，重現燦然燦然／女兒以為沙礫再活而滿心歡笑。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確說明作者「笑」的原因，給2分，考生可從以下兩方面作答：（只須任舉其中一項）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 明白到世上各種事物均有其本性，須把事物放在適合的環境中，以見其活力。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 由物而及人，明白到人在充分發揮自己的條件下，見其活力、生氣。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者「笑」的原因之不完備答案，即使兼述下列各項也只給1分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 作者笑的原因僅理解為因見女兒笑而笑。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 作者因感悟道理而笑。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 對作者感悟之道理說明不準確，如：作者感悟要順應自然。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q10-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "女兒因石片兒重回河灘，重現燦然燦然，以為沙礫再活而滿心歡笑(1)；作者明白到世上各種事物均有其本性，須把事物放在適合的環境中，以見其活力(2)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q10-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "女兒笑了是因石片回到河灘後再次生輝(1)，作者笑了是因為明白了人在能充分發揮自己的條件下才能各逞其才的道理(2)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q10-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "女兒的笑是高興沙礫重返河灘後又再次變成燦燦然的情景(1)，而作者笑卻是因為他領會到只要沙礫回到它應在之處，它才會有光芒，明白到萬物亦是如此，要在合適的地方，才可以充分發揮自己應有的能力和發出光芒(2)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q10-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "女兒的笑，是因為重見沙礫的光芒(1)，而作者的笑，是因為看見沙礫回到屬於它的地方，使它再次重現原屬於自己的光芒，見其價值，故作者的笑，是更深層面，出於對世間萬物的了解(1)。",
+              "comment": "（作者所悟之理不完備）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q10-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "女兒笑是因為她看到石片回河灘後又再次變得燦燦然，像復活了似的(1)。而作者笑是因為他明白了人生的道理，看見女兒開心，他就開心了(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q10-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "我認為女兒是看見石片燦燦然，爍爍然了便所以笑之(0，沒有石片重現光芒之意)，而父親卻是因從女兒的身上感到快樂，所以笑之(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q10-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "女兒笑是因為把石片拋到河灘很有趣而笑(0)，「我」的笑是石片能回到原來的地方(0)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q10-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "女兒笑是因為石片在河灘上能變得有活力(0)。而我笑是因為石片能在充分的條件下，發揮自己的生存意義(0)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q10-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "女兒笑了是因石片回到河灘後再次生輝(1)，而作者笑了是因為自己以石頭這小趣事令女兒明白了人在能充分發揮自己的條件下才能各逞其才道理。",
+              "comment": "（扣1分冗文，1分-1分=0分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q10-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "女兒因石片兒重回河灘，重現燦然燦然，以為沙礫再活而滿心歡笑(1)；作者明白到世上各種事物均有其本性，須把事物放在適合的環境中，以見其活力(2)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q10-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "女兒笑了是因石片回到河灘後再次生輝(1)，作者笑了是因為明白了人在能充分發揮自己的條件下才能各逞其才的道理(2)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q10-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "女兒的笑是高興沙礫重返河灘後又再次變成燦燦然的情景(1)，而作者笑卻是因為他領會到只要沙礫回到它應在之處，它才會有光芒，明白到萬物亦是如此，要在合適的地方，才可以充分發揮自己應有的能力和發出光芒(2)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q10-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "女兒的笑，是因為重見沙礫的光芒(1)，而作者的笑，是因為看見沙礫回到屬於它的地方，使它再次重現原屬於自己的光芒，見其價值，故作者的笑，是更深層面，出於對世間萬物的了解(1)。",
+          "comment": "（作者所悟之理不完備）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q10-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "女兒笑是因為她看到石片回河灘後又再次變得燦燦然，像復活了似的(1)。而作者笑是因為他明白了人生的道理，看見女兒開心，他就開心了(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q10-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "我認為女兒是看見石片燦燦然，爍爍然了便所以笑之(0，沒有石片重現光芒之意)，而父親卻是因從女兒的身上感到快樂，所以笑之(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "依原已印括註合計，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q10-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "女兒笑是因為把石片拋到河灘很有趣而笑(0)，「我」的笑是石片能回到原來的地方(0)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q10-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "女兒笑是因為石片在河灘上能變得有活力(0)。而我笑是因為石片能在充分的條件下，發揮自己的生存意義(0)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q10-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "女兒笑了是因石片回到河灘後再次生輝(1)，而作者笑了是因為自己以石頭這小趣事令女兒明白了人在能充分發揮自己的條件下才能各逞其才道理。",
+          "comment": "（扣1分冗文，1分-1分=0分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原稿9則示例未編號；定位為編者檢索標記。原分、括註、原評語及1−1扣分均保留。",
+        "作者兩種完整作答方向任選一項即可得2分；多個不完備理由合述仍最多1分。女兒須扣再次重現光彩，不能只寫石片燦爛。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q10": {
+      "focus": "女兒重現光彩的欣喜1分；作者適切環境與本性，或由物及人的完整領悟2分。",
+      "answer": "女兒因石片重回河灘後再次生輝，以為沙礫再活而歡笑；作者則領悟萬物須置於適合的環境中才能展現本性與活力，或明白人在充分發揮自身的條件下才能各逞其才。",
+      "examples": {
+        "answer-1": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒因石片重回河灘而重現光彩1分；作者明白適切環境呈現本性活力2分，兩層齊備。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-2": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒再次生輝1分；作者由物及人，明白充分發揮自己的條件與各逞其才2分，不必另寫萬物角度。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-3": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒重返河灘後再次燦爛1分；作者由石片推及萬物，扣合適地方與能力發揮2分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-4": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒重見光芒原1分；作者仍主要重述沙礫情況及籠統稱了解萬物，未準確概括適切環境與本性的關係，原只1分，共2分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-5": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒回河灘再次燦爛1分；作者只泛說人生道理並因女兒開心，均屬不完備理由，合計仍只1分，不可逐項累加，共2分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-6": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒只說看見燦爛，缺再次重現的變化，原0分；父親因女兒快樂屬不完備1分，合計1分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-7": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒被誤解為拋石有趣，作者只說回到原處而沒有領悟的道理，兩部分原各0分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-8": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒欠重現光彩的變化；作者把適合環境、發揮本性誤寫成石片的生存意義，兩部分原各0分，不能見到條件字眼便給分。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        },
+        "answer-9": {
+          "strength": "分清女兒的直接欣喜與作者領悟的道理，按原1＋2分核對。",
+          "judgement": "女兒再次生輝本得1分；作者被誤解為藉趣事令女兒明白道理，原作冗文扣1分，淨0分。不能把答案中出現正確道理當作作者本人的領悟。",
+          "improve": "女兒須寫重回河灘後再次生輝；作者須具體說適合環境才能展現本性，或充分發揮自身的條件才能各逞其才。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿9則示例未編號；定位為編者檢索標記。原分、括註、原評語及1−1扣分均保留。",
+        "作者兩種完整作答方向任選一項即可得2分；多個不完備理由合述仍最多1分。女兒須扣再次重現光彩，不能只寫石片燦爛。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark2.pdf": [
+        8,
+        9
+      ]
+    },
+    "sourceHashes": {
+      "mark2.pdf": "59b0e215eba84793a5acbc9d14f0875a27b25d54d4de5ef07797ebce7a63ba4e"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；第11–19題仍待本輪完整收錄。"
+  }
+}
