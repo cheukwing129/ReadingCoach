@@ -160,4 +160,16 @@ Q26(ii)只收兩份4分原例，分母是長答小題4分，不是整題6分。�
 
 恢復位置：2018現有材料的18題答案頁已完成；仍未取得第四組完整定稿和第26(ii)0–3分原例，不能隱藏這個缺口。若日後提供更完整原稿，按來源新增，保留現有簡本及版本。下一年度依倒序為2017，本輪尚未開始。先檢查最新repo及來源，不重做2018已完成內容。
 
-本批發布及正式站資源核對待推送後補記。
+第四批已發布main `c16275afbe3740aff39712602d8eed998ceeb1de`，tree `9e211d6b461bf85e402cdb38c1a992107d44214b` 與本地驗證內容一致。正式站初次仍為第三批，等待後重取，下列7項SHA-256全部相符：
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 0ef7179258e1ceb2e0556e43a2e81e95900f74c14e6af73940fc3dfb30fa77b6 |
+| dist/index.html | a52811e7fd3d5afe4bb43628b90b4279d25abdb5149db7ebe716916d2c0d8f70 |
+| dist/dse2018-marking-reference.js | 62cc4a9eabe59eb680d16e6edf0697694f2ff0ee0b9cc09b83931a257b915d61 |
+| dist/dse2018-answer-analysis.js | d20d30fd44608501e4f02f4442d79508eed261049e313c8b82c5fe4904858475 |
+| dist/teacher-answer-page.js | 8bf39df59b079d7d27fe3248134484aae2e5608e50cff8a8dc3182a0ea868462 |
+| dist/exam-export.js | 7aee2d16347eabbb8406de80370d8e8085243fe2a9b7b44b193f0d429003ff3d |
+| dist/marking/2018/reference-text.json | 6213efd1019aa55a90c0fe521770c4da35de3d4ba1f0ebc4e81fa6d4fd4fb82b |
+
+498項測試通過，工作樹同步發布版本。2018乙部18題答案頁依現有材料完成；第四組完整定稿及第26(ii)0–3分原例仍缺，來源限制在頁面與匯出保留。下一年度2017尚未開始。
