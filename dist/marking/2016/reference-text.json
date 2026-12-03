@@ -1,8 +1,8 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第1–19題19題80分已完整整理；第20題4分待整理",
-  "status": "partial",
+  "scope": "第1–20題全年20題84分完整收錄；白話51分、文言33分",
+  "status": "complete",
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "completedQuestions": [
@@ -24,11 +24,10 @@
     16,
     17,
     18,
-    19
-  ],
-  "pendingQuestions": [
+    19,
     20
   ],
+  "pendingQuestions": [],
   "questions": {
     "dse2016-q1": {
       "group": 1,
@@ -9427,6 +9426,830 @@
       "meetingPages": [],
       "teacherPages": [],
       "notes": []
+    },
+    "dse2016-q20": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組19/4/2016修訂本；另附正式彙編）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "20. 作者認為「人各以得行其志為適」，你同意嗎？試舉生活例子，說明你的看法。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "表明對「人各以得行其志為適」這看法的立場；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "列舉生活例子；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "個人看法。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「人各以得行其志為適」的理解：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 準確：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "「各行其志」指各人按照自己的性情／性向／志向／喜好行事；「為適」指適意、舒適，也可以歡喜、快樂、滿足等來理解。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 片面，如：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "人要實踐自己的志向",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "人能適當發展自己的興趣",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "人能堅持自己的理想",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "人能實踐自己的志向才會有成就",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 錯誤，如：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "天生我材必有用",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "做人要有目標／志向",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "「生活例子」的要求：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 可接受：個人的經歷、他人的經歷均可，但必須以現今為背景。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 不接受：以古人、古事為例。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）：立場明確，對「人各以得行其志為適」句意的理解準確；例子具體恰當；闡述清晰，見解深刻。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）：立場明確，對「人各以得行其志為適」句意的理解準確；例子恰當；闡述一般，見解尚可。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）：立場明確，對「人各以得行其志為適」句意的理解準確；例子零碎；闡述單薄，見解尚可。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：立場尚算明確，對「人各以得行其志為適」句意的理解片面；尚能列舉零碎的生活例子；闡述單薄，見解粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：立場含糊；錯誤理解句意，見解與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場及對「人各以得行其志為適」的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "生活例子",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述及見解",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場明確，理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述清晰，見解深刻",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場明確，理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般，見解尚可",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場明確，理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "零碎",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述單薄，見解尚可",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "立場明確，理解準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般／單薄，見解尚可／粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "立場尚算明確，理解片面",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "零碎",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述一般／單薄，見解粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場含糊／理解錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "未有闡述／見解錯誤或與文本矛盾",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 先按考生對「人各以得行其志為適」的立場及理解是否準確，判斷是否屬下品／不入品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 再就見解、例子及說明的質量，判斷屬上／中上／中下品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編補充（印頁73）：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "列舉生活例子：可接受個人的經歷、他人的經歷，但必須以現今為背景。惟不接受以古人、古事為例。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "我同意。因為每個人都有自己的目標，人為了理想應勇往直前，不應畏懼，達成志向才會感到快樂。如我們有心從事藝術工作，但卻遇到困難，若我們能堅持理想，就算作品未必得到別人的欣賞，也不枉此生。若人因為困難退縮，改為從事其他行業，自己不感興趣，心中仍然不快樂。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "不同意。不少人因興趣和理想而投身演藝行業，但卻因未能走紅而感到不快，有些甚至因為收入微薄而要入住劏房，結果不快往往掩蓋了實現理想帶來的滿足，後悔當初選擇演藝事業的決定。可見在現今社會，人按自己的志向行事，未必能夠獲得滿足。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q20-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "我同意。人生匆匆，能各從其志，最是難能可貴。有人立志讀書求學，有人立志投身演藝或體育事業。若果他們能夠各遂其志，實現自己的理想，便能活得快樂、怡然自得。若果強逼他們做與心志相違的工作，他們只會如行屍走肉。例如兩年前便有一位大學畢業生自小立志做巴士司機，最後他放棄高薪厚職，實踐志願。縱然別人認為他是痴是傻，但他當上巴士司機後卻樂在其中。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以一位大學畢業生當巴士司機為例，具體恰當；\n正反論述，闡述飽滿，見解深刻。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "不同意。不少人因興趣和理想而投身演藝行業，但卻因未能走紅而感到不快，有些甚至因為收入微薄而要入住劏房，結果不快往往掩蓋了實現理想帶來的滿足，後悔當初選擇演藝事業的決定。可見在現今社會，人按自己的志向行事，未必能夠獲得滿足。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以投身演藝行業為例，具體恰當；\n闡述飽滿，見解深刻。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "我同意。我們若可以實現理想，縱使遇上難關也會感到滿足。如我們有心從事藝術工作，但卻遇到困難，若我們能堅持理想，就算作品亦未必會得到別人的欣賞，也不枉此生。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以從事藝術工作為例，例子恰當但欠具體；\n闡述一般，見解尚可。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "我同意。因為每個人都有自己的目標，人為了理想應勇往直前，不應畏懼，達成志向才會感到快樂。就像人要為自己理想的職業而努力，達成目標，這才心安理得。若人因為困難退縮，改為從事其他行業，自己不感興趣，心中仍然不快樂。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以就業為例，例子恰當但欠具體；\n正反論述，闡述清晰，見解尚可。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "我不同意。學生在高中或大學選科時，以自己的志向和興趣為優先考慮，結果因着自己能力不足，要承受很大壓力，那麼，即使能夠實踐志向或志趣，也不會感到滿足。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以選科為例，例子恰當但欠具體；\n闡述一般，見解尚可。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "我同意。就如出來社會工作，想當社工的做了社工，想做醫生的去了做醫生，他們便能滿足快樂。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以在社會工作為例，例子零碎；\n闡述單薄，見解尚可。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "我不同意。就如當畫家，實現了自己的志向卻要捱餓，也不會滿足快樂。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以當畫家為例，例子零碎；\n闡述單薄，見解尚可。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "我同意。人能達成自己的志向，便是合適。例如中三學生選科，要按自己的興趣來決定選什麼科目。如對物理有興趣，就要選讀。這才是我們應該有的生活方式。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以選科為例，例子未能具體回應「為適」；\n闡述單薄，見解粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "我不認同作者的看法。「行其志」本是合適的，但如果我們行其志反而會招致危難，如冒險去攀登高山，是不適宜，因為性命安危比志向重要。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以攀山為例，例子未能具體回應「為適」；\n闡述單薄，見解粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "我同意「人各以得行其志為適」的看法。人若可以實現夢想，才能無怨無悔，快樂生活，面對惡劣的處境也不會畏縮。如果在生活中也不去追求夢想的實現，最終只會後悔。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解恰當；\n欠缺例子；闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 15
+            },
+            {
+              "id": "mark3-q20-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號 · 定位11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "同意，我認為能為自己的夢想、興趣而奮鬥，不妨一試。例如李慧詩為了心愛的單車運動而努力奮鬥，最終在世界賽事上得到金牌。若她不是熱愛單車，便不能捱過艱苦的訓練。",
+              "comment": "立場清晰；\n對「人各以得行其志為適」的理解片面；\n以李慧詩為例，例子具體但未能說明「為適」；\n闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 15
+            },
+            {
+              "id": "mark3-q20-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號 · 定位12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "做人應有目標。例如我們決定要到外國留學，即使擔心人生地疏等問題，也不應裹足不前，要有目標。",
+              "comment": "對「人各以得行其志為適」的理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 15
+            },
+            {
+              "id": "mark3-q20-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號 · 定位13",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "我同意，為了實現理想，可付出代價。現今有不少人為入娛樂圈而整容，但其實只要他們的行為是為了實現志向，也無可厚非。",
+              "comment": "對「人各以得行其志為適」的理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 15
+            },
+            {
+              "id": "mark3-q20-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號 · 定位14",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "同意。人不是為錢工作，而是為了自己，人各有志。",
+              "comment": "對「人各以得行其志為適」的理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 15
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q20-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "我同意。人生匆匆，能各從其志，最是難能可貴。有人立志讀書求學，有人立志投身演藝或體育事業。若果他們能夠各遂其志，實現自己的理想，便能活得快樂、怡然自得。若果強逼他們做與心志相違的工作，他們只會如行屍走肉。例如兩年前便有一位大學畢業生自小立志做巴士司機，最後他放棄高薪厚職，實踐志願。縱然別人認為他是痴是傻，但他當上巴士司機後卻樂在其中。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以一位大學畢業生當巴士司機為例，具體恰當；\n正反論述，闡述飽滿，見解深刻。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "不同意。不少人因興趣和理想而投身演藝行業，但卻因未能走紅而感到不快，有些甚至因為收入微薄而要入住劏房，結果不快往往掩蓋了實現理想帶來的滿足，後悔當初選擇演藝事業的決定。可見在現今社會，人按自己的志向行事，未必能夠獲得滿足。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以投身演藝行業為例，具體恰當；\n闡述飽滿，見解深刻。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "我同意。我們若可以實現理想，縱使遇上難關也會感到滿足。如我們有心從事藝術工作，但卻遇到困難，若我們能堅持理想，就算作品亦未必會得到別人的欣賞，也不枉此生。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以從事藝術工作為例，例子恰當但欠具體；\n闡述一般，見解尚可。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "我同意。因為每個人都有自己的目標，人為了理想應勇往直前，不應畏懼，達成志向才會感到快樂。就像人要為自己理想的職業而努力，達成目標，這才心安理得。若人因為困難退縮，改為從事其他行業，自己不感興趣，心中仍然不快樂。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以就業為例，例子恰當但欠具體；\n正反論述，闡述清晰，見解尚可。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "我不同意。學生在高中或大學選科時，以自己的志向和興趣為優先考慮，結果因着自己能力不足，要承受很大壓力，那麼，即使能夠實踐志向或志趣，也不會感到滿足。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以選科為例，例子恰當但欠具體；\n闡述一般，見解尚可。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "我同意。就如出來社會工作，想當社工的做了社工，想做醫生的去了做醫生，他們便能滿足快樂。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以在社會工作為例，例子零碎；\n闡述單薄，見解尚可。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "我不同意。就如當畫家，實現了自己的志向卻要捱餓，也不會滿足快樂。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以當畫家為例，例子零碎；\n闡述單薄，見解尚可。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "我同意。人能達成自己的志向，便是合適。例如中三學生選科，要按自己的興趣來決定選什麼科目。如對物理有興趣，就要選讀。這才是我們應該有的生活方式。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以選科為例，例子未能具體回應「為適」；\n闡述單薄，見解粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "我不認同作者的看法。「行其志」本是合適的，但如果我們行其志反而會招致危難，如冒險去攀登高山，是不適宜，因為性命安危比志向重要。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解準確；\n以攀山為例，例子未能具體回應「為適」；\n闡述單薄，見解粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "我同意「人各以得行其志為適」的看法。人若可以實現夢想，才能無怨無悔，快樂生活，面對惡劣的處境也不會畏縮。如果在生活中也不去追求夢想的實現，最終只會後悔。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解恰當；\n欠缺例子；闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 15
+        },
+        {
+          "id": "mark3-q20-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號 · 定位11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "同意，我認為能為自己的夢想、興趣而奮鬥，不妨一試。例如李慧詩為了心愛的單車運動而努力奮鬥，最終在世界賽事上得到金牌。若她不是熱愛單車，便不能捱過艱苦的訓練。",
+          "comment": "立場清晰；\n對「人各以得行其志為適」的理解片面；\n以李慧詩為例，例子具體但未能說明「為適」；\n闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 15
+        },
+        {
+          "id": "mark3-q20-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號 · 定位12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "做人應有目標。例如我們決定要到外國留學，即使擔心人生地疏等問題，也不應裹足不前，要有目標。",
+          "comment": "對「人各以得行其志為適」的理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 15
+        },
+        {
+          "id": "mark3-q20-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號 · 定位13",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "我同意，為了實現理想，可付出代價。現今有不少人為入娛樂圈而整容，但其實只要他們的行為是為了實現志向，也無可厚非。",
+          "comment": "對「人各以得行其志為適」的理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 15
+        },
+        {
+          "id": "mark3-q20-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號 · 定位14",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "同意。人不是為錢工作，而是為了自己，人各有志。",
+          "comment": "對「人各以得行其志為適」的理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 15
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
     }
   },
   "generalPrinciples": [
@@ -9505,7 +10328,8 @@
         2,
         3,
         10,
-        11
+        11,
+        12
       ],
       "mark3.pdf": [
         2,
@@ -9516,10 +10340,15 @@
         7,
         8,
         9,
-        10
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第20題4分尚待本輪完整收錄。",
+    "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第1–20題完整收錄，Word版面統一工作另行處理。",
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -9624,6 +10453,25 @@
         "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
       },
       "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第20題4分尚待本輪完整收錄。"
+    },
+    "batch7": {
+      "scannedVisualPages": {
+        "mark3.pdf": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "full.pdf": [
+          12
+        ]
+      },
+      "sourceHashes": {
+        "mark3.pdf": "552ad28d6cfb6f7b28606d07819badbf315ec7567b35b3e4a983f07add8ab699",
+        "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第1–20題完整收錄，Word版面統一工作另行處理。"
     }
   }
 }
