@@ -1,0 +1,1031 @@
+{
+  "questions": {
+    "dse2015-q6": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "6. 在第7段，作者引用第四年級某生同時選讀「掮客術」及「宗教」一例，有何作用？（3分）又作者寫到「實在妙」，你認為「妙」的原因是什麼？試略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "第7段內容重點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "引例之作用：以凸顯計時計分治學／機械教育之弊。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "計時計分治學之特點：學生修畢一定課時或學分即可畢業。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "為學目的：進德修業／全人成長／學習之趣。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "掮客術教學重點：教人如何取得最大的經濟利益／建基於功利主義／重利／重物質。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "宗教科教學重點：教人如何安身立命／建基於倫理道德／重德／精神。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "「妙」字的意思：必須為貶義；用「反語」方式，收諷刺效果。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "6.1題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出批評的是計時計分這種治學模式，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出計時計分治學的流弊，給1分：不能學有所成／必不成器／永遠不能成材。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明計時計分這種治學模式如何造成上述流弊，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "例子的作用在凸顯計時計分治學之弊。由於在計時計分的教育方式下，學生只需修畢一定課時或學分即可畢業，故學習只是為了填滿時數、拿夠學分，學生不容易知讀書之趣，更不能學有所成。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q6-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號 · i定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "例子的作用在凸顯計時計分治學之弊。(1)說明在計時計分的教育方式下，學生學習只是為了填滿時數、拿夠學分，學生不容易知讀書之趣(1)，更不能學有所成。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12
+            },
+            {
+              "id": "mark1-q6-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號 · i定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "指出現今學生多為成績、文憑而讀書(1)，再帶出這種計時治學，讀書而論鐘點的態度是不可取(1)，永遠不能成材和有作為。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12
+            },
+            {
+              "id": "mark1-q6-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號 · i定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "指出現今機械教育之弊(1)，有學生會為達到足夠的時數拿到文憑而多讀一科，而不是因好學而多讀一科(1)，所以必不成器。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12
+            },
+            {
+              "id": "mark1-q6-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號 · i定位4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "讀書而論鐘點計時治學(1)，不能啟發學生的讀書之趣(1)，未能有效培養他們的學問。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12
+            },
+            {
+              "id": "mark1-q6-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號 · i定位5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "他的作用是指出現時很多人只為了鐘點而讀書(1)，而非為興趣。人們為了接夠時數而選擇一些與自己沒有關聯，自己沒有心思去讀的科目，讀書不為趣味而讀，而是為文憑而讀。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號 · i定位6",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "指出現今機械化讀書模式的弊處(1)，即學生選科動機不在知識的趣，而在利益。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號 · i定位7",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "說明有些人讀書而論鐘點(1)，只為滿足時數，並不是真心讀書，根本不知道讀書之趣。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號 · i定位8",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "指出讀書而論鐘點之方式(1)必不成器。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號 · i定位9",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "例子之作用是在於諷刺學生只為了完成課時而非為了興趣而選兩科沒關聯的科目。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號 · i定位10",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "以兩科作對比，說明現今人讀書非為趣。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-i-11",
+              "index": "i-11",
+              "sourceIndex": "未編號 · i定位11",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "指出某生是為了所欠的六小時而學習，不是為了學而學。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 12
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "6.2題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「妙」語帶諷刺，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「掮客術」及「宗教」兩門學科性質相矛盾，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明「掮客術」及「宗教」兩門學科相矛盾的原因，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "僅指出「掮客術」及「宗教」兩門學科的關係，而未有指出「妙」是諷刺及說明其矛盾的原因，最高只給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「掮客術」或「宗教」的理解錯誤，全題不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "若以「妙」解為褒義，全題不給分；若「妙」字褒貶之義不顯，則不影響全題評分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q6-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號 · ii定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "「掮客術」教人如何取得最大的經濟利益；而「宗教」教人如何安身立命(1)，兩科學問的宗旨實南轅北轍(1)，「妙」字表面上好像讚賞他，實質諷刺他違背學習精神(1)，並不追求學問修養，為滿足修課時數而隨便選讀旨趣截然不同的科目。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark1-q6-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號 · ii定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "「妙」是帶諷刺(1)。因學科之間有矛盾(1)，「掮客術」教人名利，「宗教」教人擺脫名利(1)。學生為取文憑而選讀二者，沒有學思並重／不是真知讀書之趣而讀書，因此作者諷刺那學生的荒謬。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark1-q6-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號 · ii定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "因為這兩科的內容有衝突(1)，宗教教人正確地處世，但掮客術教人如何取得最大利益，當中雜有欺騙，而這是宗教所不容(1)。因此「妙」是有諷刺作用，諷刺某生為湊時數而選擇有衝突的科目(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark1-q6-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號 · ii定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "表面來看，同時選讀「掮客術」和「宗教」能令某生學到更多知識，但事實上，只為拿文憑而選讀本質相違的科目(1)，並不是學習的本意，是一種不成器的做法(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號 · ii定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "作者以反語諷刺(1)某生為添加六小時課堂而上兩科互相衝突的課堂(1)，令自己學不到學問。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號 · ii定位6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "「掮客術」教人獲利，「宗教」教人倫理道德(1)，兩者性質相反(1)，因此作者認為「妙」。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號 · ii定位7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "表面來看，同時選讀「掮客術」和「宗教」能令某生學到更多知識，但事實上，只為拿文憑而以時數為考慮，並不是學習的本意，是一種不成器的做法(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號 · ii定位8",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "作者以反語諷刺某生為添加六小時課堂而選讀「掮客術」和「宗教」兩科，令自己學不到學問(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號 · ii定位9",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "「妙」是諷刺現在的教育方法，為了文憑修讀科目，失去學習本意(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q6-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號 · ii定位10",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "作者以反語諷刺某生為添加六小時課堂而上兩科自己不感興趣的課堂，令自己學不到學問(1-1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark1-q6-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號 · ii定位11",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "諷刺某生為文憑而讀書，未必一定能學到什麼。而且無論他最後是否拿到文憑，他也不一定學到「掮客術」和「宗教」(1-1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark1-q6-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "未編號 · ii定位12",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "「掮客術」教人獲利，「宗教」教人倫理道德，兩者性質相反，因此學識更廣博得益不淺，所以選得妙。",
+              "comment": "（理解錯誤，0分）",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 14
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q6-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號 · i定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "例子的作用在凸顯計時計分治學之弊。(1)說明在計時計分的教育方式下，學生學習只是為了填滿時數、拿夠學分，學生不容易知讀書之趣(1)，更不能學有所成。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "mark1-q6-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號 · i定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "指出現今學生多為成績、文憑而讀書(1)，再帶出這種計時治學，讀書而論鐘點的態度是不可取(1)，永遠不能成材和有作為。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "mark1-q6-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號 · i定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "指出現今機械教育之弊(1)，有學生會為達到足夠的時數拿到文憑而多讀一科，而不是因好學而多讀一科(1)，所以必不成器。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "mark1-q6-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號 · i定位4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "讀書而論鐘點計時治學(1)，不能啟發學生的讀書之趣(1)，未能有效培養他們的學問。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "mark1-q6-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號 · i定位5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "他的作用是指出現時很多人只為了鐘點而讀書(1)，而非為興趣。人們為了接夠時數而選擇一些與自己沒有關聯，自己沒有心思去讀的科目，讀書不為趣味而讀，而是為文憑而讀。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號 · i定位6",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "指出現今機械化讀書模式的弊處(1)，即學生選科動機不在知識的趣，而在利益。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號 · i定位7",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "說明有些人讀書而論鐘點(1)，只為滿足時數，並不是真心讀書，根本不知道讀書之趣。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號 · i定位8",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "指出讀書而論鐘點之方式(1)必不成器。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號 · i定位9",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "例子之作用是在於諷刺學生只為了完成課時而非為了興趣而選兩科沒關聯的科目。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號 · i定位10",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "以兩科作對比，說明現今人讀書非為趣。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-i-11",
+          "index": "i-11",
+          "sourceIndex": "未編號 · i定位11",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "指出某生是為了所欠的六小時而學習，不是為了學而學。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "id": "mark1-q6-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號 · ii定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "「掮客術」教人如何取得最大的經濟利益；而「宗教」教人如何安身立命(1)，兩科學問的宗旨實南轅北轍(1)，「妙」字表面上好像讚賞他，實質諷刺他違背學習精神(1)，並不追求學問修養，為滿足修課時數而隨便選讀旨趣截然不同的科目。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark1-q6-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號 · ii定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "「妙」是帶諷刺(1)。因學科之間有矛盾(1)，「掮客術」教人名利，「宗教」教人擺脫名利(1)。學生為取文憑而選讀二者，沒有學思並重／不是真知讀書之趣而讀書，因此作者諷刺那學生的荒謬。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark1-q6-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號 · ii定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "因為這兩科的內容有衝突(1)，宗教教人正確地處世，但掮客術教人如何取得最大利益，當中雜有欺騙，而這是宗教所不容(1)。因此「妙」是有諷刺作用，諷刺某生為湊時數而選擇有衝突的科目(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark1-q6-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號 · ii定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "表面來看，同時選讀「掮客術」和「宗教」能令某生學到更多知識，但事實上，只為拿文憑而選讀本質相違的科目(1)，並不是學習的本意，是一種不成器的做法(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號 · ii定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "作者以反語諷刺(1)某生為添加六小時課堂而上兩科互相衝突的課堂(1)，令自己學不到學問。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號 · ii定位6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "「掮客術」教人獲利，「宗教」教人倫理道德(1)，兩者性質相反(1)，因此作者認為「妙」。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號 · ii定位7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "表面來看，同時選讀「掮客術」和「宗教」能令某生學到更多知識，但事實上，只為拿文憑而以時數為考慮，並不是學習的本意，是一種不成器的做法(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號 · ii定位8",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "作者以反語諷刺某生為添加六小時課堂而選讀「掮客術」和「宗教」兩科，令自己學不到學問(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號 · ii定位9",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "「妙」是諷刺現在的教育方法，為了文憑修讀科目，失去學習本意(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q6-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號 · ii定位10",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "作者以反語諷刺某生為添加六小時課堂而上兩科自己不感興趣的課堂，令自己學不到學問(1-1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark1-q6-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號 · ii定位11",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "諷刺某生為文憑而讀書，未必一定能學到什麼。而且無論他最後是否拿到文憑，他也不一定學到「掮客術」和「宗教」(1-1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark1-q6-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "未編號 · ii定位12",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "「掮客術」教人獲利，「宗教」教人倫理道德，兩者性質相反，因此學識更廣博得益不淺，所以選得妙。",
+          "comment": "（理解錯誤，0分）",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原稿示例未編號，定位為編者檢索標記。保留印刷文字及括註，不以手寫旁註或劃線修改正式規則。",
+        "6.2不完備定位3原列2分，雖未明示諷刺，原則另有褒貶之義不顯不影響評分；原分類與括註照錄，不自行重評。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q6": {
+      "focus": "兩分題各3分，分別核對引例作用及「妙」的反語原因。",
+      "answer": "(i)凸顯計時計分治學之弊：學生只求湊滿時數、取得學分，不知讀書之趣，不能學有所成。\n(ii)「妙」實為諷刺：掮客術重利、宗教重德，兩科旨趣相矛盾；某生為湊課時而選科，違背學習本意。",
+      "examples": {
+        "i-1": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "指出計時計分之弊、只求時數學分而不知讀書趣的原因，以及不能學有所成的結果，三層各1分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-2": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "以成績文憑為目的交代機械學習的成因，並批評計時態度及不能成材的流弊，原三項各1分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-3": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "機械教育為批評對象，以湊時數而非好學說明原因，再交代不成器的結果，三項齊備。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-4": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "計時治學、未能啟發讀書趣及未能培養學問分別獲原1分，合計3分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-5": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "指出只為鐘點及湊時數選科的問題，原括註共2分；欠不能學有所成的流弊，不能補作3分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-6": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "批評機械化模式1分，選科只重利益而非知識之趣1分；未說明不能成材的結果。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-7": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "計時模式及不知讀書趣的說明原各1分，沒有交代學問不能有成的流弊。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-8": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "批評對象與流弊各1分，但沒有說明計時計分如何導致不成器，故原2分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-9": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "指出只求課時而非興趣的選科問題，原僅一個1分括註；未另有流弊及完整因果說明。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-10": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "只概括不為興趣讀書的問題，原1分；未明確批評計時計分及交代不能成器的因果。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "i-11": {
+          "strength": "核對批評對象、流弊及因果說明。",
+          "judgement": "只轉述某生湊六小時的情節，未把例子提升為批評計時計分治學的作用，原列0分。",
+          "improve": "指出計時計分治學，再說只求時數學分而不知讀書趣，最後扣連不能學有所成。"
+        },
+        "ii-1": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "交代兩科不同旨趣、宗旨矛盾及「妙」實為諷刺，各1分。保留印刷全文，手寫劃線不作正式刪改。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-2": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "諷刺語氣1分、學科矛盾1分、逐一說明名利與擺脫名利的矛盾原因1分。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-3": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "內容衝突、兩科原因及諷刺作用各1分。兩科內容衝突及獲利過程夾雜欺騙與宗教不容的原因已說明，並有諷刺作用，原三項各1分。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-4": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "原在本質相違及不符學習本意處各印1分，共2分；沒有具體說明兩科如何矛盾，不補第三分。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-5": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "反語諷刺1分、兩科互相衝突1分；未說明重利與重德的矛盾原因，原2分。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-6": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "原括註兩科旨趣及性質相反各1分；未明示「妙」為諷刺，依原表保留2分，不自行改套一般上限。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-7": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "指出湊時數違背學習本意原1分；欠兩科相矛盾及具體原因，原未另標分部分不補判。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-8": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "原整句只印1分，指出反語諷刺；未交代兩科性質衝突及原因，不把提到科名當作矛盾說明。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-9": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "有諷刺及違反學習本意的概括，原只印1分；欠兩科矛盾及其原因。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-10": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "雖提到反語，但擅斷某生對兩科沒有興趣，原以1−1扣至0分；不能把失去學習本意等同個人不感興趣。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-11": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "只說未必學有所成，欠兩科矛盾分析；原以1−1扣至0分，保留扣分而不改成1分。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        },
+        "ii-12": {
+          "strength": "核對反語、兩科矛盾及矛盾原因，並留意整題0分例外。",
+          "judgement": "把「妙」明確解為學識廣博、得益不淺的褒義，觸發整題0分，即使前半有兩科不同性質也不保留分數。",
+          "improve": "先點明「妙」實為諷刺，再對比掮客術重利與宗教重德的衝突，解釋湊時數選科違背學習本意。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿示例未編號，定位為編者檢索標記。保留印刷文字及括註，不以手寫旁註或劃線修改正式規則。",
+        "6.2不完備定位3原列2分，雖未明示諷刺，原則另有褒貶之義不顯不影響評分；原分類與括註照錄，不自行重評。",
+        "6.2誤解任一學科或把「妙」明確解作褒義，整題0分；褒貶之義不顯則依原原則評閱。",
+        "兩份原0分例保留1−1扣分；不完備例按原已印括註合計，不為未標分內容補判。"
+      ]
+    }
+  },
+  "verification": {
+    "scannedVisualPages": {
+      "mark1.pdf": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    "sourceHashes": {
+      "mark1.pdf": "d47bae5d20ec61ac5e2d9643102a8764c217ea328e7fa3aaddfc879b545013e6"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；第7–19題仍待本輪完整收錄。"
+  }
+}
