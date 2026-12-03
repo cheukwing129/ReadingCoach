@@ -37,6 +37,6 @@ test('Q19 character boundary, Q20 dependent marks and Q26 final-source discrepan
  const html=render(26),card=html.split('data-answer-example="dse2025-q26-6"')[1].split('</article>')[0];assert.match(card,/原稿此例未另列評語/);assert.doesNotMatch(card,/對評價的理解欠準確/);
 });
 test('2025 data loads before renderer in both entries and remains teacher gated',()=>{
- assert.equal(T.hasYear(2025),true);assert.equal(T.hasYear(2026),true);assert.equal(T.hasYear(2016),false);assert.doesNotMatch(T.pageHTML(D,2025,12),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2025,12),/只供老師/);
+ assert.equal(T.hasYear(2025),true);assert.equal(T.hasYear(2026),true);assert.equal(T.hasYear(2015),false);assert.doesNotMatch(T.pageHTML(D,2025,12),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2025,12),/只供老師/);
  for(const file of ['index.html','dist/index.html']){const html=fs.readFileSync(path.join(root,file),'utf8');assert.ok(html.indexOf('dse2025-marking-reference.js')<html.indexOf('dse2025-answer-analysis.js'));assert.ok(html.indexOf('dse2025-answer-analysis.js')<html.indexOf('teacher-answer-page.js'));}
 });

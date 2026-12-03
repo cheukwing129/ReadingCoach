@@ -1,0 +1,28 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const R=require('../dist/dse2016-marking-reference.js'),A=require('../dist/dse2016-answer-analysis.js'),T=require('../dist/teacher-answer-page.js'),X=require('../dist/exam-export.js');
+const c={window:{}};vm.createContext(c);for(const m of fs.readFileSync('index.html','utf8').matchAll(/src="dist\/([^"?]+)\?/g)){if(m[1]==='self-study-core.js')break;if(!m[1].startsWith('vendor/'))vm.runInContext(fs.readFileSync('dist/'+m[1],'utf8'),c);}
+const D=JSON.parse(JSON.stringify(c.window.SelfStudyData)),qs=D.questions.filter(q=>q.year===2016),norm=s=>s.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\s/g,'');
+test('2016 first batch exposes four teacher pages worth 15 marks and accurately marks the remaining 16 questions pending',()=>{
+ assert.deepEqual(R.completedQuestions,[1,2,3,4]);assert.deepEqual(R.pendingQuestions,Array.from({length:16},(_,i)=>i+5));assert.equal(R.status,'partial');assert.equal(qs.length,20);
+ for(let n=1;n<=4;n++){const html=T.pageHTML(D,2016,n,{teacher:true});assert.match(html,/4題 · 15分/);assert.ok(html.includes('data-answer-question="dse2016-q'+n+'"'));assert.doesNotMatch(html,/<img|undefined|\[object Object\]/);assert.match(T.pageHTML(D,2016,n),/只供老師/);}assert.match(T.pageHTML(D,2016,5,{teacher:true}),/仍在整理/);
+});
+test('2016 Q1 retains all nineteen originals, net deduction and source typo without confusing IR and zero',()=>{
+ const r=R.questions['dse2016-q1'],a=A.questions['dse2016-q1'],html=T.pageHTML(D,2016,1,{teacher:true});assert.deepEqual(r.examples.map(e=>e.score),[2,2,2,2,2,1,1,1,1,1,1,0,0,0,0,0,0,0,0]);assert.deepEqual(r.examples.map(e=>e.sourceIndex),'abcdefghijklmnopqrs'.split(''));
+ for(const e of r.examples){assert.ok(norm(html).includes(norm(e.text)));assert.ok(norm(html).includes(norm(e.comment)));assert.ok(a.examples[e.index].judgement.length>20);const card=html.split('data-answer-example="dse2016-q1-'+e.index+'"')[1].split('</article>')[0];assert.ok(card.includes('滿分2分'));}
+ assert.match(a.examples['v-k'].judgement,/淨1分/);assert.match(a.notices[1],/誤印\(vi\)/);assert.deepEqual(qs.find(q=>q.number===1).answerParts.find(p=>p.key==='v').assessmentDependency,{key:'iii',kind:'segment',missing:'unassessed',incorrect:'unassessed'});for(const k of ['p','q','r'])assert.equal(r.examples.find(e=>e.sourceIndex===k).comment,'');
+});
+test('2016 Q2 keeps all source cases and isolates the unassessed k record from numeric cards and filters',()=>{
+ const r=R.questions['dse2016-q2'],a=A.questions['dse2016-q2'],html=T.pageHTML(D,2016,2,{teacher:true});assert.equal(r.examples.length,18);assert.equal(a.shortAnswers.length,5);const longs=r.examples.filter(e=>e.kind==='long');assert.deepEqual(longs.map(e=>e.score),[2,2,2,2,1,1,1,1,1,0,0,0,0]);
+ const ir=longs.find(e=>e.sourceIndex==='k');assert.equal(ir.unassessed,true);assert.ok(html.includes('data-unassessed-example="dse2016-q2-ii-k"'));assert.ok(!html.includes('data-answer-example="dse2016-q2-ii-k"'));const block=html.split('data-unassessed-example="dse2016-q2-ii-k"')[1].split('</article>')[0];assert.doesNotMatch(block,/data-answer-score/);assert.match(block,/IR/);assert.ok(norm(html).includes(norm(ir.text)));
+ assert.match(a.examples['ii-m'].judgement,/淨0分/);assert.match(a.examples['ii-e'].judgement,/不是.*整題0分/);assert.match(norm(html),/例子準確但與題\(i\)不相干.*IR/);assert.match(html,/rowspan="2"/);
+ for(const e of r.examples){assert.ok(norm(html).includes(norm(e.text)));assert.ok(norm(html).includes(norm(e.comment)));}
+});
+test('2016 all original source rules and 37 cases export once, IR stays labelled and pending scope falls back honestly',()=>{
+ let count=0;for(const n of R.completedQuestions){const q=qs.find(q=>q.number===n),r=R.questions[q.id],teacher=norm(T.pageHTML(D,2016,n,{teacher:true})),out=X.completeReferenceHTML(q),plain=norm(out);for(const b of r.blocks.filter(b=>!b.examples))for(const t of b.kind==='table'?b.rows.flat().map(c=>c.text):[b.text]){assert.ok(teacher.includes(norm(t)),q.id+t);assert.ok(plain.includes(norm(t)),q.id+t);}
+ const ids=[...out.matchAll(/data-source-example="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,r.examples.length);assert.equal(new Set(ids).size,ids.length);for(const e of r.examples){assert.ok(plain.includes(norm(e.text)));assert.ok(plain.includes(norm(e.comment)));count++;}}
+ assert.equal(count,37);assert.match(X.completeReferenceHTML(qs.find(q=>q.number===2)),/IR（不予評閱；原列0分欄）/);const html=X.answerKeyHTML({teacher:true,questions:qs,total:90,scope:{kind:'year',year:2016}});assert.match(html,/第5、6.*仍使用原有學習參考/);assert.equal((html.match(/data-source-example=/g)||[]).length,37);assert.equal(X.referenceDownloads(qs),'');
+});
+test('2016 objective keys match the official compiled source and every one of ten options is explained',()=>{
+ let count=0;for(const n of [3,4]){const q=qs.find(q=>q.number===n),a=A.questions[q.id],html=T.pageHTML(D,2016,n,{teacher:true});assert.deepEqual(q.answerParts.map(p=>p.answer),n===3?['B']:['正確','錯誤']);for(const p of q.answerParts)for(const o of p.choices){assert.ok(a.choices[p.key][o.value].length>20);assert.ok(html.includes('data-choice-analysis="'+q.id+'-'+p.key+'-'+o.value+'"'));count++;}}assert.equal(count,10);
+ const S=JSON.parse(fs.readFileSync('docs/marking/2016-batch1-transcription.json','utf8'));assert.deepEqual(S.reference,R);assert.deepEqual(S.analysis,A);assert.deepEqual(JSON.parse(fs.readFileSync('dist/marking/2016/reference-text.json','utf8')),R);assert.ok(R.sources.every(s=>/^[a-f0-9]{64}$/.test(s.sha256)));assert.doesNotMatch(JSON.stringify(R),/data:image|reference-original-pages|第二組_試卷樣本/);
+});

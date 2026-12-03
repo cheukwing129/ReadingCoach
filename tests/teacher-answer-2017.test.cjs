@@ -2,7 +2,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const R=require('../dist/dse2017-marking-reference.js'),A=require('../dist/dse2017-answer-analysis.js'),T=require('../dist/teacher-answer-page.js'),X=require('../dist/exam-export.js');
 const c={window:{}};vm.createContext(c);for(const m of fs.readFileSync('index.html','utf8').matchAll(/src="dist\/([^"?]+)\?/g)){if(m[1]==='self-study-core.js')break;if(!m[1].startsWith('vendor/'))vm.runInContext(fs.readFileSync('dist/'+m[1],'utf8'),c);}const D=JSON.parse(JSON.stringify(c.window.SelfStudyData)),qs=D.questions.filter(q=>q.year===2017),norm=s=>s.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s/g,'');
 test('2017 first batch exposes all 21 teacher pages worth 90 marks with honest pending state and student gate',()=>{
- assert.deepEqual(R.completedQuestions,Array.from({length:21},(_,i)=>i+1));assert.deepEqual(R.pendingQuestions,[]);assert.equal(R.status,'complete');assert.equal(T.hasYear(2017),true);assert.equal(T.hasYear(2016),false);assert.equal(Object.keys(A.questions).length,21);
+ assert.deepEqual(R.completedQuestions,Array.from({length:21},(_,i)=>i+1));assert.deepEqual(R.pendingQuestions,[]);assert.equal(R.status,'complete');assert.equal(T.hasYear(2017),true);assert.equal(T.hasYear(2016),true);assert.equal(Object.keys(A.questions).length,21);
  for(let n=1;n<=21;n++){const html=T.pageHTML(D,2017,n,{teacher:true});assert.match(html,/21題 · 90分/);assert.ok(html.includes('data-answer-question="dse2017-q'+n+'"'));assert.doesNotMatch(html,/<img|undefined|\[object Object\]/);assert.match(T.pageHTML(D,2017,n),/只供老師/);}
  assert.match(T.pageHTML(D,2017,22,{teacher:true}),/找不到/);
 });

@@ -1,0 +1,1772 @@
+{
+  "reference": {
+    "year": 2016,
+    "verifiedAt": "2026-12-03",
+    "scope": "第一篇〈紅心番薯〉第1–4題4題15分；第5–20題待整理",
+    "status": "partial",
+    "sourceFormat": "text-only",
+    "wordAvailable": false,
+    "completedQuestions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pendingQuestions": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "questions": {
+      "dse2016-q1": {
+        "group": 1,
+        "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "1. 第一篇共有21個段落，按內容大意可分成四個部分，試指出各部分由哪些段落組成（4分），然後概述第三部分的內容大意，並把答案填寫在下表內。（2分）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "評分原則：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "先判斷第一至四部分的分段是否正確，若題(iii)錯誤，題(v)內容大意不給分，以IR標示。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "考生漏空不答題(iii)，無須評改題(v)內容大意，以IR標示。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "閱卷時，請以「X」標示段落區分錯誤的分題。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "寫出四部分的分段，每道分題給1分：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "(i)：第1至3／4段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "(ii)：第4／5至14段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "(iii)：第15至18段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "(vi)：第19至21段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "題(v)評分原則：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "概括內容，給1分；指出所表達的主題，給1分。最高給2分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "I. 概括內容給1分，可能答案：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "描寫番薯的生長情況／生長情況及用處（只交代「用處」，不給分。）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "指出番薯的特點／堅強／強悍／頑強的生命力（有用處／美，不給分。）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "II. 指出所表達的主題給1分，可能答案：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "表達作者對番薯的感情／欣賞／讚賞（驚訝／熱愛／愛戴／喜愛／鍾愛／深愛／敬佩／有好感，不給分。）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "III. 如答案包含第15–18段以外的內容，屬冗文，扣1分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                {
+                  "text": "品第",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "答案舉隅",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "說明",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ]
+            ],
+            "examples": [
+              {
+                "id": "mark1-q1-v-a",
+                "index": "v-a",
+                "sourceIndex": "a",
+                "part": "v",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "a. 描寫番薯的生長情況及用處（1），表達作者對番薯的欣賞（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-b",
+                "index": "v-b",
+                "sourceIndex": "b",
+                "part": "v",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "b. 刻劃番薯的特點（1），描述對番薯的感情",
+                "comment": "（含主語是作者，隱含指作者的感情，1分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-c",
+                "index": "v-c",
+                "sourceIndex": "c",
+                "part": "v",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "c. 憶述童年作者旅行，又憶述作者在無人島上見到野草和牽牛花，反襯番薯的特徵（1），抒發對番薯欣賞之情（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-d",
+                "index": "v-d",
+                "sourceIndex": "d",
+                "part": "v",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "d. 記述作者發覺番薯在任何環境下都能堅固、強悍地健康成長的植物（番薯特點，1分），結出豐碩果實，從而讚美它含著多種功用和美好的特點（1），在困難、逃難時亦最能飽腹。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-e",
+                "index": "v-e",
+                "sourceIndex": "e",
+                "part": "v",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "e. 記述作者在旅行時看到各地的番薯，讚揚（作者的感情，1分）番薯任何環境皆可生存（番薯的特點，1分）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-f",
+                "index": "v-f",
+                "sourceIndex": "f",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "f. 以野草和牽牛花與番薯比較，凸顯出番薯的頑強的生命力和卑微低調的生長，並指出它比其他植物更有用途（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-g",
+                "index": "v-g",
+                "sourceIndex": "g",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "g. 以野草和牽牛花襯托番薯比較，凸顯番薯生命力強（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-h",
+                "index": "v-h",
+                "sourceIndex": "h",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "h. 憶述作者因父親而格外留心番薯。他在無人島上見到野草和牽牛花，反襯番薯的特徵（1），抒發父親對番薯的感情（0）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-i",
+                "index": "v-i",
+                "sourceIndex": "i",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "i. 描寫番薯的美（0），抒發作者對番薯的欣賞（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-j",
+                "index": "v-j",
+                "sourceIndex": "j",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "j. 憶述作者因父親而在各地旅行時都格外留心番薯。在澎湖的經歷憶想小時在家種的番薯花。描寫番薯對作者的價值和感情（1）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-k",
+                "index": "v-k",
+                "sourceIndex": "k",
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "k. 描寫番薯的生長情況及用處（1），表達作者對番薯的欣賞（1），並藉此帶出作者無根的悲哀",
+                "comment": "（包含第15–18段以外的內容，屬冗文，-1分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-l",
+                "index": "v-l",
+                "sourceIndex": "l",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "l. 父親對番薯的感情令作者開始格外留意番薯的蹤跡，抒發作者對番薯的回憶",
+                "comment": "（並非感情，0分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-m",
+                "index": "v-m",
+                "sourceIndex": "m",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "m. 作者記述因為父親對番薯的感情，亦影響了對番薯有了好感",
+                "comment": "（情感不準確，0分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-n",
+                "index": "v-n",
+                "sourceIndex": "n",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "n. 描寫番薯和其他植物一樣，美麗而強悍",
+                "comment": "（與文本內容矛盾，0分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-o",
+                "index": "v-o",
+                "sourceIndex": "o",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "o. 作者以不同植物來和番薯比較，認為番薯一點也不卑賤",
+                "comment": "（特點不準確，0分）。",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-p",
+                "index": "v-p",
+                "sourceIndex": "p",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "p. 記述作者旅行時，格外留心番薯的蹤跡，認同父親對番薯的看法。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-q",
+                "index": "v-q",
+                "sourceIndex": "q",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "q. 作者借物寫人，以番薯比喻父親，讚賞父親頑強的生命力。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-r",
+                "index": "v-r",
+                "sourceIndex": "r",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "r. 記述父親和番薯一樣，堅強和活得精彩，卻十分低調。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              },
+              {
+                "id": "mark1-q1-v-s",
+                "index": "v-s",
+                "sourceIndex": "s",
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "s. 記述作者在不同地方仍然能見到番薯的蹤跡，慨歎番薯適者生存（特點不準確，0分），其精神令人敬佩（情感不準確，0分）。",
+                "comment": "",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 4,
+                "kind": "long"
+              }
+            ],
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          }
+        ],
+        "examples": [
+          {
+            "id": "mark1-q1-v-a",
+            "index": "v-a",
+            "sourceIndex": "a",
+            "part": "v",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "a. 描寫番薯的生長情況及用處（1），表達作者對番薯的欣賞（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-b",
+            "index": "v-b",
+            "sourceIndex": "b",
+            "part": "v",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "b. 刻劃番薯的特點（1），描述對番薯的感情",
+            "comment": "（含主語是作者，隱含指作者的感情，1分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-c",
+            "index": "v-c",
+            "sourceIndex": "c",
+            "part": "v",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "c. 憶述童年作者旅行，又憶述作者在無人島上見到野草和牽牛花，反襯番薯的特徵（1），抒發對番薯欣賞之情（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-d",
+            "index": "v-d",
+            "sourceIndex": "d",
+            "part": "v",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "d. 記述作者發覺番薯在任何環境下都能堅固、強悍地健康成長的植物（番薯特點，1分），結出豐碩果實，從而讚美它含著多種功用和美好的特點（1），在困難、逃難時亦最能飽腹。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-e",
+            "index": "v-e",
+            "sourceIndex": "e",
+            "part": "v",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "e. 記述作者在旅行時看到各地的番薯，讚揚（作者的感情，1分）番薯任何環境皆可生存（番薯的特點，1分）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-f",
+            "index": "v-f",
+            "sourceIndex": "f",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "f. 以野草和牽牛花與番薯比較，凸顯出番薯的頑強的生命力和卑微低調的生長，並指出它比其他植物更有用途（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-g",
+            "index": "v-g",
+            "sourceIndex": "g",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "g. 以野草和牽牛花襯托番薯比較，凸顯番薯生命力強（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-h",
+            "index": "v-h",
+            "sourceIndex": "h",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "h. 憶述作者因父親而格外留心番薯。他在無人島上見到野草和牽牛花，反襯番薯的特徵（1），抒發父親對番薯的感情（0）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-i",
+            "index": "v-i",
+            "sourceIndex": "i",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "i. 描寫番薯的美（0），抒發作者對番薯的欣賞（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-j",
+            "index": "v-j",
+            "sourceIndex": "j",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "j. 憶述作者因父親而在各地旅行時都格外留心番薯。在澎湖的經歷憶想小時在家種的番薯花。描寫番薯對作者的價值和感情（1）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-k",
+            "index": "v-k",
+            "sourceIndex": "k",
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "k. 描寫番薯的生長情況及用處（1），表達作者對番薯的欣賞（1），並藉此帶出作者無根的悲哀",
+            "comment": "（包含第15–18段以外的內容，屬冗文，-1分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-l",
+            "index": "v-l",
+            "sourceIndex": "l",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "l. 父親對番薯的感情令作者開始格外留意番薯的蹤跡，抒發作者對番薯的回憶",
+            "comment": "（並非感情，0分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-m",
+            "index": "v-m",
+            "sourceIndex": "m",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "m. 作者記述因為父親對番薯的感情，亦影響了對番薯有了好感",
+            "comment": "（情感不準確，0分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-n",
+            "index": "v-n",
+            "sourceIndex": "n",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "n. 描寫番薯和其他植物一樣，美麗而強悍",
+            "comment": "（與文本內容矛盾，0分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-o",
+            "index": "v-o",
+            "sourceIndex": "o",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "o. 作者以不同植物來和番薯比較，認為番薯一點也不卑賤",
+            "comment": "（特點不準確，0分）。",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-p",
+            "index": "v-p",
+            "sourceIndex": "p",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "p. 記述作者旅行時，格外留心番薯的蹤跡，認同父親對番薯的看法。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-q",
+            "index": "v-q",
+            "sourceIndex": "q",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "q. 作者借物寫人，以番薯比喻父親，讚賞父親頑強的生命力。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-r",
+            "index": "v-r",
+            "sourceIndex": "r",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "r. 記述父親和番薯一樣，堅強和活得精彩，卻十分低調。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          },
+          {
+            "id": "mark1-q1-v-s",
+            "index": "v-s",
+            "sourceIndex": "s",
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "s. 記述作者在不同地方仍然能見到番薯的蹤跡，慨歎番薯適者生存（特點不準確，0分），其精神令人敬佩（情感不準確，0分）。",
+            "comment": "",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4,
+            "kind": "long"
+          }
+        ],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": []
+      },
+      "dse2016-q2": {
+        "group": 2,
+        "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "2. 在文章開首，作者通過語言描寫，刻畫了父親因作者住在「無土」的房子而生的失望。除了語言描寫外，作者還通過哪方面的描寫刻畫父親的失望？試舉一例略加說明。（1分，2分）",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "評分原則：",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "先判斷題(i)的答案是否正確，題(ii)的例子必須能說明題(i)所提出的手法。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "若題(i)的答案正確，但題(ii)未有作答／所列例子及說明錯誤，題(i)亦給分。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "若題(i)的答案正確，題(ii)所列例子準確但與題(i)不相干，題(i)給分，題(ii)不給分，並在題(ii)以IR標示。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "題(i)未有作答／答案明顯錯誤，給0分；題(ii)也不須評改，給0分，並以IR標示。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "題(i)評分原則：",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "指出描寫哪方面，給1分：行動／神態。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                {
+                  "text": "品第",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "答案舉隅",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "說明",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ]
+            ],
+            "examples": [
+              {
+                "id": "mark2-q2-i-1",
+                "index": "i-1",
+                "sourceIndex": "1",
+                "part": "i",
+                "score": 1,
+                "band": "滿分答案（1分）",
+                "text": "行為／行動／動作",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 3,
+                "kind": "short"
+              },
+              {
+                "id": "mark2-q2-i-2",
+                "index": "i-2",
+                "sourceIndex": "2",
+                "part": "i",
+                "score": 1,
+                "band": "滿分答案（1分）",
+                "text": "神態／外貌／肖像／表情／容貌",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 3,
+                "kind": "short"
+              },
+              {
+                "id": "mark2-q2-i-3",
+                "index": "i-3",
+                "sourceIndex": "3",
+                "part": "i",
+                "score": 0,
+                "band": "0分答案",
+                "text": "活動／動態",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 3,
+                "kind": "short"
+              },
+              {
+                "id": "mark2-q2-i-4",
+                "index": "i-4",
+                "sourceIndex": "4",
+                "part": "i",
+                "score": 0,
+                "band": "0分答案",
+                "text": "心理",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 3,
+                "kind": "short"
+              },
+              {
+                "id": "mark2-q2-i-5",
+                "index": "i-5",
+                "sourceIndex": "5",
+                "part": "i",
+                "score": 0,
+                "band": "0分答案",
+                "text": "直接／間接／正面／側面／感觀／感官／形象",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 3,
+                "kind": "short"
+              }
+            ],
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "題(ii)評分原則：",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉出一個描寫父親行動／神態的例子，給1分；說明例子如何刻畫父親的失望，給1分。最高給2分。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "如所引例子包含第1–4段以外（不關乎父親因作者住在「無土」的房子而失望）的內容，屬冗文，扣1分。",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "內容重點：",
+            "bold": false,
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                {
+                  "text": "方面",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "有關內容",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "例子及說明",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ],
+              [
+                {
+                  "text": "1. 神態",
+                  "rowSpan": 2,
+                  "colSpan": 1
+                },
+                {
+                  "text": "（父親）走的時候還落寞的說……",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "以父親說話時「落寞」的表情，寫父親的失望心情。",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ],
+              [
+                {
+                  "text": "我無法形容父親的表情有多麼近乎無望。",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "以「近乎無望」寫父親的失望表情。",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ],
+              [
+                {
+                  "text": "2. 動作",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "他在屋內轉了三圈，才放下提著的麻袋。",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "寫父親「在屋內轉了三圈，才放下提著的麻袋」，描寫父親努力找尋可種番薯的地方，卻尋不著的動作，以見父親的失望無奈。",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ]
+            ],
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                {
+                  "text": "品第",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "答案舉隅",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "說明",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ]
+            ],
+            "examples": [
+              {
+                "id": "mark2-q2-ii-a",
+                "index": "ii-a",
+                "sourceIndex": "a",
+                "part": "ii",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "a. （神態）寫父親走的時候「落寞的說」（1），以父親說話時的表情（1），刻畫他的失望。",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-b",
+                "index": "ii-b",
+                "sourceIndex": "b",
+                "part": "ii",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "b. （神態）當父親抵達家中並看見「無土」的房子時，以「近乎無望」（1）寫父親的失望表情（1）。",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-c",
+                "index": "ii-c",
+                "sourceIndex": "c",
+                "part": "ii",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "c. （神態）父親回到作者家後，表情近乎無望（1），作者其後看到父親的表情，又再發現他的不憤，可見父親的表情中流露著許多的不滿與失望（1）。",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-d",
+                "index": "ii-d",
+                "sourceIndex": "d",
+                "part": "ii",
+                "score": 2,
+                "band": "滿分答案（2分）",
+                "text": "d. （動作）寫父親「在屋內轉了三圈，才放下提著的麻袋」（1），描寫父親努力找尋可種番薯的地方，卻尋不著的動作，以見父親的失望無奈（1）。",
+                "comment": "",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-e",
+                "index": "ii-e",
+                "sourceIndex": "e",
+                "part": "ii",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "e. （神態）我無法形容父親的表情有多麼近乎無望（1）。",
+                "comment": "（抄錄原文，欠解說，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-f",
+                "index": "ii-f",
+                "sourceIndex": "f",
+                "part": "ii",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "f. （動作）當父親抵達家中並看見「無土」的房子時，並即時在屋內轉了三圈（1）。",
+                "comment": "（欠解說，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-g",
+                "index": "ii-g",
+                "sourceIndex": "g",
+                "part": "ii",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "g. （動作）作者父親在屋內轉了三圈，才放下提著的麻袋（1），表情十分生氣地和作者說話。",
+                "comment": "（欠解說，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-h",
+                "index": "ii-h",
+                "sourceIndex": "h",
+                "part": "ii",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "h. （動作）作者描寫自己父親在屋內轉了三圈，才放下提著的麻袋（1），說明了作者的父親不滿作者所居住的房子「無土」，而且不能忍受而失望。",
+                "comment": "（未能解說，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-i",
+                "index": "ii-i",
+                "sourceIndex": "i",
+                "part": "ii",
+                "score": 1,
+                "band": "不完備答案（1分）",
+                "text": "i. （動作）父親在屋內轉了三圈，才放下提著的麻袋（1），這顯示出父親對於作者家中容不下一袋番薯而失望。",
+                "comment": "（解說錯誤，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-j",
+                "index": "ii-j",
+                "sourceIndex": "j",
+                "part": "ii",
+                "score": 0,
+                "band": "0分答案",
+                "text": "j. （動作）作者在田裏找番薯，在找到後，父親突然像兒童天真歡愉的歎了一口氣，並說恐怕沒有人種的番薯比他的好。由他歎氣的行為顯出他失望。",
+                "comment": "（與作者住在「無土」的房子無關）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-k",
+                "index": "ii-k",
+                "sourceIndex": "k",
+                "part": "ii",
+                "score": 0,
+                "band": "0分答案",
+                "text": "k. （心理）「走的時候還落寞的說」，作者父親因作者住在「無土」的房子，離開時仍帶著失落的心情。",
+                "comment": "（題(i)錯誤，題(ii)不評改，以IR標示）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long",
+                "unassessed": true
+              },
+              {
+                "id": "mark2-q2-ii-l",
+                "index": "ii-l",
+                "sourceIndex": "l",
+                "part": "ii",
+                "score": 0,
+                "band": "0分答案",
+                "text": "l. （行動）父親憤憤地說：「你竟住在無土的所在」。",
+                "comment": "（例子錯誤，0分；欠解說，0分）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              },
+              {
+                "id": "mark2-q2-ii-m",
+                "index": "ii-m",
+                "sourceIndex": "m",
+                "part": "ii",
+                "score": 0,
+                "band": "0分答案",
+                "text": "m. （動作）寫父親「在屋內轉了三圈，才放下提著的麻袋」（1），又寫他小心翼翼把番薯埋入土中的動作。",
+                "comment": "（欠解說，0分；冗文，-1）",
+                "sourceFile": "mark2.pdf",
+                "sourcePage": 5,
+                "kind": "long"
+              }
+            ],
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5
+          }
+        ],
+        "examples": [
+          {
+            "id": "mark2-q2-i-1",
+            "index": "i-1",
+            "sourceIndex": "1",
+            "part": "i",
+            "score": 1,
+            "band": "滿分答案（1分）",
+            "text": "行為／行動／動作",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3,
+            "kind": "short"
+          },
+          {
+            "id": "mark2-q2-i-2",
+            "index": "i-2",
+            "sourceIndex": "2",
+            "part": "i",
+            "score": 1,
+            "band": "滿分答案（1分）",
+            "text": "神態／外貌／肖像／表情／容貌",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3,
+            "kind": "short"
+          },
+          {
+            "id": "mark2-q2-i-3",
+            "index": "i-3",
+            "sourceIndex": "3",
+            "part": "i",
+            "score": 0,
+            "band": "0分答案",
+            "text": "活動／動態",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3,
+            "kind": "short"
+          },
+          {
+            "id": "mark2-q2-i-4",
+            "index": "i-4",
+            "sourceIndex": "4",
+            "part": "i",
+            "score": 0,
+            "band": "0分答案",
+            "text": "心理",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3,
+            "kind": "short"
+          },
+          {
+            "id": "mark2-q2-i-5",
+            "index": "i-5",
+            "sourceIndex": "5",
+            "part": "i",
+            "score": 0,
+            "band": "0分答案",
+            "text": "直接／間接／正面／側面／感觀／感官／形象",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 3,
+            "kind": "short"
+          },
+          {
+            "id": "mark2-q2-ii-a",
+            "index": "ii-a",
+            "sourceIndex": "a",
+            "part": "ii",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "a. （神態）寫父親走的時候「落寞的說」（1），以父親說話時的表情（1），刻畫他的失望。",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-b",
+            "index": "ii-b",
+            "sourceIndex": "b",
+            "part": "ii",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "b. （神態）當父親抵達家中並看見「無土」的房子時，以「近乎無望」（1）寫父親的失望表情（1）。",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-c",
+            "index": "ii-c",
+            "sourceIndex": "c",
+            "part": "ii",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "c. （神態）父親回到作者家後，表情近乎無望（1），作者其後看到父親的表情，又再發現他的不憤，可見父親的表情中流露著許多的不滿與失望（1）。",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-d",
+            "index": "ii-d",
+            "sourceIndex": "d",
+            "part": "ii",
+            "score": 2,
+            "band": "滿分答案（2分）",
+            "text": "d. （動作）寫父親「在屋內轉了三圈，才放下提著的麻袋」（1），描寫父親努力找尋可種番薯的地方，卻尋不著的動作，以見父親的失望無奈（1）。",
+            "comment": "",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-e",
+            "index": "ii-e",
+            "sourceIndex": "e",
+            "part": "ii",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "e. （神態）我無法形容父親的表情有多麼近乎無望（1）。",
+            "comment": "（抄錄原文，欠解說，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-f",
+            "index": "ii-f",
+            "sourceIndex": "f",
+            "part": "ii",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "f. （動作）當父親抵達家中並看見「無土」的房子時，並即時在屋內轉了三圈（1）。",
+            "comment": "（欠解說，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-g",
+            "index": "ii-g",
+            "sourceIndex": "g",
+            "part": "ii",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "g. （動作）作者父親在屋內轉了三圈，才放下提著的麻袋（1），表情十分生氣地和作者說話。",
+            "comment": "（欠解說，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-h",
+            "index": "ii-h",
+            "sourceIndex": "h",
+            "part": "ii",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "h. （動作）作者描寫自己父親在屋內轉了三圈，才放下提著的麻袋（1），說明了作者的父親不滿作者所居住的房子「無土」，而且不能忍受而失望。",
+            "comment": "（未能解說，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-i",
+            "index": "ii-i",
+            "sourceIndex": "i",
+            "part": "ii",
+            "score": 1,
+            "band": "不完備答案（1分）",
+            "text": "i. （動作）父親在屋內轉了三圈，才放下提著的麻袋（1），這顯示出父親對於作者家中容不下一袋番薯而失望。",
+            "comment": "（解說錯誤，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-j",
+            "index": "ii-j",
+            "sourceIndex": "j",
+            "part": "ii",
+            "score": 0,
+            "band": "0分答案",
+            "text": "j. （動作）作者在田裏找番薯，在找到後，父親突然像兒童天真歡愉的歎了一口氣，並說恐怕沒有人種的番薯比他的好。由他歎氣的行為顯出他失望。",
+            "comment": "（與作者住在「無土」的房子無關）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-k",
+            "index": "ii-k",
+            "sourceIndex": "k",
+            "part": "ii",
+            "score": 0,
+            "band": "0分答案",
+            "text": "k. （心理）「走的時候還落寞的說」，作者父親因作者住在「無土」的房子，離開時仍帶著失落的心情。",
+            "comment": "（題(i)錯誤，題(ii)不評改，以IR標示）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long",
+            "unassessed": true
+          },
+          {
+            "id": "mark2-q2-ii-l",
+            "index": "ii-l",
+            "sourceIndex": "l",
+            "part": "ii",
+            "score": 0,
+            "band": "0分答案",
+            "text": "l. （行動）父親憤憤地說：「你竟住在無土的所在」。",
+            "comment": "（例子錯誤，0分；欠解說，0分）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          },
+          {
+            "id": "mark2-q2-ii-m",
+            "index": "ii-m",
+            "sourceIndex": "m",
+            "part": "ii",
+            "score": 0,
+            "band": "0分答案",
+            "text": "m. （動作）寫父親「在屋內轉了三圈，才放下提著的麻袋」（1），又寫他小心翼翼把番薯埋入土中的動作。",
+            "comment": "（欠解說，0分；冗文，-1）",
+            "sourceFile": "mark2.pdf",
+            "sourcePage": 5,
+            "kind": "long"
+          }
+        ],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": []
+      },
+      "dse2016-q3": {
+        "group": "objective",
+        "sourceLabel": "客觀題答案原文",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "3. 客觀題答案",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 2
+          },
+          {
+            "kind": "paragraph",
+            "text": "答案：B（每分題2分）。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 2
+          }
+        ],
+        "examples": [],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": [],
+        "objectiveAnswers": [
+          "B"
+        ]
+      },
+      "dse2016-q4": {
+        "group": "objective",
+        "sourceLabel": "客觀題答案原文",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "4. 客觀題答案",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 2
+          },
+          {
+            "kind": "paragraph",
+            "text": "答案：正確；錯誤（每分題2分）。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 2
+          }
+        ],
+        "examples": [],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": [],
+        "objectiveAnswers": [
+          "正確",
+          "錯誤"
+        ]
+      }
+    },
+    "generalPrinciples": [
+      "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+      "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+      "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+      "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。"
+    ],
+    "sources": [
+      {
+        "file": "mark1.pdf",
+        "driveId": "1LWGVKsWG1KpjrQdQBY9oG3yzjlrnxeAO",
+        "title": "第一組18/4/2016修訂本",
+        "sha256": "7897e9ed7a7e9aed6c27a5fec8714186c6624726cb219bd213285123ea9adfff"
+      },
+      {
+        "file": "mark2.pdf",
+        "driveId": "1E4AHnl43SL0nI1utOo1_jzpVIsmDamKP",
+        "title": "第二組18/4/2016修訂本",
+        "sha256": "3ef64cf21274f5e89835315ad009f7bf17e76a3b28b5fd27f8129c633c23d34a"
+      },
+      {
+        "file": "full.pdf",
+        "driveId": "1r3LqYBms68CQIGrjI0z_vtrN6kSkxo3X",
+        "title": "官方評分參考彙編",
+        "sha256": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      }
+    ],
+    "verification": {
+      "scannedVisualPages": {
+        "mark1.pdf": [
+          2,
+          3,
+          4
+        ],
+        "mark2.pdf": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "full.pdf": [
+          2
+        ]
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片；第5–20題尚待本輪完整收錄。"
+    }
+  },
+  "analysis": {
+    "year": 2016,
+    "version": "20261203-2016-answer-batch1",
+    "scope": "第一篇〈紅心番薯〉第1–4題4題15分；第5–20題待整理",
+    "source": "第一、二組18/4/2016修訂本掃描原頁及官方評分參考彙編；逐例分析為編者撰寫。",
+    "questions": {
+      "dse2016-q1": {
+        "focus": "先核對第三部分分段；大意內容1分、作者情感1分，越界內容扣1分。",
+        "answer": "(i)第1–3／4段；(ii)第4／5–14段；(iii)第15–18段；(iv)第19–21段。\n(v)描寫番薯的生長情況、頑強特點，表達作者對番薯的欣賞。",
+        "examples": {
+          "v-a": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "內容生長及用處1分，作者的欣賞1分，兩層齊備原2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-b": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "雖未明寫作者二字，原註接受隱含主語為作者，特點與作者感情各1分，原2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-c": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "以野草牽牛花反襯番薯特徵，並明寫欣賞之情，各1分原2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-d": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "頑強成長的特點與讚美兩層齊；用處補充與主旨相容，原滿分2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-e": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "「讚揚」交代作者感情、各地生存交代特點，各1分原2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-f": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "生命力、用途屬內容，未概括作者欣賞的主題，原1分，不因內容寫得多便給2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-g": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "生存力的特點1分，欠作者感情；原句「襯托番薯比較」照錄，原1分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-h": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "反襯特徵1分；父親對番薯的感情誤作本部分主題0分，原1分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-i": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "美不是本部分可取的特點，原內容0分；欣賞的感情1分，總1分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-j": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "原註以作者對番薯的價值和感情給1分，未準確概括生長或頑強特點，不另重評2分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-k": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "原括註內容1＋主題1，越界無根悲哀扣1，淨1分；不能把扣分前2分作最終分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-l": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "格外留意及回憶不是本部分內容與感情的準確概括，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-m": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "好感不等於原則所要的欣賞，原註情感不準確，且缺內容重點，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-n": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "說番薯與其他植物一樣，與反襯的內容矛盾，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-o": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "不卑賤不是原則列的番薯特點；只說作比較也未概括實際內容，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-p": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "只述留意蹤跡及認同父親，未概括番薯特點與作者欣賞，原列0分，沒有另附評語。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-q": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "把本部分改成借番薯比喻父親，對象及主旨不符，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-r": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "將父親和番薯並說，未準確概括指定部分的內容主題，原0分。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          },
+          "v-s": {
+            "strength": "以指定第15–18段的內容及作者情感核對概括對象。",
+            "judgement": "適者生存與敬佩原分別標不準確0分，不能以近義或同有感情便提升分數。",
+            "improve": "先確認第三部分分段正確，再以「番薯的生長／頑強特點＋作者的欣賞」概括；勿混入父親感情、借物喻父或結尾無根悲哀。"
+          }
+        },
+        "shortAnswers": [],
+        "choices": {},
+        "notices": [
+          "第三部分(iii)分段錯誤或漏答，(v)均標IR不予評閱，不是另給大意0分；原文「不給分」及IR一併保留。",
+          "原稿把第四部分的標號誤印(vi)，答案頁及試題仍用原題(iv)，不另造第六分題。",
+          "原k兩個1分後有越界冗文−1，按原不完備欄淨1分。原l–s均0分；原p、q、r沒有另列評語，保持空白。"
+        ]
+      },
+      "dse2016-q2": {
+        "focus": "先判描寫方面，再評相符例子1分、失望說明1分，前置錯誤或不相干按IR處理。",
+        "answer": "(i)行動／神態。\n(ii)行動：在屋內轉三圈才放下麻袋，表現尋找可種番薯之地而不果的失望無奈；或神態：「近乎無望」表現失望。",
+        "examples": {
+          "ii-a": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "落寞神態的例子1分，將表情連到失望1分，原2分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-b": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "近乎無望的表情例子與失望解說各1分，原2分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-c": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "神態與不滿失望的解說均對應，原2分；不把寫到不憤便另扣分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-d": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "轉三圈才放麻袋為例1分，解釋尋找可種植地方不果與無奈1分，原2分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-e": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "只有原文神態例子1分，欠說明0分，總1分；不是僅抄錄便一律整題0分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-f": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "轉三圈為例子1分，但沒有交代為何失望，原1分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-g": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "例子1分，後接生氣說話並未解釋動作與失望的關係，原1分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-h": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "例子1分；不能忍受無土只重述不滿，未解釋尋地不果的動作，原解說0分，淨1分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-i": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "轉三圈例子1分；失望是無地方種番薯，不是房子擠迫容不下一袋番薯，原1分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-j": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "番薯田歡愉歎氣不在文章開首無土房子的失望情境，原0分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-k": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "前置選心理錯誤，原欄列0分並明示(ii)IR不評閱；保留原標籤，不當獨立已評閱0分原例。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-l": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "憤憤地說仍是語言，未舉行動；例子及解說均0分，原0分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          },
+          "ii-m": {
+            "strength": "核對括號中的前置描寫方面，例子及失望說明各自計分。",
+            "judgement": "轉三圈本可1分，欠解說0分；另加埋番薯的越界冗文−1，原淨0分。",
+            "improve": "先選行動或神態，再從第1–4段舉對應例子，解釋如何表現失望；行動可解釋找不到可種番薯之處，勿補田中收成情節。"
+          }
+        },
+        "shortAnswers": [
+          {
+            "part": "i",
+            "text": "行為／行動／動作",
+            "score": 1,
+            "sourceId": "mark2-q2-i-1",
+            "sourceText": "行為／行動／動作",
+            "sourceCategory": "滿分答案（1分）",
+            "sourceComment": "",
+            "analysis": "準確指出行動方面的描寫，原滿分1分。",
+            "improve": "用兩個字指出原題要求的描寫方面，再核對下題的例子；勿以語言、心理或正側面分類代替。"
+          },
+          {
+            "part": "i",
+            "text": "神態／外貌／肖像／表情／容貌",
+            "score": 1,
+            "sourceId": "mark2-q2-i-2",
+            "sourceText": "神態／外貌／肖像／表情／容貌",
+            "sourceCategory": "滿分答案（1分）",
+            "sourceComment": "",
+            "analysis": "原表接受這組神態方面名稱，原1分；仍須檢查(ii)例子相應。",
+            "improve": "用兩個字指出原題要求的描寫方面，再核對下題的例子；勿以語言、心理或正側面分類代替。"
+          },
+          {
+            "part": "i",
+            "text": "活動／動態",
+            "score": 0,
+            "sourceId": "mark2-q2-i-3",
+            "sourceText": "活動／動態",
+            "sourceCategory": "0分答案",
+            "sourceComment": "",
+            "analysis": "原表列活動、動態0分，不能因與動作近義便自行改判。",
+            "improve": "用兩個字指出原題要求的描寫方面，再核對下題的例子；勿以語言、心理或正側面分類代替。"
+          },
+          {
+            "part": "i",
+            "text": "心理",
+            "score": 0,
+            "sourceId": "mark2-q2-i-4",
+            "sourceText": "心理",
+            "sourceCategory": "0分答案",
+            "sourceComment": "",
+            "analysis": "失落是心情，但題目要例子呈現的描寫方面；原表心理0分。",
+            "improve": "用兩個字指出原題要求的描寫方面，再核對下題的例子；勿以語言、心理或正側面分類代替。"
+          },
+          {
+            "part": "i",
+            "text": "直接／間接／正面／側面／感觀／感官／形象",
+            "score": 0,
+            "sourceId": "mark2-q2-i-5",
+            "sourceText": "直接／間接／正面／側面／感觀／感官／形象",
+            "sourceCategory": "0分答案",
+            "sourceComment": "",
+            "analysis": "沒有準確指明行動或神態這個方面，原表全部列0分。",
+            "improve": "用兩個字指出原題要求的描寫方面，再核對下題的例子；勿以語言、心理或正側面分類代替。"
+          }
+        ],
+        "choices": {},
+        "notices": [
+          "原k在0分欄，但前置「心理」錯誤，原評明示(ii)IR不評改；獨立列為IR紀錄，不納入已評閱0分示例或分數篩選。",
+          "(i)正確而(ii)不答／說明錯，仍保留(i)1分；例子正確但與選定手法不相干，(ii)IR，不因例子真有其事便給分。",
+          "原m例子1分後扣冗文1分，淨0分。原e抄錄原文的例子仍1分，只是欠解說的部分0分，不概括為抄原文全題0分。"
+        ]
+      },
+      "dse2016-q3": {
+        "focus": "按指定段落與人物判斷，不混用相鄰段落的情感。",
+        "answer": "B",
+        "examples": {},
+        "shortAnswers": [],
+        "choices": {
+          "answer": {
+            "A": "父親小心埋番薯是珍視成果，不是緊張；大吃一驚的是作者察覺父親年邁，不能把作者的驚訝移到父親。",
+            "B": "父親天真歡愉地歎氣，神情帶收穫歡愉，呈現欣慰；說沒有人種得比自己好，流露自豪，故(2)、(4)成立。",
+            "C": "欣慰及自豪有據，緊張卻沒有；小心翼翼、神情莊重是珍視番薯，不能當成不安的緊張。",
+            "D": "欣慰、自豪有據，但驚訝屬作者看見父親花白頭髮時的心情，不能混到父親收穫的情境。"
+          }
+        },
+        "notices": [
+          "答案以官方評分參考彙編PDF第2頁（印頁63）核對；選項逐項解說為編者撰寫。"
+        ]
+      },
+      "dse2016-q4": {
+        "focus": "按指定段落與人物判斷，不混用相鄰段落的情感。",
+        "answer": "正確；錯誤",
+        "examples": {},
+        "shortAnswers": [],
+        "choices": {
+          "i": {
+            "正確": "父親畫出北方故鄉與臺灣的連繫，作者第一次知道東北故鄉也遍生紅心番薯，陳述有明確支持。",
+            "錯誤": "父親不只比較臺灣與番薯的形狀，還指出祖籍並畫出遷徙連繫；不能只看第8段而否定第9段的認識。",
+            "無從判斷": "第9段直接寫第一次知道北方故鄉也有番薯，並非資料不足，可以確定此項正確。"
+          },
+          "ii": {
+            "正確": "年邁及愧疚在第5、6段才是重心；第7–9段的往事主要說番薯、老芋與故鄉身世，不能移用前段情緒。",
+            "錯誤": "指定往事藉父親解說地圖及身世，建立北方故鄉與番薯的認識，未以父親衰老為重點，故此項錯誤。",
+            "無從判斷": "可由指定三段的內容判斷作用：地圖、祖籍和兩植物的連繫已有依據，不能說無從判斷。"
+          }
+        },
+        "notices": [
+          "答案以官方評分參考彙編PDF第2頁（印頁63）核對；選項逐項解說為編者撰寫。"
+        ]
+      }
+    }
+  }
+}
