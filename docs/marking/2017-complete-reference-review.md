@@ -42,4 +42,17 @@ Q3一般錯答事物或漏答，ii標IR；c「西樂器」只屬用詞不準，i
 
 下一批從Q7開始：第二組PDF第8–9頁Q7、第10–11頁Q8、第12–17頁Q9。客觀Q10D、Q12A已在原客觀答案PDF，但尚未製作本輪答案頁；第一組Q11 PDF7–10、Q13 PDF11–18。白話Q1–13共57分；之後文言Q14–21共33分，來源見`docs/dse2017-classical-source-manifest.json`。不要重跑首批去覆蓋後續資料。
 
-發布及正式站核對記錄待本輪發布後追加。
+發布main `1c49c56d8a3c99f0822b90e48f172e77c3b8e719`，tree `fb0532ef60a542cc69e1fd5e10b2189f4cb2e5e9` 與本地驗證內容一致。正式站7項資源SHA-256全部相符：
+
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | c72eb72b62aff6450ba10ebea63bad8e66ae9fe8855b1edcfa681b867804ed4c |
+| dist/index.html | 80cd8b2a4c99f10456a3b33d96d9d415a84dccccb8af20615a55e5e444ac208a |
+| dist/dse2017-marking-reference.js | 5be3b323c25c8e8b10395cb5c0a4219aa9a22672c3b35c02e94fa4f95bf08982 |
+| dist/dse2017-answer-analysis.js | 047a29c48e6dd471a24b8f0217409b4c8eb8fbc2b2b8a48d74b7ff9d69faa340 |
+| dist/teacher-answer-page.js | 044f5a0e3f1855d34da8e000bddbce6519321b434457eec185ba1b90c98bf4fc |
+| dist/exam-export.js | 96f3bf2938a3b82ca16f81f94fa9226f9cdcc95836afdf0b4a85daa10acdee6d |
+| dist/marking/2017/reference-text.json | 5aa4b54edfdc023f7f9669fd69ccf62ac94c46ec439d52de2582634b9ca77ee2 |
+
+正式站已核對首批6題版本；504項測試通過，下一批仍從第7題開始。
