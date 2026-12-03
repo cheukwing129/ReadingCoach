@@ -36,4 +36,10 @@
 
 ## 發佈狀態
 
-待本批測試版本推送及Cloudflare Pages檢查後填入實際版本；不得以本機完成代替部署成功。
+已推送main：`b54da92a620df52ebf31ed59c406eea290f337bb`。
+
+資料樹：`1ddab0e82a0aac901033261c52589f16f169575e`，與本機測試版本逐位元組一致。
+
+Cloudflare Pages檢查 `144657438364`：completed／success，完成於2026-12-04 06:38:13（香港）。
+
+正式老師答案頁：https://readingcoach.pages.dev/#answers/2014/17 。
