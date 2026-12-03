@@ -127,4 +127,17 @@ Q13以三項跑道特點（繁榮中孤獨、內外圈不同、自定路線起�
 
 下一批由文言Q14開始。第三組17/04/2017修訂本Drive `1iJceR9S94Gy-sSgygM9j-gcF_PEwdjZ3`，既有manifest記錄SHA-256 `eeda599ea780eefcb9d3576cbdd5b55f4669fbe88f5f9cefb4a8261c7584d2d9`；應重取核對。PDF2一般原則、3頁Q14、4–5頁Q15、6頁Q18(ii)、7–9頁Q19、10–14頁Q21；Q16C、Q17B、Q18(i)B、Q20錯誤／正確見客觀PDF1。詳見`docs/dse2017-classical-source-manifest.json`。現有學習資料不等於已完成本輪完整答案頁。
 
-本批發布與正式站核對結果待追加。
+本批發布main `8a63c4734be3b930a8ee5e3b2c3004a001354553`，tree `aa57b6eaba53f2ab177cca49e9bf64faf2eaac03` 與本地驗證內容一致。Cloudflare Pages檢查`144022254390`回報成功；正式站最初仍為舊部署，等待後重取，下列7項SHA-256全部一致：
+
+
+| 正式站資源 | SHA-256 |
+|---|---|
+| index.html | 9ae1eb8ea3eb3450b8eaf8c7d17d239bf310b4060a938d11d9b332913d47093f |
+| dist/index.html | 76277ad0c9e5e6363649889c4cd3493207125893ebf70d869520759cdbdb91fb |
+| dist/dse2017-marking-reference.js | b1a0421ae0e3841a2b1be14fab478ca6152416026a1871a3381706a13ad0dfa4 |
+| dist/dse2017-answer-analysis.js | e63d0bcc16d069081abdcd506d783b3d4ddd90163cc4cd54ec05fffed1a31fbc |
+| dist/teacher-answer-page.js | 044f5a0e3f1855d34da8e000bddbce6519321b434457eec185ba1b90c98bf4fc |
+| dist/exam-export.js | 96f3bf2938a3b82ca16f81f94fa9226f9cdcc95836afdf0b4a85daa10acdee6d |
+| dist/marking/2017/reference-text.json | 6c34350b426700565eb16df746d0636749c72f72f245146be3a1465997b6c649 |
+
+正式站已核對第一篇13題57分版本；512項測試通過，下一批由文言第14題開始。
