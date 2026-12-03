@@ -70,7 +70,7 @@ test('2023 reference loads before renderer in both public entries without modify
  for(const entry of ['index.html','dist/index.html']){
   const html=fs.readFileSync(path.join(root,entry),'utf8');
   assert.ok(html.indexOf('dse2023-marking-reference.js')<html.indexOf('exam-export.js'));
-  assert.match(html,/exam-export\.js\?v=20261203-2015-answer-batch8/);
+  assert.match(html,/exam-export\.js\?v=20261203-2014-answer-batch1/);
  }
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2023-complete-reference-audit.json')));
  assert.deepEqual(manifest.completedQuestions,Array.from({length:17},(_,i)=>9+i));assert.deepEqual(manifest.pendingQuestions,[]);
