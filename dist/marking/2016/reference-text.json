@@ -1,7 +1,7 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第1–16題16題68分已完整整理；文言第17–20題4題16分待整理",
+  "scope": "第1–19題19題80分已完整整理；第20題4分待整理",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -21,12 +21,12 @@
     13,
     14,
     15,
-    16
-  ],
-  "pendingQuestions": [
+    16,
     17,
     18,
-    19,
+    19
+  ],
+  "pendingQuestions": [
     20
   ],
   "questions": {
@@ -8502,6 +8502,931 @@
       "objectiveAnswers": [
         "C"
       ]
+    },
+    "dse2016-q17": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "17. (i) ① 錯誤（2分）；② 正確（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii) D（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "錯誤",
+        "正確",
+        "D"
+      ]
+    },
+    "dse2016-q18": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "18. A（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2016-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組19/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "19. 季子禮的行事如何體現「人各以得行其志為適」？試舉一例加以說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解「人各以得行其志為適」；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "列舉季子禮的行事；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明季子禮的行事體現了「人各以得行其志為適」。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "「人各以得行其志為適」的理解：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "「各行其志」指各人按照自己的性情／性向／志向／喜好行事；「為適」指適意、舒適，也可以歡喜、快樂、滿足等來理解。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "季子禮的行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮建廬於陡絕的山中，其他人認為此廬僅可遮蔽風雨，不值得舉債以修飾，但他認為這是「真吾廬」，是其安身之所。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "自覺倦於遊而建廬安頓下來，感到自足。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮獨自南遊，遇上天災人禍，及後北遊山東，亦遇上饑荒，但他仍繼續到燕，未有因危險而停止出遊。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "愛冒險出遊，雖面對危險，仍然不會停下來，仍樂在其中。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮渡海時，舟中人眩暈不敢起，唯有他獨自站起來欣賞海中月，作《乘月渡海歌》一首。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "愛冒險出遊，雖面對危險，仍自得其樂。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮遇上兵變時，閉門而坐，作《海南道中詩》三十首。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "愛冒險出遊，雖面對生命威脅，仍怡然自得。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）：準確理解「人各以得行其志為適」，能列舉事例具體說明季子禮的行為表現如何體現「人各以得行其志為適」；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）：準確理解「人各以得行其志為適」，能列舉事例大致說明季子禮的行為表現如何體現「人各以得行其志為適」；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）：準確理解「人各以得行其志為適」，能列舉事例概略說明季子禮的行為表現如何體現「人各以得行其志」；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：對「人各以得行其志為適」理解片面，僅交代事件，惟未能就事例說明季子禮的行為表現如何體現「人各以得行其志為適」；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解「人各以得行其志為適」，分析與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對「人各以得行其志為適」的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "季子禮的行為表現",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明季子禮如何體現「得行其志為適」，闡述清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "大致說明季子禮如何體現「得行其志為適」，闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "僅說明季子禮如何「行其志」／呈現「為適」，闡述一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 3,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "只說明「人各以得行其志為適」的意思",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "片面",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "大致恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "大致能說明季子禮如何「行其志」，闡述粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "分析與文本內容不相干不必扣冗文分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 先判斷對「人各以得行其志為適」的理解，是否屬下品／不入品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 再就所舉季子禮的行為表現是否具體恰當及說明是否飽滿，判斷屬上／中上／中下品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編內容重點（印頁72）：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "季子禮的行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮建廬於陡絕的山中，其他人認為此廬僅可遮蔽風雨，不值得舉債以修飾，但他認為這是「真吾廬」，是其安身之所。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "自覺倦於遊而建廬安頓下來，感到自足。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "季子禮獨自南遊，遇上天災人禍，及後北遊山東，亦遇上饑荒，但他仍繼續到燕，未有因危險而停止出遊。在渡海時，舟中人眩暈不敢起，唯有他獨自站起來欣賞海中月，作《乘月渡海歌》一首／遇上兵變時，閉門而坐，作《海南道中詩》三十首。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "愛冒險出遊，雖面對危險，仍然不會停下來，還自得其樂／怡然自得。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "full.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "季子禮自覺倦於遊而在陡絕的山中建廬安頓，其他人認為此廬僅可遮蔽風雨，不值得舉債以修飾，但他認為這是「真吾廬」，是其安身之所，感到自足。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "季子禮舉債冒險外遊，遇上兵變，他毫不畏懼，閉門而坐，作《海南道中詩》三十首，可見他好山川之奇，即使面對生命威脅，仍怡然自得。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "季子禮自覺倦於遊而在陡絕的山中建廬安頓，其他人認為此廬僅可遮蔽風雨，不值得舉債以修飾，但他認為這是「真吾廬」，是其安身之所，感到自足。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮建廬具體說明「得行其志為適」；\n闡述清晰。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q19-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "季子禮舉債冒險外遊，毫不畏懼。他渡海時，舟中人眩暈不敢起，唯有魏禮獨自站起來欣賞海中月，作《乘月渡海歌》一首，可見他是個有膽識的人，他亦樂在其中。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮冒險出遊具體說明「得行其志為適」；\n闡述清晰。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q19-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "季子禮舉債冒險外遊，遇上兵變，他毫不畏懼，閉門而坐，作《海南道中詩》三十首，可見他好山川之奇，即使面對生命威脅，仍怡然自得。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮冒險出遊具體說明「得行其志為適」；\n闡述清晰。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q19-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "季子禮喜歡到處遊歷，即使旅途艱險，他仍能作詩，可見他能在實現志向中感到自得、安樂。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮到處遊歷簡略說明「得行其志為適」；\n闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q19-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "季子禮不惜一切實踐自己的志願，並感到滿足和快樂。他四處遊歷，即使遇上兵變，亦繼續前行。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮四處遊歷簡略說明「行其志」，惟未說明「為適」；\n闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "季子禮實行自己的志向，並感到自在。渡海時，船上的人感到害怕不敢起來，只有季子禮站起來，並作了一首《乘月渡海歌》。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮渡海時的表現簡略說明「為適」，惟未說明「行其志」；\n闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "「人各以得行其志為適」是指能達成自己的志向，便是合適。季子禮喜歡四處遊歷，其他人不認同他這種生活，但他認為這種生活符合他的志向，這才是適合他的生活。",
+              "comment": "準確理解「人各以得行其志為適」；\n以季子禮四處遊歷簡略說明「行其志」，惟對「適合」欠具體說明；\n闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "季子禮因實現了自己的志願而樂在其中。",
+              "comment": "準確解釋「人各以得行其志為適」；\n未舉例加以說明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "季子禮舉債冒險外遊，渡海時，同船的人都頭暈心驚不敢起來，唯獨他起來看海上的月色，還作了一首《乘月渡海歌》。",
+              "comment": "以季子禮四處遊歷呈現「得行其志為適」；\n未有闡述。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "季子禮南遊，朋友離他而去，他只好獨自到瓊海，他不怕危險，跟從自己的志向，繼續遊歷，體現了「人各以得行其志為適」。",
+              "comment": "對「人各以得行其志為適」理解片面；\n以季子禮四處遊歷說明「行其志」；\n闡述粗疏；\n「朋友離他而去」雖為冗文，不扣分。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號 · 定位11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "「人各以得行其志為適」是指人無論遇到甚麼困難，都要實現志向。季子禮喜歡四處遊歷，即使旅途多危險，如遇到兵變、饑荒，他都堅持下去，沒有放棄。",
+              "comment": "對「人各以得行其志為適」理解片面；\n以季子禮冒險遊歷說明「行其志」；\n闡述粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark3-q19-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號 · 定位12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "季子禮經常四處遊歷，遇兵變，閉門而坐，寫了《海南道中詩》，可見他就算遇到困境，也不會停止旅程。",
+              "comment": "以季子禮四處遊歷說明他遇到困難也不會停止旅程；\n未見對「人各以得行其志為適」的理解。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark3-q19-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號 · 定位13",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "兵變時，季子禮閉門而坐，寫了《海南道中詩》三十首。",
+              "comment": "未見對「人各以得行其志為適」的理解。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark3-q19-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號 · 定位14",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "「人各以得行其志為適」是指人無論遇到甚麼困難，都要實現志向。季子禮遊歷時遇到兵變，反而閉門作詩三十首，可見只要他有志作詩，就無所畏懼。",
+              "comment": "對「人各以得行其志為適」理解片面；\n以季子禮有志作詩說明「行其志」，誤解文意。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "季子禮自覺倦於遊而在陡絕的山中建廬安頓，其他人認為此廬僅可遮蔽風雨，不值得舉債以修飾，但他認為這是「真吾廬」，是其安身之所，感到自足。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮建廬具體說明「得行其志為適」；\n闡述清晰。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q19-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "季子禮舉債冒險外遊，毫不畏懼。他渡海時，舟中人眩暈不敢起，唯有魏禮獨自站起來欣賞海中月，作《乘月渡海歌》一首，可見他是個有膽識的人，他亦樂在其中。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮冒險出遊具體說明「得行其志為適」；\n闡述清晰。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q19-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "季子禮舉債冒險外遊，遇上兵變，他毫不畏懼，閉門而坐，作《海南道中詩》三十首，可見他好山川之奇，即使面對生命威脅，仍怡然自得。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮冒險出遊具體說明「得行其志為適」；\n闡述清晰。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q19-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "季子禮喜歡到處遊歷，即使旅途艱險，他仍能作詩，可見他能在實現志向中感到自得、安樂。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮到處遊歷簡略說明「得行其志為適」；\n闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q19-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "季子禮不惜一切實踐自己的志願，並感到滿足和快樂。他四處遊歷，即使遇上兵變，亦繼續前行。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮四處遊歷簡略說明「行其志」，惟未說明「為適」；\n闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "季子禮實行自己的志向，並感到自在。渡海時，船上的人感到害怕不敢起來，只有季子禮站起來，並作了一首《乘月渡海歌》。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮渡海時的表現簡略說明「為適」，惟未說明「行其志」；\n闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "「人各以得行其志為適」是指能達成自己的志向，便是合適。季子禮喜歡四處遊歷，其他人不認同他這種生活，但他認為這種生活符合他的志向，這才是適合他的生活。",
+          "comment": "準確理解「人各以得行其志為適」；\n以季子禮四處遊歷簡略說明「行其志」，惟對「適合」欠具體說明；\n闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "季子禮因實現了自己的志願而樂在其中。",
+          "comment": "準確解釋「人各以得行其志為適」；\n未舉例加以說明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "季子禮舉債冒險外遊，渡海時，同船的人都頭暈心驚不敢起來，唯獨他起來看海上的月色，還作了一首《乘月渡海歌》。",
+          "comment": "以季子禮四處遊歷呈現「得行其志為適」；\n未有闡述。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "季子禮南遊，朋友離他而去，他只好獨自到瓊海，他不怕危險，跟從自己的志向，繼續遊歷，體現了「人各以得行其志為適」。",
+          "comment": "對「人各以得行其志為適」理解片面；\n以季子禮四處遊歷說明「行其志」；\n闡述粗疏；\n「朋友離他而去」雖為冗文，不扣分。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號 · 定位11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "「人各以得行其志為適」是指人無論遇到甚麼困難，都要實現志向。季子禮喜歡四處遊歷，即使旅途多危險，如遇到兵變、饑荒，他都堅持下去，沒有放棄。",
+          "comment": "對「人各以得行其志為適」理解片面；\n以季子禮冒險遊歷說明「行其志」；\n闡述粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark3-q19-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號 · 定位12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "季子禮經常四處遊歷，遇兵變，閉門而坐，寫了《海南道中詩》，可見他就算遇到困境，也不會停止旅程。",
+          "comment": "以季子禮四處遊歷說明他遇到困難也不會停止旅程；\n未見對「人各以得行其志為適」的理解。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark3-q19-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號 · 定位13",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "兵變時，季子禮閉門而坐，寫了《海南道中詩》三十首。",
+          "comment": "未見對「人各以得行其志為適」的理解。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark3-q19-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號 · 定位14",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "「人各以得行其志為適」是指人無論遇到甚麼困難，都要實現志向。季子禮遊歷時遇到兵變，反而閉門作詩三十首，可見只要他有志作詩，就無所畏懼。",
+          "comment": "對「人各以得行其志為適」理解片面；\n以季子禮有志作詩說明「行其志」，誤解文意。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
     }
   },
   "generalPrinciples": [
@@ -8579,16 +9504,22 @@
       "full.pdf": [
         2,
         3,
-        10
+        10,
+        11
       ],
       "mark3.pdf": [
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；文言第17–20題尚待本輪完整收錄。",
+    "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第20題4分尚待本輪完整收錄。",
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -8673,6 +9604,26 @@
         "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
       },
       "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；文言第17–20題尚待本輪完整收錄。"
+    },
+    "batch6": {
+      "scannedVisualPages": {
+        "mark3.pdf": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "full.pdf": [
+          10,
+          11
+        ]
+      },
+      "sourceHashes": {
+        "mark3.pdf": "552ad28d6cfb6f7b28606d07819badbf315ec7567b35b3e4a983f07add8ab699",
+        "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片及無正式彙編支持的手寫圈注；第20題4分尚待本輪完整收錄。"
     }
   }
 }
