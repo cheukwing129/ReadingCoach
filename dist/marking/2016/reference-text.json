@@ -1,7 +1,7 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第一篇〈紅心番薯〉第1–7題7題31分；第8–20題待整理",
+  "scope": "第一篇〈紅心番薯〉第1–9題9題41分；第10–20題待整理",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -12,11 +12,11 @@
     4,
     5,
     6,
-    7
+    7,
+    8,
+    9
   ],
   "pendingQuestions": [
-    8,
-    9,
     10,
     11,
     12,
@@ -3207,6 +3207,2083 @@
       "objectiveAnswers": [
         "C"
       ]
+    },
+    "dse2016-q8": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "8. (ii)承上題，按泥土的象徵意義，試說明「（我們）有了失去泥土的悲哀」的原因。（4分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)的答案錯誤，仍須評改題(ii)，若有關答案的說明正確、清晰，仍可給4分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：（僅作評改題(ii)的參考，閱卷員不用評改本分題）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：B. 孕育故鄉情懷的條件。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出作者的處境，並說明如何造成「失去泥土的悲哀」，以下各項，每項給2分。最高給4分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 作者遠離熟悉的泥土、鄉土，難以植根（說明，1分），因為他住在城中隱密而安全的大廈裏／由故鄉搬到城市，上不著天，下不著地（處境，1分）。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 作者不能從遠離故鄉的鄉思中，建立對故鄉濃厚的情意（說明，1分），因為他生活在中國最富裕的年代，沒有經歷戰爭（處境，1分）。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "如未能準確說明如何造成「失去泥土的悲哀」，「處境」不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q8-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "a. 作者住在城中的大廈裏，上不著天，下不著地（處境，1分），遠離了熟悉的泥土、鄉土，產生難以植根，甚至是無根的感覺（說明，1分）。同時，作者生活在中國最富裕的年代，沒有經歷苦難（處境，1分），不能在苦難時的鄉思中領略鄉土情懷（說明，1分）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "b. 作者慣於遷徙，從故鄉搬到郊外的平房，又搬到城中大廈（處境，1分），在城中生活，對家鄉自然比較疏離，難以像父親那樣深愛家鄉（說明，1分），而且，作者在城中生活安定，不像父親經歷戰爭的苦難（處境，1分），自然未能在苦難時的鄉思中領略鄉土情懷（說明，1分）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "c. 作者離開家鄉，搬到城中大廈（欠說明，處境不給分），再加上生於承平之世，在城中生活安定，不像父親經歷戰爭的苦難（1），自然未能在苦難中領略思鄉之情，對故鄉難以孕育深厚的感情（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "d. 泥土象徵著過往烽火歲月時的經歷，現在天下太平，很多人也沒有經歷過戰火的洗禮（1），因此人們不再為自己現時幸福和平的生活而感恩，不亦懷過往主要離鄉別井從軍後對故鄉思念的情懷（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "e. 作者慣於遷徙，從故鄉搬到郊外的平房，又搬到城中大廈（1），遠離故鄉，自然難以孕育生於斯、長於斯的故鄉情懷（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "f. 因現今年輕一代未曾因經歷過因戰亂而被迫離鄉（處境，1分），而且被現今追上潮流的觀念影響（不相干），所以失去了對家鄉的思念之情（說明，1分），以及保留家族傳統的想法。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-3分）",
+              "text": "g. 因為在現今的社會發展之下，人口眾多，人們漸漸遠離了泥土、故鄉，失去了孕育故鄉情懷的條件（說明，1分）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-3分）",
+              "text": "h. 作者搬離了家鄉（欠城市／大廈，處境不給分），自然遠離了熟悉的泥土、故鄉，失去了孕育故鄉情懷的條件（說明，1分）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q8-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 泥土象徵著孕育人們的故鄉，是人的根本。當作者從郊外的平房搬到冷冰冰的大廈（說明錯誤，處境不給分），離開家鄉和父親到遠方工作，雖然像在花盆中的番薯，過著安逸的生活，卻要忙著離鄉別井，長別家人，孤身一人就像沒有泥土的番薯，過著悲哀、思鄉的生活",
+              "comment": "（與文本內容矛盾，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 泥土是代表思鄉的條件，作者在長大後從家鄉搬到了城市居住（說明錯誤，處境不給分），卻在城市中忘卻了以往的生活，沉醉在搬進城生活的情懷（與文本內容不相干，0分），被時代改變牽住走。故此，失去泥土即等同失去對故鄉的情懷。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 失去泥土的悲哀等如失去了孕育故鄉情懷的條件，就如作者住在看起來隱密而安全的大樓裏（欠說明，處境不給分）卻缺乏了懷念故鄉的情懷。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 因為泥土象徵「孕育故鄉情懷的條件」，失去泥土就是說明現代的人已經沒有上一代的人對故鄉國家的感情和歸屬感，令作者意識到有著可惜和悲哀的感覺。",
+              "comment": "（未有說明原因）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 因為作者缺乏泥土，不能孕育出父親的紅心番薯，作者日後就不能繼承父親的思想，不能孕育故鄉的情懷。",
+              "comment": "（處境、說明欠明確）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-n",
+              "index": "ii-n",
+              "sourceIndex": "n",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "n. 我們失去泥土的悲哀是因為我們在繁榮的都市生活當中只顧工作，遺忘了自己的家鄉，忘記了家族流傳承下來的傳統。",
+              "comment": "（錯誤理解文意）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q8-ii-o",
+              "index": "ii-o",
+              "sourceIndex": "o",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "o. 現時作者過著安穩的生活，不再有戰亂，反而失去了追求生活的動力，不思進取，失去了讓自己進步的動力，只會安於現狀，變成了不會進步的悲哀。",
+              "comment": "（錯誤理解文意）",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q8-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "a. 作者住在城中的大廈裏，上不著天，下不著地（處境，1分），遠離了熟悉的泥土、鄉土，產生難以植根，甚至是無根的感覺（說明，1分）。同時，作者生活在中國最富裕的年代，沒有經歷苦難（處境，1分），不能在苦難時的鄉思中領略鄉土情懷（說明，1分）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "b. 作者慣於遷徙，從故鄉搬到郊外的平房，又搬到城中大廈（處境，1分），在城中生活，對家鄉自然比較疏離，難以像父親那樣深愛家鄉（說明，1分），而且，作者在城中生活安定，不像父親經歷戰爭的苦難（處境，1分），自然未能在苦難時的鄉思中領略鄉土情懷（說明，1分）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "c. 作者離開家鄉，搬到城中大廈（欠說明，處境不給分），再加上生於承平之世，在城中生活安定，不像父親經歷戰爭的苦難（1），自然未能在苦難中領略思鄉之情，對故鄉難以孕育深厚的感情（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "d. 泥土象徵著過往烽火歲月時的經歷，現在天下太平，很多人也沒有經歷過戰火的洗禮（1），因此人們不再為自己現時幸福和平的生活而感恩，不亦懷過往主要離鄉別井從軍後對故鄉思念的情懷（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "e. 作者慣於遷徙，從故鄉搬到郊外的平房，又搬到城中大廈（1），遠離故鄉，自然難以孕育生於斯、長於斯的故鄉情懷（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "f. 因現今年輕一代未曾因經歷過因戰亂而被迫離鄉（處境，1分），而且被現今追上潮流的觀念影響（不相干），所以失去了對家鄉的思念之情（說明，1分），以及保留家族傳統的想法。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-3分）",
+          "text": "g. 因為在現今的社會發展之下，人口眾多，人們漸漸遠離了泥土、故鄉，失去了孕育故鄉情懷的條件（說明，1分）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-3分）",
+          "text": "h. 作者搬離了家鄉（欠城市／大廈，處境不給分），自然遠離了熟悉的泥土、故鄉，失去了孕育故鄉情懷的條件（說明，1分）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備答案1–3分；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q8-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 泥土象徵著孕育人們的故鄉，是人的根本。當作者從郊外的平房搬到冷冰冰的大廈（說明錯誤，處境不給分），離開家鄉和父親到遠方工作，雖然像在花盆中的番薯，過著安逸的生活，卻要忙著離鄉別井，長別家人，孤身一人就像沒有泥土的番薯，過著悲哀、思鄉的生活",
+          "comment": "（與文本內容矛盾，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 泥土是代表思鄉的條件，作者在長大後從家鄉搬到了城市居住（說明錯誤，處境不給分），卻在城市中忘卻了以往的生活，沉醉在搬進城生活的情懷（與文本內容不相干，0分），被時代改變牽住走。故此，失去泥土即等同失去對故鄉的情懷。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 失去泥土的悲哀等如失去了孕育故鄉情懷的條件，就如作者住在看起來隱密而安全的大樓裏（欠說明，處境不給分）卻缺乏了懷念故鄉的情懷。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 因為泥土象徵「孕育故鄉情懷的條件」，失去泥土就是說明現代的人已經沒有上一代的人對故鄉國家的感情和歸屬感，令作者意識到有著可惜和悲哀的感覺。",
+          "comment": "（未有說明原因）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 因為作者缺乏泥土，不能孕育出父親的紅心番薯，作者日後就不能繼承父親的思想，不能孕育故鄉的情懷。",
+          "comment": "（處境、說明欠明確）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-n",
+          "index": "ii-n",
+          "sourceIndex": "n",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "n. 我們失去泥土的悲哀是因為我們在繁榮的都市生活當中只顧工作，遺忘了自己的家鄉，忘記了家族流傳承下來的傳統。",
+          "comment": "（錯誤理解文意）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q8-ii-o",
+          "index": "ii-o",
+          "sourceIndex": "o",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "o. 現時作者過著安穩的生活，不再有戰亂，反而失去了追求生活的動力，不思進取，失去了讓自己進步的動力，只會安於現狀，變成了不會進步的悲哀。",
+          "comment": "（錯誤理解文意）",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q9": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "9. 你認為作者的父親期望兒子在家中種植番薯的原因是什麼？試綜合全文，加以說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出和文章主題有關的原因：期望兒子能把故鄉情懷承傳下去；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "或指出和文章內容相關的原因：希望孩子得到溫飽的保障／希望兒子具備番薯的優點／希望兒子能領略收穫番薯的歡愉／其他。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "綜合全文內容，舉述兩項文本依據，就父親的行事、經歷或想法加以分析說明。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的行事、經歷或想法（文本依據）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "闡述",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "1. 期望兒子能把故鄉情懷承傳下去",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "（他）指著臺灣的那一部分說：「臺灣的樣子真是像極了紅心的番薯，你們是這番薯的子弟呀！」／他有時想到番薯的香味，一張像極番薯形狀的臺灣地圖就清楚的浮現。\n讓他在思鄉時候落淚的，不是別的珍寶，只是普普通通的紅心番薯。它烤炙過的香味……溫暖了一位年輕戰士的心，並呼喚他平安的回到家鄉。\n戰後返回家鄉，父親的第一件事便是在家前家後種滿了番薯，日後遂成為我們家的傳統……紅心番薯則是父親南洋夢裏的鄉思。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "番薯象徵了故鄉，父親對番薯的情意結，正是一份故鄉之思。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "2. 希望兒子居安思危／得到溫飽的保障",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "他的結論常常是：「那時候（躲警報）有番薯吃，已經是天大的幸福了。」\n戰後返回家鄉，父親的第一件事便是在家前家後種滿了番薯，日後遂成為我們家的傳統……白瓤番薯是為了預防戰爭逃難而準備的。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親相信土地種植出來的番薯，可以備不時之需。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "3. 希望兒子具備番薯的優點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親常說，世界上沒有一種植物比得上番薯，它從頭到腳都有用，連花也是美的。\n父親說：「你看看這番薯，根上只要有土，它就可以長出來。」",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親認為番薯的優點在於有用處，且生命力強。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "4. 希望兒子能領略收穫番薯的歡愉",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "（父親）很自得的說：「你看，恐怕沒有人種番薯得比我好了。」然後他小心翼翼把那個番薯埋入土中，動作像在收藏一件藝術品，神情莊重而帶著收穫的歡愉。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親因為自己種的番薯比別的好而自得自豪。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，能指出與主題有關的原因(1)，並舉述兩項文本依據來說明原因，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，指出多個合理原因，並包括與主題有關的原因(1)，每項原因各舉述一項文本依據，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，能指出與主題有關的原因(1)，只舉述一項文本依據，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章文意，指出一個與主題無關但根據文意推斷合理的原因(2至4)，並舉述兩項文本依據，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文意，指出多個原因(2至4)，每項原因各舉述一項文本依據，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，指出多個合理原因，並包括與主題有關的原因(1)，列舉原因(1)的文本依據，另舉述一項文本依據，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，能指出與主題有關的原因(1)，只列舉出一項文本依據，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章文意，指出一個與主題無關但根據文意推斷合理的原因(2至4)，並列舉兩項文本依據，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文意，指出多個原因(2至4)，每項原因各列舉一項文本依據，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解文章主題，指出多個原因(1至4)，只列舉一項文本依據，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "大致理解文章文意，指出一個原因(1至4)，只略舉一項文本依據，闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "大致理解文章文意，指出一個或多個原因(1至4)，未能列舉文本依據，不作闡述。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解文章，原因不合理，分析與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "質量互補。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "分析與文本內容不相干不必扣冗文分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 先判斷原因是否合理，確定是否不入品；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 判斷原因是否關聯主題，確定能否列為上品，不涉主題的原因最高只列中上品；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 判斷有沒有綜合全文的意識，能否舉述兩項文本依據，如原因不扣主題而只有一項文本依據，最高只列下品；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "IV. 判斷所舉文本依據有關父親的行事或經歷是否具體恰當、闡述是否清晰，判斷屬上／中／下品。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "答案包含原因（1）",
+                "rowSpan": 1,
+                "colSpan": 4
+              }
+            ],
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據（父親的經歷或行事）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，能指出原因(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述兩項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章主題，指出原因(1)及多個其他合理原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "每項原因各舉述一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，能指出原因(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章主題，指出原因(1)及多個其他原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "就原因(1)列舉一項，其他原因舉述一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章主題，能指出原因(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "列舉一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章文意，指出原因(1)及多個其他原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "列舉一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "大致理解文章文意，指出原因(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "略舉一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "大致理解文章文意，指出原因(1)或多個其他原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "答案不包含原因（1）",
+                "rowSpan": 1,
+                "colSpan": 4
+              }
+            ],
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原因",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據（父親的經歷或行事）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章文意，指出一個合理原因(2–4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "舉述兩項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章文意，指出多個原因(2至4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "每項原因各舉述一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確理解文章文意，指出一個合理原因(2–4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "列舉兩項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確理解文章文意，指出多個原因(2至4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "每項原因各列舉一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "大致理解文章文意，指出一個原因(2至4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "略舉一項",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "大致理解文章文意，指出一個或多個原因(2至4)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q9-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "對於父親而言，番薯象徵故鄉，寄托了故鄉之思。父親在南洋作戰時，番薯的香味令他想起故鄉，感到溫暖，激發起生存意志。父親戰後返回家鄉，在家前家後種滿了番薯，日後種番薯更成為家中的傳統。父親希望兒子把他這份故鄉情懷延續下去，所以期望兒子在家中種植番薯。",
+              "comment": "指出原因1；\n舉述兩項文本依據，清楚交代父親戰時的經歷及戰後的行事，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "番薯對父親意義重大，他一生都和番薯結緣，小時候逃難以番薯果腹，戰爭時因番薯而激發要活著回鄉的意志，戰後回鄉以種植番薯作為家庭傳統，維持一家生計。父親以番薯象徵家鄉，希望兒子種植番薯來銘記故鄉。",
+              "comment": "指出原因1；\n綜合番薯在父親一生經歷中的意義作析述，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "父親認為臺灣地形似番薯，將番薯象徵臺灣，希望兒子心繫故鄉。父親也認為世界上沒有一種植物比得上番薯，它從頭到腳都有用，且生命力強，只要有一點泥土，就能長出來。他希望兒子也能像番薯一樣具有用處，富有生命力。",
+              "comment": "指出兩個原因(1及3)；\n每個原因各舉述一項文本依據，清楚交代父親的想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "父親心繫故鄉，父親認為臺灣的地形就像紅心番薯，兒子就是番薯子弟，所以父親希望兒子藉著種植番薯，銘記自己的故土。另外，父親曾在防空壕中以番薯充飢，認為有番薯吃已是天大的幸福，他認為番薯可以備不時之需，因此希望孩子藉種植番薯居安思危。",
+              "comment": "指出兩個原因(1及2)；\n每個原因各舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品（4分）",
+              "text": "對於父親而言，番薯象徵了故鄉，故在家前家後種滿了番薯，以寄托故鄉之思，他期望兒子能把這份情懷承傳下去。另外，父親曾在戰壕中以番薯充飢，他相信番薯可以備不時之需，因此希望孩子種植番薯得以確保溫飽。",
+              "comment": "指出兩個原因(1及2)；\n每個原因都舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親將番薯象徵故鄉，故在家前家後種滿了番薯，把種番薯作為家中傳統，以寄托故鄉之情。他期望兒子也能承傳這傳統，心繫故土。",
+              "comment": "指出原因1；\n舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親認為番薯從頭到腳都有用，連花也是美的，他也讚賞長在棄工地上的番薯生命力強，只要有一點泥土，就能長出來。他希望兒子能具備番薯的優點，能像番薯一樣具有用處，富有生命力。",
+              "comment": "指出原因3；\n舉述兩項文本依據，清楚交代父親的想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親戰後在家前家後種滿了番薯，種植白瓤番薯來為戰爭逃難作準備，認為番薯能備不時之需，希望兒子也能藉種植番薯得到溫飽。此外，父親能種出粗大壯實的番薯，他為種出羊頭大的番薯而自豪，希望兒子也能感受這份收穫番薯的歡愉。",
+              "comment": "指出兩個原因(2及4)；\n每個原因各舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親把對故鄉的感情寄托在番薯上，故在屋前屋後都種滿了番薯，把種番薯作為家中的傳統，一代代傳承這種鄉土情懷，他希望兒子也能飲水思源，熱愛鄉土，像番薯一樣平凡而有器用。",
+              "comment": "指出兩個原因(1及3)；\n就原因1舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰，但未就原因3作出闡述。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親把鄉土之情寄托在番薯，希望兒子即使離開家園也心繫故鄉，藉番薯銘記形狀相似的家鄉，永遠記著番薯子弟的身分，也希望兒子像番薯般無論身在何方，都能生存。",
+              "comment": "指出兩個原因(1及3)；\n就原因1舉述一項文本依據，清楚交代父親的想法，闡述清晰。\n就原因3列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號 · 定位11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品（3分）",
+              "text": "父親逃難時常吃番薯果腹，戰後靠種番薯養活一家，他認為種番薯能保障一家人的溫飽，希望兒子藉種番薯而銘記居安思危的道理，也希望兒子像番薯般無論身在任何方，都能生存。",
+              "comment": "指出兩個原因(2及3)；\n就原因2舉述一項文本依據，清楚交代父親的想法，闡述清晰。\n就原因3列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號 · 定位12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "父親在家前家後種滿了番薯，他希望兒子也能體會他對故鄉的感情，即使離開家鄉也心繫故土。",
+              "comment": "指出原因1；\n列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號 · 定位13",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "父親因為兒時躲警報有番薯吃才沒有捱餓，又在戰後種番薯養活家人，故父親希望兒子透過種植番薯也能得到生活保障。",
+              "comment": "指出原因2；\n列舉兩項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號 · 定位14",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "父親希望兒子不要忘記自己的根，要銘記番薯子弟的身分，也希望兒子欣賞番薯的堅強有用，讓兒子透過種番薯時刻提醒自己種種道理和精神。",
+              "comment": "指出兩個原因(1及3)；\n列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號 · 定位15",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "父親相信番薯可以充飢，希望兒子藉種植番薯保障溫飽，並希望兒子像番薯般堅強，在逆境中也能生存下去。",
+              "comment": "指出兩個原因(2及3)；\n每個原因列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-16",
+              "index": "answer-16",
+              "sourceIndex": "未編號 · 定位16",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品（2分）",
+              "text": "父親希望兒子不要忘記自己的根，也希望讓兒子透過種番薯體會做人的道理，要像番薯般不怕逆境，堅強有用。",
+              "comment": "指出兩個原因(1及3)；\n列舉一項文本依據，闡述一般。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-17",
+              "index": "answer-17",
+              "sourceIndex": "未編號 · 定位17",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "父親種番薯，他希望兒子也能心繫故鄉。",
+              "comment": "指出原因1；\n略舉一項文本依據，但未能說明原因與文本的關係，闡述粗疏。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-18",
+              "index": "answer-18",
+              "sourceIndex": "未編號 · 定位18",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "番薯是家鄉的產物，父親希望兒子即使離開家鄉，也不要忘記家鄉。",
+              "comment": "指出原因1；\n略舉一項文本依據，但未能說明與文本的關係，闡述粗疏。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-19",
+              "index": "answer-19",
+              "sourceIndex": "未編號 · 定位19",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "父親認為番薯可備不時之需，希望兒子種番薯來保障溫飽。",
+              "comment": "指出原因2；\n略舉一項文本依據，闡述粗疏。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-20",
+              "index": "answer-20",
+              "sourceIndex": "未編號 · 定位20",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "父親希望兒子居安思危，無論甚麼時候都應好好裝備自己，未雨綢繆；父親也希望兒子飲水思源，不要忘記故鄉，做一個懂得感恩的人。",
+              "comment": "指出兩個原因(1及2)；\n沒有舉述文本依據。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-21",
+              "index": "answer-21",
+              "sourceIndex": "未編號 · 定位21",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "父親希望兒子具番薯的特質，有頑強的生命力，做人知足常樂，安分守己。",
+              "comment": "指出原因3；\n略舉一項文本依據，闡述一般；\n兼述不相干的內容。(不必扣分)",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-22",
+              "index": "answer-22",
+              "sourceIndex": "未編號 · 定位22",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "因為父親希望兒子知道他現在擁有的幸福生活是父親少年時打仗得來的，希望兒子能夠藉番薯想念故鄉，不要忘記故鄉。",
+              "comment": "指出原因1；\n所舉文本內容不相干。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-23",
+              "index": "answer-23",
+              "sourceIndex": "未編號 · 定位23",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1分）",
+              "text": "父親希望作者可以像自己一樣種植番薯，不要因為城市發展，搬到城中大廈而忘本。",
+              "comment": "指出原因1；\n所舉文本內容不相干。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-24",
+              "index": "answer-24",
+              "sourceIndex": "未編號 · 定位24",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "番薯代表父親的回憶，父親希望與兒子共同擁有類似經驗，希望兒子明白自己。",
+              "comment": "錯誤理解文意。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-25",
+              "index": "answer-25",
+              "sourceIndex": "未編號 · 定位25",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "番薯盛載父親一生的苦難，逃難時也靠番薯才活下去，父親要兒子時刻銘記一生的苦難，不能夠忘記以往的苦難。",
+              "comment": "錯誤理解文意。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-26",
+              "index": "answer-26",
+              "sourceIndex": "未編號 · 定位26",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親希望兒子感恩圖報，報答自己的養育之恩。",
+              "comment": "錯誤理解文意。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-27",
+              "index": "answer-27",
+              "sourceIndex": "未編號 · 定位27",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親希望兒子銘記番薯的恩典，父親是靠了番薯才能在亂世中活下來，沒有番薯就沒有父親，更沒有作者。",
+              "comment": "錯誤理解文意。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-28",
+              "index": "answer-28",
+              "sourceIndex": "未編號 · 定位28",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親送番薯給兒子，讓兒子藉番薯感受到父親的愛和支持。",
+              "comment": "錯誤理解文意。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-29",
+              "index": "answer-29",
+              "sourceIndex": "未編號 · 定位29",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親屋前屋後都種滿番薯，希望兒子得到溫飽。",
+              "comment": "只答了父親種番薯的原因。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-30",
+              "index": "answer-30",
+              "sourceIndex": "未編號 · 定位30",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親喜歡番薯，認為番薯生命力強，即使環境惡劣，只要有一點點土壤，番薯就能成長，而且能長得像羊頭般大，所以父親在屋前屋後都種了番薯。",
+              "comment": "只答了父親種番薯的原因。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q9-answer-31",
+              "index": "answer-31",
+              "sourceIndex": "未編號 · 定位31",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親在屋前屋後都種滿番薯，把種番薯作為傳統，認為兒子是番薯子弟。",
+              "comment": "沒有指出原因。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 18,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q9-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "對於父親而言，番薯象徵故鄉，寄托了故鄉之思。父親在南洋作戰時，番薯的香味令他想起故鄉，感到溫暖，激發起生存意志。父親戰後返回家鄉，在家前家後種滿了番薯，日後種番薯更成為家中的傳統。父親希望兒子把他這份故鄉情懷延續下去，所以期望兒子在家中種植番薯。",
+          "comment": "指出原因1；\n舉述兩項文本依據，清楚交代父親戰時的經歷及戰後的行事，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "番薯對父親意義重大，他一生都和番薯結緣，小時候逃難以番薯果腹，戰爭時因番薯而激發要活著回鄉的意志，戰後回鄉以種植番薯作為家庭傳統，維持一家生計。父親以番薯象徵家鄉，希望兒子種植番薯來銘記故鄉。",
+          "comment": "指出原因1；\n綜合番薯在父親一生經歷中的意義作析述，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "父親認為臺灣地形似番薯，將番薯象徵臺灣，希望兒子心繫故鄉。父親也認為世界上沒有一種植物比得上番薯，它從頭到腳都有用，且生命力強，只要有一點泥土，就能長出來。他希望兒子也能像番薯一樣具有用處，富有生命力。",
+          "comment": "指出兩個原因(1及3)；\n每個原因各舉述一項文本依據，清楚交代父親的想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "父親心繫故鄉，父親認為臺灣的地形就像紅心番薯，兒子就是番薯子弟，所以父親希望兒子藉著種植番薯，銘記自己的故土。另外，父親曾在防空壕中以番薯充飢，認為有番薯吃已是天大的幸福，他認為番薯可以備不時之需，因此希望孩子藉種植番薯居安思危。",
+          "comment": "指出兩個原因(1及2)；\n每個原因各舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品（4分）",
+          "text": "對於父親而言，番薯象徵了故鄉，故在家前家後種滿了番薯，以寄托故鄉之思，他期望兒子能把這份情懷承傳下去。另外，父親曾在戰壕中以番薯充飢，他相信番薯可以備不時之需，因此希望孩子種植番薯得以確保溫飽。",
+          "comment": "指出兩個原因(1及2)；\n每個原因都舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親將番薯象徵故鄉，故在家前家後種滿了番薯，把種番薯作為家中傳統，以寄托故鄉之情。他期望兒子也能承傳這傳統，心繫故土。",
+          "comment": "指出原因1；\n舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親認為番薯從頭到腳都有用，連花也是美的，他也讚賞長在棄工地上的番薯生命力強，只要有一點泥土，就能長出來。他希望兒子能具備番薯的優點，能像番薯一樣具有用處，富有生命力。",
+          "comment": "指出原因3；\n舉述兩項文本依據，清楚交代父親的想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親戰後在家前家後種滿了番薯，種植白瓤番薯來為戰爭逃難作準備，認為番薯能備不時之需，希望兒子也能藉種植番薯得到溫飽。此外，父親能種出粗大壯實的番薯，他為種出羊頭大的番薯而自豪，希望兒子也能感受這份收穫番薯的歡愉。",
+          "comment": "指出兩個原因(2及4)；\n每個原因各舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親把對故鄉的感情寄托在番薯上，故在屋前屋後都種滿了番薯，把種番薯作為家中的傳統，一代代傳承這種鄉土情懷，他希望兒子也能飲水思源，熱愛鄉土，像番薯一樣平凡而有器用。",
+          "comment": "指出兩個原因(1及3)；\n就原因1舉述一項文本依據，清楚交代父親的行事及想法，闡述清晰，但未就原因3作出闡述。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親把鄉土之情寄托在番薯，希望兒子即使離開家園也心繫故鄉，藉番薯銘記形狀相似的家鄉，永遠記著番薯子弟的身分，也希望兒子像番薯般無論身在何方，都能生存。",
+          "comment": "指出兩個原因(1及3)；\n就原因1舉述一項文本依據，清楚交代父親的想法，闡述清晰。\n就原因3列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號 · 定位11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品（3分）",
+          "text": "父親逃難時常吃番薯果腹，戰後靠種番薯養活一家，他認為種番薯能保障一家人的溫飽，希望兒子藉種番薯而銘記居安思危的道理，也希望兒子像番薯般無論身在任何方，都能生存。",
+          "comment": "指出兩個原因(2及3)；\n就原因2舉述一項文本依據，清楚交代父親的想法，闡述清晰。\n就原因3列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號 · 定位12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "父親在家前家後種滿了番薯，他希望兒子也能體會他對故鄉的感情，即使離開家鄉也心繫故土。",
+          "comment": "指出原因1；\n列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號 · 定位13",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "父親因為兒時躲警報有番薯吃才沒有捱餓，又在戰後種番薯養活家人，故父親希望兒子透過種植番薯也能得到生活保障。",
+          "comment": "指出原因2；\n列舉兩項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號 · 定位14",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "父親希望兒子不要忘記自己的根，要銘記番薯子弟的身分，也希望兒子欣賞番薯的堅強有用，讓兒子透過種番薯時刻提醒自己種種道理和精神。",
+          "comment": "指出兩個原因(1及3)；\n列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號 · 定位15",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "父親相信番薯可以充飢，希望兒子藉種植番薯保障溫飽，並希望兒子像番薯般堅強，在逆境中也能生存下去。",
+          "comment": "指出兩個原因(2及3)；\n每個原因列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-16",
+          "index": "answer-16",
+          "sourceIndex": "未編號 · 定位16",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品（2分）",
+          "text": "父親希望兒子不要忘記自己的根，也希望讓兒子透過種番薯體會做人的道理，要像番薯般不怕逆境，堅強有用。",
+          "comment": "指出兩個原因(1及3)；\n列舉一項文本依據，闡述一般。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-17",
+          "index": "answer-17",
+          "sourceIndex": "未編號 · 定位17",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "父親種番薯，他希望兒子也能心繫故鄉。",
+          "comment": "指出原因1；\n略舉一項文本依據，但未能說明原因與文本的關係，闡述粗疏。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-18",
+          "index": "answer-18",
+          "sourceIndex": "未編號 · 定位18",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "番薯是家鄉的產物，父親希望兒子即使離開家鄉，也不要忘記家鄉。",
+          "comment": "指出原因1；\n略舉一項文本依據，但未能說明與文本的關係，闡述粗疏。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-19",
+          "index": "answer-19",
+          "sourceIndex": "未編號 · 定位19",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "父親認為番薯可備不時之需，希望兒子種番薯來保障溫飽。",
+          "comment": "指出原因2；\n略舉一項文本依據，闡述粗疏。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-20",
+          "index": "answer-20",
+          "sourceIndex": "未編號 · 定位20",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "父親希望兒子居安思危，無論甚麼時候都應好好裝備自己，未雨綢繆；父親也希望兒子飲水思源，不要忘記故鄉，做一個懂得感恩的人。",
+          "comment": "指出兩個原因(1及2)；\n沒有舉述文本依據。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-21",
+          "index": "answer-21",
+          "sourceIndex": "未編號 · 定位21",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "父親希望兒子具番薯的特質，有頑強的生命力，做人知足常樂，安分守己。",
+          "comment": "指出原因3；\n略舉一項文本依據，闡述一般；\n兼述不相干的內容。(不必扣分)",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-22",
+          "index": "answer-22",
+          "sourceIndex": "未編號 · 定位22",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "因為父親希望兒子知道他現在擁有的幸福生活是父親少年時打仗得來的，希望兒子能夠藉番薯想念故鄉，不要忘記故鄉。",
+          "comment": "指出原因1；\n所舉文本內容不相干。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-23",
+          "index": "answer-23",
+          "sourceIndex": "未編號 · 定位23",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1分）",
+          "text": "父親希望作者可以像自己一樣種植番薯，不要因為城市發展，搬到城中大廈而忘本。",
+          "comment": "指出原因1；\n所舉文本內容不相干。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-24",
+          "index": "answer-24",
+          "sourceIndex": "未編號 · 定位24",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "番薯代表父親的回憶，父親希望與兒子共同擁有類似經驗，希望兒子明白自己。",
+          "comment": "錯誤理解文意。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-25",
+          "index": "answer-25",
+          "sourceIndex": "未編號 · 定位25",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "番薯盛載父親一生的苦難，逃難時也靠番薯才活下去，父親要兒子時刻銘記一生的苦難，不能夠忘記以往的苦難。",
+          "comment": "錯誤理解文意。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-26",
+          "index": "answer-26",
+          "sourceIndex": "未編號 · 定位26",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親希望兒子感恩圖報，報答自己的養育之恩。",
+          "comment": "錯誤理解文意。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-27",
+          "index": "answer-27",
+          "sourceIndex": "未編號 · 定位27",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親希望兒子銘記番薯的恩典，父親是靠了番薯才能在亂世中活下來，沒有番薯就沒有父親，更沒有作者。",
+          "comment": "錯誤理解文意。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-28",
+          "index": "answer-28",
+          "sourceIndex": "未編號 · 定位28",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親送番薯給兒子，讓兒子藉番薯感受到父親的愛和支持。",
+          "comment": "錯誤理解文意。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-29",
+          "index": "answer-29",
+          "sourceIndex": "未編號 · 定位29",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親屋前屋後都種滿番薯，希望兒子得到溫飽。",
+          "comment": "只答了父親種番薯的原因。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-30",
+          "index": "answer-30",
+          "sourceIndex": "未編號 · 定位30",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親喜歡番薯，認為番薯生命力強，即使環境惡劣，只要有一點點土壤，番薯就能成長，而且能長得像羊頭般大，所以父親在屋前屋後都種了番薯。",
+          "comment": "只答了父親種番薯的原因。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q9-answer-31",
+          "index": "answer-31",
+          "sourceIndex": "未編號 · 定位31",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親在屋前屋後都種滿番薯，把種番薯作為傳統，認為兒子是番薯子弟。",
+          "comment": "沒有指出原因。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 18,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
     }
   },
   "generalPrinciples": [
@@ -3244,7 +5321,17 @@
         5,
         6,
         7,
-        8
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
       ],
       "mark2.pdf": [
         2,
@@ -3261,7 +5348,7 @@
         3
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片；第8–20題尚待本輪完整收錄。",
+    "excluded": "獨立考生試卷樣本、原頁圖片；第10–20題尚待本輪完整收錄。",
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -3286,6 +5373,26 @@
         "mark2.pdf": "3ef64cf21274f5e89835315ad009f7bf17e76a3b28b5fd27f8129c633c23d34a",
         "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
       }
+    },
+    "batch3": {
+      "scannedVisualPages": {
+        "mark1.pdf": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "sourceHashes": {
+        "mark1.pdf": "7897e9ed7a7e9aed6c27a5fec8714186c6624726cb219bd213285123ea9adfff"
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片；第10–20題尚待本輪完整收錄。"
     }
   }
 }
