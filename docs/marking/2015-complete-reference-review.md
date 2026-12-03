@@ -210,3 +210,7 @@ Q19完整轉寫第三組原則、原引文、杜環與譚敬先兩組材料、�
 在獨立空白臨時目錄依次執行第一至第八批重建，`dse2015-marking-reference.js`、`dse2015-answer-analysis.js`及`reference-text.json`均與本輪三份產物逐位元組一致；本批單獨重建SHA-256冪等，`git diff --check`通過。未另做真實裝置視覺驗收或正式站逐檔hash，Word排版依先前安排統一延後。沒有發布原頁圖片或獨立樣本試卷。
 
 下一年度2014；先讀最新main、檢查未提交修改及2014來源清單，再開始原評分參考來源盤點。2015已完成，不重跑舊批次覆蓋成果。
+
+### 全年完成版發布核實
+
+main `eaa027eeebf4bba93104037439be68d89d81273d`，tree `755c5de39313ff62078ba372b87ef09f91f777b5`與本地566項測試及空白重建覆檢內容完全一致。以expected_sha核對`0cd33cc27e78e82f9777f723bd2af3eb9fd53f85`後非強制更新，未覆蓋並行修改。Cloudflare Pages檢查`144318898582`於2026-12-03 22:17:41香港時間completed／success，明示Deployed successfully。未另做正式站逐檔hash或真實裝置視覺驗收。工作提交`f2252d5`及追蹤分支`codex/2015-complete-published`可恢復；2015全年已完成，下一年度2014。
