@@ -1,0 +1,1206 @@
+{
+  "reference": {
+    "year": 2015,
+    "verifiedAt": "2026-12-03",
+    "scope": "第1–3題3題17分已完整整理；第4–19題16題69分待整理",
+    "status": "partial",
+    "sourceFormat": "text-only",
+    "wordAvailable": false,
+    "completedQuestions": [
+      1,
+      2,
+      3
+    ],
+    "pendingQuestions": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "generalPrinciples": [
+      "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+      "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+      "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+      "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。"
+    ],
+    "sources": [
+      {
+        "file": "mark1.pdf",
+        "driveId": "1k0zuopRIK0ZQDkvTBE9Qsvw3lU4bA-3H",
+        "title": "第一組評卷參考",
+        "sha256": "d47bae5d20ec61ac5e2d9643102a8764c217ea328e7fa3aaddfc879b545013e6"
+      },
+      {
+        "file": "full.pdf",
+        "driveId": "1LT3YPio8-_uDGmgOouCMyXa-Me13yQya",
+        "title": "正式評卷參考彙編",
+        "sha256": "d64073224333c87fa9e5e1cff394386d7166273400b131e032325ca7274c0b02"
+      }
+    ],
+    "verification": {
+      "scannedVisualPages": {
+        "mark1.pdf": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "full.pdf": [
+          1
+        ]
+      },
+      "excluded": "獨立考生試卷樣本及原頁圖片；第4–19題仍待本輪完整收錄。"
+    },
+    "questions": {
+      "dse2015-q1": {
+        "group": 1,
+        "sourceLabel": "評卷參考原文（第一組；正式彙編交叉核對）",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "1. 第一篇共有7個段落，按結構可分成三個部分，試指出各部分由哪些段落組成。（3分）然後概述第二、三部分的內容大意，並把答案寫在下表內。（6分）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "評分原則：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "先判斷第一至三部分的分段是否正確，若題②、題③錯誤，有關部分的內容大意不給分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "閱卷時，請以「X」標示段落區分錯誤的分題。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "考生漏空不答題②、題③，無須評改有關部分的內容大意。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "能準確寫出第①、②、③題的分段，每道分題給1分：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "①：第1至3段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "②：第4至5段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "③：第6至7段",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 3
+          },
+          {
+            "kind": "paragraph",
+            "text": "能準確概括第④題內容，給1分；能準確指出說明的道理，給2分。每道分題最高給3分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "I. 能準確概括內容給1分。可能答案：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉在科學或藝術上有成就者為例",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉科學或藝術方面的例子",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉（在不同範疇）有成就者為例／",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉巴士特／哥倫布（第4段中的例子一個）以及顧凝遠／米顛／黃大癡（第5段中的例子一個）為例",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "II. 說明的道理準確，給2分。以下答案，每項1分，只計兩項，最高給2分：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "「趣」可以成就學問",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "「趣」可以啟發心智",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "「趣」是有益身心／沒有什麼大害處",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "若只答「說明何謂趣」，給1分。（如考生的答案已包含以上三項任一項，這點不給分。）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 4
+          },
+          {
+            "kind": "paragraph",
+            "text": "能準確概括第⑤題內容，給1分；能準確指出說明的道理，給2分。每道分題最高給3分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "I. 準確概括內容，給1分。以下為可能答案：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "比較啟發式教育與機械教育的分別",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉出志摩和李考克的學生為例",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "舉克拉克大學和劍橋大學為例",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "以李考克與志摩讀書的例子作說明",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "II. 說明的道理準確，給2分。",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "指出啟發式教育的特點和作用，給1分：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "重啟發思想／學思並重／能夠舉一反三／知趣才能在學問上有成就",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "批評機械式教育／論鐘點治學之弊，給1分：",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "形式化／不易啟發靈機／只求文憑學歷不重學問／並不能成就學問（如上項已提及，不再給分）",
+            "bold": false,
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 6
+          },
+          {
+            "kind": "paragraph",
+            "text": "正式彙編參考答案：",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 1
+          },
+          {
+            "kind": "paragraph",
+            "text": "說明在學問或琴棋書畫方面有成就者皆由趣所使然，指出趣可以成就學問、有益身心。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 1
+          },
+          {
+            "kind": "paragraph",
+            "text": "透過對比克拉克大學和劍橋大學的教學方法，說明啟發靈機／學思並重最為重要，治學不應只論鐘點，否則教育只會變得形式化。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 1
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                {
+                  "text": "品第",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "答案舉隅",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                },
+                {
+                  "text": "說明",
+                  "rowSpan": 1,
+                  "colSpan": 1
+                }
+              ]
+            ],
+            "examples": [
+              {
+                "id": "mark1-q1-iv-1",
+                "index": "iv-1",
+                "sourceIndex": "未編號 · ④定位1",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 3,
+                "band": "滿分答案（3分）",
+                "text": "說明在學問或琴棋書畫方面有成就者皆由趣所使然(1)，指出趣可以成就學問(1)、有益身心。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5
+              },
+              {
+                "id": "mark1-q1-iv-2",
+                "index": "iv-2",
+                "sourceIndex": "未編號 · ④定位2",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 3,
+                "band": "滿分答案（3分）",
+                "text": "舉哥倫布和顧凝遠為例(1)，說明趣不單可啟發人的心智(1)，還是無害的。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5
+              },
+              {
+                "id": "mark1-q1-iv-3",
+                "index": "iv-3",
+                "sourceIndex": "未編號 · ④定位3",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 2,
+                "band": "不完備答案（1-2分）",
+                "text": "舉出巴士特及哥倫布的例子說明趣是人的好奇心。而趣可以啟發心智(1)，有益身心，非如名、利、色、權般令人神魂不定。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-4",
+                "index": "iv-4",
+                "sourceIndex": "未編號 · ④定位4",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 2,
+                "band": "不完備答案（1-2分）",
+                "text": "舉出有成就的人皆因「趣」的驅使才有所成就(1)，說明「趣」是有益身心的。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-5",
+                "index": "iv-5",
+                "sourceIndex": "未編號 · ④定位5",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "透過舉例以說明兩種趣的不同，其一是好奇心的推動，其二是以啟發心智作目的。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-6",
+                "index": "iv-6",
+                "sourceIndex": "未編號 · ④定位6",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "以中外的例子說明「趣」是名、利、色、權外的行為動機，並說明知「趣」的作用和益處。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-7",
+                "index": "iv-7",
+                "sourceIndex": "未編號 · ④定位7",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "說明還有趣這個動機可以驅使人進步，有益而無害。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-8",
+                "index": "iv-8",
+                "sourceIndex": "未編號 · ④定位8",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "指出世人常忽略一種行為動機名為「趣」，又以一些名人的事蹟(1)，帶出「趣」為動機的重要。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-iv-9",
+                "index": "iv-9",
+                "sourceIndex": "未編號 · ④定位9",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 0,
+                "band": "0分答案",
+                "text": "舉出有關「趣」的不同例子，指出人們在不同的事件上找到「趣」，人生便更有意義。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5
+              },
+              {
+                "id": "mark1-q1-iv-10",
+                "index": "iv-10",
+                "sourceIndex": "未編號 · ④定位10",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 0,
+                "band": "0分答案",
+                "text": "「趣」是一切的原動力，指出「趣」是人生最為重要的。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5
+              },
+              {
+                "id": "mark1-q1-iv-11",
+                "index": "iv-11",
+                "sourceIndex": "未編號 · ④定位11",
+                "sourceIndexGenerated": true,
+                "part": "iv",
+                "score": 0,
+                "band": "0分答案",
+                "text": "指出有「趣」的人與追求名利的人之間的分別，道出「趣」對人的重要。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 5
+              },
+              {
+                "id": "mark1-q1-v-1",
+                "index": "v-1",
+                "sourceIndex": "未編號 · ⑤定位1",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 3,
+                "band": "滿分答案（3分）",
+                "text": "透過對比克拉克大學和劍橋大學的教學方法(1)，說明啟發靈機／學思並重最為重要(1)，治學不應只論鐘點，否則教育只會變得形式化。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7
+              },
+              {
+                "id": "mark1-q1-v-2",
+                "index": "v-2",
+                "sourceIndex": "未編號 · ⑤定位2",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 2,
+                "band": "不完備答案（1-2分）",
+                "text": "以學生學習為例子，諷刺現今學生只為了獲取文憑而學習，不是為了興趣。(1)說明讀書須享受當中的趣味才能有成。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-3",
+                "index": "v-3",
+                "sourceIndex": "未編號 · ⑤定位3",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "指出現今機械式教育埋沒了學生學習的趣味，不能令學生理首專注及舉一反三。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-4",
+                "index": "v-4",
+                "sourceIndex": "未編號 · ⑤定位4",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "指出讀書之趣在於靈機觸動(1)，批評現今機械式的教育。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-5",
+                "index": "v-5",
+                "sourceIndex": "未編號 · ⑤定位5",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "以李考克讀書及志摩讀書的事例，指出讀書知趣才能成就學問，並指出現今考試及教育制度的不足，並指出人要成功必要廢寢忘餐，而讀書讀論鐘點的必不會成功。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-6",
+                "index": "v-6",
+                "sourceIndex": "未編號 · ⑤定位6",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "說明人讀書論鐘點、計時治學將永遠不成器。(1)而推動我們廢寢忘餐地讀書，就只有一個「趣」字。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-7",
+                "index": "v-7",
+                "sourceIndex": "未編號 · ⑤定位7",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "指出靈機是最難動的，亦是現今教育制度下青少年所缺乏的。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-8",
+                "index": "v-8",
+                "sourceIndex": "未編號 · ⑤定位8",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 1,
+                "band": "不完備答案（1-2分）",
+                "text": "舉志摩與顧千里為例，說明啟發讀書之趣的益處，並批評讀書論鐘點的做法。(1)",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7,
+                "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+              },
+              {
+                "id": "mark1-q1-v-9",
+                "index": "v-9",
+                "sourceIndex": "未編號 · ⑤定位9",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "指出讀書要「有趣」，又批評現今的讀書風氣。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7
+              },
+              {
+                "id": "mark1-q1-v-10",
+                "index": "v-10",
+                "sourceIndex": "未編號 · ⑤定位10",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "說明啟發式教育的益處。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7
+              },
+              {
+                "id": "mark1-q1-v-11",
+                "index": "v-11",
+                "sourceIndex": "未編號 · ⑤定位11",
+                "sourceIndexGenerated": true,
+                "part": "v",
+                "score": 0,
+                "band": "0分答案",
+                "text": "批評讀書論鐘點的做法。",
+                "comment": "",
+                "kind": "long",
+                "sourceFile": "mark1.pdf",
+                "sourcePage": 7
+              }
+            ],
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          }
+        ],
+        "examples": [
+          {
+            "id": "mark1-q1-iv-1",
+            "index": "iv-1",
+            "sourceIndex": "未編號 · ④定位1",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 3,
+            "band": "滿分答案（3分）",
+            "text": "說明在學問或琴棋書畫方面有成就者皆由趣所使然(1)，指出趣可以成就學問(1)、有益身心。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          },
+          {
+            "id": "mark1-q1-iv-2",
+            "index": "iv-2",
+            "sourceIndex": "未編號 · ④定位2",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 3,
+            "band": "滿分答案（3分）",
+            "text": "舉哥倫布和顧凝遠為例(1)，說明趣不單可啟發人的心智(1)，還是無害的。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          },
+          {
+            "id": "mark1-q1-iv-3",
+            "index": "iv-3",
+            "sourceIndex": "未編號 · ④定位3",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 2,
+            "band": "不完備答案（1-2分）",
+            "text": "舉出巴士特及哥倫布的例子說明趣是人的好奇心。而趣可以啟發心智(1)，有益身心，非如名、利、色、權般令人神魂不定。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-4",
+            "index": "iv-4",
+            "sourceIndex": "未編號 · ④定位4",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 2,
+            "band": "不完備答案（1-2分）",
+            "text": "舉出有成就的人皆因「趣」的驅使才有所成就(1)，說明「趣」是有益身心的。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-5",
+            "index": "iv-5",
+            "sourceIndex": "未編號 · ④定位5",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "透過舉例以說明兩種趣的不同，其一是好奇心的推動，其二是以啟發心智作目的。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-6",
+            "index": "iv-6",
+            "sourceIndex": "未編號 · ④定位6",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "以中外的例子說明「趣」是名、利、色、權外的行為動機，並說明知「趣」的作用和益處。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-7",
+            "index": "iv-7",
+            "sourceIndex": "未編號 · ④定位7",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "說明還有趣這個動機可以驅使人進步，有益而無害。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-8",
+            "index": "iv-8",
+            "sourceIndex": "未編號 · ④定位8",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "指出世人常忽略一種行為動機名為「趣」，又以一些名人的事蹟(1)，帶出「趣」為動機的重要。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-iv-9",
+            "index": "iv-9",
+            "sourceIndex": "未編號 · ④定位9",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 0,
+            "band": "0分答案",
+            "text": "舉出有關「趣」的不同例子，指出人們在不同的事件上找到「趣」，人生便更有意義。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          },
+          {
+            "id": "mark1-q1-iv-10",
+            "index": "iv-10",
+            "sourceIndex": "未編號 · ④定位10",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 0,
+            "band": "0分答案",
+            "text": "「趣」是一切的原動力，指出「趣」是人生最為重要的。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          },
+          {
+            "id": "mark1-q1-iv-11",
+            "index": "iv-11",
+            "sourceIndex": "未編號 · ④定位11",
+            "sourceIndexGenerated": true,
+            "part": "iv",
+            "score": 0,
+            "band": "0分答案",
+            "text": "指出有「趣」的人與追求名利的人之間的分別，道出「趣」對人的重要。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 5
+          },
+          {
+            "id": "mark1-q1-v-1",
+            "index": "v-1",
+            "sourceIndex": "未編號 · ⑤定位1",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 3,
+            "band": "滿分答案（3分）",
+            "text": "透過對比克拉克大學和劍橋大學的教學方法(1)，說明啟發靈機／學思並重最為重要(1)，治學不應只論鐘點，否則教育只會變得形式化。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7
+          },
+          {
+            "id": "mark1-q1-v-2",
+            "index": "v-2",
+            "sourceIndex": "未編號 · ⑤定位2",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 2,
+            "band": "不完備答案（1-2分）",
+            "text": "以學生學習為例子，諷刺現今學生只為了獲取文憑而學習，不是為了興趣。(1)說明讀書須享受當中的趣味才能有成。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-3",
+            "index": "v-3",
+            "sourceIndex": "未編號 · ⑤定位3",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "指出現今機械式教育埋沒了學生學習的趣味，不能令學生理首專注及舉一反三。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-4",
+            "index": "v-4",
+            "sourceIndex": "未編號 · ⑤定位4",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "指出讀書之趣在於靈機觸動(1)，批評現今機械式的教育。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-5",
+            "index": "v-5",
+            "sourceIndex": "未編號 · ⑤定位5",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "以李考克讀書及志摩讀書的事例，指出讀書知趣才能成就學問，並指出現今考試及教育制度的不足，並指出人要成功必要廢寢忘餐，而讀書讀論鐘點的必不會成功。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-6",
+            "index": "v-6",
+            "sourceIndex": "未編號 · ⑤定位6",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "說明人讀書論鐘點、計時治學將永遠不成器。(1)而推動我們廢寢忘餐地讀書，就只有一個「趣」字。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-7",
+            "index": "v-7",
+            "sourceIndex": "未編號 · ⑤定位7",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "指出靈機是最難動的，亦是現今教育制度下青少年所缺乏的。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-8",
+            "index": "v-8",
+            "sourceIndex": "未編號 · ⑤定位8",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 1,
+            "band": "不完備答案（1-2分）",
+            "text": "舉志摩與顧千里為例，說明啟發讀書之趣的益處，並批評讀書論鐘點的做法。(1)",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7,
+            "scoreMethod": "原稿只列不完備1–2分；此處分數依原例已印括註合計，未自行補判未標分內容。"
+          },
+          {
+            "id": "mark1-q1-v-9",
+            "index": "v-9",
+            "sourceIndex": "未編號 · ⑤定位9",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "指出讀書要「有趣」，又批評現今的讀書風氣。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7
+          },
+          {
+            "id": "mark1-q1-v-10",
+            "index": "v-10",
+            "sourceIndex": "未編號 · ⑤定位10",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "說明啟發式教育的益處。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7
+          },
+          {
+            "id": "mark1-q1-v-11",
+            "index": "v-11",
+            "sourceIndex": "未編號 · ⑤定位11",
+            "sourceIndexGenerated": true,
+            "part": "v",
+            "score": 0,
+            "band": "0分答案",
+            "text": "批評讀書論鐘點的做法。",
+            "comment": "",
+            "kind": "long",
+            "sourceFile": "mark1.pdf",
+            "sourcePage": 7
+          }
+        ],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": []
+      },
+      "dse2015-q2": {
+        "group": "objective",
+        "sourceLabel": "客觀題答案原文",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "2. ① 正確；② 正確；③ 錯誤。每分題2分。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 1
+          }
+        ],
+        "examples": [],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": [],
+        "objectiveAnswers": [
+          "正確",
+          "正確",
+          "錯誤"
+        ]
+      },
+      "dse2015-q3": {
+        "group": "objective",
+        "sourceLabel": "客觀題答案原文",
+        "blocks": [
+          {
+            "kind": "paragraph",
+            "text": "3. D（2分）。",
+            "bold": false,
+            "sourceFile": "full.pdf",
+            "sourcePage": 1
+          }
+        ],
+        "examples": [],
+        "originalPages": [],
+        "meetingPages": [],
+        "teacherPages": [],
+        "notes": [],
+        "objectiveAnswers": [
+          "D"
+        ]
+      }
+    }
+  },
+  "analysis": {
+    "year": 2015,
+    "scope": "第1–3題3題17分已完整整理；第4–19題16題69分待整理",
+    "version": "20261203-2015-answer-batch1",
+    "questions": {
+      "dse2015-q1": {
+        "focus": "先核對分段；分段錯誤對應大意0分，漏答分段則大意IR不評閱。大意各3分，內容範疇1分、兩項道理2分。",
+        "answer": "①第1–3段；②第4–5段；③第6–7段。\n④以科學藝術成就者為例，說明趣可成就學問、啟發心智或有益身心，三項道理只計兩項。\n⑤比較兩種教育，肯定啟發靈機、學思並重，批評機械教育形式化或只求文憑。",
+        "examples": {
+          "iv-1": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "內容範疇1分，成就學問及有益身心各1分，原括註合計3分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-2": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "跨第4、5段舉例獲內容1分，啟發心智及無害各1分，合計3分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-3": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "巴士特與哥倫布同屬第4段，未概括跨兩段的範疇；原括註只計啟發心智及有益身心各1分，合計2分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-4": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "概括有成就者因趣驅使獲內容1分，有益身心1分，原括註合計2分；不把同句另加成就學問一分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-5": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註只標啟發心智1分；未準確概括科學藝術或跨段成就者範疇，不自行補判第二項。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-6": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註1分，說到名利色權以外的趣，但作用和益處未具體列清，按原註保留，不因寫中外例子便補給內容分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-7": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註對有益無害給1分，未交代例子範疇或另一項準確道理，合計1分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-8": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註只有1分；名人事蹟及動機重要仍較空泛，不據此自行補成兩項道理或滿分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-9": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "人生更有意義不是指定段落所概括的準確道理，例子範疇亦不清楚，原列0分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-10": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "把趣誇大成一切動力及人生最重要，偏離作者在此的概括，原列0分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "iv-11": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "只作兩類人及趣重要的空泛比較，未準確概括內容範疇和具體道理，原列0分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-1": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "兩校教學比較1分，肯定啟發或學思並重1分，批評論鐘點形式化1分，原括註合計3分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-2": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註分別給只求文憑的批評及知趣有成各1分，合計2分；學生學習未清楚概括兩類教育，不另給內容分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-3": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "批評機械教育不能啟發或舉一反三，原只註1分；理首專注是原例用字，照錄，不當作正確詞語。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-4": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "靈機觸動原給1分；後半只泛稱批評機械教育而未具體說弊病，不自行另加1分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-5": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原稿此例只印一個1分括註，依原註列1分；文字似有多層內容，仍不自行重評，制度不足及成功等說法須回到精確準則核對。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-6": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原括註只給論鐘點治學之弊1分，後半未另印得分；依原註保留，不把重複成器的意思再計一分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-7": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "點出機械教育欠啟發的問題，原註1分；欠內容比較及另一項準確道理。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-8": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "原稿末尾只註1分，依原註列1分；例子提到志摩及顧千里，仍不自行為未標分文字補判內容或道理分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-9": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "有趣與讀書風氣過於空泛，未概括兩種教育及指定道理，原列0分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-10": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "僅說有益處而未指出何種特點或作用，也沒有概括內容，原列0分。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          },
+          "v-11": {
+            "strength": "分開核對概括內容1分與兩項道理各1分，再按原括註計分。",
+            "judgement": "只說批評做法，沒有解釋弊病或內容範疇，原列0分；與具體指出論鐘點不能成器的原1分不同。",
+            "improve": "先寫例子或比較的範疇，再概括兩項不同道理；④可寫科學藝術成就者、成就學問及有益身心，⑤可寫兩種教育、啟發靈機及機械教育之弊。"
+          }
+        },
+        "shortAnswers": [],
+        "choices": {},
+        "notices": [
+          "原稿④、⑤各11則示例均未編號；定位為編者檢索標記，不是原稿編號。",
+          "所有長答例分數以前置分段正確為前提；分段錯誤為0分，漏答則IR不予評閱，不能混同。",
+          "不完備例的分數依原已印括註合計；原稿沒有另印總分，未替未標分文字自行補判。原例理首專注、顧千里等用字照錄。"
+        ]
+      },
+      "dse2015-q2": {
+        "focus": "按陳述主體和全文重點核對，分清人物觀點與作者論旨。",
+        "answer": "正確；正確；錯誤",
+        "examples": {},
+        "shortAnswers": [],
+        "choices": {
+          "i": {
+            "正確": "乾隆問船到哪裏去，問的是目的地；扈從用名與利作答，轉成出航目的或動機，陳述準確，原答案正確。",
+            "錯誤": "扈從沒有回答港口或地名，而是名利動機；不能把對答兩邊都看作在問答目的地，選錯誤不合。",
+            "無從判斷": "原文問到哪裏去、答名與利，已足以辨別目的地與目的，資料充足，不能選無從判斷。"
+          },
+          "ii": {
+            "正確": "乾隆點頭稱善明示贊同扈從以名利概括奔走追求，陳述所指是故事中的乾隆，原答案正確。",
+            "錯誤": "作者後文不完全同意名利說，並不改變乾隆在故事中贊同扈從；不能把作者與乾隆的立場混為一談。",
+            "無從判斷": "點頭稱善已明確交代乾隆贊同，足以判斷他的認同，不必另找說話內容，故不選無從判斷。"
+          },
+          "iii": {
+            "正確": "全文論趣的價值及教育，開首名利故事只作引入，還未點明作者要論述的趣，不能選正確。",
+            "錯誤": "作者由名利動機轉到趣，再談啟發教育；故事提出討論背景而未點明全文論旨，原答案錯誤。",
+            "無從判斷": "綜合後文趣及教育的論述，可確定開首沒有點明全文論旨，有足夠依據判錯，不能選無從判斷。"
+          }
+        },
+        "notices": [
+          "答案以正式彙編PDF1右頁核對；各選項的解說為編者撰寫。"
+        ]
+      },
+      "dse2015-q3": {
+        "focus": "按陳述主體和全文重點核對，分清人物觀點與作者論旨。",
+        "answer": "D",
+        "examples": {},
+        "shortAnswers": [],
+        "choices": {
+          "answer": {
+            "A": "(1)皆不能避免把部分為官者名利熏心絕對化；(2)紅顏禍國殃民又是額外判斷，均不是作者在此所述看法。",
+            "B": "(4)為名利色權不顧生命有文本支持，但(1)把所有為官者一概而論，整組不能成立。",
+            "C": "(3)權力可成就事業有據，(2)把色的魔力擴成紅顏禍國殃民卻無文本支持，組合不正確。",
+            "D": "(3)權力可使人不受阻撓成就大事，(4)為名利、情或忠君愛國而死均有文例，兩項符合，原答案D。"
+          }
+        },
+        "notices": [
+          "答案以正式彙編PDF1右頁核對；各選項的解說為編者撰寫。"
+        ]
+      }
+    }
+  }
+}
