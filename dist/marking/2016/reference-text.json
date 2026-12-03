@@ -1,7 +1,7 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第一篇〈紅心番薯〉第1–9題9題41分；第10–20題待整理",
+  "scope": "第一篇〈紅心番薯〉第1–12題12題51分已完整整理；文言第13–20題8題33分待整理",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -14,12 +14,12 @@
     6,
     7,
     8,
-    9
-  ],
-  "pendingQuestions": [
+    9,
     10,
     11,
-    12,
+    12
+  ],
+  "pendingQuestions": [
     13,
     14,
     15,
@@ -5284,6 +5284,1792 @@
       "meetingPages": [],
       "teacherPages": [],
       "notes": []
+    },
+    "dse2016-q10": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "10. 本文以番薯喻人。試綜合全文，指出以下番薯比喻具備哪些特點的人。（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解各番薯的特點，指出所比喻的人物在不同處境下的表現。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出處境，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出處境中人物的表現，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "回應「為什麼番薯的心還紅著，父親的髮竟白了」。指出處境，給1分；指出處境中人物的表現，給1分。最高給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 處境，給1分：經歷時間的洗禮／人生的歷練。（只強調年紀老，不給處境的1分。）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 表現，給1分：對故鄉情不變／不忘故土／不忘本／仍然心繫家鄉的人。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "回應「你看看這番薯，根上只要有土，它就可以長出來。」「那一株被埋在建築工地的番薯，是有著逃難的身世，由於它的腳在泥土上，苦難也無法掩埋它。」指出處境，給1分；指出處境中人物的表現，給1分。最高給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 處境，給1分：在苦難中。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 表現，給1分：只要心繫故鄉，就能生存下去。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q10-i-a",
+              "index": "i-a",
+              "sourceIndex": "a",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "a. 經歷時間的洗禮（1），對故鄉情不變的人（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-b",
+              "index": "i-b",
+              "sourceIndex": "b",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "b. 經歷歲月的洗禮（1），但心境依然年輕，充滿激昂的思鄉情懷（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-c",
+              "index": "i-c",
+              "sourceIndex": "c",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "c. 在時間流逝下老去（1），有仍有顆熾熱的心（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-d",
+              "index": "i-d",
+              "sourceIndex": "d",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "d. 離鄉背井到另一地方生活（0），卻始終思念著故鄉（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-e",
+              "index": "i-e",
+              "sourceIndex": "e",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "e. 仍然思念故鄉的人（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-f",
+              "index": "i-f",
+              "sourceIndex": "f",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "f. 在現今社會（0）仍保持愛國家故鄉的心。（1）",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-g",
+              "index": "i-g",
+              "sourceIndex": "g",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "g. 身在何地（0）都不忘自己的本質與根源（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-h",
+              "index": "i-h",
+              "sourceIndex": "h",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "h. 即使年紀不斷老邁（0），都依然思念故鄉（1），回到故鄉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-i",
+              "index": "i-i",
+              "sourceIndex": "i",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 在亂世中，因對家鄉的思念而掙扎求存，不願放棄生存機會。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-j",
+              "index": "i-j",
+              "sourceIndex": "j",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 年紀開始老邁，但內心仍然充滿著對生命的希望和熱情。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-k",
+              "index": "i-k",
+              "sourceIndex": "k",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 年紀衰老的人。",
+              "comment": "（不是處境，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-l",
+              "index": "i-l",
+              "sourceIndex": "l",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 思鄉的人。",
+              "comment": "（沒有延續性，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-m",
+              "index": "i-m",
+              "sourceIndex": "m",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 尋找故鄉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-n",
+              "index": "i-n",
+              "sourceIndex": "n",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "n. 仍然希望回鄉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-o",
+              "index": "i-o",
+              "sourceIndex": "o",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "o. 對生活充滿熱情的人。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-p",
+              "index": "i-p",
+              "sourceIndex": "p",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "p. 保存著愛國的心。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-i-q",
+              "index": "i-q",
+              "sourceIndex": "q",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "q. 仍然充滿志向，卻敵不過歲月侵蝕。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "a. 即使在苦難之中（1），只要心繫故土，就能生活下去（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "text": "b. 在成長中有著很多經歷，但仍有著思鄉的感情，無法被眾多苦難（1）擊倒（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "c. 即使經歷多種苦難（1），只要記起家鄉，便無所畏懼（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "d. 在惡劣環境中（1）仍具頑強生命力的人（0）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "text": "e. 只要有知道自己生於故鄉的概念，便努力生存的人（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "f. 有著特殊命運，但仍心繫故鄉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "g. 離開家鄉，卻依然惦記著家鄉。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "h. 不怕任何磨難，仍然努力生存的人。",
+              "comment": "（未交代心繫故鄉，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "i. 只要有紮根的地方就可以成長。",
+              "comment": "（「紮根的地方」未直接指心繫故鄉，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 身世坎坷的人。",
+              "comment": "（不是處境，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            },
+            {
+              "id": "mark2-q10-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 有著逃難的身世，苦難也無法掩埋。",
+              "comment": "（僅抄錄原文，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q10-i-a",
+          "index": "i-a",
+          "sourceIndex": "a",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "a. 經歷時間的洗禮（1），對故鄉情不變的人（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-b",
+          "index": "i-b",
+          "sourceIndex": "b",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "b. 經歷歲月的洗禮（1），但心境依然年輕，充滿激昂的思鄉情懷（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-c",
+          "index": "i-c",
+          "sourceIndex": "c",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "c. 在時間流逝下老去（1），有仍有顆熾熱的心（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-d",
+          "index": "i-d",
+          "sourceIndex": "d",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "d. 離鄉背井到另一地方生活（0），卻始終思念著故鄉（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-e",
+          "index": "i-e",
+          "sourceIndex": "e",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "e. 仍然思念故鄉的人（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-f",
+          "index": "i-f",
+          "sourceIndex": "f",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "f. 在現今社會（0）仍保持愛國家故鄉的心。（1）",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-g",
+          "index": "i-g",
+          "sourceIndex": "g",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "g. 身在何地（0）都不忘自己的本質與根源（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-h",
+          "index": "i-h",
+          "sourceIndex": "h",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "h. 即使年紀不斷老邁（0），都依然思念故鄉（1），回到故鄉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-i",
+          "index": "i-i",
+          "sourceIndex": "i",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 在亂世中，因對家鄉的思念而掙扎求存，不願放棄生存機會。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-j",
+          "index": "i-j",
+          "sourceIndex": "j",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 年紀開始老邁，但內心仍然充滿著對生命的希望和熱情。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-k",
+          "index": "i-k",
+          "sourceIndex": "k",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 年紀衰老的人。",
+          "comment": "（不是處境，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-l",
+          "index": "i-l",
+          "sourceIndex": "l",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 思鄉的人。",
+          "comment": "（沒有延續性，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-m",
+          "index": "i-m",
+          "sourceIndex": "m",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 尋找故鄉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-n",
+          "index": "i-n",
+          "sourceIndex": "n",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "n. 仍然希望回鄉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-o",
+          "index": "i-o",
+          "sourceIndex": "o",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "o. 對生活充滿熱情的人。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-p",
+          "index": "i-p",
+          "sourceIndex": "p",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "p. 保存著愛國的心。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-i-q",
+          "index": "i-q",
+          "sourceIndex": "q",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "q. 仍然充滿志向，卻敵不過歲月侵蝕。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "a. 即使在苦難之中（1），只要心繫故土，就能生活下去（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "text": "b. 在成長中有著很多經歷，但仍有著思鄉的感情，無法被眾多苦難（1）擊倒（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "c. 即使經歷多種苦難（1），只要記起家鄉，便無所畏懼（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "d. 在惡劣環境中（1）仍具頑強生命力的人（0）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "text": "e. 只要有知道自己生於故鄉的概念，便努力生存的人（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "f. 有著特殊命運，但仍心繫故鄉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "g. 離開家鄉，卻依然惦記著家鄉。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "h. 不怕任何磨難，仍然努力生存的人。",
+          "comment": "（未交代心繫故鄉，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "i. 只要有紮根的地方就可以成長。",
+          "comment": "（「紮根的地方」未直接指心繫故鄉，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 身世坎坷的人。",
+          "comment": "（不是處境，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        },
+        {
+          "id": "mark2-q10-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 有著逃難的身世，苦難也無法掩埋。",
+          "comment": "（僅抄錄原文，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q11": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "11. 作者以番薯喻人，也比喻父親。試綜合全文，指出番薯與父親的一個共同特點，並以父親的經歷或行事為例，加以說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解番薯的特點：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 生命力強／適應力強",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 卑微／有用處",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 植根於土，本質不變",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "列舉父親的經歷或行事；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明父親的經歷或行事與番薯的共通之處。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "番薯的特性",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的經歷或行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "1. 生命力強／適應力強：\n• 從最北角到最南端，從山坡上乾瘠的石頭地到河岸邊肥沃的沙埔，番薯都能夠堅強的、不經由任何肥料與農藥而向四方生長，並結出豐碩的果實。\n• 遍生的番薯還和野草爭著方寸……而且在最深的土裏，各自緊緊握著拳頭……在人所種植的作物之中，番薯是最強悍的。\n• 你看看這番薯，根上只要有土，它就可以長出來……那一株被埋在建築工地的番薯，是有著逃難的身世，由於它的腳在泥土上，苦難也無法掩埋它。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 一旦警報聲響，父親的九個兄弟姊妹就每人抱兩三個番薯直奔防空壕，一邊啃番薯，一邊聽飛機和砲彈在四處交響。\n• 他到南洋打了幾年仗，在叢林之中，時常從睡夢中把他喚醒，時常讓他在思鄉時候落淚的……是普普通通的紅心番薯。它烤炙過的香味，穿過戰爭的烽火，在萬金家書也不能抵達的南洋，溫暖了一位年輕戰士的心，並呼喚他平安的回到家鄉。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "生命力強／堅毅：\n父親經歷過戰爭，在那段番薯的歲月裏，於槍聲時起時落中掙扎求存。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "番薯的特性",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的經歷或行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "2. 卑微／有用處：\n• 番薯花則通常是卑微的依著土地……在夕陽將下之際……番薯花卻開得正美。\n• 世界上沒有一種植物比得上番薯，它從頭到腳都有用，連花也是美的。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 父親突然像兒童天真歡愉的歎了一口氣，很自得的說：「你看，恐怕沒有人番薯種得比我好了。」然後他小心翼翼把那個番薯埋入土中，動作像在收藏一件藝術品，神情莊重而帶著收穫的歡愉。\n• （父親是）經過戰爭的人，在他們的心底有一段番薯的歲月，那歲月裏永遠有槍聲時起時落。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "平凡裏有器用：\n父親經歷過戰爭，能在苦難中掙扎求存。\n番薯是平常不過的東西，但父親為自己的番薯種得比別的好而自豪，更為番薯的收穫而充滿喜悅。他為家人的溫飽付出心力。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "3. 植根泥土：\n• 它（紅心番薯）的綠葉已經長到磨石子地上，甚至有的伸出陽臺的欄杆，彷彿在找尋什麼……那小小的紅心番薯是在找尋它熟悉的土地吧！\n• 為什麼番薯的心還紅著。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 他到南洋打了幾年仗，在叢林之中，時常從睡夢中把他喚醒，時常讓他在思鄉時候落淚的，不是別的珍寶，只是普普通通的紅心番薯。\n• 戰後返回家鄉，父親的第一件事便是在家前家後種滿了番薯，日後遂成為我們家的傳統。\n• 這次父親北來，是因為家裏的紅心番薯收成，特地背了一袋給我，還挑選幾個格外好的，希望我種在庭前的院子。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "植根鄉土：\n父親的鄉土情不變。從戰時到戰後，他心繫鄉土，更希望作者承傳那份故鄉情。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）：準確指出一個共同特點，能具體列舉父親的經歷或行事，並對應番薯的情狀加以說明；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）：準確指出一個共同特點，能具體列舉父親的經歷或行事加以說明；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出一個共同特點，能列舉父親的經歷或行事，並對應番薯的情狀加以說明；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）：準確指出一個共同特點，能列舉父親的經歷或行事加以說明；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確／大致準確指出一個共同特點，能略舉父親的經歷或行事，並對應番薯的情狀加以說明；闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：大致準確指出一個共同特點，能略舉父親的經歷或行事加以說明；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出一個共同特點，惟未能列舉父親的經歷或行事加以說明；闡述欠缺或疏漏。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解文意，共同特點錯誤，分析與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一個共同特點",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的經歷或行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "能對應番薯的情狀，清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "能對應番薯的情狀，一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確／大致準確（*見中下品第一個示例）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "能對應番薯的情狀，一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／有偏差",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／疏漏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不入品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 先判斷共同特點準確與否，確定是否屬下品／不入品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 判斷是否述及番薯的情狀與父親的經歷或行事，確定是否可列為上品；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 再就所舉父親的經歷或行事是否具體恰當及說明是否飽滿，判斷屬上品／中上品／中下品／下品。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q11-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "紅心番薯與父親一樣，其本質不變。對父親來說，紅心番薯象徵了故鄉，因此參戰時，他往往以想像中的番薯來寄託他的鄉思；戰後回鄉則在屋後園地種植番薯，一直至年邁仍堅持，甚至希望下一代能承傳這份故鄉情，表現了他對故鄉的情懷不變，有如紅心番薯，即使經歷時間洗禮，心仍是紅的。",
+              "comment": "準確指出共同點；\n具體舉述父親在不同時期仍然心繫故鄉的表現；\n對應番薯的情狀加以說明；闡述清晰。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "上品",
+              "text": "父親和番薯一樣都是會在劣境中努力生存的人。在父親年輕的時候經歷了戰爭以及參戰，他分別在這兩個困境下靠着自己的意志及番薯存活下來，如與野草爭著方寸的番薯一樣，在逆境中也能生存。",
+              "comment": "準確指出共同點；\n具體舉述父親在不同時期掙扎求存的表現；\n對應番薯的情狀加以說明；闡述清晰。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "番薯與父親的共同點在於無論在什麼環境都保持頑強的生命力。父親在南洋參戰，戰爭是無情而且艱苦的，但父親依然在艱難的日子中努力生存，憑著對故鄉的思念，最終安然回到家鄉。",
+              "comment": "準確指出共同點；\n具體舉述父親在參戰時掙扎求存的表現；\n闡述清晰。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中上品",
+              "text": "兩者也重視自己的根。例如作者在陽台的紅心番薯的根彷彿在努力尋找泥土。就如父親一直以來也沒有忘記自己的故鄉、自己的根，他更因作者住在無土的房子而失落。",
+              "comment": "準確指出共同點；\n列舉父親心繫故鄉的表現，惟欠具體；\n對應番薯的情狀加以說明；闡述一般。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "番薯與父親一樣，都能在惡劣的環境中具有頑強的生命力。因為父親經歷戰亂，都可平安度過，這跟野草爭著方寸的番薯一樣，都擁有頑強的生命力。",
+              "comment": "準確指出共同點；\n簡略指出父親在戰亂中求存；\n對應番薯的情狀加以說明；闡述一般。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "父親和番薯一樣都是平凡而有用。父親只是一個普通農夫，卻種得出粗大壯實的番薯，養活家人。",
+              "comment": "準確指出共同點；\n列舉父親平凡裏有器用的表現；\n闡述一般。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "中下品",
+              "text": "作者父親在南洋參戰，在戰火連天的環境生活，心中思鄉情不斷。番薯在野草的強勢下，仍然堅持著，與野草對抗求生，這與父親一樣，背負思鄉之情，繼續堅持，到最後完了戰事回鄉。",
+              "comment": "大致準確指出共同點；\n簡略指出父親心繫故鄉；\n對應番薯的情狀加以說明；闡述一般。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "共同之處是堅強，父親經歷了很多磨練、困難，他都克服了。番薯遇上風雪也能生存，兩者都十分堅強。",
+              "comment": "大致準確指出共同點；\n簡略指出父親經歷困難；\n番薯的情狀欠準確，闡述粗疏。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "父親與番薯的生命力一樣，他對番薯的熱愛與重視程度，與番薯頑強的生命力一樣，鍥而不捨，因為即使兒子已到城市中居住，他仍從遠處的家鄉，背着番薯去探望兒子，顯出他對番薯的熟識。",
+              "comment": "準確指出共同點；\n所舉父親的行事未能說明共同點；\n闡述粗疏。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "父親少年在防空壕躲警報，亦曾在南洋打了幾年仗，半生與烽火相關，在戰亂中成長，但仍然知足常樂，視番薯為天大幸福，並堅持平安回家的希望與動力，保持純真開朗的赤子之心。可見與番薯一樣，在惡劣的環境中仍具頑強生命力。",
+              "comment": "大致準確指出共同點；\n列舉父親在戰事中的行事；\n說明欠焦點；闡述粗疏。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號 · 定位11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "生命力強，亦有年老時。父親有白髮，而番薯則沒有種植的地方，也同是身經百戰。",
+              "comment": "共同點錯誤；\n沒有說明父親的行事或經歷。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號 · 定位12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "作者家中的紅心番薯長出根鬚，有意回歸大地。父親亦因兒子家中沒有土地而生氣，要兒子種番薯，可見共通特點在於堅持己見，着重傳統。從父親跟兒子的說話中，可顯出父親對自己的價值觀的執著，與那紅心番薯相同。",
+              "comment": "共同點錯誤；\n對父親行事的分析不準確。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號 · 定位13",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "以番薯比喻人即使經歷了很多年，對自己鍾情的事物仍非常熱愛。而父親亦是具有此性格的人，即使頭髮已花白，但看到收成時，仍像個小孩一般天真的感到興奮和幸福。",
+              "comment": "共同點錯誤；\n對父親的行事理解錯誤。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號 · 定位14",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "心還紅着，父親對生活依然有團火，意思是還會努力生活，不管現在生活如何美好。",
+              "comment": "共同點錯誤；\n對父親的行事理解錯誤。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q11-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號 · 定位15",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品",
+              "text": "作者與父親都堅強地生存下去，並對以往日子的緬懷。作者與父親都在戰後適應新的環境及面對新的挑戰，而作者又懷念兒時與父親的相處，因為現在已沒有跟父親一起居住了。",
+              "comment": "沒有指出共同點，沒有提及番薯；\n父親的行事或經歷不具體／不清晰。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q11-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "紅心番薯與父親一樣，其本質不變。對父親來說，紅心番薯象徵了故鄉，因此參戰時，他往往以想像中的番薯來寄託他的鄉思；戰後回鄉則在屋後園地種植番薯，一直至年邁仍堅持，甚至希望下一代能承傳這份故鄉情，表現了他對故鄉的情懷不變，有如紅心番薯，即使經歷時間洗禮，心仍是紅的。",
+          "comment": "準確指出共同點；\n具體舉述父親在不同時期仍然心繫故鄉的表現；\n對應番薯的情狀加以說明；闡述清晰。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "上品",
+          "text": "父親和番薯一樣都是會在劣境中努力生存的人。在父親年輕的時候經歷了戰爭以及參戰，他分別在這兩個困境下靠着自己的意志及番薯存活下來，如與野草爭著方寸的番薯一樣，在逆境中也能生存。",
+          "comment": "準確指出共同點；\n具體舉述父親在不同時期掙扎求存的表現；\n對應番薯的情狀加以說明；闡述清晰。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "番薯與父親的共同點在於無論在什麼環境都保持頑強的生命力。父親在南洋參戰，戰爭是無情而且艱苦的，但父親依然在艱難的日子中努力生存，憑著對故鄉的思念，最終安然回到家鄉。",
+          "comment": "準確指出共同點；\n具體舉述父親在參戰時掙扎求存的表現；\n闡述清晰。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中上品",
+          "text": "兩者也重視自己的根。例如作者在陽台的紅心番薯的根彷彿在努力尋找泥土。就如父親一直以來也沒有忘記自己的故鄉、自己的根，他更因作者住在無土的房子而失落。",
+          "comment": "準確指出共同點；\n列舉父親心繫故鄉的表現，惟欠具體；\n對應番薯的情狀加以說明；闡述一般。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "番薯與父親一樣，都能在惡劣的環境中具有頑強的生命力。因為父親經歷戰亂，都可平安度過，這跟野草爭著方寸的番薯一樣，都擁有頑強的生命力。",
+          "comment": "準確指出共同點；\n簡略指出父親在戰亂中求存；\n對應番薯的情狀加以說明；闡述一般。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "父親和番薯一樣都是平凡而有用。父親只是一個普通農夫，卻種得出粗大壯實的番薯，養活家人。",
+          "comment": "準確指出共同點；\n列舉父親平凡裏有器用的表現；\n闡述一般。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "中下品",
+          "text": "作者父親在南洋參戰，在戰火連天的環境生活，心中思鄉情不斷。番薯在野草的強勢下，仍然堅持著，與野草對抗求生，這與父親一樣，背負思鄉之情，繼續堅持，到最後完了戰事回鄉。",
+          "comment": "大致準確指出共同點；\n簡略指出父親心繫故鄉；\n對應番薯的情狀加以說明；闡述一般。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "共同之處是堅強，父親經歷了很多磨練、困難，他都克服了。番薯遇上風雪也能生存，兩者都十分堅強。",
+          "comment": "大致準確指出共同點；\n簡略指出父親經歷困難；\n番薯的情狀欠準確，闡述粗疏。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "父親與番薯的生命力一樣，他對番薯的熱愛與重視程度，與番薯頑強的生命力一樣，鍥而不捨，因為即使兒子已到城市中居住，他仍從遠處的家鄉，背着番薯去探望兒子，顯出他對番薯的熟識。",
+          "comment": "準確指出共同點；\n所舉父親的行事未能說明共同點；\n闡述粗疏。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "父親少年在防空壕躲警報，亦曾在南洋打了幾年仗，半生與烽火相關，在戰亂中成長，但仍然知足常樂，視番薯為天大幸福，並堅持平安回家的希望與動力，保持純真開朗的赤子之心。可見與番薯一樣，在惡劣的環境中仍具頑強生命力。",
+          "comment": "大致準確指出共同點；\n列舉父親在戰事中的行事；\n說明欠焦點；闡述粗疏。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號 · 定位11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "生命力強，亦有年老時。父親有白髮，而番薯則沒有種植的地方，也同是身經百戰。",
+          "comment": "共同點錯誤；\n沒有說明父親的行事或經歷。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號 · 定位12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "作者家中的紅心番薯長出根鬚，有意回歸大地。父親亦因兒子家中沒有土地而生氣，要兒子種番薯，可見共通特點在於堅持己見，着重傳統。從父親跟兒子的說話中，可顯出父親對自己的價值觀的執著，與那紅心番薯相同。",
+          "comment": "共同點錯誤；\n對父親行事的分析不準確。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號 · 定位13",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "以番薯比喻人即使經歷了很多年，對自己鍾情的事物仍非常熱愛。而父親亦是具有此性格的人，即使頭髮已花白，但看到收成時，仍像個小孩一般天真的感到興奮和幸福。",
+          "comment": "共同點錯誤；\n對父親的行事理解錯誤。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號 · 定位14",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "心還紅着，父親對生活依然有團火，意思是還會努力生活，不管現在生活如何美好。",
+          "comment": "共同點錯誤；\n對父親的行事理解錯誤。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q11-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號 · 定位15",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品",
+          "text": "作者與父親都堅強地生存下去，並對以往日子的緬懷。作者與父親都在戰後適應新的環境及面對新的挑戰，而作者又懷念兒時與父親的相處，因為現在已沒有跟父親一起居住了。",
+          "comment": "沒有指出共同點，沒有提及番薯；\n父親的行事或經歷不具體／不清晰。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q12": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "12. C",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
     }
   },
   "generalPrinciples": [
@@ -5341,14 +7127,23 @@
         6,
         7,
         8,
-        9
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
       ],
       "full.pdf": [
         2,
-        3
+        3,
+        10
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片；第10–20題尚待本輪完整收錄。",
+    "excluded": "獨立考生試卷樣本、原頁圖片；文言第13–20題尚待本輪完整收錄。",
     "batch2": {
       "scannedVisualPages": {
         "mark1.pdf": [
@@ -5393,6 +7188,28 @@
         "mark1.pdf": "7897e9ed7a7e9aed6c27a5fec8714186c6624726cb219bd213285123ea9adfff"
       },
       "excluded": "獨立考生試卷樣本、原頁圖片；第10–20題尚待本輪完整收錄。"
+    },
+    "batch4": {
+      "scannedVisualPages": {
+        "mark2.pdf": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "full.pdf": [
+          10
+        ]
+      },
+      "sourceHashes": {
+        "mark2.pdf": "3ef64cf21274f5e89835315ad009f7bf17e76a3b28b5fd27f8129c633c23d34a",
+        "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片；文言第13–20題尚待本輪完整收錄。"
     }
   }
 }
