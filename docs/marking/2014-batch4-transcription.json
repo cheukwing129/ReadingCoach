@@ -1,0 +1,2005 @@
+{
+  "questions": {
+    "dse2014-q11": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第1組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "一般原則（只適用本組）：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以雙橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "11.「健樂園」結業與曾先生的離去有很大關係，及後作者跟父親說起重遇曾先生一事，從父親的回應可見父親對曾先生的態度是怎樣的？試說明父親態度如此的原因。(6分)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確指出父親的態度：I.淡然／不關心(最高給上品)II.不感訝異(最高給中品)",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "淡然／不關心能準確理解父親回應中隱含的人生觀：I.「勞碌一生，沒人的時候急死，有人的時候忙死……」：人生只不過是一場忙亂，當中興衰得失的意義不大，又何必太計較。II.能根據以上的人生觀闡述父親是因為看透了世事，故對曾先生不存恨意，態度淡然。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "或不感訝異能準確理解父親對曾先生的認識：I.「曾先生這種人，喫盡天地精華，往往沒有好下場，不是帶着病根，就是有一門惡習。」：天道公平，世無完人，不平凡的人往往也有缺點。曾先生嗜賭，因賭而敗，乃世所恆見，故並不訝異。II.能根據父親對曾先生的認識闡述為什麼對曾先生的遭遇並不訝異。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品(5-6分)：能從父親的回應理解父親的人生觀，並據此具體說明父親的態度為何如此淡然；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品(3-4分)：I.能概括父親的人生觀，並據此說明父親的態度為何這樣淡然；闡述較為一般。或II.能從父親的回應概括父親對曾先生的認識，並據此具體說明父親為何不感訝異；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品(1-2分)：I.能約略說明父親的態度為何如此淡然；闡述粗疏。或II.能從父親的回應理解父親對曾先生的認識，並據此概括說明父親為何不感訝異；闡述較為粗疏。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解父親對曾先生的態度：如怨恨、妒忌。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "內文重點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "父親和曾先生於文內的關聯",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親對曾先生態度淡然的因由",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "父親又說：「曾先生這種人，喫盡天地精華，往往沒有好下場，不是帶着病根，就是有一門惡習。」（第10段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親對曾先生這類奇人的認識。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "玩物喪志是病，黃賭毒是惡習，這已預示曾先生因嗜賭而難有好下場。這段描述沒有顯示父親對曾先生不敬。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "這些年來，父親一直知道曾先生因好賭而在躲債，沒得過一天好日子。（第10段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親知道曾先生染有惡習。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "補充說明曾先生染有嗜賭的惡習，就是在健樂園風光的時期亦已見危機，離開健樂園之後，曾先生風光不再，生活潦倒是意料之內。這段描述沒有顯示父親對曾先生不敬。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "父親說：「平凡人有其平凡樂趣，自有其甘醇的真味。」（第10段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的人生態度：甘於平凡",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明父親的人生態度：人生總有高低起伏，縱使是英雄豪傑亦難免挫頓困阨，而其面對生命起伏而來的痛苦更非常人可承受；反之，平凡人的生活平淡，反不必承受人生起伏的折磨，而體會生活平淡的真趣。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "我對父親說起這件事，父親並沒有訝異的表情，只是淡淡地說：「勞碌一生，沒人的時候急死，有人的時候忙死……」（第14段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "父親的人生態度：人生總是勞碌一場，得失又何必計較。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 沒有訝異：對應曾先生的下場。\n• 淡淡地：對應父親的人生態度。\n• 人生總是一場起伏忙亂。父親自己如此，曾先生亦如此，故毋須介懷。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 14
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "examples": [
+            {
+              "id": "mark1-q11-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第15頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5–6分）",
+              "text": "父親的態度平淡。健樂園結業雖與曾先生的離去有很大關係，但是父親明白無論健樂園是否存在，人生總是勞碌一場，得失興衰自有命，又何必太執著；同樣，曾先生的遭遇也是他們這類人的命運，所以父親對於曾先生的下場並不感到訝異，是意料中事。",
+              "comment": "• 準確說明父親的態度為何這樣淡然；並說明不感訝異的原因；\n• 能從父親一生的起伏說明父親的人生觀，並據此論及曾先生的下場；\n• 析述飽滿。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark1-q11-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第15頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "上品（5–6分）",
+              "text": "父親聽到作者重遇曾先生後並不感訝異，可見父親對曾先生的態度平淡。父親認為人生充滿變數，無論生活富足或平淡，也不需太在意，對曾先生的起伏和下場也抱此看法，故態度平淡。",
+              "comment": "• 能從父親的回應理解父親的人生觀，並據此說明父親的態度為何這樣淡然；\n• 析述稍欠飽滿。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark1-q11-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第15頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "上品（5–6分）",
+              "text": "父親的態度平淡，因為曾先生因好賭而要躲債，沒得過一天好日子，是他自己所選擇的後果。平凡人本應有其平凡的樂趣，自有其甘醇的真味及生活的安定快樂，但曾先生勞碌一生，卻得此後果，能吃盡天地精華，但沒有好下場，因其有一門惡習好賭，所以有此下場，父親並不訝異，而是平淡看待。",
+              "comment": "• 能概括指出父親的人生觀及對曾先生的認識；\n• 析述稍欠飽滿。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "sourceRow": 3
+            },
+            {
+              "id": "mark1-q11-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第15頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "中品（3–4分）",
+              "text": "父親的態度平淡。由於父親一直知道曾先生嗜賭，早料到這種惡習會為他帶來不好的下場，曾先生現在生活潦倒是事之當然，不足為怪。",
+              "comment": "• 態度雖說是「平淡」，惟論述內容是說明為何「不感訝異」；\n• 析述尚算飽滿。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 15,
+              "sourceRow": 4
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "examples": [
+            {
+              "id": "mark1-q11-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第16頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中品（3–4分）",
+              "text": "冷淡。在第10段，作者的父親曾表示曾先生吃盡天地精華，往往沒有好下場，不是帶著病根，就是有一門惡習。當作者告訴父親再找不到曾先生時，父親就認為此是意料中事，所以如此冷淡。",
+              "comment": "• 態度雖說是「平淡」，惟論述內容是說明為何「不感訝異」；\n• 抄錄原文而未有解說；析述簡略。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark1-q11-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第16頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中品（3–4分）",
+              "text": "從父親的回應可見父親對曾先生的態度是平淡的，這是因為他對人生非常感慨，明白人勞碌一生，大部分時間都是急促和繁忙。",
+              "comment": "• 能從父親的回應概括父親的人生觀，惟析述簡略；\n• 未緊扣曾先生生平，亦未能指出父親看透得失。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark1-q11-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第16頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1–2分）",
+              "text": "父親並沒有責怪曾先生，因為父親說：「勞碌一生，沒人的時候急死，有人的時候忙死……」可反映他的處世態度是順其自然，塞翁失馬，焉知非福。",
+              "comment": "• 只抄錄父親的說話，未有說明；\n• 未有論及曾先生；闡析十分粗疏。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 3
+            },
+            {
+              "id": "mark1-q11-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第16頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1–2分）",
+              "text": "從父親的回應可見父親對曾先生的態度是平淡的，因為父親熟悉曾先生的為人處事，所以對此並不感到訝異。",
+              "comment": "• 能指出父親對曾先生的態度，惟說明粗疏。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 4
+            },
+            {
+              "id": "mark1-q11-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第16頁第5格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1–2分）",
+              "text": "父親回應的態度是看淡了似的，因為父親並沒有因為曾先生沒有出現於羅中將宴會一事而怪曾先生，因父親明白曾先生這高人必有其惡習，知他一直因好賭而躲債，因此作者重遇曾先生，父親也沒有氣憤，反而替曾先生一生也忙碌而沒有一天好日子過而感到惋惜。",
+              "comment": "• 能從父親的回應理解父親對曾先生的認識，本可給中品，惟後半誤以為父親為曾先生下場而惋惜，扣1分，故列下品。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 5
+            },
+            {
+              "id": "mark1-q11-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第16頁第6格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "父親並沒有很大的驚訝感。／父親的反應是淡然的，漠不關心的。",
+              "comment": "• 雖指出父親對曾先生的態度，惟欠缺說明。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 6,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark1-q11-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第16頁第7格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "父親反應平淡，可見父親沒有討厭，也沒有喜愛、欣賞的態度。",
+              "comment": "• 雖指出父親對曾先生的態度，惟欠缺說明。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 16,
+              "sourceRow": 7,
+              "sourceCommentShared": true
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "examples": [
+            {
+              "id": "mark1-q11-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第17頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "父親對曾先生一事早已釋懷，不再怪責曾先生。",
+              "comment": "• 指出父親對曾先生的態度，「不再怪責」為不扣分冗文。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark1-q11-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號·第17頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "健樂園結業最大的原因是曾先生在羅中將宴會當天消失，而當作者將與曾先生重逢一事告訴父親，父親表現平靜，可從「淡淡地說」一詞可見父親對曾先生沒有抱怨。",
+              "comment": "• 雖能指出父親對曾先生的態度，惟只複述故事，未有闡析。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark1-q11-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號·第17頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親的態度是平淡和同情曾先生。",
+              "comment": "• 指出父親對曾先生的態度，「同情」為影響文意的冗文，扣1分。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 3
+            },
+            {
+              "id": "mark1-q11-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號·第17頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親對曾生先是敬重的，感謝他一直為健樂園當大廚的工作，又教授知識。另一方面，父親了解他避債的心情，故同情他。",
+              "comment": "• 錯誤理解父親對曾先生的態度。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 4
+            },
+            {
+              "id": "mark1-q11-answer-16",
+              "index": "answer-16",
+              "sourceIndex": "未編號·第17頁第5格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "作者的父親對此事沒有訝異的表情，顯得平淡，由此可見父親對曾先生感到無奈。因為曾先生不在的時候，父親為了安排羅中將嫁女一事十分焦急。但當曾先生在健樂園當大廚時，店子裏卻生意興旺，慨嘆自己忘碌一生。",
+              "comment": "• 錯誤理解父親的人生觀和對曾先生的態度。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 5
+            },
+            {
+              "id": "mark1-q11-answer-17",
+              "index": "answer-17",
+              "sourceIndex": "未編號·第17頁第6格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親對曾先生的態度冷漠。健樂園依然在經營的時候，接到羅中將的大生意後，曾先生突然失蹤，於是父親對曾先生感到失望。再加上父親知道了曾先生一直好賭而躲債，因而對曾先生更為失望。由此可見，基於父親對於曾先生的失望之情，父親對曾先生態度冷漠。",
+              "comment": "• 雖點出父親對曾先生的態度，惟解說不符文意。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 6,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark1-q11-answer-18",
+              "index": "answer-18",
+              "sourceIndex": "未編號·第17頁第7格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "父親的回應冷淡，因為當曾先生在健樂園擔任大廚時，許多人慕名而來，令父親忙得不可透支，每天為健樂園疲於奔命。相反，現在曾先生走了，健樂園隨之結業，父親反而樂得清閒，過着舒適的生活，所以父親不再着意曾先生的離去。",
+              "comment": "• 雖點出父親對曾先生的態度，惟解說不符文意。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 17,
+              "sourceRow": 7,
+              "sourceCommentShared": true
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編另列參考表述（只作版本核對，不另計不同原例）：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "父親的態度平淡，因為曾先生因好賭而要躲債，沒得過一天好日子，是他自己所選擇的後果。平凡人即使生活平淡，亦有平凡的樂趣，自有其甘醇的真味；曾先生雖能吃盡天地精華，但因為好賭，而晚年淒涼潦倒。故父親對曾先生的下場並不感訝異，而是平淡看待。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q11-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第15頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5–6分）",
+          "text": "父親的態度平淡。健樂園結業雖與曾先生的離去有很大關係，但是父親明白無論健樂園是否存在，人生總是勞碌一場，得失興衰自有命，又何必太執著；同樣，曾先生的遭遇也是他們這類人的命運，所以父親對於曾先生的下場並不感到訝異，是意料中事。",
+          "comment": "• 準確說明父親的態度為何這樣淡然；並說明不感訝異的原因；\n• 能從父親一生的起伏說明父親的人生觀，並據此論及曾先生的下場；\n• 析述飽滿。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark1-q11-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第15頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "上品（5–6分）",
+          "text": "父親聽到作者重遇曾先生後並不感訝異，可見父親對曾先生的態度平淡。父親認為人生充滿變數，無論生活富足或平淡，也不需太在意，對曾先生的起伏和下場也抱此看法，故態度平淡。",
+          "comment": "• 能從父親的回應理解父親的人生觀，並據此說明父親的態度為何這樣淡然；\n• 析述稍欠飽滿。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark1-q11-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第15頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "上品（5–6分）",
+          "text": "父親的態度平淡，因為曾先生因好賭而要躲債，沒得過一天好日子，是他自己所選擇的後果。平凡人本應有其平凡的樂趣，自有其甘醇的真味及生活的安定快樂，但曾先生勞碌一生，卻得此後果，能吃盡天地精華，但沒有好下場，因其有一門惡習好賭，所以有此下場，父親並不訝異，而是平淡看待。",
+          "comment": "• 能概括指出父親的人生觀及對曾先生的認識；\n• 析述稍欠飽滿。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark1-q11-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第15頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "中品（3–4分）",
+          "text": "父親的態度平淡。由於父親一直知道曾先生嗜賭，早料到這種惡習會為他帶來不好的下場，曾先生現在生活潦倒是事之當然，不足為怪。",
+          "comment": "• 態度雖說是「平淡」，惟論述內容是說明為何「不感訝異」；\n• 析述尚算飽滿。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 15,
+          "sourceRow": 4
+        },
+        {
+          "id": "mark1-q11-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第16頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中品（3–4分）",
+          "text": "冷淡。在第10段，作者的父親曾表示曾先生吃盡天地精華，往往沒有好下場，不是帶著病根，就是有一門惡習。當作者告訴父親再找不到曾先生時，父親就認為此是意料中事，所以如此冷淡。",
+          "comment": "• 態度雖說是「平淡」，惟論述內容是說明為何「不感訝異」；\n• 抄錄原文而未有解說；析述簡略。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark1-q11-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第16頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中品（3–4分）",
+          "text": "從父親的回應可見父親對曾先生的態度是平淡的，這是因為他對人生非常感慨，明白人勞碌一生，大部分時間都是急促和繁忙。",
+          "comment": "• 能從父親的回應概括父親的人生觀，惟析述簡略；\n• 未緊扣曾先生生平，亦未能指出父親看透得失。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark1-q11-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第16頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1–2分）",
+          "text": "父親並沒有責怪曾先生，因為父親說：「勞碌一生，沒人的時候急死，有人的時候忙死……」可反映他的處世態度是順其自然，塞翁失馬，焉知非福。",
+          "comment": "• 只抄錄父親的說話，未有說明；\n• 未有論及曾先生；闡析十分粗疏。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark1-q11-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第16頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1–2分）",
+          "text": "從父親的回應可見父親對曾先生的態度是平淡的，因為父親熟悉曾先生的為人處事，所以對此並不感到訝異。",
+          "comment": "• 能指出父親對曾先生的態度，惟說明粗疏。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 4
+        },
+        {
+          "id": "mark1-q11-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第16頁第5格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1–2分）",
+          "text": "父親回應的態度是看淡了似的，因為父親並沒有因為曾先生沒有出現於羅中將宴會一事而怪曾先生，因父親明白曾先生這高人必有其惡習，知他一直因好賭而躲債，因此作者重遇曾先生，父親也沒有氣憤，反而替曾先生一生也忙碌而沒有一天好日子過而感到惋惜。",
+          "comment": "• 能從父親的回應理解父親對曾先生的認識，本可給中品，惟後半誤以為父親為曾先生下場而惋惜，扣1分，故列下品。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 5
+        },
+        {
+          "id": "mark1-q11-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第16頁第6格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "父親並沒有很大的驚訝感。／父親的反應是淡然的，漠不關心的。",
+          "comment": "• 雖指出父親對曾先生的態度，惟欠缺說明。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 6,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q11-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第16頁第7格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "父親反應平淡，可見父親沒有討厭，也沒有喜愛、欣賞的態度。",
+          "comment": "• 雖指出父親對曾先生的態度，惟欠缺說明。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 16,
+          "sourceRow": 7,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q11-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第17頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "父親對曾先生一事早已釋懷，不再怪責曾先生。",
+          "comment": "• 指出父親對曾先生的態度，「不再怪責」為不扣分冗文。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark1-q11-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號·第17頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "健樂園結業最大的原因是曾先生在羅中將宴會當天消失，而當作者將與曾先生重逢一事告訴父親，父親表現平靜，可從「淡淡地說」一詞可見父親對曾先生沒有抱怨。",
+          "comment": "• 雖能指出父親對曾先生的態度，惟只複述故事，未有闡析。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark1-q11-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號·第17頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親的態度是平淡和同情曾先生。",
+          "comment": "• 指出父親對曾先生的態度，「同情」為影響文意的冗文，扣1分。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark1-q11-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號·第17頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親對曾生先是敬重的，感謝他一直為健樂園當大廚的工作，又教授知識。另一方面，父親了解他避債的心情，故同情他。",
+          "comment": "• 錯誤理解父親對曾先生的態度。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 4
+        },
+        {
+          "id": "mark1-q11-answer-16",
+          "index": "answer-16",
+          "sourceIndex": "未編號·第17頁第5格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "作者的父親對此事沒有訝異的表情，顯得平淡，由此可見父親對曾先生感到無奈。因為曾先生不在的時候，父親為了安排羅中將嫁女一事十分焦急。但當曾先生在健樂園當大廚時，店子裏卻生意興旺，慨嘆自己忘碌一生。",
+          "comment": "• 錯誤理解父親的人生觀和對曾先生的態度。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 5
+        },
+        {
+          "id": "mark1-q11-answer-17",
+          "index": "answer-17",
+          "sourceIndex": "未編號·第17頁第6格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親對曾先生的態度冷漠。健樂園依然在經營的時候，接到羅中將的大生意後，曾先生突然失蹤，於是父親對曾先生感到失望。再加上父親知道了曾先生一直好賭而躲債，因而對曾先生更為失望。由此可見，基於父親對於曾先生的失望之情，父親對曾先生態度冷漠。",
+          "comment": "• 雖點出父親對曾先生的態度，惟解說不符文意。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 6,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q11-answer-18",
+          "index": "answer-18",
+          "sourceIndex": "未編號·第17頁第7格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "父親的回應冷淡，因為當曾先生在健樂園擔任大廚時，許多人慕名而來，令父親忙得不可透支，每天為健樂園疲於奔命。相反，現在曾先生走了，健樂園隨之結業，父親反而樂得清閒，過着舒適的生活，所以父親不再着意曾先生的離去。",
+          "comment": "• 雖點出父親對曾先生的態度，惟解說不符文意。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 17,
+          "sourceRow": 7,
+          "sourceCommentShared": true
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "共18格原例；原稿未編號，頁碼及格號只供定位。斜線並列的兩種態度保留在同一格，不補造不同學生。",
+        "第16頁首例原文寫「冷淡」，原評語卻寫「態度雖說是平淡」；兩者原樣保留，沒有擅自改字。",
+        "原稿部分評語跨列共用，已完整配回相關原例並記錄共用來源。原例的「曾生先」「忘碌」「不可透支」等原字保留。",
+        "上品要求看透得失的人生觀與淡然原因；單說不感訝異，即使例證完整仍最高中品。"
+      ]
+    },
+    "dse2014-q12": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第2組修訂版；正式彙編及增補核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "一般原則（只適用本組）：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以雙橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "12.「第九味」指的是什麼？試綜合全文加以析述。(6分)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確指出「第九味」實指對人生的體味：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "淡然(無味)／無味之味／味外之味／真醇的甘味／……(最高可給上品)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "世事滄桑／滄桑味(最高可給中品)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "其他",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "能綜合全文內容，列舉文本依據分析，並扣緊主旨作答：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "人事聚散無常，富貴名位轉眼成空，嚐盡世間滋味，自能體悟平淡的真味。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "「第九味」所指：",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "甘醇的真味／淡然無味／無味之味／味外之味\n（人生哲理的體悟：平凡人有平凡的真趣）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 父親因曾先生的起伏際遇而感慨平凡人有其平凡樂趣，自有其甘醇的真味，可見第九味是指嚐盡世間酸甜苦辣後的滋味，即淡泊尋常的體味。（第10段）\n2. 曾先生和作者談吃，認為真正能入味的人，並不在乎吃的味道，像大和尚能從一杯尋常的水中喝出許多道理來，可見第九味是指不加調味的淡然無味，是從平淡中領悟人生的真趣。（第12段）\n3. 曾先生能從眾味領悟人生哲理。曾先生認為辣甜鹹苦屬正主味，酸澀腥沖屬四賓味，好的筵席應正奇相生而始，正奇相剋而終，隱含第九味就是八味以外的味道，是沖淡調和，返樸歸真的人生境界。（第12段）\n4. 作者從曾先生的起伏際遇而明白一啄一飲的尋常生活也自有學問，也令人感到寬慰，領略平淡的可貴，可見第九味就是淡中真味。（第14段）",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "「第九味」所指：",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "文本依據",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "人生的況味／體會／感慨／滄桑味\n（理解側重於人生無常的感慨）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 曾先生出身非凡，貴為大廚，獨當一面，地位尊崇，卻因嗜賭避債，淪落鄉僻，隱姓埋名，生活潦倒，落寞滄桑。作者由此體悟到繁華富貴的虛幻，權勢名位的無常。（綜合曾先生的經歷）\n2. 作者兒時向曾先生問及第九味，曾先生說：「小子你才幾歲就想嘗遍天下！」可見第九味是指經人生歷練後，對人事滄桑的深切體會。（第3段）\n3. 作者與曾先生重逢暢飲，藉《樂遊園歌》表達從繁華盛宴預見人事離散的悲涼。（第13段）\n4. 作者對父親說起重遇曾先生一事，藉父親的回應流露人生營營役役，終成空虛的無奈。（第14段）\n5. 曾先生因避債而突然失蹤，多年後與作者重逢暢飲，後來作者又探訪不遇，失去聯絡，可見人事聚散無常。（綜合曾先生的經歷）",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品(5-6分)：綜合文章重點，列舉兩項文本依據，扣緊「平淡真趣」析述第九味所指，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品(3-4分)：I.只列舉一項文本依據，從「平淡真趣」析述第九味所指，解說合理，闡述一般。或II.只列舉一項文本依據，從「世事滄桑」析述第九味所指，解說合理，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品(1-2分)：I.無論是從「平淡真趣」、「世事滄桑」或其他的體會析述第九味所指，卻未能依舉文本析述，解說概括，闡述粗疏。II.對第九味的解說囿於味覺感官的描述，不涉人生的體味。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解第九味，與文本內容矛盾。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "「綜合全文」只要求考生列舉兩項事例，不必詳述，故判斷是否合乎要求，宜從寬；如考生只綜述曾先生一生的起伏，亦合乎綜合全文的要求。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "examples": [
+            {
+              "id": "mark2-q12-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第14頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5–6分）",
+              "text": "第九味是指對人生的況味。曾先生貴為大廚，地位尊崇，後來卻淪落為小店廚子，潦倒操勞。父親因曾先生的際遇而感慨平凡人有其平凡樂趣，自有其甘醇的真味，令人領悟到甘於淡泊尋常也是一種福氣。",
+              "comment": "• 雖然指第九味是人生況味，但分析之中能指出平淡是福；\n• 能綜合曾先生的際遇和父親的說話析述。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark2-q12-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第14頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5–6分）",
+              "text": "第九味是指歷盡人生滄桑後所領悟的道理。曾先生出身非凡，貴為大廚，獨當一面，地位尊崇；卻因嗜賭避債，淪落鄉僻，隱姓埋名，生活潦倒，落寞滄桑，可謂歷盡人生起伏高低，令人領悟到無風無浪，平平淡淡過活未嘗不是福份。",
+              "comment": "• 指出第九味是歷盡滄桑後領悟平淡是福之理；\n• 能綜合曾先生的際遇析述。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark2-q12-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第14頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品（5–6分）",
+              "text": "第九味是指淡然無味。曾先生和作者談吃，從味道引申出人生哲理，他認為真正能入味的人，並不在乎吃的味道，像大和尚能從一杯尋常的水中喝出許多道理來；而作者在與曾先生再次分別後，體諒到一啄一飲的尋常生活自有道理，也令人寬慰，可見第九味是指無味的淡然真味。",
+              "comment": "• 準確指出第九味是指淡然無味；\n• 舉述了兩項文本依據：大和尚喝水的比喻和作者自身的感悟。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "sourceRow": 3
+            },
+            {
+              "id": "mark2-q12-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第14頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "上品（5–6分）",
+              "text": "第九味是指甘醇的真味。父親因曾先生的起伏際遇而感慨平凡人有其平凡的樂趣，自有其甘醇的真味，可見第九味是指歷盡人世滄桑後的體會，一種淡泊自然，返樸歸真的甘醇之味。",
+              "comment": "• 準確指出第九味是指甘醇的真味；\n• 舉述了兩項文本依據：曾先生的際遇和父親的說話，但前者的說明過於粗略。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 14,
+              "sourceRow": 4
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "examples": [
+            {
+              "id": "mark2-q12-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第15頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "中品（3–4分）",
+              "text": "第九味指的是人生。作者兒時向曾先生問及第九味，曾先生說：「小子你才幾歲就想嘗遍天下！」可知第九味需要一定的人生歷練才能嘗到。曾先生後來開了九味牛肉麵這小店，窮困潦倒，不免有人生無常的感慨。因此，第九味就是指百味紛陳、一言難盡的人生。",
+              "comment": "• 指出第九味是指人生無常的體會；\n• 舉述了兩項文本依據：曾先生對第九味的回應和人生際遇；\n• 只說明人事滄桑，未及平淡真趣。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark2-q12-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第15頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "中品（3–4分）",
+              "text": "曾先生和作者談吃，認為真正能入味的人，並不在乎吃的味道，像大和尚能從一杯水中喝出許多道理來，可見第九味是指不加調味的淡然真味，是從平淡中領悟的真趣。",
+              "comment": "• 指出第九味是淡然真味；\n• 只舉述一項文本依據：大和尚喝水的比喻。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark2-q12-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第15頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中品（3–4分）",
+              "text": "第九味指歷盡人世滄桑的感慨。人生有甜酸苦辣的不同經歷，正如八味有正有奇，由不同味道組成的第九味，即是指百感交雜的人生。",
+              "comment": "• 指出第九味是指體會人世滄桑；\n• 只簡略舉述一項文本依據：八味的正奇主賓；\n• 闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 15,
+              "sourceRow": 3
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "examples": [
+            {
+              "id": "mark2-q12-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第16頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1–2分）",
+              "text": "第九味是對充滿酸甜苦辣的人生的感受，辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終。",
+              "comment": "• 只指出第九味是對人生的體會：人生有不同經歷；\n• 解說概括，未明確說明有什麼體會。文本依據為一段抄錄文字，卻未有闡述。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark2-q12-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第16頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品（1–2分）",
+              "text": "第九味指人生。人生順逆難以預計，一個人總有高低起伏，要經過歷練才能明白人生的道理。",
+              "comment": "• 指第九味是對人生哲理的反思：人生無常；欠文本依據。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark2-q12-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第16頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "第九味是甘醇的真味。／第九味是對人生的況味。",
+              "comment": "• 只指出第九味是甘醇真味／人生的況味；未有依據文本闡述。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "sourceRow": 3
+            },
+            {
+              "id": "mark2-q12-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第16頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "第九味是指人人都有不同的人生體會，有人快樂有人愁，有人積極有人悲觀，每個人因個人的不同經歷而有不同的第九味。",
+              "comment": "• 指出第九味是對人生的體會；\n• 「人人會有不同的第九味」一說未有文本依據，雖為冗文，不扣分。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "sourceRow": 4
+            },
+            {
+              "id": "mark2-q12-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第16頁第5格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品（1–2分）",
+              "text": "第九味是指八味交雜，不同味道相生相剋，相輔相成，搭配出來的新口味。",
+              "comment": "• 只指出第九味與八味的關係，卻未有觸及人生。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 16,
+              "sourceRow": 5
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "examples": [
+            {
+              "id": "mark2-q12-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號·第17頁第1格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味是指對人生的體會。曾先生突然離開健樂園，拋下名利富貴，因為他知道人生有一些價值比金錢地位更重要，更值得追求。",
+              "comment": "• 雖指出第九味是對人生的體會，但說明不符文本。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 1
+            },
+            {
+              "id": "mark2-q12-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號·第17頁第2格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味指自己的味道。文中指辣甜鹹苦屬正主味，酸澀腥沖屬四賓味，好的筵席應正奇相生而始，正奇相剋而終，第九味就是個人的感覺味道。",
+              "comment": "• 錯誤理解第九味。僅抄錄一段文字，卻未作闡述，也未有指出與「自己的味道」何關；\n• 未有觸及人生。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 2
+            },
+            {
+              "id": "mark2-q12-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號·第17頁第3格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味是指做人的道理。曾先生指辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終，可見做人要有主次之分，主賓正奇要互補，人不可能獨存於世，一定要與其他人互相補足。",
+              "comment": "• 錯誤理解第九味。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 3,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark2-q12-answer-16",
+              "index": "answer-16",
+              "sourceIndex": "未編號·第17頁第4格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味指人生哲理，文中指辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終，正如做人要採取中庸之道，均衡發展，不可偏側。",
+              "comment": "• 錯誤理解第九味。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 4,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark2-q12-answer-17",
+              "index": "answer-17",
+              "sourceIndex": "未編號·第17頁第5格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味指每位廚師獨有的個人風味，每個廚師都有自己的個性，有不同的做菜風格，可以烹調出不同的味道。",
+              "comment": "• 錯誤理解第九味。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 5,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark2-q12-answer-18",
+              "index": "answer-18",
+              "sourceIndex": "未編號·第17頁第6格",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "不入品（0分）",
+              "text": "第九味指人情味。曾先生曾與作者有一段交情，即使退隱避世也冒險相認，和作者把酒言歡，回憶往事，是故人相交的人情味。",
+              "comment": "• 錯誤理解第九味。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 17,
+              "sourceRow": 6,
+              "sourceCommentShared": true
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "第二組參考答案增補：第12題",
+          "bold": false,
+          "sourceFile": "mark2supp.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "評品不宜只看關鍵詞。",
+          "bold": false,
+          "sourceFile": "mark2supp.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生說第九味是「淡然無味」，有關的論述如和淡然無味無關，有可能給下品；",
+          "bold": false,
+          "sourceFile": "mark2supp.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生答第九味是「人生的體味」，如內容論述的是「淡然無味」或「人世滄桑」，可給上品或中品。",
+          "bold": false,
+          "sourceFile": "mark2supp.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編的所指標題另表述為：「人生哲理的體悟：平常是道。」",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須列舉兩項事例作說明；如考生綜述曾先生一生的起伏，亦合乎「綜合全文」的要求。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q12-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第14頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5–6分）",
+          "text": "第九味是指對人生的況味。曾先生貴為大廚，地位尊崇，後來卻淪落為小店廚子，潦倒操勞。父親因曾先生的際遇而感慨平凡人有其平凡樂趣，自有其甘醇的真味，令人領悟到甘於淡泊尋常也是一種福氣。",
+          "comment": "• 雖然指第九味是人生況味，但分析之中能指出平淡是福；\n• 能綜合曾先生的際遇和父親的說話析述。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark2-q12-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第14頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5–6分）",
+          "text": "第九味是指歷盡人生滄桑後所領悟的道理。曾先生出身非凡，貴為大廚，獨當一面，地位尊崇；卻因嗜賭避債，淪落鄉僻，隱姓埋名，生活潦倒，落寞滄桑，可謂歷盡人生起伏高低，令人領悟到無風無浪，平平淡淡過活未嘗不是福份。",
+          "comment": "• 指出第九味是歷盡滄桑後領悟平淡是福之理；\n• 能綜合曾先生的際遇析述。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark2-q12-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第14頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品（5–6分）",
+          "text": "第九味是指淡然無味。曾先生和作者談吃，從味道引申出人生哲理，他認為真正能入味的人，並不在乎吃的味道，像大和尚能從一杯尋常的水中喝出許多道理來；而作者在與曾先生再次分別後，體諒到一啄一飲的尋常生活自有道理，也令人寬慰，可見第九味是指無味的淡然真味。",
+          "comment": "• 準確指出第九味是指淡然無味；\n• 舉述了兩項文本依據：大和尚喝水的比喻和作者自身的感悟。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark2-q12-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第14頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "上品（5–6分）",
+          "text": "第九味是指甘醇的真味。父親因曾先生的起伏際遇而感慨平凡人有其平凡的樂趣，自有其甘醇的真味，可見第九味是指歷盡人世滄桑後的體會，一種淡泊自然，返樸歸真的甘醇之味。",
+          "comment": "• 準確指出第九味是指甘醇的真味；\n• 舉述了兩項文本依據：曾先生的際遇和父親的說話，但前者的說明過於粗略。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 14,
+          "sourceRow": 4
+        },
+        {
+          "id": "mark2-q12-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第15頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "中品（3–4分）",
+          "text": "第九味指的是人生。作者兒時向曾先生問及第九味，曾先生說：「小子你才幾歲就想嘗遍天下！」可知第九味需要一定的人生歷練才能嘗到。曾先生後來開了九味牛肉麵這小店，窮困潦倒，不免有人生無常的感慨。因此，第九味就是指百味紛陳、一言難盡的人生。",
+          "comment": "• 指出第九味是指人生無常的體會；\n• 舉述了兩項文本依據：曾先生對第九味的回應和人生際遇；\n• 只說明人事滄桑，未及平淡真趣。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark2-q12-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第15頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "中品（3–4分）",
+          "text": "曾先生和作者談吃，認為真正能入味的人，並不在乎吃的味道，像大和尚能從一杯水中喝出許多道理來，可見第九味是指不加調味的淡然真味，是從平淡中領悟的真趣。",
+          "comment": "• 指出第九味是淡然真味；\n• 只舉述一項文本依據：大和尚喝水的比喻。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark2-q12-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第15頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中品（3–4分）",
+          "text": "第九味指歷盡人世滄桑的感慨。人生有甜酸苦辣的不同經歷，正如八味有正有奇，由不同味道組成的第九味，即是指百感交雜的人生。",
+          "comment": "• 指出第九味是指體會人世滄桑；\n• 只簡略舉述一項文本依據：八味的正奇主賓；\n• 闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 15,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark2-q12-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第16頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1–2分）",
+          "text": "第九味是對充滿酸甜苦辣的人生的感受，辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終。",
+          "comment": "• 只指出第九味是對人生的體會：人生有不同經歷；\n• 解說概括，未明確說明有什麼體會。文本依據為一段抄錄文字，卻未有闡述。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark2-q12-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第16頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品（1–2分）",
+          "text": "第九味指人生。人生順逆難以預計，一個人總有高低起伏，要經過歷練才能明白人生的道理。",
+          "comment": "• 指第九味是對人生哲理的反思：人生無常；欠文本依據。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark2-q12-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第16頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "第九味是甘醇的真味。／第九味是對人生的況味。",
+          "comment": "• 只指出第九味是甘醇真味／人生的況味；未有依據文本闡述。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "sourceRow": 3
+        },
+        {
+          "id": "mark2-q12-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第16頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "第九味是指人人都有不同的人生體會，有人快樂有人愁，有人積極有人悲觀，每個人因個人的不同經歷而有不同的第九味。",
+          "comment": "• 指出第九味是對人生的體會；\n• 「人人會有不同的第九味」一說未有文本依據，雖為冗文，不扣分。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "sourceRow": 4
+        },
+        {
+          "id": "mark2-q12-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第16頁第5格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品（1–2分）",
+          "text": "第九味是指八味交雜，不同味道相生相剋，相輔相成，搭配出來的新口味。",
+          "comment": "• 只指出第九味與八味的關係，卻未有觸及人生。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 16,
+          "sourceRow": 5
+        },
+        {
+          "id": "mark2-q12-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號·第17頁第1格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味是指對人生的體會。曾先生突然離開健樂園，拋下名利富貴，因為他知道人生有一些價值比金錢地位更重要，更值得追求。",
+          "comment": "• 雖指出第九味是對人生的體會，但說明不符文本。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 1
+        },
+        {
+          "id": "mark2-q12-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號·第17頁第2格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味指自己的味道。文中指辣甜鹹苦屬正主味，酸澀腥沖屬四賓味，好的筵席應正奇相生而始，正奇相剋而終，第九味就是個人的感覺味道。",
+          "comment": "• 錯誤理解第九味。僅抄錄一段文字，卻未作闡述，也未有指出與「自己的味道」何關；\n• 未有觸及人生。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 2
+        },
+        {
+          "id": "mark2-q12-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號·第17頁第3格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味是指做人的道理。曾先生指辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終，可見做人要有主次之分，主賓正奇要互補，人不可能獨存於世，一定要與其他人互相補足。",
+          "comment": "• 錯誤理解第九味。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 3,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark2-q12-answer-16",
+          "index": "answer-16",
+          "sourceIndex": "未編號·第17頁第4格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味指人生哲理，文中指辣甜鹹苦屬正的四主味，酸澀腥沖屬偏的四賓味，好的筵席應正奇相生而始，正奇相剋而終，正如做人要採取中庸之道，均衡發展，不可偏側。",
+          "comment": "• 錯誤理解第九味。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 4,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark2-q12-answer-17",
+          "index": "answer-17",
+          "sourceIndex": "未編號·第17頁第5格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味指每位廚師獨有的個人風味，每個廚師都有自己的個性，有不同的做菜風格，可以烹調出不同的味道。",
+          "comment": "• 錯誤理解第九味。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 5,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark2-q12-answer-18",
+          "index": "answer-18",
+          "sourceIndex": "未編號·第17頁第6格",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "不入品（0分）",
+          "text": "第九味指人情味。曾先生曾與作者有一段交情，即使退隱避世也冒險相認，和作者把酒言歡，回憶往事，是故人相交的人情味。",
+          "comment": "• 錯誤理解第九味。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 17,
+          "sourceRow": 6,
+          "sourceCommentShared": true
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "共18格原例，保留0–6分及原評語。斜線並列的兩種簡答保持同一格，不補造新的學生示例。",
+        "增補明定「人生的體味」也可上品；寫「淡然無味」而論述無關，也可能下品。不是只憑第一句決定分數。",
+        "綜述曾先生一生起伏亦合乎綜合全文；不要求必須引兩段不同段號。只論滄桑而未及平淡，即使兩項依據仍最高中品。",
+        "原稿第17頁最後四格共用「錯誤理解第九味」評語，已完整配回並記錄來源；原字如「體諒到」均保留。",
+        "第10題B／D等選項的判斷只針對該題引文；主次互補、均衡中庸不能直接移作本題所問第九味的結論。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2014-q11": {
+      "focus": "以實際論述判斷淡然或不感訝異，不靠「平淡」關鍵詞入品；把態度、人生觀與曾先生遭遇連成原因。",
+      "answer": "父親態度淡然。他明白人生總是勞碌忙亂，得失興衰不必過分計較，因此看透世事，對曾先生不存恨意。須據回應並連到兩人的際遇具體解說，才可上品。若只解釋早知嗜賭、下場意料中事，屬不感訝異路線，最高中品。",
+      "examples": {
+        "answer-1": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "能由父親及曾先生的起伏理解人生總是忙亂、得失不必太執着，並具體連回淡然態度及不感訝異，析述飽滿，原列6分。",
+          "improve": "把回應、人生觀、曾先生遭遇及淡然態度串成因果，不只列態度詞。"
+        },
+        "answer-2": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "理解人生變數與得失不必太在意，亦連到曾先生的起伏，達上品；具體析述稍欠飽滿，原列5分。",
+          "improve": "補充父親回應如何顯示看透得失，以及為何因此不介懷曾先生。"
+        },
+        "answer-3": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "兼及父親甘於平凡的人生觀與對曾先生嗜賭的認識，並非只說意料中事；原評析述稍欠飽滿，列5分。",
+          "improve": "把對曾先生的認識再連回不計得失的人生觀，避免只重複嗜賭下場。"
+        },
+        "answer-4": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "雖用「平淡」一詞，實際只說早知嗜賭、潦倒屬意料中事，屬不感訝異路線，最高中品；析述尚飽滿，原列4分。",
+          "improve": "不能靠換態度關鍵詞升品，須補人生得失不必計較與淡然的聯繫。"
+        },
+        "answer-5": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "原評語寫「態度雖說是平淡」，但原例實寫「冷淡」，兩者照錄；內容主要是不感訝異，且偏抄原文，析述簡略，原列3分。",
+          "improve": "保留原例與評語的文字差異；答題應解釋嗜賭如何使下場成為意料中事。"
+        },
+        "answer-6": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "能略述父親感慨人生勞碌，惟未緊扣曾先生生平，也未說出看透得失之意，原列3分。",
+          "improve": "把勞碌忙亂進一步解作得失意義有限，再說為何淡然看待曾先生。"
+        },
+        "answer-7": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "引用父親說話卻欠解說，也未論曾先生，順其自然等斷語沒有把因果講清，原評十分粗疏，列2分。",
+          "improve": "引文後補上解釋，說明看透得失如何影響父親對曾先生的態度。"
+        },
+        "answer-8": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "指出平淡及熟悉曾先生為人，能略述不感訝異，但沒有具體說熟悉甚麼或如何預見下場，原列2分。",
+          "improve": "具體指出父親知道嗜賭與躲債，再解釋下場為何不足為怪。"
+        },
+        "answer-9": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "前段能解釋父親對曾先生的認識，本可中品；後段誤加父親惋惜其下場，依原評扣1分而落下品，原列2分。",
+          "improve": "不能把淡然自行轉成惋惜或同情；保留有據的認識並刪去錯誤情緒。"
+        },
+        "answer-10": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "原欄並列兩種態度表述，兩者均只有態度而欠原因說明，所以原列1分；這是一格原例中的替代表述，不當成兩份答卷。",
+          "improve": "任選一個準確態度後，仍須根據回應解釋原因。"
+        },
+        "answer-11": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "只再說明沒有喜惡，仍是重述態度，未解釋人生觀或對曾先生的認識，依跨列共用原評語列1分。",
+          "improve": "回答「為何」而不只擴寫態度的同義說法。"
+        },
+        "answer-12": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "指出已釋懷的態度，沒有具體原因，原列1分；「不再怪責」被原稿列作不扣分冗文，不可據此反推父親曾怨恨。",
+          "improve": "以文本解釋淡然的原因，避免自行補寫由怨恨轉向原諒的故事。"
+        },
+        "answer-13": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "雖點出平靜及沒有抱怨，主要仍複述結業與重逢故事，未析述父親的看法如何形成態度，原列1分。",
+          "improve": "把故事資料轉成原因分析，而非只列事件及態度字眼。"
+        },
+        "answer-14": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "「平淡」本有可取，但夾入沒有根據的「同情」而影響文意，依原評扣1分，結果0分；不能當成兩個都接受的態度。",
+          "improve": "刪去同情，再具體解釋淡然，不以並列更多情緒求分。"
+        },
+        "answer-15": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "把父親解作敬重並同情，與所問回應中的態度不符，原評錯誤理解，列0分；稱讚人物不能替代文本判斷。",
+          "improve": "回到淡淡地說與沒有訝異，區分作者對曾先生的感情和父親態度。"
+        },
+        "answer-16": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "把人生忙亂之意扭成父親安排宴會的焦急和無奈，錯解人生觀及態度，原列0分。",
+          "improve": "把「沒人／有人」放在人生得失層面理解，勿只套成一次宴會人手問題。"
+        },
+        "answer-17": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "雖用了冷漠一詞，原因全建於失望及責怪，與父親看透得失的回應不符，原列0分。",
+          "improve": "態度詞不能挽救錯誤原因；須以回應中的人生觀作解釋。"
+        },
+        "answer-18": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "把淡然解成結業後樂得清閒、生活舒適，這些原因沒有文本根據；依共用原評語判解說不符文意，原列0分。",
+          "improve": "不要把忙死字面反推成追求清閒，應解釋人生忙亂與得失不必計較。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "共18格原例；原稿未編號，頁碼及格號只供定位。斜線並列的兩種態度保留在同一格，不補造不同學生。",
+        "第16頁首例原文寫「冷淡」，原評語卻寫「態度雖說是平淡」；兩者原樣保留，沒有擅自改字。",
+        "原稿部分評語跨列共用，已完整配回相關原例並記錄共用來源。原例的「曾生先」「忘碌」「不可透支」等原字保留。",
+        "上品要求看透得失的人生觀與淡然原因；單說不感訝異，即使例證完整仍最高中品。"
+      ]
+    },
+    "dse2014-q12": {
+      "focus": "按實際論述、文本依據及人生體悟入品，不能只數關鍵詞；兩項依據也須指向準確主旨。",
+      "answer": "第九味實指人生的體味：嚐盡起伏與聚散後，領悟平淡尋常自有甘醇真味。可結合曾先生由尊崇到潦倒、父親平凡真味的說話、和尚飲水或作者一啄一飲的感悟具體分析。只停於世事滄桑，最高中品；綜合兩項依據並扣緊平淡真趣，才可上品。",
+      "examples": {
+        "answer-1": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "開首雖只說人生況味，內容已由曾先生際遇及父親平凡真味的說話，綜合推到平淡是福，理解與依據充分，原列6分。",
+          "improve": "不必強求固定關鍵詞，但要用論述清楚顯示平淡真趣。"
+        },
+        "answer-2": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "由出身非凡、地位尊崇到潦倒滄桑，綜述一生起伏並悟出平平淡淡是福，符合綜合全文，原列6分。",
+          "improve": "綜述一生起伏已可符合綜合要求，不必硬湊不同段號；關鍵是推到平淡之福。"
+        },
+        "answer-3": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "以和尚飲水及作者一啄一飲兩項依據，具體說明從尋常領悟真味，扣緊淡然無味，原列6分。",
+          "improve": "每項依據後都說明如何見平淡真趣，避免只有兩段引文。"
+        },
+        "answer-4": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "所指準確，亦兼及曾先生際遇與父親說話兩項依據，但前者只是概括提起，分析稍粗，原列5分。",
+          "improve": "略補曾先生由風光到潦倒的轉折，再說明平淡何以可貴。"
+        },
+        "answer-5": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "兩項依據支持需要歷練及人生無常，但只到人事滄桑，未悟平淡真趣，所以仍屬中品4分；不因有兩例便自動上品。",
+          "improve": "由富貴無常再推進到甘於平淡、珍惜尋常生活的領悟。"
+        },
+        "answer-6": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "淡然真味的理解及和尚喝水分析準確，但只舉一項依據，按原則最高中品，原列4分。",
+          "improve": "再加父親平凡真味、作者一啄一飲或人物起伏等恰當依據。"
+        },
+        "answer-7": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "能說人生滄桑及百感交雜，但八味正奇主賓的依據只略述，說理一般，原列3分。",
+          "improve": "把八味和人生體會的聯繫解清，並進一步領悟平淡真趣。"
+        },
+        "answer-8": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "只把第九味概括成人生有不同經歷，再抄四主四賓味，沒有說出具體人生體會或解釋依據，原列2分。",
+          "improve": "引文後要說明悟到甚麼，不能用抄錄代替分析。"
+        },
+        "answer-9": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "人生無常、需要歷練的方向相關，但沒有任何文本依據，停在一般人生議論，原列2分。",
+          "improve": "用曾先生具體起伏或相關說話支持體會，再解釋兩者關係。"
+        },
+        "answer-10": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "原格列甘醇真味或人生況味兩種所指，均只有命名而沒有據文闡述，原列1分；不是關鍵詞一對就可高分。",
+          "improve": "選定所指後，至少用一項文本依據作相應解說。"
+        },
+        "answer-11": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "只有人生體會的概括；人人有不同第九味沒有文本根據，原評列不扣分冗文，仍只有1分，不能自行扣成0分。",
+          "improve": "刪去無據推論，改為本文可證的人生體悟及具體依據。"
+        },
+        "answer-12": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "只說八味混合的新口味，未觸及人生體味；原例仍列下品1分，須保留原判，不能把味覺層面一律改判0分。",
+          "improve": "由味覺再引申到本文的人生經歷與平淡真趣。"
+        },
+        "answer-13": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "雖寫人生體會，卻把因賭避債的離去誤說成主動拋下富貴追求更高價值，與文本矛盾，原列0分。",
+          "improve": "先核實離開健樂園的原因，不可用理想化動機補寫人物行為。"
+        },
+        "answer-14": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "把第九味解成自己的感覺味道，抄八味也沒有解釋其聯繫，更未觸及人生，原列0分。",
+          "improve": "不要把自己的味道當成本文結論，須扣緊原文人生體會。"
+        },
+        "answer-15": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "主次互補雖與八味字面有關，卻不是第九味所問的平淡或滄桑體悟，原列錯誤理解0分。第10題選D的段落道理不能直接移作本題答案。",
+          "improve": "分清單一引文的道理與綜合全文所問的第九味，不跨題機械套用。"
+        },
+        "answer-16": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "把正奇相生相剋解成中庸均衡，是自行套入的一般做人道理，未依本文解釋第九味，依共用評語列0分。",
+          "improve": "緊扣本文具體的人事變化與人生真味，避免泛談中庸。"
+        },
+        "answer-17": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "獨有風味、廚師個性是味覺及烹調風格解釋，誤讀第九味所指，依共用評語列0分；不是任何味覺說法都同得1分。",
+          "improve": "把味道與人生體味連起來，且須與本文主旨相符。"
+        },
+        "answer-18": {
+          "strength": "能由這格原例辨認態度／所指、文本依據與論述是否相配，分數依原稿保留。",
+          "judgement": "用重逢交情推成人情味，並將避債誤作退隱避世，偏離第九味的主旨，依共用原評語列0分。",
+          "improve": "分清重逢情感與全篇所領悟的人生真味，不因有故事依據就當結論正確。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "共18格原例，保留0–6分及原評語。斜線並列的兩種簡答保持同一格，不補造新的學生示例。",
+        "增補明定「人生的體味」也可上品；寫「淡然無味」而論述無關，也可能下品。不是只憑第一句決定分數。",
+        "綜述曾先生一生起伏亦合乎綜合全文；不要求必須引兩段不同段號。只論滄桑而未及平淡，即使兩項依據仍最高中品。",
+        "原稿第17頁最後四格共用「錯誤理解第九味」評語，已完整配回並記錄來源；原字如「體諒到」均保留。",
+        "第10題B／D等選項的判斷只針對該題引文；主次互補、均衡中庸不能直接移作本題所問第九味的結論。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark1.pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "mark2.pdf": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "mark2supp.pdf": [
+        2
+      ],
+      "official-full.pdf": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "excluded": [
+      "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
+    ],
+    "completedVernacular": true,
+    "newSourceRecords": 36
+  }
+}
