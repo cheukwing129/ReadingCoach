@@ -26,7 +26,7 @@ test('2020 final marking references are complete without independent samples',()
  const html=X.answerKeyHTML({teacher:true,questions:qs,total:63,scope:{kind:'year'}});assert.match(html,/完整轉換文字全部已核對/);assert.doesNotMatch(html,/仍使用原有學習參考/);assert.doesNotMatch(html,/獨立核卷樣本及補充資料仍待收錄/);assert.match(html,/Word 排版稍後統一處理/);
  const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2020-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]);assert.equal(a.verification.sourceTextLayer,true);assert.equal(a.coverage.length,29);assert.ok(a.coverage.every(p=>p.bodyCJKMultisetMatches));assert.equal(a.verification.numberedLongExamples,162);assert.equal(a.images,0);assert.ok(a.coverage.find(p=>p.page===6).yMax<400);
  const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,a.transcript.path))).digest('hex');assert.equal(hash,a.transcript.sha256);assert.equal(fs.readdirSync(path.join(root,'dist/marking/2020')).some(f=>/\.(webp|png|jpg|docx)$/.test(f)),false);
- for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2020-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261204-2014-answer-batch5/);}
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2020-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261204-2014-answer-batch6/);}
 });
 
 test('2020 Q11 retains both comparison dimensions, all 17 original examples and cross-page notes',()=>{

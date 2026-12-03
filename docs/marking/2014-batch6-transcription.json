@@ -1,0 +1,2130 @@
+{
+  "questions": {
+    "dse2014-q17": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "17. A（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2014-q18": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "18. B（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 11
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2014-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（第13、14題另有錯別字扣分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13、14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "19.孔子問弟子為什麼他們會流落曠野，並就弟子的回應加以評論。試根據有關討論完成下表。(4分)19.1題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "孔子的評論：「有是乎！譬使仁者而必信，安有伯夷、叔齊？使知者而必行，安有王子比干？」I.他並不同意／反駁／質疑子路之見，認為不應因一時之困頓失意，而對自己失去信心／對自己產生懷疑。II.他以伯夷、叔齊及王子比干為例，指出有仁德和智慧的人，也未必會被別人信服和任用。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分：I.能準確說明孔子的評論，給2分；II.能概略說明孔子的評論。／或雖能說明孔子的評論，但欠完備／準確。／或只複述孔子的回答；給1分；III.對孔子的評論的解說過於空泛。／或含糊其辭，未能說明孔子評論的重點。／或誤解孔子的評論；給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "19.2題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "子貢的回應：「夫子之道至大也，故天下莫能容夫子。夫子蓋少貶焉？」I.認為孔子之道過於理想／弘大，故他人未必能接受。(夫子之道至大也，故天下莫能容夫子。)II.建議孔子不如把理想降低一些，好讓他人可以接受。(夫子蓋少貶焉？)",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分：I.能準確說明子貢的回應，給2分；II.能概略說明子貢的評論。／或能說明子貢的回應，但欠完備／準確；給1分；III.對子貢的回應的解說過於空泛。／或含糊其辭，未能指出子貢的回應的重點。／或誤解子貢的回應；給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark3-q19-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號·第7頁·i第1例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "不同意子路的看法，並指出仁人智者不被重用／或被迫害的例子比比皆是，不應因一時失意而對自己失去信心。",
+              "comment": "能準確說明孔子的評論，解說詳明，引例準確，並具體指出孔子話語的含意。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號·第7頁·i第2例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "他肯定他們的仁德和智慧並沒有問題，但提出即使有仁德和智慧，未必一定有人欣賞，因此伯夷、叔齊、比干才會有不幸的遭遇，而這與自己的仁德智慧，並無必然關係。",
+              "comment": "能準確說明孔子的評論，解說詳明，引例準確，並具體指出孔子話語的含意。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號·第7頁·i第3例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "以伯夷叔齊的事例，指出即使有仁德有智慧亦未必會得人信服和任用。",
+              "comment": "能準確說明孔子的評論，解說詳明，引例準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號·第7頁·i第4例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "質疑子路的看法，認為不應因一時失意而對自己失去信心。",
+              "comment": "能準確說明孔子的評論，解說詳明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號·第7頁·i第5例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "批評子路信心不足，指出即使具有仁德及智慧，也未必為人所用。",
+              "comment": "能準確說明孔子的評論，解說詳明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號·第7頁·i第6例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "應相信自己有足夠的仁德和智慧。",
+              "comment": "能說明孔子的評論，欠完備。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號·第7頁·i第7例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "批評子路對自己信心不足，不應一口咬定自己因缺乏仁心才不獲他人信任。",
+              "comment": "能說明孔子的評論，略欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號·第7頁·i第8例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "假如有仁德的人必能取信於人，怎會有伯夷叔齊出現呢？假如有智慧的人必能得任用，又怎會有王子比干呢？",
+              "comment": "只複述孔子的說話。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號·第7頁·i第9例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不認同子路的看法，以伯夷叔齊為例，說明仁者未必有信，知者未必行。",
+              "comment": "解說單薄，含糊其辭。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號·第7頁·i第10例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "糾正子路的想法，並以伯夷、叔齊和王子比干的例子說明之。",
+              "comment": "解說單薄，含糊其辭。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-11",
+              "index": "i-11",
+              "sourceIndex": "未編號·第7頁·i第11例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "孔子舉出伯夷、叔齊等例子，指出他們的仁德和智慧當然有可能不足以使人信服和任用。",
+              "comment": "理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-12",
+              "index": "i-12",
+              "sourceIndex": "未編號·第7頁·i第12例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "認為重點不在他們的仁德及智慧足夠與否，而是別人相不相信他們。",
+              "comment": "理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q19-i-13",
+              "index": "i-13",
+              "sourceIndex": "未編號·第7頁·i第13例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "子路十分衝動，只有勇氣，不相信孔子",
+              "comment": "焦點不準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "examples": [
+            {
+              "id": "mark3-q19-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號·第9頁·ii第1例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "認為夫子之道過於理想（或弘大），天下的人不能接納。不如把理想降低一些，好讓他人可以接受。",
+              "comment": "能準確說明子貢的回應，解說詳明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號·第9頁·ii第2例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "覺得夫子的思想未能為世接受是因為主張太高遠，故應降低自己的要求以迎合大眾。",
+              "comment": "能準確說明子貢的回應，解說詳明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號·第9頁·ii第3例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "認為夫子之道難以實踐，不如把理想降低一些。",
+              "comment": "能準確說明子貢的回應，解說詳明。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號·第9頁·ii第4例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "如果孔子能把理想降低一些，天下的人會較易接受。",
+              "comment": "能說明子貢的回應，但有欠完備。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號·第9頁·ii第5例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "指出孔子的道理難以實踐，其他人不能接納。",
+              "comment": "能說明子貢的回應，但有欠完備。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號·第9頁·ii第6例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "懷疑孔子的理想過於遠大，以致天下也容不下他們，不如把道簡化削減。",
+              "comment": "能說明子貢的回應，解說略欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號·第9頁·ii第7例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "認為孔子之道太大了，以致其他人不接納他們，建議孔子稍微貶低自己。",
+              "comment": "能說明子貢的回應，解說略欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號·第9頁·ii第8例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "孔子的道理雖然好，但天下間沒有太多人接納。",
+              "comment": "解說過於單薄。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號·第9頁·ii第9例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "認為夫子之道不能被世人包容，因而流落曠野。",
+              "comment": "解說過於單薄。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號·第9頁·ii第10例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "別人不採用自己的思想是因為此道理不合於大眾，故應修改，假若他們不接納就是他們的損失。",
+              "comment": "解說含糊其辭，且欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號·第9頁·ii第11例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "認為孔子的道行太強大，天下容不了他。認為他可以貶低自己對德行的要求，以獲任用。",
+              "comment": "理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "未編號·第9頁·ii第12例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "讚揚孔子的理念出眾，所以天下都不能容納孔子。",
+              "comment": "理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q19-ii-13",
+              "index": "ii-13",
+              "sourceIndex": "未編號·第9頁·ii第13例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "覺得他們做事應委曲求全，順應自然，才能使他人信服和任用。",
+              "comment": "理解錯誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號·第7頁·i第1例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "不同意子路的看法，並指出仁人智者不被重用／或被迫害的例子比比皆是，不應因一時失意而對自己失去信心。",
+          "comment": "能準確說明孔子的評論，解說詳明，引例準確，並具體指出孔子話語的含意。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號·第7頁·i第2例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "他肯定他們的仁德和智慧並沒有問題，但提出即使有仁德和智慧，未必一定有人欣賞，因此伯夷、叔齊、比干才會有不幸的遭遇，而這與自己的仁德智慧，並無必然關係。",
+          "comment": "能準確說明孔子的評論，解說詳明，引例準確，並具體指出孔子話語的含意。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號·第7頁·i第3例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "以伯夷叔齊的事例，指出即使有仁德有智慧亦未必會得人信服和任用。",
+          "comment": "能準確說明孔子的評論，解說詳明，引例準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號·第7頁·i第4例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "質疑子路的看法，認為不應因一時失意而對自己失去信心。",
+          "comment": "能準確說明孔子的評論，解說詳明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號·第7頁·i第5例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "批評子路信心不足，指出即使具有仁德及智慧，也未必為人所用。",
+          "comment": "能準確說明孔子的評論，解說詳明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號·第7頁·i第6例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "應相信自己有足夠的仁德和智慧。",
+          "comment": "能說明孔子的評論，欠完備。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號·第7頁·i第7例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "批評子路對自己信心不足，不應一口咬定自己因缺乏仁心才不獲他人信任。",
+          "comment": "能說明孔子的評論，略欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號·第7頁·i第8例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "假如有仁德的人必能取信於人，怎會有伯夷叔齊出現呢？假如有智慧的人必能得任用，又怎會有王子比干呢？",
+          "comment": "只複述孔子的說話。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號·第7頁·i第9例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不認同子路的看法，以伯夷叔齊為例，說明仁者未必有信，知者未必行。",
+          "comment": "解說單薄，含糊其辭。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號·第7頁·i第10例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "糾正子路的想法，並以伯夷、叔齊和王子比干的例子說明之。",
+          "comment": "解說單薄，含糊其辭。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-11",
+          "index": "i-11",
+          "sourceIndex": "未編號·第7頁·i第11例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "孔子舉出伯夷、叔齊等例子，指出他們的仁德和智慧當然有可能不足以使人信服和任用。",
+          "comment": "理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-12",
+          "index": "i-12",
+          "sourceIndex": "未編號·第7頁·i第12例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "認為重點不在他們的仁德及智慧足夠與否，而是別人相不相信他們。",
+          "comment": "理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-i-13",
+          "index": "i-13",
+          "sourceIndex": "未編號·第7頁·i第13例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "子路十分衝動，只有勇氣，不相信孔子",
+          "comment": "焦點不準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q19-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號·第9頁·ii第1例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "認為夫子之道過於理想（或弘大），天下的人不能接納。不如把理想降低一些，好讓他人可以接受。",
+          "comment": "能準確說明子貢的回應，解說詳明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號·第9頁·ii第2例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "覺得夫子的思想未能為世接受是因為主張太高遠，故應降低自己的要求以迎合大眾。",
+          "comment": "能準確說明子貢的回應，解說詳明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號·第9頁·ii第3例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "認為夫子之道難以實踐，不如把理想降低一些。",
+          "comment": "能準確說明子貢的回應，解說詳明。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號·第9頁·ii第4例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "如果孔子能把理想降低一些，天下的人會較易接受。",
+          "comment": "能說明子貢的回應，但有欠完備。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號·第9頁·ii第5例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "指出孔子的道理難以實踐，其他人不能接納。",
+          "comment": "能說明子貢的回應，但有欠完備。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號·第9頁·ii第6例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "懷疑孔子的理想過於遠大，以致天下也容不下他們，不如把道簡化削減。",
+          "comment": "能說明子貢的回應，解說略欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號·第9頁·ii第7例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "認為孔子之道太大了，以致其他人不接納他們，建議孔子稍微貶低自己。",
+          "comment": "能說明子貢的回應，解說略欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號·第9頁·ii第8例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "孔子的道理雖然好，但天下間沒有太多人接納。",
+          "comment": "解說過於單薄。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號·第9頁·ii第9例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "認為夫子之道不能被世人包容，因而流落曠野。",
+          "comment": "解說過於單薄。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號·第9頁·ii第10例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "別人不採用自己的思想是因為此道理不合於大眾，故應修改，假若他們不接納就是他們的損失。",
+          "comment": "解說含糊其辭，且欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號·第9頁·ii第11例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "認為孔子的道行太強大，天下容不了他。認為他可以貶低自己對德行的要求，以獲任用。",
+          "comment": "理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "未編號·第9頁·ii第12例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "讚揚孔子的理念出眾，所以天下都不能容納孔子。",
+          "comment": "理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q19-ii-13",
+          "index": "ii-13",
+          "sourceIndex": "未編號·第9頁·ii第13例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "覺得他們做事應委曲求全，順應自然，才能使他人信服和任用。",
+          "comment": "理解錯誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "兩分題各13則原例，原分數及合併評語按對應行保留；只複述孔子的回答1分，不等於只列歷史人物也有1分。",
+        "第19題每分題滿分2分；例卡分開顯示，不把單項2分顯成2／4分。"
+      ]
+    },
+    "dse2014-q20": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（第13、14題另有錯別字扣分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13、14題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "20. 試根據孔子和弟子的對話，說明顏回較子路、子貢優勝之處。（6分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題考核重點：在面對困厄之際，比較顔回跟子路、子貢對夫子之道的不同看法，以見顔回較二者優勝之處。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "人物",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "弟子的回應",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "孔子的回應",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "孔子的提問",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "《詩》云「匪兕匪虎，率彼曠野」。吾道非耶？吾何為於此？",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "子路",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "意者吾未仁耶？人之不我信也。意者吾未知耶？人之不我行也。",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "譬使仁者而必信，安有伯夷、叔齊？使知者而必行，安有王子比干？",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "子貢",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "夫子之道至大也，故天下莫能容夫子。夫子蓋少貶焉？",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "君子能修其道，綱而紀之、統而理之，而不能為容。今爾不修爾道而求為容。賜，而志不遠矣！",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "顏回",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "夫子之道至大，故天下莫能容。雖然，夫子推而行之，不容何病？不容然後見君子！夫道之不修也，是吾醜也。夫道既已大修而不用，是有國者之醜也。不容何病？不容然後見君子！",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "有是哉顔氏之子！使爾多財，吾為爾宰。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "20.1題和20.2題須分項評分，每項分題最高給3分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題的答題重點在於說明顔回較子路、子貢優勝之處。答案只須準確圓滿地凸顯顔回較二者優勝之處，不必要求考生須並列二者觀點作比較。考生如只就其中一人的話語作說明，其評分原則如下：I.只說明子路或子貢的看法，但沒有說明顏回的看法，給0分。II.只說明顏回的看法，當中雖沒有明示子路或子貢的看法，但比較的對應點正確，說明圓足，則最高可給3分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案如並列二者觀點作比較，其評分原則如下：I.正確說明顏回的看法，但錯誤說明子路或子貢的看法，最高只給1分。II.正確說明子路或子貢的看法，但錯誤說明顏回的看法，給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：上品(3分)：能凸顯顔回較子路或子貢優勝之處，說明準確圓足。中品(2分)：能指出顔回較子路或子貢優勝之處，說明準確合理。下品(1分)：概括指出顔回較子路或子貢優勝之處，說明粗疏。0分：錯誤理解顔回較子路或子貢優勝之處。／抄錄原文而未有解說。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "20.1題評分原則：答案必須能準確說明顔回較子路優勝之處:",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "顔回和子路就孔子的問題所作的回應：I.顏回認為夫子之道博大精深，故不為世所容；惟孔子仍能堅持理想推行大道，這就更顯出其君子之德。II.子路則懷疑他們的仁德和智慧之修養不足，故未能令人信服和任用。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "顔回較子路優勝之處：I.顏回堅信夫子之道，對世情／大道的認識透徹，不會因為一時的失意而對自己／孔子的理想有所懷疑。II.子路因為一時的失意而懷疑自我修養之不足，可見他對世情／大道的認識不夠深刻，信心不足。20.2題評分原則：答案必須能準確說明顔回較子貢優勝之處:",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "顔回和子貢就孔子的問題所作的回應：I.顏回認為夫子之道博大精深，故不為世所容。惟孔子仍能堅持推行大道，這就更顯出其君子之德。他認為孔子的主張不為世所容，是為政者的恥辱。II.子貢則認為夫子之道過於弘大，故不為世所容。他建議孔子降低對理想的要求以迎合世俗。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "顔回較子貢優勝之處：I.顏回不單了解孔子的理想弘大，也一早料到世人並不理解，故面對困境時，他不會介懷，處之泰然。他堅持理想，不會為求別人賞識而改變理想。II.子貢太過着意能否為世所用，故希望孔子可降低理想以迎合世俗，可見他對過於計較個人的得失。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "examples": [
+            {
+              "id": "mark3-q20-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號·第13頁·i第1例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顏回對夫子之道堅信不疑，他認為孔子的主張不為世所容，是為政者的恥辱。子路因為一時的失意而懷疑他們仁徳和智慧是否不足以令人信服，可見其自我信心不足。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號·第13頁·i第2例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顏回對世情或大道的認識深刻，不會對自己或孔子的理想有所懷疑。而子路則對世情或大道的認識不夠深刻，以為夫子之道不為世所容是他們的修養不足以令人信服，明顯心中存疑。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號·第13頁·i第3例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顔回肯定夫子之道的價值，不會因為一時的失意而懷疑他們仁徳和智慧是否不足以令人信服。他堅守信念，在面對困厄之際，對夫子之道仍充滿信心。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號·第13頁·i第4例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "子路因道之不行而對自己的仁德及智慧生疑，顏回卻堅信只要做好個人的修養功夫，道不見用也無愧於心。(2)",
+              "comment": "說明準確合理，欠圓足。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號·第13頁·i第5例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "顏回對世情或大道的認識深刻，他了解夫子之道博大精深，故道不為世所容也不成問題。反之子路則認識不足。(2)",
+              "comment": "說明準確合理，欠圓足。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號·第13頁·i第6例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "顏回的意志較堅定，他認為夫子之道是正確的。(1)",
+              "comment": "概括指出顔回優勝之處，說明粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號·第13頁·i第7例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "顏回相信夫子之道，他認為孔子的道理不受世人所容也沒所謂。(1)",
+              "comment": "概括指出顔回優勝之處，說明粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號·第13頁·i第8例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "子路對夫子之道信心不足。顏回則不然。",
+              "comment": "有關顏回的說明欠準確明晰。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號·第13頁·i第9例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "顏回認為統治者不接受夫子之道是他們的恥辱。",
+              "comment": "沒有指出顏回較子路優勝之處。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號·第13頁·i第10例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "顏回比子路正面。子路對自身能力成疑，顏回卻認為是別人錯失了機會。",
+              "comment": "說明空泛，欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q20-i-11",
+              "index": "i-11",
+              "sourceIndex": "未編號·第13頁·i第11例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "顏回跟子路都知道他們的仁徳和智慧不足，而顏回比子路優勝之處是他仍盡力實踐仁徳，修養自身後貢獻國家。",
+              "comment": "錯誤理解顔回較子路優勝之處。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "examples": [
+            {
+              "id": "mark3-q20-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號·第14頁·ii第1例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顏回能堅持信念，他認為孔子的主張不為世所容，是為政者的恥辱。子貢則信念動搖，他認為夫子之道過於弘大，建議孔子降低對理想的要求以迎合世俗。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號·第14頁·ii第2例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顏回能堅持理想，志向較子貢遠大。顏回和子貢皆認為夫子之理想弘大，不為世俗人所容。惟顏回認為此不成問題，孔子的主張不見用，正凸顯孔子君子之德。而子貢希望孔子可降低修道的標準以迎合世俗，可見其太着意個人能否為世所用。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號·第14頁·ii第3例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "3分答案",
+              "text": "顏回的處世態度比子貢豁達。顏回面對困境時，不會介懷得失，亦不會為求別人賞識而降低對理想的要求。他認為孔子的主張不為世所容，是為政者的恥辱。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號·第14頁·ii第4例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "顏回指出夫子之道不為天下人所容，這是天下人之錯而並非自身之錯。顏回能堅持原則，子貢則隨波逐流。(2)",
+              "comment": "說明欠圓足。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號·第14頁·ii第5例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "顏回面對困境時，不會為求迎合世俗而降低對理想的要求。他認為孔子的主張不為世所容，也只是為政者的恥辱。(2)",
+              "comment": "說明欠圓足。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號·第14頁·ii第6例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "顏回不會為求別人賞識而改變理想。(1)",
+              "comment": "概括指出顔回較子貢優勝之處，說明粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號·第14頁·ii第7例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "顏回認為夫子之道不被世人接納也沒所謂，他仍會堅持理想，並體現君子之道。但子貢不明白君子即使能力再大，也無法逼使別人接納。(1)",
+              "comment": "說明顏回的看法欠圓足，理解子貢的建議有誤。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號·第14頁·ii第8例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": null,
+              "band": "不完備答案（1–2分）；原稿未標單一分數",
+              "text": "子貢計較個人得失，顏回則不然。",
+              "comment": "說明粗疏。",
+              "kind": "range",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "scoreRange": [
+                1,
+                2
+              ]
+            },
+            {
+              "id": "mark3-q20-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號·第14頁·ii第9例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "子貢對於夫子之道不被世人接納一事怨天尤人，志向不及顏回遠大。顏回則沒有怨天。",
+              "comment": "錯誤理解子貢的說話。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q20-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號·第14頁·ii第10例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "顏回的志向較子貢遠大。他心胸廣闊，不會因小事而受挫。",
+              "comment": "說明空泛，欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q20-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號·第13頁·i第1例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顏回對夫子之道堅信不疑，他認為孔子的主張不為世所容，是為政者的恥辱。子路因為一時的失意而懷疑他們仁徳和智慧是否不足以令人信服，可見其自我信心不足。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號·第13頁·i第2例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顏回對世情或大道的認識深刻，不會對自己或孔子的理想有所懷疑。而子路則對世情或大道的認識不夠深刻，以為夫子之道不為世所容是他們的修養不足以令人信服，明顯心中存疑。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號·第13頁·i第3例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顔回肯定夫子之道的價值，不會因為一時的失意而懷疑他們仁徳和智慧是否不足以令人信服。他堅守信念，在面對困厄之際，對夫子之道仍充滿信心。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號·第13頁·i第4例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "子路因道之不行而對自己的仁德及智慧生疑，顏回卻堅信只要做好個人的修養功夫，道不見用也無愧於心。(2)",
+          "comment": "說明準確合理，欠圓足。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號·第13頁·i第5例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "顏回對世情或大道的認識深刻，他了解夫子之道博大精深，故道不為世所容也不成問題。反之子路則認識不足。(2)",
+          "comment": "說明準確合理，欠圓足。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號·第13頁·i第6例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "顏回的意志較堅定，他認為夫子之道是正確的。(1)",
+          "comment": "概括指出顔回優勝之處，說明粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號·第13頁·i第7例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "顏回相信夫子之道，他認為孔子的道理不受世人所容也沒所謂。(1)",
+          "comment": "概括指出顔回優勝之處，說明粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號·第13頁·i第8例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "子路對夫子之道信心不足。顏回則不然。",
+          "comment": "有關顏回的說明欠準確明晰。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號·第13頁·i第9例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "顏回認為統治者不接受夫子之道是他們的恥辱。",
+          "comment": "沒有指出顏回較子路優勝之處。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號·第13頁·i第10例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "顏回比子路正面。子路對自身能力成疑，顏回卻認為是別人錯失了機會。",
+          "comment": "說明空泛，欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-i-11",
+          "index": "i-11",
+          "sourceIndex": "未編號·第13頁·i第11例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "顏回跟子路都知道他們的仁徳和智慧不足，而顏回比子路優勝之處是他仍盡力實踐仁徳，修養自身後貢獻國家。",
+          "comment": "錯誤理解顔回較子路優勝之處。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q20-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號·第14頁·ii第1例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顏回能堅持信念，他認為孔子的主張不為世所容，是為政者的恥辱。子貢則信念動搖，他認為夫子之道過於弘大，建議孔子降低對理想的要求以迎合世俗。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號·第14頁·ii第2例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顏回能堅持理想，志向較子貢遠大。顏回和子貢皆認為夫子之理想弘大，不為世俗人所容。惟顏回認為此不成問題，孔子的主張不見用，正凸顯孔子君子之德。而子貢希望孔子可降低修道的標準以迎合世俗，可見其太着意個人能否為世所用。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號·第14頁·ii第3例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "3分答案",
+          "text": "顏回的處世態度比子貢豁達。顏回面對困境時，不會介懷得失，亦不會為求別人賞識而降低對理想的要求。他認為孔子的主張不為世所容，是為政者的恥辱。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號·第14頁·ii第4例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "顏回指出夫子之道不為天下人所容，這是天下人之錯而並非自身之錯。顏回能堅持原則，子貢則隨波逐流。(2)",
+          "comment": "說明欠圓足。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號·第14頁·ii第5例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "顏回面對困境時，不會為求迎合世俗而降低對理想的要求。他認為孔子的主張不為世所容，也只是為政者的恥辱。(2)",
+          "comment": "說明欠圓足。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號·第14頁·ii第6例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "顏回不會為求別人賞識而改變理想。(1)",
+          "comment": "概括指出顔回較子貢優勝之處，說明粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號·第14頁·ii第7例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "顏回認為夫子之道不被世人接納也沒所謂，他仍會堅持理想，並體現君子之道。但子貢不明白君子即使能力再大，也無法逼使別人接納。(1)",
+          "comment": "說明顏回的看法欠圓足，理解子貢的建議有誤。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號·第14頁·ii第8例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": null,
+          "band": "不完備答案（1–2分）；原稿未標單一分數",
+          "text": "子貢計較個人得失，顏回則不然。",
+          "comment": "說明粗疏。",
+          "kind": "range",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "scoreRange": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "mark3-q20-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號·第14頁·ii第9例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "子貢對於夫子之道不被世人接納一事怨天尤人，志向不及顏回遠大。顏回則沒有怨天。",
+          "comment": "錯誤理解子貢的說話。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q20-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號·第14頁·ii第10例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "顏回的志向較子貢遠大。他心胸廣闊，不會因小事而受挫。",
+          "comment": "說明空泛，欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第20①原例11則；第20②原例10則，其中「子貢計較個人得失，顏回則不然」只有1–2分欄位，未標單一分數，另列分數範圍原例。",
+        "只寫顏回而對應點正確、說明圓足，可3分；只寫子路或子貢而沒有顏回0分。顏回正確但另一人說錯最高1分；顏回說錯0分。",
+        "保留原字顔／顏、仁徳及原括註；原稿未印評語的滿分例不補造原評語。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2014-q17": {
+      "focus": "區分自己可盡力的耕種／修道，與不能保證的收成／見用；不能把外在結果不確定解作應降低理想。",
+      "answer": "A：盡其在我，成敗卻在於天。（2分）",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "良農能耕種，卻不能保證收成，正如君子可以修道，卻不能保證被世人接納；A準確指出盡己所能而結果未必可控。",
+          "B": "孔子要求子貢繼續修道，並批評只求見用而不修道；不能因成敗受外在條件影響便改為順勢遷就，B不合文意。",
+          "C": "比喻比較努力與結果的關係，沒有說得到某物便必定失去另一物；有得必有失不是這個比喻說明的道理。",
+          "D": "良農的耕作能力已獲肯定，重點是無法保證收成；不是說人人能力有缺點，所以不應求全責備。"
+        }
+      },
+      "notices": [
+        "正確選項據正式彙編第10頁（印頁87）核對；逐選項分析為編者所寫。"
+      ]
+    },
+    "dse2014-q18": {
+      "focus": "「能巧」肯定技術，「不能為順」說不能保證他人滿意；須分清人意與己意、不能與不應。",
+      "answer": "B：未必可盡如人意。（2分）",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "本句所說的順是他人是否滿意，不是工匠自己的心願；A把接受者換成製作者，誤解了順的對象。",
+          "B": "工匠能製作精巧器物，卻未必令他人滿意；與君子能修道而未必為世所容相對應，所以B正確。",
+          "C": "「能巧」已肯定工匠技藝；「不能為順」不是手藝欠佳或做事不順手，C把他人接受誤作個人技能。",
+          "D": "後文可引出不應為迎合他人而放棄理想的勸誡，但這裏問短句意思；不能把不能保證滿意換成不應迎合的規範。"
+        }
+      },
+      "notices": [
+        "正確選項據正式彙編第11頁（印頁88）核對；逐選項分析為編者所寫。"
+      ]
+    },
+    "dse2014-q19": {
+      "focus": "①須解說孔子如何反駁子路的自疑；②須分原因與建議，避免把子貢、顏回的立場混合。",
+      "answer": "①孔子不同意子路因失意而懷疑修養；有仁德和智慧也未必被信服任用，不應因此失去信心。（2分）\n②子貢認為孔子理想過於弘大，故不被世人接受，建議降低理想以求接納。（2分）",
+      "examples": {
+        "i-1": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "明示不同意子路，並指出仁智之士也會失意，不應因此懷疑自己，原列2分；斜線兩種表述在同一原例內保留。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-2": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "以伯夷叔齊比干的不幸說明修養與遭遇無必然關係，完整解釋反駁子路的含意，原列2分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-3": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把歷史人物例子連到有仁智也未必獲信服任用，已解明孔子評論，原列2分，並非只有列人名。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-4": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "指出孔子質疑子路及不應因失意失去信心，核心評論清楚，原列2分；不要求每例都重列人名。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-5": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "明說子路信心不足及仁智不保證見用，能解釋反駁的道理，原列2分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-6": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只說應相信自己的修養，未說明失意與仁智不足沒有必然關係，解說欠完備，原列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-7": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "已指出子路不應因未獲信任便自疑，但只談仁心及信任，解說略欠準確，原列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-8": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只是把孔子兩個反問改寫成白話，尚未解說對子路的評論與含意，按原則列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-9": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "雖提不認同及歷史人物，卻以未解釋的「有信」「行」代替仁智與見用關係，原評含糊單薄，列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-10": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只說糾正及用了哪些人名，沒有交代孔子糾正什麼想法或例子證明何事，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-11": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "反把歷史人物的遭遇解作仁智修養可能不足，與孔子反駁子路的方向相反，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-12": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把焦點移成別人信不信，沒有說明孔子以仁智也未必見用反駁因果推論，原評理解錯誤，列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "i-13": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只評論子路性格勇氣及對孔子的信任，沒有解釋孔子這段話的評論重點，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-1": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "指出理想弘大不被接受，並建議降低理想求接納，兩層關係明確，原列2分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-2": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把主張高遠與未獲接受相連，並說明降低要求迎合大眾的建議，原列2分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-3": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "以難實踐說明理想難被接受，再提出降低理想，原表接受此說法而列2分，不另改判。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-4": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只解釋降低理想能較易被接納，未完整交代夫子之道過於弘大的原因，原列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-5": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只說道理難實踐而不被接納，漏了降低理想的建議，原列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-6": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "方向涉及理想過大及降低要求，但「簡化削減」未準確表達少貶的意思，原評略欠準確，列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-7": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "提到不被接納及建議改變，但「貶低自己」容易把降低理想誤作降低個人身分，原列1分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-8": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只泛說道理好卻少人接受，沒有指出理想過高及降低要求的建議，解說過於單薄，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-9": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只重述不被包容而流落曠野的處境，沒有交代子貢對原因及應對的看法，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-10": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把降低理想含糊寫成修改，且加入他人不接納是他人損失的意思，混入另一立場，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-11": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把弘大的理想誤說成道行強大，又把建議誤成降低德行修養，原評理解錯誤，列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-12": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只作讚揚並推說因此不被容納，沒有準確解說理想過於弘大及少貶建議，原列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        },
+        "ii-13": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "以委曲求全順應自然替代降低理想以求接納，偏離子貢建議的具體內容，原評理解錯誤，列0分。",
+          "improve": "先交代所針對的看法，再說明理由；勿只抄對話或列人名，亦勿混入其他弟子的立場。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "兩分題各13則原例，原分數及合併評語按對應行保留；只複述孔子的回答1分，不等於只列歷史人物也有1分。",
+        "第19題每分題滿分2分；例卡分開顯示，不把單項2分顯成2／4分。"
+      ]
+    },
+    "dse2014-q20": {
+      "focus": "分清子路的自疑與子貢的求見用，分別說明顏回的優勝；各3分，不要求機械並列兩人，但須比較對應正確、說明圓足。",
+      "answer": "①顏回堅信夫子之道，不因一時失意而懷疑自己或孔子的理想；子路卻懷疑仁德智慧不足，可見顏回對大道的認識與信心較深。（3分）\n②顏回不介懷得失，堅持理想，不為求見用而降低要求；子貢則建議降低理想迎合世俗，較計較見用與得失。（3分）",
+      "examples": {
+        "i-1": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "同時說明顏回堅信夫子之道及子路因失意自疑，信念對照準確圓足，原列3分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-2": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "以對大道世情的認識深淺對照，清楚說明顏回不自疑而子路懷疑修養不足，原列3分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-3": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "雖只寫顏回，已充分交代困厄中仍信任理想、不因失意自疑，對應子路不足，原列3分；不能因未並列子路便扣分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-4": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "準確對照子路自疑與顏回修身無愧，但對優勝之處的說明未圓足，原括註2分；不另猜測分項扣分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-5": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "說明顏回認識深刻及道不見用不成問題，對子路的對照較概括，原評準確合理但欠圓足，列2分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-6": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只概括意志堅定及認為道正確，未充分解釋困厄中信念不移的優勝之處，原括註1分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-7": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "指出相信夫子之道及不介意不被容納，解說仍粗疏，原括註1分；不是沒有子路字樣便零分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-8": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "子路信心不足雖正確，但只用「則不然」帶過顏回，未明晰說明其看法與優勝之處，原列0分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-9": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只說為政者的恥辱，未交代顏回不因失意懷疑理想的比較對應點，原列0分；與完整只寫顏回的3分例不同。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-10": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "以正面及錯失機會籠統概括，未準確解釋顏回對理想的堅信，原評空泛欠準確，列0分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "i-11": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把顏回誤說成也知道自身仁智不足，顏回立場錯誤，不能以仍盡力修養補分，原列0分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-1": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "顏回堅持理想與子貢建議降低理想迎合世俗對照清楚，原列3分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-2": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "先交代兩者同認理想弘大，再指出顏回堅持君子之德而子貢求見用，對應準確圓足，原列3分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-3": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只就顏回說明不計得失、不求賞識而改理想，已完整對應子貢不足，原列3分；並列二人不是滿分必要條件。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-4": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "指出顏回堅持原則，但以隨波逐流概括子貢，優勝說明欠圓足，原括註2分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-5": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "顏回不降理想及為政者恥辱的看法方向正確，但原評說明欠圓足而2分；不能因只寫顏回便一律扣分或一律滿分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-6": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只概括不為賞識改變理想，未充分說明其較子貢優勝之處，原括註1分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-7": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "顏回看法未圓足，又把子貢誤作不明白無法逼人接受；正確顏回而誤解子貢最高1分，原括註1分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-8": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "原例列在不完備答案1–2分欄，只寫「說明粗疏」，沒有單一分數；保留範圍，不推定為1分或2分，也不加入固定分數篩選。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-9": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "把子貢降低理想求接納的建議誤解為怨天尤人，顏回又只泛說不怨天，原評理解錯誤而0分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        },
+        "ii-10": {
+          "strength": "原例及原評語分開照錄；本欄為編者依文意與評分準則所作分析。",
+          "judgement": "只有志向遠大、心胸廣闊、不因小事受挫等空泛評價，沒有落實不改理想以求見用的對應，原列0分。",
+          "improve": "抓準比較的對應點，說清困厄中是否自疑、是否為見用改變理想；只談顏回也須充分凸顯其優勝。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "第20①原例11則；第20②原例10則，其中「子貢計較個人得失，顏回則不然」只有1–2分欄位，未標單一分數，另列分數範圍原例。",
+        "只寫顏回而對應點正確、說明圓足，可3分；只寫子路或子貢而沒有顏回0分。顏回正確但另一人說錯最高1分；顏回說錯0分。",
+        "保留原字顔／顏、仁徳及原括註；原稿未印評語的滿分例不補造原評語。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark3.pdf": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "official-full.pdf": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "newSourceRecords": 47,
+    "rangeScoreRecords": 1,
+    "excluded": [
+      "不收錄獨立考生答卷或原頁影像；原例缺單一分數不自行指定。"
+    ]
+  }
+}
