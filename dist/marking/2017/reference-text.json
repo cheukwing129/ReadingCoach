@@ -1,8 +1,8 @@
 {
   "year": 2017,
   "verifiedAt": "2026-12-03",
-  "scope": "第一篇〈跑道〉第1–13題；13題57分已完成；第14–21題文言33分待整理",
-  "status": "partial",
+  "scope": "2017兩篇第1–21題21題90分；完整評分參考與逐例分析已完成",
+  "status": "complete",
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "completedQuestions": [
@@ -18,9 +18,7 @@
     10,
     11,
     12,
-    13
-  ],
-  "pendingQuestions": [
+    13,
     14,
     15,
     16,
@@ -30,6 +28,7 @@
     20,
     21
   ],
+  "pendingQuestions": [],
   "questions": {
     "dse2017-q1": {
       "group": 1,
@@ -6768,13 +6767,3775 @@
         "第11–12頁原參考表及c原例借學系、職業作比喻，屬2017原稿情境，不是現今升學或就業資料，不能用來判斷現時學科出路或競爭程度。",
         "d例以追求愛人作本體，原稿按比喻結構與對應說明給4分；原分數不代表認同將感情視為競逐或退而求其次的價值判斷。"
       ]
+    },
+    "dse2017-q14": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "14. 試解釋以下文句中的粗體字，並把答案寫在橫線上。（10分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下每道分題，答對給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生答多於一個答案，而答案包含正確及錯誤答案，給0分；若答案不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個錯別字（有明顯筆畫增減／錯誤）扣1分，每道分題最多只扣一個錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "題號",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案(2 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案(1 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0 分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(i)\n過",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "拜訪／過訪／到訪／來訪／探訪／探望",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "經過／走過／路過",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤／過錯／責備／貶低／\n看見／過目／\n走去／走到／過去／前來／到來／蒞臨／渡過",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(ii)\n疑",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "疑惑／\n不解／不理解／不明白／\n感到奇怪",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "懷疑／質疑／\n不知為什麼／\n困惑／感困惑",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "猜度／估計／\n奇怪／好奇／畏懼／驚訝／\n疑慮／疑心／存疑／起疑／生疑",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iii)\n訖",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "終止／停止／完畢／了結／結束／\n完／完結／完成",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說完／\n盡／到盡頭",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "窮盡／未講完／講完／\n說出／說清",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(iv)\n爾",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "你／",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "你們／你的／\n無心公",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "我／自己／他／\n那／罷了／",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "(v)\n故",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "因此／故此／因而／所以／",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "結果／所以是",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原因／緣故／因為／之所以／\n原來／本來／固然／\n則／自然／應為／能／就／就會／好像",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q14-i-2",
+              "index": "i-2",
+              "sourceIndex": "i 2分欄",
+              "part": "i",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "拜訪／過訪／到訪／來訪／探訪／探望",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-i-1",
+              "index": "i-1",
+              "sourceIndex": "i 1分欄",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "經過／走過／路過",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-i-0",
+              "index": "i-0",
+              "sourceIndex": "i 0分欄",
+              "part": "i",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "錯誤／過錯／責備／貶低／看見／過目／走去／走到／過去／前來／到來／蒞臨／渡過",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "ii 2分欄",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "疑惑／不解／不理解／不明白／感到奇怪",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "ii 1分欄",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "懷疑／質疑／不知為什麼／困惑／感困惑",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-ii-0",
+              "index": "ii-0",
+              "sourceIndex": "ii 0分欄",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "猜度／估計／奇怪／好奇／畏懼／驚訝／疑慮／疑心／存疑／起疑／生疑",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iii-2",
+              "index": "iii-2",
+              "sourceIndex": "iii 2分欄",
+              "part": "iii",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "終止／停止／完畢／了結／結束／完／完結／完成",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iii-1",
+              "index": "iii-1",
+              "sourceIndex": "iii 1分欄",
+              "part": "iii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "說完／盡／到盡頭",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iii-0",
+              "index": "iii-0",
+              "sourceIndex": "iii 0分欄",
+              "part": "iii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "窮盡／未講完／講完／說出／說清",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iv-2",
+              "index": "iv-2",
+              "sourceIndex": "iv 2分欄",
+              "part": "iv",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "你／",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iv-1",
+              "index": "iv-1",
+              "sourceIndex": "iv 1分欄",
+              "part": "iv",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "你們／你的／無心公",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-iv-0",
+              "index": "iv-0",
+              "sourceIndex": "iv 0分欄",
+              "part": "iv",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "我／自己／他／那／罷了／",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-v-2",
+              "index": "v-2",
+              "sourceIndex": "v 2分欄",
+              "part": "v",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "因此／故此／因而／所以／",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-v-1",
+              "index": "v-1",
+              "sourceIndex": "v 1分欄",
+              "part": "v",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "結果／所以是",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q14-v-0",
+              "index": "v-0",
+              "sourceIndex": "v 0分欄",
+              "part": "v",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "原因／緣故／因為／之所以／原來／本來／固然／則／自然／應為／能／就／就會／好像",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q14-i-2",
+          "index": "i-2",
+          "sourceIndex": "i 2分欄",
+          "part": "i",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "拜訪／過訪／到訪／來訪／探訪／探望",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-i-1",
+          "index": "i-1",
+          "sourceIndex": "i 1分欄",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "經過／走過／路過",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-i-0",
+          "index": "i-0",
+          "sourceIndex": "i 0分欄",
+          "part": "i",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "錯誤／過錯／責備／貶低／看見／過目／走去／走到／過去／前來／到來／蒞臨／渡過",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "ii 2分欄",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "疑惑／不解／不理解／不明白／感到奇怪",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "ii 1分欄",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "懷疑／質疑／不知為什麼／困惑／感困惑",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-ii-0",
+          "index": "ii-0",
+          "sourceIndex": "ii 0分欄",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "猜度／估計／奇怪／好奇／畏懼／驚訝／疑慮／疑心／存疑／起疑／生疑",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iii-2",
+          "index": "iii-2",
+          "sourceIndex": "iii 2分欄",
+          "part": "iii",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "終止／停止／完畢／了結／結束／完／完結／完成",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iii-1",
+          "index": "iii-1",
+          "sourceIndex": "iii 1分欄",
+          "part": "iii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "說完／盡／到盡頭",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iii-0",
+          "index": "iii-0",
+          "sourceIndex": "iii 0分欄",
+          "part": "iii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "窮盡／未講完／講完／說出／說清",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iv-2",
+          "index": "iv-2",
+          "sourceIndex": "iv 2分欄",
+          "part": "iv",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "你／",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iv-1",
+          "index": "iv-1",
+          "sourceIndex": "iv 1分欄",
+          "part": "iv",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "你們／你的／無心公",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-iv-0",
+          "index": "iv-0",
+          "sourceIndex": "iv 0分欄",
+          "part": "iv",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "我／自己／他／那／罷了／",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-v-2",
+          "index": "v-2",
+          "sourceIndex": "v 2分欄",
+          "part": "v",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "因此／故此／因而／所以／",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-v-1",
+          "index": "v-1",
+          "sourceIndex": "v 1分欄",
+          "part": "v",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "結果／所以是",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q14-v-0",
+          "index": "v-0",
+          "sourceIndex": "v 0分欄",
+          "part": "v",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "原因／緣故／因為／之所以／原來／本來／固然／則／自然／應為／能／就／就會／好像",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2017-q15": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "15. 試根據文意把以下文句譯為白話文。（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "子何見之謬也！",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "句譯無誤（有無心公荒謬之意），給3分；關鍵詞錯／漏譯，每個扣1分；非關鍵詞可不譯，如誤譯，每個扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字（有明顯筆畫增減／錯誤）扣1分，重錯不扣分；文句不通扣1分；錯別字、文句不通，最多只扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "完全誤解原句文意，得0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "關鍵字詞",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不扣分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "扣分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "子……見",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 你的／你\n• 見解／看法／意見／觀點／想法",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 無心公／這(種)／那(種)／弟子／孩子／夫子\n• 見識／見聞／見地",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "何",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 多麼／甚／十分／極之／異常／相當／非常／很／\n如此／這麼／這樣",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 為什麼／什麼／怎樣／為何／\n• 何其／如斯",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "謬",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 荒謬／謬誤／錯誤／不合理",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "• 不正常／奇怪／古怪／荒唐",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q15-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案(3 分)",
+              "text": "a. 你的觀點多麼荒謬啊！",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案(3 分)",
+              "text": "b. 你的看法有多荒謬！",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-2 分)",
+              "text": "c. 你的觀點荒謬！",
+              "comment": "（未譯「何」，-1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-2 分)",
+              "text": "d. 你的見解是多麼的方謬啊！",
+              "comment": "（錯寫「方」，-1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-2 分)",
+              "text": "e. 無心公的想法十分荒謬﹗",
+              "comment": "（錯譯「子……見」，-1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-2 分)",
+              "text": "f. 你對它的見解何其荒謬！",
+              "comment": "（錯譯「「何」，-1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-2 分)",
+              "text": "g. 你為何認同這個謬誤的想法啊！",
+              "comment": "（錯譯「子……見」、「何」，-2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-2 分)",
+              "text": "h. 你的見識為何如此荒謬啊！",
+              "comment": "（錯譯「子……見」、「何」，-2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-2 分)",
+              "text": "i. 這樣的想法是荒謬的",
+              "comment": "（錯譯「子……見」、未譯「何」，-2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-2 分)",
+              "text": "j. 無心公這是一個錯誤的想法啊！",
+              "comment": "（錯譯「子……見」、未譯「何」，-2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-2 分)",
+              "text": "k. 你的甚麼意見有錯誤！",
+              "comment": "(錯譯「子……見」、未譯「何」，-2)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long",
+              "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+            },
+            {
+              "id": "mark3-q15-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "l. 無心公你何以有這種謬論啊！",
+              "comment": "（錯譯「子……見」、「何」、「謬」，-3）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "m. 我亦可以見到他人的荒謬！",
+              "comment": "(誤解原句文意)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "n. 你為什麼覺得他很荒謬",
+              "comment": "(誤解原句文意)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "o. 人可以看見其荒謬之處！",
+              "comment": "(誤解原句文意)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "p. 你見到甚麼是荒謬的呢！",
+              "comment": "(誤解原句文意)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "q. 你哪裏看見這是荒謬呀！",
+              "comment": "(誤解原句文意)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "r. 你為何認為鏡子是錯的呢？",
+              "comment": "(誤解原句文意）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-s",
+              "index": "answer-s",
+              "sourceIndex": "s",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "s. 你何以見得的謬論！",
+              "comment": "(錯譯「子……見」、「何」、「謬」，文句不通，-3)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-t",
+              "index": "answer-t",
+              "sourceIndex": "t",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "t. 你何以見得的荒謬！",
+              "comment": "(錯譯「子……見」、「何」，文句不通，-3)",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q15-answer-u",
+              "index": "answer-u",
+              "sourceIndex": "u",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "u. 你的見解",
+              "comment": "(誤解原句文意）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q15-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案(3 分)",
+          "text": "a. 你的觀點多麼荒謬啊！",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案(3 分)",
+          "text": "b. 你的看法有多荒謬！",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-2 分)",
+          "text": "c. 你的觀點荒謬！",
+          "comment": "（未譯「何」，-1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-2 分)",
+          "text": "d. 你的見解是多麼的方謬啊！",
+          "comment": "（錯寫「方」，-1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-2 分)",
+          "text": "e. 無心公的想法十分荒謬﹗",
+          "comment": "（錯譯「子……見」，-1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-2 分)",
+          "text": "f. 你對它的見解何其荒謬！",
+          "comment": "（錯譯「「何」，-1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-2 分)",
+          "text": "g. 你為何認同這個謬誤的想法啊！",
+          "comment": "（錯譯「子……見」、「何」，-2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-2 分)",
+          "text": "h. 你的見識為何如此荒謬啊！",
+          "comment": "（錯譯「子……見」、「何」，-2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-2 分)",
+          "text": "i. 這樣的想法是荒謬的",
+          "comment": "（錯譯「子……見」、未譯「何」，-2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-2 分)",
+          "text": "j. 無心公這是一個錯誤的想法啊！",
+          "comment": "（錯譯「子……見」、未譯「何」，-2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-2 分)",
+          "text": "k. 你的甚麼意見有錯誤！",
+          "comment": "(錯譯「子……見」、未譯「何」，-2)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long",
+          "scoreMethod": "原表只列不完備答案1–2分；此例分數依原括註3分減去扣分換算。"
+        },
+        {
+          "id": "mark3-q15-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "l. 無心公你何以有這種謬論啊！",
+          "comment": "（錯譯「子……見」、「何」、「謬」，-3）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "m. 我亦可以見到他人的荒謬！",
+          "comment": "(誤解原句文意)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "n. 你為什麼覺得他很荒謬",
+          "comment": "(誤解原句文意)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "o. 人可以看見其荒謬之處！",
+          "comment": "(誤解原句文意)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "p. 你見到甚麼是荒謬的呢！",
+          "comment": "(誤解原句文意)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "q. 你哪裏看見這是荒謬呀！",
+          "comment": "(誤解原句文意)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "r. 你為何認為鏡子是錯的呢？",
+          "comment": "(誤解原句文意）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-s",
+          "index": "answer-s",
+          "sourceIndex": "s",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "s. 你何以見得的謬論！",
+          "comment": "(錯譯「子……見」、「何」、「謬」，文句不通，-3)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-t",
+          "index": "answer-t",
+          "sourceIndex": "t",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "t. 你何以見得的荒謬！",
+          "comment": "(錯譯「子……見」、「何」，文句不通，-3)",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q15-answer-u",
+          "index": "answer-u",
+          "sourceIndex": "u",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "u. 你的見解",
+          "comment": "(誤解原句文意）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2017-q16": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "16. 客觀題答案",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：C（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2017-q17": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "17. 客觀題答案",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：B（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2017-q18": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "18. 客觀題答案",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案：B（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "18. 試根據以下引文，回答所附問題。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "是故堯、舜、禹、湯，君之鏡也；稷、契、伊、周，臣之鏡也；孔、孟、程、朱，士之鏡也。（第2段）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "(ii)根據文意，引文中的「鏡」是什麼意思？（2分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「鏡」的意思，給2分：典範／仿傚對象／學習對象。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字嚴重影響答案的準確度，可扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q18-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "a. 典範／模範／楷模／榜樣／借鏡／借鑒／借鑑／鏡鑑",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 2,
+              "band": "滿分答案(2 分)",
+              "text": "b. 仿傚對象／效法對象／學習對象",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "c. 仿傚／效法／學習／鑒戒／",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "d. 正面教材",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "e. 反映自身的不足的人",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "f. 參考／參照對象",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案(1 分)",
+              "text": "g. 標準",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "h. 鏡子／人物／人的內心",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "i. 特點",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "j. 反映自身的不足",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "k. 對照／參照",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "l. 反思／自省",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "m. 是後代君主的借鏡",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            },
+            {
+              "id": "mark3-q18-ii-n",
+              "index": "ii-n",
+              "sourceIndex": "n",
+              "part": "ii",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "n. 分辨善惡／是非／美惡／好壞",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q18-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "a. 典範／模範／楷模／榜樣／借鏡／借鑒／借鑑／鏡鑑",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 2,
+          "band": "滿分答案(2 分)",
+          "text": "b. 仿傚對象／效法對象／學習對象",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "c. 仿傚／效法／學習／鑒戒／",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "d. 正面教材",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "e. 反映自身的不足的人",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "f. 參考／參照對象",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案(1 分)",
+          "text": "g. 標準",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "h. 鏡子／人物／人的內心",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "i. 特點",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "j. 反映自身的不足",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "k. 對照／參照",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "l. 反思／自省",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "m. 是後代君主的借鏡",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        },
+        {
+          "id": "mark3-q18-ii-n",
+          "index": "ii-n",
+          "sourceIndex": "n",
+          "part": "ii",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "n. 分辨善惡／是非／美惡／好壞",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2017-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "19. 鏡神以「秦皇焚書」一例，說明什麼道理？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出「秦皇焚書」一例說明的道理，給2分；準確說明「秦皇焚書」一例如何呈現這道理，給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如未有／完全錯誤交代道理，「道理」給0分；「說明」亦不給分，即該分題得0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如「說明」與「道理」有矛盾，該分題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出「秦皇焚書」一例說明的道理，給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "毀之不盡；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "徒勞無功／無濟於事／自欺欺人。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確說明「秦皇焚書」一例如何呈現這道理，給2分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "能兼述無心公毀鏡及「秦皇焚書」，就無心公的表現作具體說明，「秦皇焚書」則說明具體／簡略，給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "能兼述無心公毀鏡及「秦皇焚書」，無心公的表現說明簡略／僅就「秦皇焚書」或無心公的表現作具體說明，給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "僅就無心公毀鏡／「秦皇焚書」作簡略說明，給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "給分表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "分數",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "無心公毀鏡",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "「秦皇焚書」",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體／簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "1",
+                "rowSpan": 3,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體／簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "--／不準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "--／不準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生的說明與管治（秦皇焚書）、容貌（無心公毀鏡）、不足、缺點等無關，則屬誤解文意，本分題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生指出「徒勞無功／無濟於事／自欺欺人」，而說明不準確，如：指秦皇焚書為了「掩飾其暴政」及／無心公毀鏡為了「改變容貌」（目的仍指向管治、容貌、不足等），道理給分，該項說明不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生僅就「秦皇焚書」指出及說明道理，道理最高得1分，說明最高得1分，即全題最高2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案(4 分)",
+              "text": "a. 天下間具有鏡子作用的東西多的是，即使毀鏡，尚有其他事物映照容貌，毀之不盡，無心公的蓬頭垢面仍會被映照出來。他毀鏡的行為，不過像秦始皇焚書，書燒之不盡，根本無法達到愚民的效果，一樣徒勞無功。",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案(1-3 分)",
+              "text": "b. 秦皇焚書以阻止百姓學習歷史、判斷是非，此愚民之舉，無法鞏固他的政權。而無心公不自理其貌，而希望毀掉能映照出美醜的鏡子，這做法是徒勞無功的。",
+              "comment": "（1+2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "c. 鏡神以此事，說明了人在面對自己不足時應加以改進，而非遷怒於事物上。秦皇焚書，目的是使百姓知識水平低下，從而不會對自己起異心。然而天下書何其多，根本燒之不盡。故此他應在施政方面改善，使百姓對自己心悅誠服，而非焚書。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "d. 秦皇焚書就是希望令百姓不能再有機會閱讀，但是卻不能阻止百姓有知識。就好像無心公毀了鏡只能令自己看不見自己容貌，卻不能改變自己的樣子。",
+              "comment": "（說明雖未指出秦皇目的在愚民，但仍能帶出「阻止百姓有知識」，可給分；又指無心公毀鏡為了改變自己容貌，不準確。1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "e. 秦皇焚書是秦始皇為不想知識份子以詩書妖言惑眾以致民眾造反，企圖控制民間思想。然而，無心公因在鏡子看到自己面貌不揚而毀鏡子，目的想再也看不到自己面貌，便等於自己否定自己面貌不揚。當中說明他自欺欺人，以為無鏡子，別人便不會看見其醜貌。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "f. 美、惡這些價值判斷是客觀存在的，不是毀了某些幫助人們作判斷的東西就行。世上有美惡而無心公想毀了讓人知道美惡的東西，無異於愚民，是無益於百姓。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "g. 說明自欺欺人的道理。「秦皇焚書」似乎將學習的途徑斷絕，使人無法學習，但實際上世界上能獲取知識的途徑還有很多，如聽有學識之人教學，其它地方的書籍等等，絕無法使人不學習，是自欺欺人的。",
+              "comment": "（只涉及「秦皇焚書」，1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "h. 「秦皇焚書」為求令百姓無法學習更多知識而推翻秦朝，而以「秦皇焚書」一例說明無心公自欺欺人的道理。認為自己樣子醜惡的人，才會做出打破鏡子的行為，令自己無法看自己的樣貌，但其實只是一個逃避現實的行為。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-3 分)",
+              "text": "i. 毀鏡與秦皇焚書無異。令人無法看到自己的過失和錯誤，便把測量和量度自己的工具破壞，這說明自欺欺人的道理。",
+              "comment": "（欠說明，1+0）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案(1-3 分)",
+              "text": "j. 秦皇焚書希望燒毀世間上不利自己立國的書本，但是是不可能所有燒毀，正如無心公毀鏡亦無法毀世間所有的鏡一樣。說明毀鏡無濟於事。",
+              "comment": "（無心公的表現說明簡略，2+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-3 分)",
+              "text": "k. 以「秦皇焚書」一例，指出無心公毀掉鏡子的行為就跟秦皇焚書一樣，毀掉一面鏡子，還有千萬塊鏡子，秦皇焚書亦然，說明了意氣用事並不能解決問題。",
+              "comment": "（1+0）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "l. 鏡神以該例說明了摧毀以往古書、前人智慧之愚昧。鏡神說先帝堯舜禹湯乃君主的學習對象，而古典哲學家如孔孟，乃是讀書人的學習對象。要是把這些都否認，則是有意與前人的足跡離經叛道，否認歷史，實在愚昧。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "m. 鏡神以「秦皇焚書」一例說明人不希望把自己的醜陋之事外傳出去，只把自己所做的好事記錄下來，讓世人歌頌自己，這猶如正是無心公想毀壞鏡子以掩沒自己的醜，只把美態展現，因此與秦皇焚書無異。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "n. 說明人知錯而不改善自己和欺騙自己沒有分別。秦皇焚書是為了蒙騙百姓和自己，不讓人得知自己的過失。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "o. 說明無心公焚鏡與秦皇焚書沒有分別。秦始皇焚書是因為自己不識字，無心公焚鏡是因為不懂如何利用它。以這一例，可以用此諷刺他愚蠢的行為，說明只是他得物無用而已。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "p. 毀掉鏡子和秦皇焚書一樣都是愚弄百姓，不讓百姓知道自己不足之處，鏡子讓百姓看清自己：改善容貌，書讓百姓明白自己為人處事不足之處，改善他們品德。所以讓人了解自己，再去改善較好，而非掩飾他們不足之處。",
+              "comment": "（道理錯誤，沒有「徒勞無功」之意，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "sourcePages": [
+                8,
+                9
+              ]
+            },
+            {
+              "id": "mark3-q19-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "q. 說明毀鏡正如秦皇焚書一樣，使人民不能學習進步，只會是愚蠢的行為。毀鏡如焚書，失去學習及自省的方法，不能看清自己的真面目。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "r. 鏡神以「秦皇焚書」一事諷刺無心公毀鏡。無心公認為鏡不是反照自己真正的面貌，使人取笑他，所以便毀掉鏡子，以全自己的真面目；這跟秦皇當年焚書一樣，燒掉書以減才子，愚弄百姓。鏡神因此諷刺他掩耳盜鈴。",
+              "comment": "（「掩耳盜鈴」未能交代道理，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案(4 分)",
+          "text": "a. 天下間具有鏡子作用的東西多的是，即使毀鏡，尚有其他事物映照容貌，毀之不盡，無心公的蓬頭垢面仍會被映照出來。他毀鏡的行為，不過像秦始皇焚書，書燒之不盡，根本無法達到愚民的效果，一樣徒勞無功。",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案(1-3 分)",
+          "text": "b. 秦皇焚書以阻止百姓學習歷史、判斷是非，此愚民之舉，無法鞏固他的政權。而無心公不自理其貌，而希望毀掉能映照出美醜的鏡子，這做法是徒勞無功的。",
+          "comment": "（1+2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "c. 鏡神以此事，說明了人在面對自己不足時應加以改進，而非遷怒於事物上。秦皇焚書，目的是使百姓知識水平低下，從而不會對自己起異心。然而天下書何其多，根本燒之不盡。故此他應在施政方面改善，使百姓對自己心悅誠服，而非焚書。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "d. 秦皇焚書就是希望令百姓不能再有機會閱讀，但是卻不能阻止百姓有知識。就好像無心公毀了鏡只能令自己看不見自己容貌，卻不能改變自己的樣子。",
+          "comment": "（說明雖未指出秦皇目的在愚民，但仍能帶出「阻止百姓有知識」，可給分；又指無心公毀鏡為了改變自己容貌，不準確。1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "e. 秦皇焚書是秦始皇為不想知識份子以詩書妖言惑眾以致民眾造反，企圖控制民間思想。然而，無心公因在鏡子看到自己面貌不揚而毀鏡子，目的想再也看不到自己面貌，便等於自己否定自己面貌不揚。當中說明他自欺欺人，以為無鏡子，別人便不會看見其醜貌。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "f. 美、惡這些價值判斷是客觀存在的，不是毀了某些幫助人們作判斷的東西就行。世上有美惡而無心公想毀了讓人知道美惡的東西，無異於愚民，是無益於百姓。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "g. 說明自欺欺人的道理。「秦皇焚書」似乎將學習的途徑斷絕，使人無法學習，但實際上世界上能獲取知識的途徑還有很多，如聽有學識之人教學，其它地方的書籍等等，絕無法使人不學習，是自欺欺人的。",
+          "comment": "（只涉及「秦皇焚書」，1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "h. 「秦皇焚書」為求令百姓無法學習更多知識而推翻秦朝，而以「秦皇焚書」一例說明無心公自欺欺人的道理。認為自己樣子醜惡的人，才會做出打破鏡子的行為，令自己無法看自己的樣貌，但其實只是一個逃避現實的行為。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-3 分)",
+          "text": "i. 毀鏡與秦皇焚書無異。令人無法看到自己的過失和錯誤，便把測量和量度自己的工具破壞，這說明自欺欺人的道理。",
+          "comment": "（欠說明，1+0）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案(1-3 分)",
+          "text": "j. 秦皇焚書希望燒毀世間上不利自己立國的書本，但是是不可能所有燒毀，正如無心公毀鏡亦無法毀世間所有的鏡一樣。說明毀鏡無濟於事。",
+          "comment": "（無心公的表現說明簡略，2+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-3 分)",
+          "text": "k. 以「秦皇焚書」一例，指出無心公毀掉鏡子的行為就跟秦皇焚書一樣，毀掉一面鏡子，還有千萬塊鏡子，秦皇焚書亦然，說明了意氣用事並不能解決問題。",
+          "comment": "（1+0）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "l. 鏡神以該例說明了摧毀以往古書、前人智慧之愚昧。鏡神說先帝堯舜禹湯乃君主的學習對象，而古典哲學家如孔孟，乃是讀書人的學習對象。要是把這些都否認，則是有意與前人的足跡離經叛道，否認歷史，實在愚昧。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "m. 鏡神以「秦皇焚書」一例說明人不希望把自己的醜陋之事外傳出去，只把自己所做的好事記錄下來，讓世人歌頌自己，這猶如正是無心公想毀壞鏡子以掩沒自己的醜，只把美態展現，因此與秦皇焚書無異。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "n. 說明人知錯而不改善自己和欺騙自己沒有分別。秦皇焚書是為了蒙騙百姓和自己，不讓人得知自己的過失。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "o. 說明無心公焚鏡與秦皇焚書沒有分別。秦始皇焚書是因為自己不識字，無心公焚鏡是因為不懂如何利用它。以這一例，可以用此諷刺他愚蠢的行為，說明只是他得物無用而已。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "p. 毀掉鏡子和秦皇焚書一樣都是愚弄百姓，不讓百姓知道自己不足之處，鏡子讓百姓看清自己：改善容貌，書讓百姓明白自己為人處事不足之處，改善他們品德。所以讓人了解自己，再去改善較好，而非掩飾他們不足之處。",
+          "comment": "（道理錯誤，沒有「徒勞無功」之意，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "sourcePages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": "mark3-q19-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "q. 說明毀鏡正如秦皇焚書一樣，使人民不能學習進步，只會是愚蠢的行為。毀鏡如焚書，失去學習及自省的方法，不能看清自己的真面目。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "r. 鏡神以「秦皇焚書」一事諷刺無心公毀鏡。無心公認為鏡不是反照自己真正的面貌，使人取笑他，所以便毀掉鏡子，以全自己的真面目；這跟秦皇當年焚書一樣，燒掉書以減才子，愚弄百姓。鏡神因此諷刺他掩耳盜鈴。",
+          "comment": "（「掩耳盜鈴」未能交代道理，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2017-q20": {
+      "group": 3,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "20. 試根據文意，判斷以下陳述。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)錯誤（2分）；(ii)正確（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "錯誤",
+        "正確"
+      ]
+    },
+    "dse2017-q21": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "21. 引文中的鏡匠為符合買鏡者的心意，所製造的鏡子九塊朦朧而只有一塊清晰。引文及《全鏡文》均藉與鏡子有關的故事作諷刺，兩文所諷刺的人是否有共通之處？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確理解《全鏡文》中所諷刺的人：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "上古之世，美者自美，惡者自惡。予美予惡，汝何與焉！自汝之立，美惡始分。獨處則匿，相形則爭。人之不靖，職汝之因。我將毀汝之鑿，而全我之真，庶其宙乎！",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "借無心公遷怒鏡子區分美醜而要毀鏡的故事，諷刺有些人面對自己的缺點，不會自我改善，卻把責任推到別人身上，諉過他人。／無法接受個人缺點而自欺欺人的行為。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確理解《昏鏡詞引》中所諷刺的人：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "今來市者，必歷鑒周睞，求與己宜。彼皎者不能隱芒杪之瑕，非美容不合，是用什一其數也。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "借大部分人喜歡選擇朦朧的鏡子以掩飾自己容貌上的瑕疵，諷刺世人自欺欺人。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出兩者是否有相通之處。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生如能根據文本，從其他角度合理地闡述兩文諷刺對象的相同／相異之處，言之成理，亦可給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生如只答：有共通之處／沒有共通之處，而不作任何解說，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解兩文的主題，並具體歸納出兩文諷刺對象的相同／相異之處；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解兩文的主題，並大致歸納出兩文諷刺對象的相同／相異之處；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "大致理解兩文的主題，並簡略歸納出兩文諷刺對象的相同／相異之處；闡述一般，或詳略失衡。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "概略理解兩文的主題，尚能歸納出兩文諷刺對象的相同／相異之處，或只說明其中一篇的諷刺對象；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "概略指出兩文諷刺對象的相同／相異之處，惟未能作進一步闡述。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解兩文的文意，闡述與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "相同／相異之處",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "諷刺對象的行為表現",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品(4 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰飽滿",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品(3 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品(2 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，簡略／詳略失衡",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品(1 分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "含糊／有偏差",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，簡略／僅述一篇",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷相同／相異之處是否錯誤，確定是否屬不入品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷相同／相異之處是否含糊、有偏差，是否簡略兼述兩篇／僅述一篇諷刺對象的表現，確定是否列下品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "再就相同／相異之處是否準確，所舉兩篇諷刺對象的表現是否具體恰當及說明是否飽滿，判斷屬上品／中上品／中下品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q21-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "a. 《昏鏡詞引》及《全鏡文》均是藉鏡子諷刺不能接受個人缺點而自欺欺人的人。《昏鏡詞引》的買鏡者大部分因為不能接受樣貌的瑕疵而喜歡選擇朦朧的鏡子，乃自欺欺人的行為；而《全鏡文》的無心公窺鏡而視，發現自己樣子難看，於是遷怒鏡子區分美醜而要毀鏡，此舉亦是無法接受個人缺點而自欺欺人的行為。",
+              "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "b. 有共通之處。兩文都是諷刺那些自欺欺人的人，他們不願意接受自身缺點，存心隱藏真實的我。《全鏡文》中無心公認為鏡子令人分辨美醜，照出自己的醜態，被人嘲笑，所以他要毀鏡。而《昏鏡詞引》中指出清晰的鏡子不能隱藏照鏡者的缺憾，故鏡匠特意製造朦朧的鏡子讓人看不到缺憾部分。可見無心公和買鏡者同樣不接受自己是醜陋的事實，只希望隱藏瑕疵。",
+              "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "c. 沒有共同特點：《昏鏡詞引》借大部分人喜歡選擇朦朧的鏡子以掩飾自己的瑕疵，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子區分美醜而要毀鏡，諷刺那些諉過他人的人。",
+              "comment": "• 準確指出不同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "d. 兩文皆諷刺自欺欺人的人。《全鏡文》中的無心公為了不想看見自己不整潔的儀容而毀鏡，但沒想到世間真相永遠存在，因為火和水能映出人的相貌；而《昏鏡詞引》中大多數顧客寧願購買朦朧的鏡子，但沒想過世上總有清晰的鏡子。可見兩文諷刺自欺欺人的人，不願面對真實的自己並作出改善。",
+              "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "e. 我認為兩文諷刺的人有共通之處，就是不能接受自己的短處，掩飾事實。在《全鏡文》中無心公見到自己的醜態而不滿，便嘗試毀鏡來掩飾；而《昏鏡詞引》中的顧客看見朦朧的鏡子能掩飾面貌之瑕，便購買昏鏡。足證兩者自欺欺人，不承認有短處。",
+              "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "f. 兩文諷刺的對象無相類之處。《全鏡文》的無心公認為鏡子是令他貌醜的原因，以諷刺人不正視自身問題，反而怪罪他人。《昏鏡詞引》買鏡者並沒有怪罪他人，只是為求自我感覺良好而選擇朦朧的鏡子，反映了人的心態。",
+              "comment": "• 準確指出不同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "g. 是相同的。《全鏡文》是諷刺人們為逃避或掩飾自己的醜態而毀鏡，而引文諷刺人們為掩飾自己的醜態往往喜歡選擇朦朧的鏡子，所以兩文所諷刺的人有其共通之處，兩者皆掩飾醜態。",
+              "comment": "• 大致準確指出共同點\n• 兩文諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "h. 有共通之處。兩者皆諷刺現今的人使用鏡子時違反鏡子的本來用途──看清面貌。《全鏡文》的無心公看清了自己的原貌而生氣，認為鏡子分辨善惡。而上文人們購買鏡子只是希望自己看上去較為漂亮，並非想看清原貌。由此可見，兩者使用鏡子的心態是相同的。",
+              "comment": "• 大致準確指出共同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "i. 兩者沒有共同特點：《昏鏡詞引》借鏡匠為迎合大部分人的喜好，於是製造了九塊朦朧的鏡子和一塊清晰的鏡子，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子來諷刺人們諉過於人。",
+              "comment": "• 準確指出不同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "j. 兩者沒有共同特點：引文中的買鏡者是自欺欺人，如《全鏡文》一樣，無心公是諉過於人。",
+              "comment": "• 準確指出不同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "k. 兩者相通之處是自欺欺人：引文中買鏡者是自欺欺人，而無心公毀鏡也是自欺欺人。",
+              "comment": "• 準確指出共同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "l. 有相同。他們都是自欺欺人，只看表面判斷美醜。《全鏡文》中的無心公以為毀鏡，別人就看不見自己不整潔的儀容。",
+              "comment": "• 共同點有偏差\n• 僅述一篇\n• 說明粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "m. 有相同。他們都是自欺欺人。",
+              "comment": "• 準確指出共同點\n• 欠缺舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "n. 兩文皆諷刺人以自己的眼晴看見的為事實，只存有主觀的心，而沒有客觀的心。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述兩文諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "o. 兩文所諷刺的對象有相同之處。作者欲以鏡子諷刺那些只看外表，不注重內心的人。這些人只追求虛假，不顧真實。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "p. 兩文所諷刺的人有共通之處。兩者都是要求鏡子迎合個人心意，當遇上不如己意的時候便發怒。",
+              "comment": "• 錯誤理解文意\n• 僅述一篇並簡略舉述諷刺對象\n的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "q. 兩個故事均諷刺某些市民或執政者。兩文以鏡子為主線，以鏡子的用途在於分清人的品德是善是惡。《全鏡文》的無心公毀鏡來掩飾自己的惡行；《昏鏡詞引》的鏡匠以「鏡」代表明亮或霧氣。兩文作者均希望人以鏡檢視德行操守，因而作出改善，而非毀鏡來掩飾。",
+              "comment": "• 錯誤指出共同點\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "r. 兩文所諷刺的對象並沒有相同之處。《全鏡文》是諷刺人們不懂借古鑑今，改過自新。而《昏鏡詞引》的鏡匠為配合買鏡者的心意而製造了九塊朦朧的鏡子，合符各人所需。兩者並沒有共通之處。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-s",
+              "index": "answer-s",
+              "sourceIndex": "s",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "s. 《全鏡文》諷刺人們遇上問題不會自我反省，反而怪罪於其他人或事。引文中諷刺人未了解事情的全部，便怪罪於人，胡亂下定論。兩文諷刺的人皆會怪罪別人，不三思而後行。",
+              "comment": "• 錯誤指出共同點\n• 《全》說明正確，引文說明有誤",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-t",
+              "index": "answer-t",
+              "sourceIndex": "t",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "t. 是相同的。買鏡者只希望鏡子能把自己美好的一面呈現出來，如《全鏡文》一樣，若鏡子映照出人的醜陋模樣，人便會設法把鏡子毀掉。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-u",
+              "index": "answer-u",
+              "sourceIndex": "u",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "u. 有相同。文中的賣鏡者為符合別人的心意，只製造了一塊清晰的鏡子，諷刺的正是自欺欺人。",
+              "comment": "• 沒有指出共同點",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q21-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "a. 《昏鏡詞引》及《全鏡文》均是藉鏡子諷刺不能接受個人缺點而自欺欺人的人。《昏鏡詞引》的買鏡者大部分因為不能接受樣貌的瑕疵而喜歡選擇朦朧的鏡子，乃自欺欺人的行為；而《全鏡文》的無心公窺鏡而視，發現自己樣子難看，於是遷怒鏡子區分美醜而要毀鏡，此舉亦是無法接受個人缺點而自欺欺人的行為。",
+          "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "b. 有共通之處。兩文都是諷刺那些自欺欺人的人，他們不願意接受自身缺點，存心隱藏真實的我。《全鏡文》中無心公認為鏡子令人分辨美醜，照出自己的醜態，被人嘲笑，所以他要毀鏡。而《昏鏡詞引》中指出清晰的鏡子不能隱藏照鏡者的缺憾，故鏡匠特意製造朦朧的鏡子讓人看不到缺憾部分。可見無心公和買鏡者同樣不接受自己是醜陋的事實，只希望隱藏瑕疵。",
+          "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "c. 沒有共同特點：《昏鏡詞引》借大部分人喜歡選擇朦朧的鏡子以掩飾自己的瑕疵，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子區分美醜而要毀鏡，諷刺那些諉過他人的人。",
+          "comment": "• 準確指出不同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "d. 兩文皆諷刺自欺欺人的人。《全鏡文》中的無心公為了不想看見自己不整潔的儀容而毀鏡，但沒想到世間真相永遠存在，因為火和水能映出人的相貌；而《昏鏡詞引》中大多數顧客寧願購買朦朧的鏡子，但沒想過世上總有清晰的鏡子。可見兩文諷刺自欺欺人的人，不願面對真實的自己並作出改善。",
+          "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "e. 我認為兩文諷刺的人有共通之處，就是不能接受自己的短處，掩飾事實。在《全鏡文》中無心公見到自己的醜態而不滿，便嘗試毀鏡來掩飾；而《昏鏡詞引》中的顧客看見朦朧的鏡子能掩飾面貌之瑕，便購買昏鏡。足證兩者自欺欺人，不承認有短處。",
+          "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "f. 兩文諷刺的對象無相類之處。《全鏡文》的無心公認為鏡子是令他貌醜的原因，以諷刺人不正視自身問題，反而怪罪他人。《昏鏡詞引》買鏡者並沒有怪罪他人，只是為求自我感覺良好而選擇朦朧的鏡子，反映了人的心態。",
+          "comment": "• 準確指出不同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "g. 是相同的。《全鏡文》是諷刺人們為逃避或掩飾自己的醜態而毀鏡，而引文諷刺人們為掩飾自己的醜態往往喜歡選擇朦朧的鏡子，所以兩文所諷刺的人有其共通之處，兩者皆掩飾醜態。",
+          "comment": "• 大致準確指出共同點\n• 兩文諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "h. 有共通之處。兩者皆諷刺現今的人使用鏡子時違反鏡子的本來用途──看清面貌。《全鏡文》的無心公看清了自己的原貌而生氣，認為鏡子分辨善惡。而上文人們購買鏡子只是希望自己看上去較為漂亮，並非想看清原貌。由此可見，兩者使用鏡子的心態是相同的。",
+          "comment": "• 大致準確指出共同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "i. 兩者沒有共同特點：《昏鏡詞引》借鏡匠為迎合大部分人的喜好，於是製造了九塊朦朧的鏡子和一塊清晰的鏡子，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子來諷刺人們諉過於人。",
+          "comment": "• 準確指出不同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "j. 兩者沒有共同特點：引文中的買鏡者是自欺欺人，如《全鏡文》一樣，無心公是諉過於人。",
+          "comment": "• 準確指出不同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "k. 兩者相通之處是自欺欺人：引文中買鏡者是自欺欺人，而無心公毀鏡也是自欺欺人。",
+          "comment": "• 準確指出共同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "l. 有相同。他們都是自欺欺人，只看表面判斷美醜。《全鏡文》中的無心公以為毀鏡，別人就看不見自己不整潔的儀容。",
+          "comment": "• 共同點有偏差\n• 僅述一篇\n• 說明粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "m. 有相同。他們都是自欺欺人。",
+          "comment": "• 準確指出共同點\n• 欠缺舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "n. 兩文皆諷刺人以自己的眼晴看見的為事實，只存有主觀的心，而沒有客觀的心。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述兩文諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "o. 兩文所諷刺的對象有相同之處。作者欲以鏡子諷刺那些只看外表，不注重內心的人。這些人只追求虛假，不顧真實。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "p. 兩文所諷刺的人有共通之處。兩者都是要求鏡子迎合個人心意，當遇上不如己意的時候便發怒。",
+          "comment": "• 錯誤理解文意\n• 僅述一篇並簡略舉述諷刺對象\n的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "q. 兩個故事均諷刺某些市民或執政者。兩文以鏡子為主線，以鏡子的用途在於分清人的品德是善是惡。《全鏡文》的無心公毀鏡來掩飾自己的惡行；《昏鏡詞引》的鏡匠以「鏡」代表明亮或霧氣。兩文作者均希望人以鏡檢視德行操守，因而作出改善，而非毀鏡來掩飾。",
+          "comment": "• 錯誤指出共同點\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "r. 兩文所諷刺的對象並沒有相同之處。《全鏡文》是諷刺人們不懂借古鑑今，改過自新。而《昏鏡詞引》的鏡匠為配合買鏡者的心意而製造了九塊朦朧的鏡子，合符各人所需。兩者並沒有共通之處。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-s",
+          "index": "answer-s",
+          "sourceIndex": "s",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "s. 《全鏡文》諷刺人們遇上問題不會自我反省，反而怪罪於其他人或事。引文中諷刺人未了解事情的全部，便怪罪於人，胡亂下定論。兩文諷刺的人皆會怪罪別人，不三思而後行。",
+          "comment": "• 錯誤指出共同點\n• 《全》說明正確，引文說明有誤",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-t",
+          "index": "answer-t",
+          "sourceIndex": "t",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "t. 是相同的。買鏡者只希望鏡子能把自己美好的一面呈現出來，如《全鏡文》一樣，若鏡子映照出人的醜陋模樣，人便會設法把鏡子毀掉。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-u",
+          "index": "answer-u",
+          "sourceIndex": "u",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "u. 有相同。文中的賣鏡者為符合別人的心意，只製造了一塊清晰的鏡子，諷刺的正是自欺欺人。",
+          "comment": "• 沒有指出共同點",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
     }
   },
   "generalPrinciples": [
-    "本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
+    "【第一、二組第1–13題】本組考題答卷的錯別字不扣分；如錯別字過多或於關鍵處寫錯別字而影響文意者，視為文句不通處理。",
     "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
     "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
-    "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。"
+    "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+    "【第三組第14–21題】第14及15題每個錯別字扣1分，每道分題最多扣1分；每組同一錯別字只扣一次分。如僅抄錄原文，不給分。其餘第三組一般原則及各題特例見各題原文。第18(ii)另規定錯別字嚴重影響答案準確度可扣1分。"
   ],
   "sources": [
     {
@@ -6797,6 +10558,13 @@
       "title": "選擇及判斷題答案",
       "sha256": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67",
       "pdfPages": 1
+    },
+    {
+      "file": "mark3.pdf",
+      "driveId": "1iJceR9S94Gy-sSgygM9j-gcF_PEwdjZ3",
+      "title": "第三組（第14、15、18、19、21題）17/04/2017修訂本",
+      "sha256": "eeda599ea780eefcb9d3576cbdd5b55f4669fbe88f5f9cefb4a8261c7584d2d9",
+      "pdfPages": 14
     }
   ],
   "verification": {
@@ -6822,6 +10590,21 @@
       ],
       "objective.pdf": [
         1
+      ],
+      "mark3.pdf": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
       ]
     },
     "scannedVisualPages": {
@@ -6844,7 +10627,7 @@
       ]
     },
     "pageConvention": "PDF由封面算起；第二組PDF頁碼比印頁多1。第一組PDF與印頁相同。",
-    "excluded": "獨立考生樣本、原頁圖片；第14–21題文言尚待本輪完整答案頁。",
+    "excluded": "獨立考生試卷樣本與原頁圖片；Word排版延後。",
     "scoreConversion": "原印滿分及0分欄依分類；不完備欄依原括註合計，另明示未逐例印總分。",
     "handwritten": "僅記錄可辨「管弦樂」及例n重申0分；不將不清楚的鉛筆邊註當作確定評分規則。",
     "batch2": {
@@ -6901,6 +10684,48 @@
       },
       "excluded": "獨立考生樣本、原頁圖片；第14–21題文言尚待本輪完整答案頁。",
       "scope": "完成第一篇〈跑道〉第1–13題57分；全文言第14–21題33分待整理。"
+    },
+    "batch4": {
+      "nativeTextAndVisualPages": {
+        "mark3.pdf": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "objective.pdf": [
+          1
+        ]
+      },
+      "sourceHashes": {
+        "mark3.pdf": "eeda599ea780eefcb9d3576cbdd5b55f4669fbe88f5f9cefb4a8261c7584d2d9",
+        "objective.pdf": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67"
+      },
+      "excluded": "獨立考生樣本、原頁圖片；第19–21題尚待本輪完整收錄與分析。"
+    },
+    "batch5": {
+      "nativeTextAndVisualPages": {
+        "mark3.pdf": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "objective.pdf": [
+          1
+        ]
+      },
+      "sourceHashes": {
+        "mark3.pdf": "eeda599ea780eefcb9d3576cbdd5b55f4669fbe88f5f9cefb4a8261c7584d2d9",
+        "objective.pdf": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67"
+      },
+      "excluded": "獨立考生試卷樣本與原頁圖片；Word排版延後。",
+      "scope": "2017兩篇第1–21題90分本輪全部完成。"
     }
   }
 }

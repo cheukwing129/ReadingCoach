@@ -1,0 +1,2054 @@
+{
+  "questions": {
+    "dse2017-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "19. 鏡神以「秦皇焚書」一例，說明什麼道理？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出「秦皇焚書」一例說明的道理，給2分；準確說明「秦皇焚書」一例如何呈現這道理，給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如未有／完全錯誤交代道理，「道理」給0分；「說明」亦不給分，即該分題得0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如「說明」與「道理」有矛盾，該分題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出「秦皇焚書」一例說明的道理，給2分。以下答案，每項1分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "毀之不盡；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "徒勞無功／無濟於事／自欺欺人。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確說明「秦皇焚書」一例如何呈現這道理，給2分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "能兼述無心公毀鏡及「秦皇焚書」，就無心公的表現作具體說明，「秦皇焚書」則說明具體／簡略，給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "能兼述無心公毀鏡及「秦皇焚書」，無心公的表現說明簡略／僅就「秦皇焚書」或無心公的表現作具體說明，給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "僅就無心公毀鏡／「秦皇焚書」作簡略說明，給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "給分表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "分數",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "無心公毀鏡",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "「秦皇焚書」",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "2",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體／簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "1",
+                "rowSpan": 3,
+                "colSpan": 1
+              },
+              {
+                "text": "簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體／簡略",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "--／不準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "--／不準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "具體",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生的說明與管治（秦皇焚書）、容貌（無心公毀鏡）、不足、缺點等無關，則屬誤解文意，本分題不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生指出「徒勞無功／無濟於事／自欺欺人」，而說明不準確，如：指秦皇焚書為了「掩飾其暴政」及／無心公毀鏡為了「改變容貌」（目的仍指向管治、容貌、不足等），道理給分，該項說明不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生僅就「秦皇焚書」指出及說明道理，道理最高得1分，說明最高得1分，即全題最高2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案(4 分)",
+              "text": "a. 天下間具有鏡子作用的東西多的是，即使毀鏡，尚有其他事物映照容貌，毀之不盡，無心公的蓬頭垢面仍會被映照出來。他毀鏡的行為，不過像秦始皇焚書，書燒之不盡，根本無法達到愚民的效果，一樣徒勞無功。",
+              "comment": "",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案(1-3 分)",
+              "text": "b. 秦皇焚書以阻止百姓學習歷史、判斷是非，此愚民之舉，無法鞏固他的政權。而無心公不自理其貌，而希望毀掉能映照出美醜的鏡子，這做法是徒勞無功的。",
+              "comment": "（1+2）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "c. 鏡神以此事，說明了人在面對自己不足時應加以改進，而非遷怒於事物上。秦皇焚書，目的是使百姓知識水平低下，從而不會對自己起異心。然而天下書何其多，根本燒之不盡。故此他應在施政方面改善，使百姓對自己心悅誠服，而非焚書。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "d. 秦皇焚書就是希望令百姓不能再有機會閱讀，但是卻不能阻止百姓有知識。就好像無心公毀了鏡只能令自己看不見自己容貌，卻不能改變自己的樣子。",
+              "comment": "（說明雖未指出秦皇目的在愚民，但仍能帶出「阻止百姓有知識」，可給分；又指無心公毀鏡為了改變自己容貌，不準確。1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "e. 秦皇焚書是秦始皇為不想知識份子以詩書妖言惑眾以致民眾造反，企圖控制民間思想。然而，無心公因在鏡子看到自己面貌不揚而毀鏡子，目的想再也看不到自己面貌，便等於自己否定自己面貌不揚。當中說明他自欺欺人，以為無鏡子，別人便不會看見其醜貌。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "f. 美、惡這些價值判斷是客觀存在的，不是毀了某些幫助人們作判斷的東西就行。世上有美惡而無心公想毀了讓人知道美惡的東西，無異於愚民，是無益於百姓。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "g. 說明自欺欺人的道理。「秦皇焚書」似乎將學習的途徑斷絕，使人無法學習，但實際上世界上能獲取知識的途徑還有很多，如聽有學識之人教學，其它地方的書籍等等，絕無法使人不學習，是自欺欺人的。",
+              "comment": "（只涉及「秦皇焚書」，1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案(1-3 分)",
+              "text": "h. 「秦皇焚書」為求令百姓無法學習更多知識而推翻秦朝，而以「秦皇焚書」一例說明無心公自欺欺人的道理。認為自己樣子醜惡的人，才會做出打破鏡子的行為，令自己無法看自己的樣貌，但其實只是一個逃避現實的行為。",
+              "comment": "（1+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-3 分)",
+              "text": "i. 毀鏡與秦皇焚書無異。令人無法看到自己的過失和錯誤，便把測量和量度自己的工具破壞，這說明自欺欺人的道理。",
+              "comment": "（欠說明，1+0）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案(1-3 分)",
+              "text": "j. 秦皇焚書希望燒毀世間上不利自己立國的書本，但是是不可能所有燒毀，正如無心公毀鏡亦無法毀世間所有的鏡一樣。說明毀鏡無濟於事。",
+              "comment": "（無心公的表現說明簡略，2+1）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案(1-3 分)",
+              "text": "k. 以「秦皇焚書」一例，指出無心公毀掉鏡子的行為就跟秦皇焚書一樣，毀掉一面鏡子，還有千萬塊鏡子，秦皇焚書亦然，說明了意氣用事並不能解決問題。",
+              "comment": "（1+0）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+            },
+            {
+              "id": "mark3-q19-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "l. 鏡神以該例說明了摧毀以往古書、前人智慧之愚昧。鏡神說先帝堯舜禹湯乃君主的學習對象，而古典哲學家如孔孟，乃是讀書人的學習對象。要是把這些都否認，則是有意與前人的足跡離經叛道，否認歷史，實在愚昧。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "m. 鏡神以「秦皇焚書」一例說明人不希望把自己的醜陋之事外傳出去，只把自己所做的好事記錄下來，讓世人歌頌自己，這猶如正是無心公想毀壞鏡子以掩沒自己的醜，只把美態展現，因此與秦皇焚書無異。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "n. 說明人知錯而不改善自己和欺騙自己沒有分別。秦皇焚書是為了蒙騙百姓和自己，不讓人得知自己的過失。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "o. 說明無心公焚鏡與秦皇焚書沒有分別。秦始皇焚書是因為自己不識字，無心公焚鏡是因為不懂如何利用它。以這一例，可以用此諷刺他愚蠢的行為，說明只是他得物無用而已。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "p. 毀掉鏡子和秦皇焚書一樣都是愚弄百姓，不讓百姓知道自己不足之處，鏡子讓百姓看清自己：改善容貌，書讓百姓明白自己為人處事不足之處，改善他們品德。所以讓人了解自己，再去改善較好，而非掩飾他們不足之處。",
+              "comment": "（道理錯誤，沒有「徒勞無功」之意，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "sourcePages": [
+                8,
+                9
+              ]
+            },
+            {
+              "id": "mark3-q19-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "q. 說明毀鏡正如秦皇焚書一樣，使人民不能學習進步，只會是愚蠢的行為。毀鏡如焚書，失去學習及自省的方法，不能看清自己的真面目。",
+              "comment": "（道理錯誤，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q19-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "0 分答案",
+              "text": "r. 鏡神以「秦皇焚書」一事諷刺無心公毀鏡。無心公認為鏡不是反照自己真正的面貌，使人取笑他，所以便毀掉鏡子，以全自己的真面目；這跟秦皇當年焚書一樣，燒掉書以減才子，愚弄百姓。鏡神因此諷刺他掩耳盜鈴。",
+              "comment": "（「掩耳盜鈴」未能交代道理，0分）",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案(4 分)",
+          "text": "a. 天下間具有鏡子作用的東西多的是，即使毀鏡，尚有其他事物映照容貌，毀之不盡，無心公的蓬頭垢面仍會被映照出來。他毀鏡的行為，不過像秦始皇焚書，書燒之不盡，根本無法達到愚民的效果，一樣徒勞無功。",
+          "comment": "",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案(1-3 分)",
+          "text": "b. 秦皇焚書以阻止百姓學習歷史、判斷是非，此愚民之舉，無法鞏固他的政權。而無心公不自理其貌，而希望毀掉能映照出美醜的鏡子，這做法是徒勞無功的。",
+          "comment": "（1+2）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "c. 鏡神以此事，說明了人在面對自己不足時應加以改進，而非遷怒於事物上。秦皇焚書，目的是使百姓知識水平低下，從而不會對自己起異心。然而天下書何其多，根本燒之不盡。故此他應在施政方面改善，使百姓對自己心悅誠服，而非焚書。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "d. 秦皇焚書就是希望令百姓不能再有機會閱讀，但是卻不能阻止百姓有知識。就好像無心公毀了鏡只能令自己看不見自己容貌，卻不能改變自己的樣子。",
+          "comment": "（說明雖未指出秦皇目的在愚民，但仍能帶出「阻止百姓有知識」，可給分；又指無心公毀鏡為了改變自己容貌，不準確。1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "e. 秦皇焚書是秦始皇為不想知識份子以詩書妖言惑眾以致民眾造反，企圖控制民間思想。然而，無心公因在鏡子看到自己面貌不揚而毀鏡子，目的想再也看不到自己面貌，便等於自己否定自己面貌不揚。當中說明他自欺欺人，以為無鏡子，別人便不會看見其醜貌。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "f. 美、惡這些價值判斷是客觀存在的，不是毀了某些幫助人們作判斷的東西就行。世上有美惡而無心公想毀了讓人知道美惡的東西，無異於愚民，是無益於百姓。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "g. 說明自欺欺人的道理。「秦皇焚書」似乎將學習的途徑斷絕，使人無法學習，但實際上世界上能獲取知識的途徑還有很多，如聽有學識之人教學，其它地方的書籍等等，絕無法使人不學習，是自欺欺人的。",
+          "comment": "（只涉及「秦皇焚書」，1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案(1-3 分)",
+          "text": "h. 「秦皇焚書」為求令百姓無法學習更多知識而推翻秦朝，而以「秦皇焚書」一例說明無心公自欺欺人的道理。認為自己樣子醜惡的人，才會做出打破鏡子的行為，令自己無法看自己的樣貌，但其實只是一個逃避現實的行為。",
+          "comment": "（1+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-3 分)",
+          "text": "i. 毀鏡與秦皇焚書無異。令人無法看到自己的過失和錯誤，便把測量和量度自己的工具破壞，這說明自欺欺人的道理。",
+          "comment": "（欠說明，1+0）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案(1-3 分)",
+          "text": "j. 秦皇焚書希望燒毀世間上不利自己立國的書本，但是是不可能所有燒毀，正如無心公毀鏡亦無法毀世間所有的鏡一樣。說明毀鏡無濟於事。",
+          "comment": "（無心公的表現說明簡略，2+1）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案(1-3 分)",
+          "text": "k. 以「秦皇焚書」一例，指出無心公毀掉鏡子的行為就跟秦皇焚書一樣，毀掉一面鏡子，還有千萬塊鏡子，秦皇焚書亦然，說明了意氣用事並不能解決問題。",
+          "comment": "（1+0）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原表列不完備答案1–3分；個別分數依原括註「道理＋說明」合計。"
+        },
+        {
+          "id": "mark3-q19-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "l. 鏡神以該例說明了摧毀以往古書、前人智慧之愚昧。鏡神說先帝堯舜禹湯乃君主的學習對象，而古典哲學家如孔孟，乃是讀書人的學習對象。要是把這些都否認，則是有意與前人的足跡離經叛道，否認歷史，實在愚昧。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "m. 鏡神以「秦皇焚書」一例說明人不希望把自己的醜陋之事外傳出去，只把自己所做的好事記錄下來，讓世人歌頌自己，這猶如正是無心公想毀壞鏡子以掩沒自己的醜，只把美態展現，因此與秦皇焚書無異。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "n. 說明人知錯而不改善自己和欺騙自己沒有分別。秦皇焚書是為了蒙騙百姓和自己，不讓人得知自己的過失。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "o. 說明無心公焚鏡與秦皇焚書沒有分別。秦始皇焚書是因為自己不識字，無心公焚鏡是因為不懂如何利用它。以這一例，可以用此諷刺他愚蠢的行為，說明只是他得物無用而已。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "p. 毀掉鏡子和秦皇焚書一樣都是愚弄百姓，不讓百姓知道自己不足之處，鏡子讓百姓看清自己：改善容貌，書讓百姓明白自己為人處事不足之處，改善他們品德。所以讓人了解自己，再去改善較好，而非掩飾他們不足之處。",
+          "comment": "（道理錯誤，沒有「徒勞無功」之意，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "sourcePages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": "mark3-q19-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "q. 說明毀鏡正如秦皇焚書一樣，使人民不能學習進步，只會是愚蠢的行為。毀鏡如焚書，失去學習及自省的方法，不能看清自己的真面目。",
+          "comment": "（道理錯誤，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q19-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "0 分答案",
+          "text": "r. 鏡神以「秦皇焚書」一事諷刺無心公毀鏡。無心公認為鏡不是反照自己真正的面貌，使人取笑他，所以便毀掉鏡子，以全自己的真面目；這跟秦皇當年焚書一樣，燒掉書以減才子，愚弄百姓。鏡神因此諷刺他掩耳盜鈴。",
+          "comment": "（「掩耳盜鈴」未能交代道理，0分）",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2017-q20": {
+      "group": 3,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "20. 試根據文意，判斷以下陳述。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "(i)錯誤（2分）；(ii)正確（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "錯誤",
+        "正確"
+      ]
+    },
+    "dse2017-q21": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（17/04/2017第三組修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "21. 引文中的鏡匠為符合買鏡者的心意，所製造的鏡子九塊朦朧而只有一塊清晰。引文及《全鏡文》均藉與鏡子有關的故事作諷刺，兩文所諷刺的人是否有共通之處？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確理解《全鏡文》中所諷刺的人：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "上古之世，美者自美，惡者自惡。予美予惡，汝何與焉！自汝之立，美惡始分。獨處則匿，相形則爭。人之不靖，職汝之因。我將毀汝之鑿，而全我之真，庶其宙乎！",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "借無心公遷怒鏡子區分美醜而要毀鏡的故事，諷刺有些人面對自己的缺點，不會自我改善，卻把責任推到別人身上，諉過他人。／無法接受個人缺點而自欺欺人的行為。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確理解《昏鏡詞引》中所諷刺的人：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "內容重點：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "今來市者，必歷鑒周睞，求與己宜。彼皎者不能隱芒杪之瑕，非美容不合，是用什一其數也。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "借大部分人喜歡選擇朦朧的鏡子以掩飾自己容貌上的瑕疵，諷刺世人自欺欺人。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出兩者是否有相通之處。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生如能根據文本，從其他角度合理地闡述兩文諷刺對象的相同／相異之處，言之成理，亦可給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生如只答：有共通之處／沒有共通之處，而不作任何解說，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解兩文的主題，並具體歸納出兩文諷刺對象的相同／相異之處；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "中上品（3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確理解兩文的主題，並大致歸納出兩文諷刺對象的相同／相異之處；闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "中下品（2分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "大致理解兩文的主題，並簡略歸納出兩文諷刺對象的相同／相異之處；闡述一般，或詳略失衡。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "概略理解兩文的主題，尚能歸納出兩文諷刺對象的相同／相異之處，或只說明其中一篇的諷刺對象；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "概略指出兩文諷刺對象的相同／相異之處，惟未能作進一步闡述。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解兩文的文意，闡述與文本內容有矛盾。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "相同／相異之處",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "諷刺對象的行為表現",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品(4 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，具體恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰飽滿",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中上品(3 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，恰當",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中下品(2 分)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "大致準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，簡略／詳略失衡",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一般",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品(1 分)",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "含糊／有偏差",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "兼述兩篇，簡略／僅述一篇",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分方法：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "先判斷相同／相異之處是否錯誤，確定是否屬不入品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "判斷相同／相異之處是否含糊、有偏差，是否簡略兼述兩篇／僅述一篇諷刺對象的表現，確定是否列下品；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "再就相同／相異之處是否準確，所舉兩篇諷刺對象的表現是否具體恰當及說明是否飽滿，判斷屬上品／中上品／中下品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q21-answer-a",
+              "index": "answer-a",
+              "sourceIndex": "a",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "a. 《昏鏡詞引》及《全鏡文》均是藉鏡子諷刺不能接受個人缺點而自欺欺人的人。《昏鏡詞引》的買鏡者大部分因為不能接受樣貌的瑕疵而喜歡選擇朦朧的鏡子，乃自欺欺人的行為；而《全鏡文》的無心公窺鏡而視，發現自己樣子難看，於是遷怒鏡子區分美醜而要毀鏡，此舉亦是無法接受個人缺點而自欺欺人的行為。",
+              "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-b",
+              "index": "answer-b",
+              "sourceIndex": "b",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "b. 有共通之處。兩文都是諷刺那些自欺欺人的人，他們不願意接受自身缺點，存心隱藏真實的我。《全鏡文》中無心公認為鏡子令人分辨美醜，照出自己的醜態，被人嘲笑，所以他要毀鏡。而《昏鏡詞引》中指出清晰的鏡子不能隱藏照鏡者的缺憾，故鏡匠特意製造朦朧的鏡子讓人看不到缺憾部分。可見無心公和買鏡者同樣不接受自己是醜陋的事實，只希望隱藏瑕疵。",
+              "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-c",
+              "index": "answer-c",
+              "sourceIndex": "c",
+              "part": "answer",
+              "score": 4,
+              "band": "上品(4分)",
+              "text": "c. 沒有共同特點：《昏鏡詞引》借大部分人喜歡選擇朦朧的鏡子以掩飾自己的瑕疵，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子區分美醜而要毀鏡，諷刺那些諉過他人的人。",
+              "comment": "• 準確指出不同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-d",
+              "index": "answer-d",
+              "sourceIndex": "d",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "d. 兩文皆諷刺自欺欺人的人。《全鏡文》中的無心公為了不想看見自己不整潔的儀容而毀鏡，但沒想到世間真相永遠存在，因為火和水能映出人的相貌；而《昏鏡詞引》中大多數顧客寧願購買朦朧的鏡子，但沒想過世上總有清晰的鏡子。可見兩文諷刺自欺欺人的人，不願面對真實的自己並作出改善。",
+              "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-e",
+              "index": "answer-e",
+              "sourceIndex": "e",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "e. 我認為兩文諷刺的人有共通之處，就是不能接受自己的短處，掩飾事實。在《全鏡文》中無心公見到自己的醜態而不滿，便嘗試毀鏡來掩飾；而《昏鏡詞引》中的顧客看見朦朧的鏡子能掩飾面貌之瑕，便購買昏鏡。足證兩者自欺欺人，不承認有短處。",
+              "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 闡述清晰",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-f",
+              "index": "answer-f",
+              "sourceIndex": "f",
+              "part": "answer",
+              "score": 3,
+              "band": "中上品(3分)",
+              "text": "f. 兩文諷刺的對象無相類之處。《全鏡文》的無心公認為鏡子是令他貌醜的原因，以諷刺人不正視自身問題，反而怪罪他人。《昏鏡詞引》買鏡者並沒有怪罪他人，只是為求自我感覺良好而選擇朦朧的鏡子，反映了人的心態。",
+              "comment": "• 準確指出不同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-g",
+              "index": "answer-g",
+              "sourceIndex": "g",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "g. 是相同的。《全鏡文》是諷刺人們為逃避或掩飾自己的醜態而毀鏡，而引文諷刺人們為掩飾自己的醜態往往喜歡選擇朦朧的鏡子，所以兩文所諷刺的人有其共通之處，兩者皆掩飾醜態。",
+              "comment": "• 大致準確指出共同點\n• 兩文諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-h",
+              "index": "answer-h",
+              "sourceIndex": "h",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "h. 有共通之處。兩者皆諷刺現今的人使用鏡子時違反鏡子的本來用途──看清面貌。《全鏡文》的無心公看清了自己的原貌而生氣，認為鏡子分辨善惡。而上文人們購買鏡子只是希望自己看上去較為漂亮，並非想看清原貌。由此可見，兩者使用鏡子的心態是相同的。",
+              "comment": "• 大致準確指出共同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-i",
+              "index": "answer-i",
+              "sourceIndex": "i",
+              "part": "answer",
+              "score": 2,
+              "band": "中下品(2分)",
+              "text": "i. 兩者沒有共同特點：《昏鏡詞引》借鏡匠為迎合大部分人的喜好，於是製造了九塊朦朧的鏡子和一塊清晰的鏡子，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子來諷刺人們諉過於人。",
+              "comment": "• 準確指出不同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-j",
+              "index": "answer-j",
+              "sourceIndex": "j",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "j. 兩者沒有共同特點：引文中的買鏡者是自欺欺人，如《全鏡文》一樣，無心公是諉過於人。",
+              "comment": "• 準確指出不同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-k",
+              "index": "answer-k",
+              "sourceIndex": "k",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "k. 兩者相通之處是自欺欺人：引文中買鏡者是自欺欺人，而無心公毀鏡也是自欺欺人。",
+              "comment": "• 準確指出共同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-l",
+              "index": "answer-l",
+              "sourceIndex": "l",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "l. 有相同。他們都是自欺欺人，只看表面判斷美醜。《全鏡文》中的無心公以為毀鏡，別人就看不見自己不整潔的儀容。",
+              "comment": "• 共同點有偏差\n• 僅述一篇\n• 說明粗疏",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-m",
+              "index": "answer-m",
+              "sourceIndex": "m",
+              "part": "answer",
+              "score": 1,
+              "band": "下品(1分)",
+              "text": "m. 有相同。他們都是自欺欺人。",
+              "comment": "• 準確指出共同點\n• 欠缺舉述兩文諷刺對象的表現\n• 欠缺說明",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-n",
+              "index": "answer-n",
+              "sourceIndex": "n",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "n. 兩文皆諷刺人以自己的眼晴看見的為事實，只存有主觀的心，而沒有客觀的心。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述兩文諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-o",
+              "index": "answer-o",
+              "sourceIndex": "o",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "o. 兩文所諷刺的對象有相同之處。作者欲以鏡子諷刺那些只看外表，不注重內心的人。這些人只追求虛假，不顧真實。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-p",
+              "index": "answer-p",
+              "sourceIndex": "p",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "p. 兩文所諷刺的人有共通之處。兩者都是要求鏡子迎合個人心意，當遇上不如己意的時候便發怒。",
+              "comment": "• 錯誤理解文意\n• 僅述一篇並簡略舉述諷刺對象\n的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-q",
+              "index": "answer-q",
+              "sourceIndex": "q",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "q. 兩個故事均諷刺某些市民或執政者。兩文以鏡子為主線，以鏡子的用途在於分清人的品德是善是惡。《全鏡文》的無心公毀鏡來掩飾自己的惡行；《昏鏡詞引》的鏡匠以「鏡」代表明亮或霧氣。兩文作者均希望人以鏡檢視德行操守，因而作出改善，而非毀鏡來掩飾。",
+              "comment": "• 錯誤指出共同點\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-r",
+              "index": "answer-r",
+              "sourceIndex": "r",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "r. 兩文所諷刺的對象並沒有相同之處。《全鏡文》是諷刺人們不懂借古鑑今，改過自新。而《昏鏡詞引》的鏡匠為配合買鏡者的心意而製造了九塊朦朧的鏡子，合符各人所需。兩者並沒有共通之處。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現。",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-s",
+              "index": "answer-s",
+              "sourceIndex": "s",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "s. 《全鏡文》諷刺人們遇上問題不會自我反省，反而怪罪於其他人或事。引文中諷刺人未了解事情的全部，便怪罪於人，胡亂下定論。兩文諷刺的人皆會怪罪別人，不三思而後行。",
+              "comment": "• 錯誤指出共同點\n• 《全》說明正確，引文說明有誤",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-t",
+              "index": "answer-t",
+              "sourceIndex": "t",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "t. 是相同的。買鏡者只希望鏡子能把自己美好的一面呈現出來，如《全鏡文》一樣，若鏡子映照出人的醜陋模樣，人便會設法把鏡子毀掉。",
+              "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            },
+            {
+              "id": "mark3-q21-answer-u",
+              "index": "answer-u",
+              "sourceIndex": "u",
+              "part": "answer",
+              "score": 0,
+              "band": "不入品(0分)",
+              "text": "u. 有相同。文中的賣鏡者為符合別人的心意，只製造了一塊清晰的鏡子，諷刺的正是自欺欺人。",
+              "comment": "• 沒有指出共同點",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "第三組一般原則（適用文言第14–21題）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14及15題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "閱卷員請以O標示扣分的錯別字；每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通而嚴重影響答案的準確度，可扣1分；行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生僅抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗文與答案相矛盾，給0分；除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q21-answer-a",
+          "index": "answer-a",
+          "sourceIndex": "a",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "a. 《昏鏡詞引》及《全鏡文》均是藉鏡子諷刺不能接受個人缺點而自欺欺人的人。《昏鏡詞引》的買鏡者大部分因為不能接受樣貌的瑕疵而喜歡選擇朦朧的鏡子，乃自欺欺人的行為；而《全鏡文》的無心公窺鏡而視，發現自己樣子難看，於是遷怒鏡子區分美醜而要毀鏡，此舉亦是無法接受個人缺點而自欺欺人的行為。",
+          "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-b",
+          "index": "answer-b",
+          "sourceIndex": "b",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "b. 有共通之處。兩文都是諷刺那些自欺欺人的人，他們不願意接受自身缺點，存心隱藏真實的我。《全鏡文》中無心公認為鏡子令人分辨美醜，照出自己的醜態，被人嘲笑，所以他要毀鏡。而《昏鏡詞引》中指出清晰的鏡子不能隱藏照鏡者的缺憾，故鏡匠特意製造朦朧的鏡子讓人看不到缺憾部分。可見無心公和買鏡者同樣不接受自己是醜陋的事實，只希望隱藏瑕疵。",
+          "comment": "• 準確指出共同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-c",
+          "index": "answer-c",
+          "sourceIndex": "c",
+          "part": "answer",
+          "score": 4,
+          "band": "上品(4分)",
+          "text": "c. 沒有共同特點：《昏鏡詞引》借大部分人喜歡選擇朦朧的鏡子以掩飾自己的瑕疵，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子區分美醜而要毀鏡，諷刺那些諉過他人的人。",
+          "comment": "• 準確指出不同點\n• 具體舉述兩文諷刺對象的表現\n• 闡述清晰飽滿",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-d",
+          "index": "answer-d",
+          "sourceIndex": "d",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "d. 兩文皆諷刺自欺欺人的人。《全鏡文》中的無心公為了不想看見自己不整潔的儀容而毀鏡，但沒想到世間真相永遠存在，因為火和水能映出人的相貌；而《昏鏡詞引》中大多數顧客寧願購買朦朧的鏡子，但沒想過世上總有清晰的鏡子。可見兩文諷刺自欺欺人的人，不願面對真實的自己並作出改善。",
+          "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-e",
+          "index": "answer-e",
+          "sourceIndex": "e",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "e. 我認為兩文諷刺的人有共通之處，就是不能接受自己的短處，掩飾事實。在《全鏡文》中無心公見到自己的醜態而不滿，便嘗試毀鏡來掩飾；而《昏鏡詞引》中的顧客看見朦朧的鏡子能掩飾面貌之瑕，便購買昏鏡。足證兩者自欺欺人，不承認有短處。",
+          "comment": "• 準確指出共同點\n• 恰當舉述兩文諷刺對象的表現\n• 闡述清晰",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-f",
+          "index": "answer-f",
+          "sourceIndex": "f",
+          "part": "answer",
+          "score": 3,
+          "band": "中上品(3分)",
+          "text": "f. 兩文諷刺的對象無相類之處。《全鏡文》的無心公認為鏡子是令他貌醜的原因，以諷刺人不正視自身問題，反而怪罪他人。《昏鏡詞引》買鏡者並沒有怪罪他人，只是為求自我感覺良好而選擇朦朧的鏡子，反映了人的心態。",
+          "comment": "• 準確指出不同點\n• 恰當舉述兩文諷刺對象的表現\n• 《全》闡述清晰飽滿，引文一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-g",
+          "index": "answer-g",
+          "sourceIndex": "g",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "g. 是相同的。《全鏡文》是諷刺人們為逃避或掩飾自己的醜態而毀鏡，而引文諷刺人們為掩飾自己的醜態往往喜歡選擇朦朧的鏡子，所以兩文所諷刺的人有其共通之處，兩者皆掩飾醜態。",
+          "comment": "• 大致準確指出共同點\n• 兩文諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-h",
+          "index": "answer-h",
+          "sourceIndex": "h",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "h. 有共通之處。兩者皆諷刺現今的人使用鏡子時違反鏡子的本來用途──看清面貌。《全鏡文》的無心公看清了自己的原貌而生氣，認為鏡子分辨善惡。而上文人們購買鏡子只是希望自己看上去較為漂亮，並非想看清原貌。由此可見，兩者使用鏡子的心態是相同的。",
+          "comment": "• 大致準確指出共同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-i",
+          "index": "answer-i",
+          "sourceIndex": "i",
+          "part": "answer",
+          "score": 2,
+          "band": "中下品(2分)",
+          "text": "i. 兩者沒有共同特點：《昏鏡詞引》借鏡匠為迎合大部分人的喜好，於是製造了九塊朦朧的鏡子和一塊清晰的鏡子，諷刺世人自欺欺人；而《全鏡文》則借無心公遷怒鏡子來諷刺人們諉過於人。",
+          "comment": "• 準確指出不同點\n• 諷刺對象的表現較簡略\n• 說明一般",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-j",
+          "index": "answer-j",
+          "sourceIndex": "j",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "j. 兩者沒有共同特點：引文中的買鏡者是自欺欺人，如《全鏡文》一樣，無心公是諉過於人。",
+          "comment": "• 準確指出不同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-k",
+          "index": "answer-k",
+          "sourceIndex": "k",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "k. 兩者相通之處是自欺欺人：引文中買鏡者是自欺欺人，而無心公毀鏡也是自欺欺人。",
+          "comment": "• 準確指出共同點\n• 簡略舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-l",
+          "index": "answer-l",
+          "sourceIndex": "l",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "l. 有相同。他們都是自欺欺人，只看表面判斷美醜。《全鏡文》中的無心公以為毀鏡，別人就看不見自己不整潔的儀容。",
+          "comment": "• 共同點有偏差\n• 僅述一篇\n• 說明粗疏",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-m",
+          "index": "answer-m",
+          "sourceIndex": "m",
+          "part": "answer",
+          "score": 1,
+          "band": "下品(1分)",
+          "text": "m. 有相同。他們都是自欺欺人。",
+          "comment": "• 準確指出共同點\n• 欠缺舉述兩文諷刺對象的表現\n• 欠缺說明",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-n",
+          "index": "answer-n",
+          "sourceIndex": "n",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "n. 兩文皆諷刺人以自己的眼晴看見的為事實，只存有主觀的心，而沒有客觀的心。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述兩文諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-o",
+          "index": "answer-o",
+          "sourceIndex": "o",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "o. 兩文所諷刺的對象有相同之處。作者欲以鏡子諷刺那些只看外表，不注重內心的人。這些人只追求虛假，不顧真實。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-p",
+          "index": "answer-p",
+          "sourceIndex": "p",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "p. 兩文所諷刺的人有共通之處。兩者都是要求鏡子迎合個人心意，當遇上不如己意的時候便發怒。",
+          "comment": "• 錯誤理解文意\n• 僅述一篇並簡略舉述諷刺對象\n的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-q",
+          "index": "answer-q",
+          "sourceIndex": "q",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "q. 兩個故事均諷刺某些市民或執政者。兩文以鏡子為主線，以鏡子的用途在於分清人的品德是善是惡。《全鏡文》的無心公毀鏡來掩飾自己的惡行；《昏鏡詞引》的鏡匠以「鏡」代表明亮或霧氣。兩文作者均希望人以鏡檢視德行操守，因而作出改善，而非毀鏡來掩飾。",
+          "comment": "• 錯誤指出共同點\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-r",
+          "index": "answer-r",
+          "sourceIndex": "r",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "r. 兩文所諷刺的對象並沒有相同之處。《全鏡文》是諷刺人們不懂借古鑑今，改過自新。而《昏鏡詞引》的鏡匠為配合買鏡者的心意而製造了九塊朦朧的鏡子，合符各人所需。兩者並沒有共通之處。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現。",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-s",
+          "index": "answer-s",
+          "sourceIndex": "s",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "s. 《全鏡文》諷刺人們遇上問題不會自我反省，反而怪罪於其他人或事。引文中諷刺人未了解事情的全部，便怪罪於人，胡亂下定論。兩文諷刺的人皆會怪罪別人，不三思而後行。",
+          "comment": "• 錯誤指出共同點\n• 《全》說明正確，引文說明有誤",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-t",
+          "index": "answer-t",
+          "sourceIndex": "t",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "t. 是相同的。買鏡者只希望鏡子能把自己美好的一面呈現出來，如《全鏡文》一樣，若鏡子映照出人的醜陋模樣，人便會設法把鏡子毀掉。",
+          "comment": "• 錯誤理解文意\n• 錯誤舉述諷刺對象的表現",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        },
+        {
+          "id": "mark3-q21-answer-u",
+          "index": "answer-u",
+          "sourceIndex": "u",
+          "part": "answer",
+          "score": 0,
+          "band": "不入品(0分)",
+          "text": "u. 有相同。文中的賣鏡者為符合別人的心意，只製造了一塊清晰的鏡子，諷刺的正是自欺欺人。",
+          "comment": "• 沒有指出共同點",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    }
+  },
+  "analyses": {
+    "dse2017-q19": {
+      "focus": "道理2分加說明2分，須看兩層道理及兩事的說明；道理錯或矛盾可令全題0分。",
+      "answer": "毀之不盡，因而徒勞無功。無心公毀掉鏡子，仍有水火等事物映照其蓬頭垢面，不能靠毀鏡解決問題；如秦皇焚書，書燒不盡，愚民亦無法奏效。",
+      "examples": {
+        "answer-a": {
+          "strength": "準確提出毀不盡及徒勞兩層，並把毀鏡與焚書連結。",
+          "judgement": "毀之不盡、徒勞無功各1分；具體說明無心公仍會被其他事物映照並兼述焚書，說明2分，原滿分4分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-b": {
+          "strength": "兼寫愚民目的與無心公不整理自身而毀鏡。",
+          "judgement": "原1＋2＝3分：徒勞的道理1分，兩事及無心公的表現說明2分；欠毀之不盡另一層道理。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-c": {
+          "strength": "指出不應遷怒事物，並說明書籍燒不盡與應改善施政。",
+          "judgement": "原1＋1＝2分：毀不盡的道理1分；說明重在秦皇，未具體連結無心公毀鏡，說明1分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-d": {
+          "strength": "提到焚書仍不能阻止有知識，對應無濟於事。",
+          "judgement": "原1＋1＝2分：不必明寫愚民二字，阻止有知識仍可給說明分；無心公為改變樣子的表述不準確，該項說明不給分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-e": {
+          "strength": "有秦皇控制思想的情境，並提出自欺欺人。",
+          "judgement": "原1＋1＝2分：自欺的道理1分、秦皇說明1分；把無心公目的解成不讓別人看見醜貌，該項說明不準確。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-f": {
+          "strength": "知道美惡客觀存在，不是破壞判斷工具便可消除。",
+          "judgement": "原1＋1＝2分：概括無效及無心公的做法，但沒有毀不盡的道理，也欠秦皇例子的具體對應。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-g": {
+          "strength": "準確提出自欺並具體說出焚書不能斷盡學習途徑。",
+          "judgement": "原1＋1＝2分：只涉及秦皇焚書，道理與說明各最高1分；不能因寫得長或有多種途徑便給4分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-h": {
+          "strength": "能指出自欺與逃避，兼及秦皇和無心公。",
+          "judgement": "原1＋1＝2分：未說毀不盡，無心公一項只說逃避看見自身，原評說明仍只1分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-i": {
+          "strength": "有自欺欺人的道理，知道破壞工具不面對過失。",
+          "judgement": "原1＋0＝1分：只有概括道理，欠秦皇焚書與無心公毀鏡的具體說明，不能把抽象工具句再當說明得分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-j": {
+          "strength": "同時指出毀不盡與無濟於事，兼提兩事。",
+          "judgement": "原2＋1＝3分：道理2分，但無心公的表現只說世間鏡子多，原評說明簡略，未得滿分說明2分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-k": {
+          "strength": "有指出毀掉一面仍有千萬面的毀不盡之意。",
+          "judgement": "原1＋0＝1分：意氣用事不能解決問題並未完整交代另一道理，兩事的說明仍籠統；不能把文字提到兩事便給說明2分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-l": {
+          "strength": "提及古書與聖賢，但偏離本題比喻要論證的效果。",
+          "judgement": "把道理理解為摧毀前人智慧的愚昧，未說明毀不盡、徒勞；原判道理錯誤0分，說明亦不給分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-m": {
+          "strength": "有毀鏡掩醜的字面聯繫，但道理移成只留好事。",
+          "judgement": "把兩事解成不讓醜事外傳、只留美名，原判道理錯誤0分；不是見到掩醜便接受為自欺。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-n": {
+          "strength": "有不改自身與欺騙的字眼，仍須看整個道理。",
+          "judgement": "把秦皇焚書解成蒙騙百姓及自己、不讓人知過失，原判道理錯誤0分；不能抽出欺騙二字改給1分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-o": {
+          "strength": "嘗試作類比，但所舉動機缺乏文本依據。",
+          "judgement": "秦皇因不識字、無心公因不懂利用鏡子都是誤解，原0分；愚蠢與得物無用不是本題道理。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-p": {
+          "strength": "知道鏡與書能讓人了解不足，但未掌握毀不盡的論證。",
+          "judgement": "原評道理錯誤、沒有徒勞無功之意0分；把毀鏡也解成愚民並說應了解改善，不能取代本題論證。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-q": {
+          "strength": "有聯繫毀鏡與焚書，卻把結論放在失去學習方法。",
+          "judgement": "原判道理錯誤0分；鏡神重點是毀不盡、破壞無效，不是破壞後真的無法看清或學習。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        },
+        "answer-r": {
+          "strength": "知道兩事都涉及破壞，且嘗試以成語概括。",
+          "judgement": "原評「掩耳盜鈴」未能交代道理，0分；其說明又誤解鏡子反照，不能只靠近義成語升分。",
+          "improve": "先指出毀之不盡、徒勞無功兩層道理；再具體說無心公毀鏡仍有水火等映照，並連結秦皇焚書愚民同樣無效。不要只說應改善自身或只貼成語。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "b–k的個別分數依原括註合計，不把「不完備1–3分」當每例同分。原r用「掩耳盜鈴」仍0分，保留原判及原評語。",
+        "只談秦皇焚書最高2分；j雖有兩層道理仍因無心公說明簡略得3分。p原例跨PDF8–9頁，已合併完整。",
+        "道理未有／完全錯誤，說明亦不給分；說明與道理有矛盾則整題不給分。說明目的不準確但仍指向容貌／管治／不足，與完全離題的0分情況須分開。"
+      ]
+    },
+    "dse2017-q20": {
+      "focus": "辨別水火例子的論證目的，以及無心公悔悟與鏡子得全的因果。",
+      "answer": "(i)錯誤。\n(ii)正確。",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "i": {
+          "正確": "水清、火明雖與映照有關，但此例後接能否竭水熄火的反問，要說明毀鏡仍有別物反照，不是在列造鏡必備條件，不能選正確。",
+          "錯誤": "原答案為錯誤。水火用來說明鏡子並非唯一映照事物，毀鏡亦毀不盡水火；題述把論證目的誤作鏡子必備條件。",
+          "無從判斷": "後文直接有「爾雖毀予，能竭天下之水，而熄天下之火乎」，足以判斷例子的目的，不能選無從判斷。"
+        },
+        "ii": {
+          "正確": "原答案為正確。鏡神說美惡在爾，無心公遂理首滌面、悔悟謝客，鏡乃得全，表明他明白應改善自己而非責怪鏡子。",
+          "錯誤": "無心公的整理儀容、悔悟與鏡乃得全構成直接回應，與人的美醜在己相合；不能因未逐字重述道理便判錯。",
+          "無從判斷": "文中明寫悔悟、理首滌面、窺鏡及鏡乃得全，已有明確情節支持因果，並非資料不足。"
+        }
+      },
+      "notices": [
+        "答案以原「選擇及判斷題」PDF第1頁核對；兩分題各2分，六個選項的解說屬編者分析。"
+      ]
+    },
+    "dse2017-q21": {
+      "focus": "可從不能接受缺點、自欺的共同心理論相同，也可合理區分自欺與諉過；須以兩文表現解釋。",
+      "answer": "有共通之處：兩者均不能接受自身缺點而自欺欺人。《全鏡文》的無心公見自身醜態便遷怒鏡子而欲毀鏡；《昏鏡詞引》的買鏡者為掩飾瑕疵而選朦朧的鏡子。也可合理論不同：前者諉過他人，後者選昏鏡自欺，沒有怪罪他人。",
+      "examples": {
+        "answer-a": {
+          "strength": "準確以不能接受缺點、自欺欺人統攝兩文。",
+          "judgement": "兩篇都有具體對象、行為及不接受缺點的心態：買昏鏡掩瑕、遷怒鏡子而毀鏡；闡述飽滿，原上品4分。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-b": {
+          "strength": "共同點準確，兩篇的行為都能連上掩飾真實自己。",
+          "judgement": "不只貼自欺標籤，更解釋清鏡不能藏瑕與毀鏡隱醜的共同心理，原4分；保留原例對被嘲笑的表述，不另改寫。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-c": {
+          "strength": "從自欺與諉過他人切分兩文，立場為不同。",
+          "judgement": "原4分：買昏鏡掩飾自身與無心公遷怒、推卸責任分別具體；可合理答不同，不必改答有共通。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-d": {
+          "strength": "準確指出自欺，無心公一面闡述較充分。",
+          "judgement": "兩文表現恰當，但原評《全》清晰飽滿、引文一般，原3分；鏡子仍存在的說法不能代替買鏡者掩瑕心態的細析。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-e": {
+          "strength": "指出不接受短處、掩飾，並列毀鏡與買昏鏡。",
+          "judgement": "兩文行為恰當且說明清晰，原3分；若要達4分，需更飽滿說明如何由兩種行為看出不能接受自身缺點。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-f": {
+          "strength": "以怪罪他人及不怪罪他人區分兩文。",
+          "judgement": "原3分：不同點準確，《全》解釋較充分，引文只籠統說反映心態，原評引文一般。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-g": {
+          "strength": "兩篇都能指出逃避、掩飾醜態的行為。",
+          "judgement": "大致準確歸納共同點，但心理與諷刺意義說明簡略，原2分；不能只因兩篇都有寫便給4分。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-h": {
+          "strength": "有以不願看清原貌概括兩者的相近心態。",
+          "judgement": "原評共同點大致準確、表現簡略，2分；「善惡」及「現今」等詞不夠貼合容貌情境，分析不鼓勵照抄這些用語。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-i": {
+          "strength": "自欺與諉過的不同點準確，且有兩篇情節。",
+          "judgement": "原2分：引文重述鏡匠製造數量，對買鏡者的表現與心態仍簡略；不同立場本身不減分。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-j": {
+          "strength": "能指出自欺與諉過的不同點。",
+          "judgement": "原1分：只列兩個標籤，無具體行為及解釋；原句「如《全鏡文》一樣」照錄，不自行修正文句或重判。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-k": {
+          "strength": "準確提出自欺的共同點，提到兩篇對象。",
+          "judgement": "原1分：買鏡者自欺、毀鏡自欺只是重複標籤，欠如何不能接受缺點的說明。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-l": {
+          "strength": "有提到自欺及無心公毀鏡，但只談一篇。",
+          "judgement": "原1分：只看表面判美醜的共同點有偏差，未分析買鏡者，說明粗疏；不能抽出自欺二字當完整共同點。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-m": {
+          "strength": "準確提出兩文均自欺欺人。",
+          "judgement": "原1分：雖沒有行為例證及說明，仍有準確共同點；這與只答有相同但沒有共同內容的0分情況不同。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-n": {
+          "strength": "嘗試歸納兩文主觀心理，卻偏離不能接受缺點。",
+          "judgement": "原0分：只相信眼見、不客觀不是兩文要諷刺的共同點，屬錯誤理解文意。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-o": {
+          "strength": "有涉及虛假與真實，但歸納到只重外表。",
+          "judgement": "原0分：重外表不重內心不是兩篇共同諷刺的核心，不能把容貌故事直接推成品德與內在價值。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-p": {
+          "strength": "有注意無心公發怒，但把此行為套到兩篇。",
+          "judgement": "原0分：買鏡者未有不如意便發怒的表現，共同點錯誤；不能把只適用一篇的行為當相通。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-q": {
+          "strength": "以鏡與操守作聯想，但超出兩文情境。",
+          "judgement": "原0分：把容貌美醜換成品德善惡、把毀鏡解成掩惡行，諷刺對象及表現均誤讀。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-r": {
+          "strength": "選不同立場，但對主題的理解錯誤。",
+          "judgement": "原0分：《全》不是主要諷刺不懂借古鑑今；引文只說鏡匠迎合需求，未指出買鏡者自欺，不成立合理差異。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-s": {
+          "strength": "《全》的不反省而諉過解釋正確。",
+          "judgement": "原0分：引文沒有未了解事情便怪罪他人的情節，把一篇的怪罪推成共同點；即使《全》正確也不能改判1分。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-t": {
+          "strength": "知道買鏡者希望呈現美好，卻把兩篇行為混同。",
+          "judgement": "原0分：引文買鏡者選昏鏡，並非如無心公一般毀鏡；混成相同行為造成誤解。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        },
+        "answer-u": {
+          "strength": "提到自欺欺人，但分析對象錯置。",
+          "judgement": "原0分：把諷刺對象改為迎合別人的賣鏡者，沒有指出買鏡者與無心公的共同點；不是出現自欺詞便可得1分。",
+          "improve": "先準確概括相同或不同的心態，再各舉一篇對象的行為，解釋行為如何呈現該心態；不要混淆買鏡者與鏡匠，也不要把毀鏡套給買昏鏡的人。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原c答不同仍4分，f答不同3分、i答不同2分；評分看理解與說明，不以選相同／不同直接定高低。",
+        "原m準確指出自欺共同點而無說明仍1分；原u雖寫自欺，但只分析賣鏡者，原0分。只答有／沒有共通之處而不指出內容則0分。",
+        "原s雖正確理解《全》，但引文錯且共同點錯，原0分。保留原n「眼晴」、r「合符」等原字，不替考生改寫。"
+      ]
+    }
+  },
+  "verification": {
+    "nativeTextAndVisualPages": {
+      "mark3.pdf": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "objective.pdf": [
+        1
+      ]
+    },
+    "sourceHashes": {
+      "mark3.pdf": "eeda599ea780eefcb9d3576cbdd5b55f4669fbe88f5f9cefb4a8261c7584d2d9",
+      "objective.pdf": "0dfba9e83d50c08a41a83f7f068ab8497114a816445d7da622f261b42ec53d67"
+    },
+    "excluded": "獨立考生試卷樣本與原頁圖片；Word排版延後。",
+    "scope": "2017兩篇第1–21題90分本輪全部完成。"
+  }
+}
