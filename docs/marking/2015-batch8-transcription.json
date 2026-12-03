@@ -1,0 +1,1895 @@
+{
+  "questions": {
+    "dse2015-q14": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文（正式彙編PDF4，原印頁83）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "14. C（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2015-q15": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文（正式彙編PDF4，原印頁83）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "15. D（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "D"
+      ]
+    },
+    "dse2015-q16": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文（正式彙編PDF4，原印頁83）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "16. B（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2015-q17": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "17. 文中記述以下人物對待常母的不同表現，試就有關內容完成下表。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "17.1題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出譚敬先與常母的關係，給1分：兒子的朋友。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "滿分答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "兒子的朋友",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "陌生人／丈夫的朋友／朋友／世侄／允恭的朋友",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "17.2題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確說明常伯章的表現，以下每項，各給1分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 以道路遙遠為理由不立刻前往探望；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 半年後才前往探望母親；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 見母親年邁，竟棄而不顧。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q17-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號 · i定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "滿分答案（1分）",
+              "text": "兒子的朋友",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號 · i定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "陌生人",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號 · i定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "丈夫的朋友",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號 · i定位4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "朋友",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號 · i定位5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "世侄",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號 · i定位6",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "允恭的朋友",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark3-q17-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號 · ii定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "知道母親的下落後，以道路遙遠為理由不立刻前往探望(1)。過了半年後才前往探望母親(1)。當見母親年邁，不良於行，竟託詞棄而不顧(1)。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號 · ii定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "在遇上杜環時，杜告訴常伯章其母住在他的家中而日夜思念伯章的安危，伯章卻稱他因早已知道母親尋找自己，卻因路途遙遠而沒有探望母親(1)。遇上杜環後，直至過了很久才到杜環家探訪母親(1)。當見到母親後，看到母親年老且行動不便，竟藉口有事棄而不顧(1)。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號 · ii定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "得知其母居住在杜環中，以道路遙遠為由沒有立刻前往探望(1)，及後探望母親時，見她年紀老邁，不良於行，竟託詞棄而不顧(1)。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號 · ii定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "得知其母居住在杜環中，他卻無動於衷(1)；後來探望母親，見她年老又行動不便，以藉口離去，不再探望母親(1)。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號 · ii定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "知道母親住在杜環家，並到處尋找他，他卻以路途遠，沒有接回母親(1)。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號 · ii定位6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "聽到母親的消息卻當聽不見。當杜環叫他去看常母，他卻借有事而不去見。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark3-q17-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號 · ii定位7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "伯章得知常母在環家亦若無所聞，在常母臨終前亦不願照顧常母，便以有他事欺騙她而辭去，不再回來。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 8
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編17①：譚敬先與常母的關係：兒子的朋友。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編17②評分原則：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下三項，每項1分，最多給2分：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以道路遙遠為理由",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "不立刻前往探望／得知其母居住在杜環家中，他卻無動於衷／聽到母親的消息卻當聽不見／沒有接回母親",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "半年後才前往探望母親／很久才前往探望母親",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "見母親年邁，竟棄而不顧。給1分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生抄錄原文，不給分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "如該項理解有誤，該項不給分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "知道母親的下落後，以道路遙遠為理由不立刻前往探望。過了半年後才前往探望母親。當見母親年邁，不良於行，竟託詞棄而不顧。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q17-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號 · i定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "滿分答案（1分）",
+          "text": "兒子的朋友",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號 · i定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "陌生人",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號 · i定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "丈夫的朋友",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號 · i定位4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "朋友",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號 · i定位5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "世侄",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號 · i定位6",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "允恭的朋友",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark3-q17-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號 · ii定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "知道母親的下落後，以道路遙遠為理由不立刻前往探望(1)。過了半年後才前往探望母親(1)。當見母親年邁，不良於行，竟託詞棄而不顧(1)。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號 · ii定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "在遇上杜環時，杜告訴常伯章其母住在他的家中而日夜思念伯章的安危，伯章卻稱他因早已知道母親尋找自己，卻因路途遙遠而沒有探望母親(1)。遇上杜環後，直至過了很久才到杜環家探訪母親(1)。當見到母親後，看到母親年老且行動不便，竟藉口有事棄而不顧(1)。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號 · ii定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "得知其母居住在杜環中，以道路遙遠為由沒有立刻前往探望(1)，及後探望母親時，見她年紀老邁，不良於行，竟託詞棄而不顧(1)。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號 · ii定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "得知其母居住在杜環中，他卻無動於衷(1)；後來探望母親，見她年老又行動不便，以藉口離去，不再探望母親(1)。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號 · ii定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "知道母親住在杜環家，並到處尋找他，他卻以路途遠，沒有接回母親(1)。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號 · ii定位6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "聽到母親的消息卻當聽不見。當杜環叫他去看常母，他卻借有事而不去見。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark3-q17-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號 · ii定位7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "伯章得知常母在環家亦若無所聞，在常母臨終前亦不願照顧常母，便以有他事欺騙她而辭去，不再回來。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第17①滿分1分、第17②滿分3分，分欄呈現，不能把3分原例放進關係欄。",
+        "第三組將路遠不即往合列1項；正式彙編把理由、不即往、半年後才往分列，三項合共最多2分，再加見老棄母1分。原ii定位3保留第三組2分，按彙編可3分，版本差異明示。",
+        "原例「居住在杜環中」照錄；原稿沒有逐則編號，定位為編者標記。"
+      ]
+    },
+    "dse2015-q18": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "18. 承上題，作者記敘常伯章的行事，對於刻畫杜環的形象有什麼作用？試略加說明。（4分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出刻劃人物的作用為「襯托／反襯」，給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出杜環與常伯章就「與常母的關係」及「對待常母的表現」兩方面說明以常伯章襯托杜環，給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明襯托的效果，給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q18-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "常母是常伯章的生母，骨肉相連，但伯章得知生母消息後竟表現冷淡，甚至因母親年老而拋棄她。相反杜環與常母無親屬關係，只因父親曾與常母長子有交情，卻照顧她至死(2)。作者以常伯章的無情反襯(1)杜環重情義(1)的難能可貴。",
+              "comment": "（就杜環與常伯章在「與常母的關係」及「對待常母的表現」兩方面的對比，說明完備，給2分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark3-q18-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "有襯托(1)作用，常伯章對親母棄而不顧，相反杜環卻用心照顧與他沒有血緣關係的常母(2)。作者以常伯章的行事突出杜環是個重孝道的人。(0)",
+              "comment": "（襯托效果不準確，不給分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-3分）",
+              "text": "有反襯(1)作用，常伯章是常母的兒子，杜環與常母沒有任何關係(0)，可見杜環樂於助人。(0)",
+              "comment": "（只就杜環與常伯章在「與常母的關係」作對比，對比沒有意義，未能凸顯人物形象，不給分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "有映襯(1)作用，常伯章不照顧常母，杜環則對悉心照顧常母(1)，可見杜環是個重義的人。(1)",
+              "comment": "（只就杜環與常伯章在「對待常母的表現」作對比，沒有就「與常母的關係」作對比，說明欠完備，只給1分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9,
+              "sourcePages": [
+                9,
+                10
+              ],
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "這是正襯(0)，常母是常伯章的親生母親，而杜環與常母非親非故，也盡力照顧(1)，反映杜環有義氣。(1)",
+              "comment": "（就杜環與常伯章「與常母的關係」作對比，但「對待常母的表現」一項，只寫了杜環的表現，說明欠完備，只給1分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10,
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-3分）",
+              "text": "這是對比(0)，常伯章對母親不孝，而常母只是杜環父親朋友的母親，杜環卻對她非常好(1)，以此說明杜環心地善良。(0)",
+              "comment": "（未能具體說明杜環與常伯章對待常母的表現，說明欠完備，只給1分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10,
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-3分）",
+              "text": "這是間接描寫(0)，常伯章無情無義，見母親年老就棄而不顧(0)，以此突出杜環有情有義。(1)",
+              "comment": "（只指出常伯章的行為，沒有就杜環與常伯章作對比，不給分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 10,
+              "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+            },
+            {
+              "id": "mark3-q18-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "這是反襯手法，常伯章的行事直接顯出杜環的形象。",
+              "comment": "（錯誤理解反襯手法）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 9
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編18評分原則：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出刻劃人物的作用為「襯托／反襯」，給1分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出杜環與常伯章就「與常母的關係」及「對待常母的表現」兩方面說明以常伯章襯托杜環，給2分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "說明襯托的效果，給1分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "常母是常伯章的生母，骨肉相連，但伯章得知生母消息後竟表現冷淡，甚至因母親年老而拋棄她。相反杜環與常母無親屬關係，只因父親曾與常母長子有交情，卻照顧她至死。作者以常伯章的無情反襯杜環重情義的難能可貴。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q18-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "常母是常伯章的生母，骨肉相連，但伯章得知生母消息後竟表現冷淡，甚至因母親年老而拋棄她。相反杜環與常母無親屬關係，只因父親曾與常母長子有交情，卻照顧她至死(2)。作者以常伯章的無情反襯(1)杜環重情義(1)的難能可貴。",
+          "comment": "（就杜環與常伯章在「與常母的關係」及「對待常母的表現」兩方面的對比，說明完備，給2分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark3-q18-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "有襯托(1)作用，常伯章對親母棄而不顧，相反杜環卻用心照顧與他沒有血緣關係的常母(2)。作者以常伯章的行事突出杜環是個重孝道的人。(0)",
+          "comment": "（襯托效果不準確，不給分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-3分）",
+          "text": "有反襯(1)作用，常伯章是常母的兒子，杜環與常母沒有任何關係(0)，可見杜環樂於助人。(0)",
+          "comment": "（只就杜環與常伯章在「與常母的關係」作對比，對比沒有意義，未能凸顯人物形象，不給分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "有映襯(1)作用，常伯章不照顧常母，杜環則對悉心照顧常母(1)，可見杜環是個重義的人。(1)",
+          "comment": "（只就杜環與常伯章在「對待常母的表現」作對比，沒有就「與常母的關係」作對比，說明欠完備，只給1分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9,
+          "sourcePages": [
+            9,
+            10
+          ],
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "這是正襯(0)，常母是常伯章的親生母親，而杜環與常母非親非故，也盡力照顧(1)，反映杜環有義氣。(1)",
+          "comment": "（就杜環與常伯章「與常母的關係」作對比，但「對待常母的表現」一項，只寫了杜環的表現，說明欠完備，只給1分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10,
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-3分）",
+          "text": "這是對比(0)，常伯章對母親不孝，而常母只是杜環父親朋友的母親，杜環卻對她非常好(1)，以此說明杜環心地善良。(0)",
+          "comment": "（未能具體說明杜環與常伯章對待常母的表現，說明欠完備，只給1分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10,
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-3分）",
+          "text": "這是間接描寫(0)，常伯章無情無義，見母親年老就棄而不顧(0)，以此突出杜環有情有義。(1)",
+          "comment": "（只指出常伯章的行為，沒有就杜環與常伯章作對比，不給分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10,
+          "scoreMethod": "依原括註合計，未自行補判或改寫原例。"
+        },
+        {
+          "id": "mark3-q18-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "這是反襯手法，常伯章的行事直接顯出杜環的形象。",
+          "comment": "（錯誤理解反襯手法）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "全部8則原例與原括註保留；跨PDF9–10頁的映襯例按同一原例接合，頁首重疊文字不重複作另一份例答。",
+        "原只比較關係的例子，比較分0分而反襯標籤原有1分；另有僅寫反襯但理解錯誤的整例0分，不能一律按標籤給分。"
+      ]
+    },
+    "dse2015-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "19. 文末作者引翟公之言「一死一生，乃知交情」抒發對世情的感慨。試綜合全文，說明作者為何有此感慨。（6分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「一死一生，乃知交情」的理解＋綜合全文（舉例）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 對「一死一生，乃知交情」的理解：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "事變勢窮，才見交情。人生在世，與朋友心意相合，可以生死相許，並不困難；但人死後，不少朋友往往未能顧念生前的情誼，所以作者有感朋友的情誼能跨越生死／杜環有情有義的行為實難能可貴／人情冷暖。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "（「人當意氣相得時，以身相許，若無難事。至事變勢窮，不能蹈其前言而去者多矣，況既死而能養其親乎？」）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 綜合全文（舉例）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "以杜環為例：杜環的父親杜一元生前與常母之子常允恭交好，但常母往杜家時，一元及允恭均已死，交情理應斷絕。但杜環仍因父親生前與常母兒子允恭有交情，便奉養常母。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "以譚敬先為例；譚敬先為常允恭生前友好，但當常允恭身死，常母往找譚敬先求助時，他卻拒絕接見，不肯照顧常母，忘卻與常允恭生前的情誼。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5-6分）：能準確理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，並能綜合全文（舉例）說明作者有此感慨的原因；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3-4分）：大致理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，並能綜合全文（舉例）說明作者有此感慨的原因；闡述較為一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1-2分）：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 概略理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，尚能綜合全文說明作者有此感慨的原因；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 只指出「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，但未有綜合全文（舉例）說明作者有此感慨的原因。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 錯誤理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 舉例不當，以致誤解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品",
+              "text": "作者指出當人在世時，與朋友心意相合，可以生死相許；但人死後，一般朋友往往未能顧念生前的情誼。譚敬先未顧念與常允恭生前的情誼，不肯照顧常母，可見世情。而杜環的父親杜一元與常母之子常允恭雖然交好，但常母往杜家時，一元及允恭均已死，交情理應斷絕，然而杜環因父親與常母兒子允恭有交情便加以奉養，家境貧困仍對常母不離不棄。可見杜環顧念上一代的情誼，使兩人的友情能跨越生死，實在難能可貴。",
+              "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述飽滿。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q19-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "上品",
+              "text": "作者有此感慨，乃因常允恭死後，家道中落，常母無人奉養，打算投靠兒子的朋友譚敬先。但因允恭身死，譚敬先忘卻情誼，將常母拒諸門外，令她飽嘗人情冷暖。而杜環與常母及允恭素無交往，因為重視其已過世的父親和常允恭生前的交情，決意照料常母，奉養終老，作者因此產生感慨。",
+              "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述飽滿。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q19-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "上品",
+              "text": "譚敬先作為常允恭的朋友，在允恭死去，其母無所依靠而投奔他，他竟不肯接納，由此可見二人的交情不算怎樣。而常母幼子有骨肉之親，亦離棄母親。但杜環只是常允恭的故交之子，卻能顧念父親與常允恭的友情，對常母恭敬孝順，生養死葬。這種交情才算交情。作者有感杜環之情義，故有此感慨。",
+              "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述雖飽滿，但用語略欠準確。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q19-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "中品",
+              "text": "從文章可見，當時世人大多涼薄，平素可對朋友生死以之，但遇上生死大事即會以自己的利益為先。如文中的譚敬先，本為常允恭的好友，一朝出事，卻拒絕照顧其母。只有杜環能顧全義，見常母慘況，代為照顧父親的友人之母。由此可見，作者對世間大部分人不能與親朋共患難感慨不已。",
+              "comment": "大致理解「一死一生，乃知交情」的含意，略有偏差；舉例恰當，能以此說明作者有此感慨的原因；闡述較為一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q19-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "中品",
+              "text": "世人平素與朋友心意契合，便可許之以生死，但遇上變故，大多便會忘記之前的承諾。如文中的譚敬先，本為常允恭的好友，當允恭身死，卻拒絕照顧其母。作者有感世情變化，交情便出現變化，於是有「一死一生，乃知交情」的感嘆。",
+              "comment": "大致理解「一死一生，乃知交情」的含意，略有偏差；舉例恰當，能以此說明作者有此感慨的原因；闡述較為一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13
+            },
+            {
+              "id": "mark3-q19-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "中品",
+              "text": "人仍活著，朋友會加以幫助，並不算難事。就如常允恭死前，譚敬先仍是朋友，但當他身亡，譚敬先卻沒有照顧常母。可見死後才能知道誰是真正的朋友。",
+              "comment": "大致理解「一死一生，乃知交情」的含意；舉例略簡，仍能以此說明作者有此感慨的原因；闡述較為一般。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q19-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品",
+              "text": "在患難關頭，便會知道什麼人才是你真正的朋友。就以文中為例，常母的丈夫死去，無依無靠之時，即使是親兒子亦對她不屑一顧，但杜環卻對常母照顧有加，甚至殮葬拜祭。作者慨嘆人在變窮，沒有勢力的時候，就會知道誰是真朋友。",
+              "comment": "概略理解「一死一生，乃知交情」的含意；尚能舉例以說明作者產生此感慨的原因；闡述粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q19-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "下品",
+              "text": "常伯章在常允恭死後，並未照顧常母，而杜環的父親雖已死，仍照顧常母，作者因而感嘆人情冷暖。",
+              "comment": "概略理解「一死一生，乃知交情」的含意；舉例有欠準確；闡述粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q19-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "譚敬先和常允恭是朋友，卻未能照顧其無家可歸的母親；杜環只是一元之子，卻能照顧常母。",
+              "comment": "只舉例說明作者產生此感慨的原因，概略能知「一死一生，乃知交情」的含意；闡述粗疏。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            },
+            {
+              "id": "mark3-q19-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "下品",
+              "text": "「一死一生」是指一個人會否幫助照顧已逝世的朋友的家人。譚敬先雖和常允恭是朋友，卻不照顧其無家可歸的母親，但杜環卻對常母十分細心。",
+              "comment": "概略理解「一死一生，乃知交情」的含意，有偏差；舉例說明含混。",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 14
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編19評分原則：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「一死一生，乃知交情」的理解＋綜合全文（舉例）",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "對「一死一生，乃知交情」的理解：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "事變勢窮，才見交情。人生在世，與朋友心意相合，可以生死相許，並不困難；但人死後，不少朋友往往未能顧念生前的情誼，所以作者有感朋友的情誼能跨越生死／杜環有情有義的行為實難能可貴／人情冷暖。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "綜合全文（舉例）：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以杜環為例：杜環的父親杜一元生前與常母之子常允恭交好，但常母往杜家時，一元及允恭均已死，交情理應斷絕。但杜環仍因父親生前與常母兒子允恭有交情，便奉養常母。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以譚敬先為例；譚敬先為常允恭生前友好，但當常允恭身死，常母往找譚敬先求助時，他卻拒絕照顧常母，忘卻與常允恭生前的情誼。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5-6分）：能準確理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，並能綜合全文（舉例）說明作者有此感慨的原因；闡述清晰飽滿。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3-4分）：大致理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，並能綜合全文（舉例）說明作者有此感慨的原因；闡述較為一般。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1-2分）：概略理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，尚能綜合全文說明作者有此感慨的原因；闡述粗疏。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "只指出「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意，但未有綜合全文（舉例）說明作者有此感慨的原因。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：錯誤理解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意；舉例不當，以致誤解「一死一生，乃知交情」／「事變勢窮，乃知交情」的含意。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者指出當人在世時，與朋友心意相合，可以生死相許；但人死後，一般朋友往往未能顧念生前的情誼。譚敬先未顧念與常允恭生前的情誼，不肯照顧常母，可見世情。而杜環的父親杜一元與常母之子常允恭雖然交好，但常母往杜家時，一元及允恭均已死，交情理應斷絕。然而杜環因父親生前與常母兒子允恭有交情便加以奉養，家境貧困仍對常母不離不棄。可見杜環顧念上一代的情誼，使兩人的友情能跨越生死，實在難能可貴。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品",
+          "text": "作者指出當人在世時，與朋友心意相合，可以生死相許；但人死後，一般朋友往往未能顧念生前的情誼。譚敬先未顧念與常允恭生前的情誼，不肯照顧常母，可見世情。而杜環的父親杜一元與常母之子常允恭雖然交好，但常母往杜家時，一元及允恭均已死，交情理應斷絕，然而杜環因父親與常母兒子允恭有交情便加以奉養，家境貧困仍對常母不離不棄。可見杜環顧念上一代的情誼，使兩人的友情能跨越生死，實在難能可貴。",
+          "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述飽滿。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q19-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "上品",
+          "text": "作者有此感慨，乃因常允恭死後，家道中落，常母無人奉養，打算投靠兒子的朋友譚敬先。但因允恭身死，譚敬先忘卻情誼，將常母拒諸門外，令她飽嘗人情冷暖。而杜環與常母及允恭素無交往，因為重視其已過世的父親和常允恭生前的交情，決意照料常母，奉養終老，作者因此產生感慨。",
+          "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述飽滿。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q19-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "上品",
+          "text": "譚敬先作為常允恭的朋友，在允恭死去，其母無所依靠而投奔他，他竟不肯接納，由此可見二人的交情不算怎樣。而常母幼子有骨肉之親，亦離棄母親。但杜環只是常允恭的故交之子，卻能顧念父親與常允恭的友情，對常母恭敬孝順，生養死葬。這種交情才算交情。作者有感杜環之情義，故有此感慨。",
+          "comment": "準確理解「一死一生，乃知交情」的含意；舉例恰當，並能以此說明作者有此感慨的原因；闡述雖飽滿，但用語略欠準確。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q19-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "中品",
+          "text": "從文章可見，當時世人大多涼薄，平素可對朋友生死以之，但遇上生死大事即會以自己的利益為先。如文中的譚敬先，本為常允恭的好友，一朝出事，卻拒絕照顧其母。只有杜環能顧全義，見常母慘況，代為照顧父親的友人之母。由此可見，作者對世間大部分人不能與親朋共患難感慨不已。",
+          "comment": "大致理解「一死一生，乃知交情」的含意，略有偏差；舉例恰當，能以此說明作者有此感慨的原因；闡述較為一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q19-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "中品",
+          "text": "世人平素與朋友心意契合，便可許之以生死，但遇上變故，大多便會忘記之前的承諾。如文中的譚敬先，本為常允恭的好友，當允恭身死，卻拒絕照顧其母。作者有感世情變化，交情便出現變化，於是有「一死一生，乃知交情」的感嘆。",
+          "comment": "大致理解「一死一生，乃知交情」的含意，略有偏差；舉例恰當，能以此說明作者有此感慨的原因；闡述較為一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "id": "mark3-q19-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "中品",
+          "text": "人仍活著，朋友會加以幫助，並不算難事。就如常允恭死前，譚敬先仍是朋友，但當他身亡，譚敬先卻沒有照顧常母。可見死後才能知道誰是真正的朋友。",
+          "comment": "大致理解「一死一生，乃知交情」的含意；舉例略簡，仍能以此說明作者有此感慨的原因；闡述較為一般。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q19-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品",
+          "text": "在患難關頭，便會知道什麼人才是你真正的朋友。就以文中為例，常母的丈夫死去，無依無靠之時，即使是親兒子亦對她不屑一顧，但杜環卻對常母照顧有加，甚至殮葬拜祭。作者慨嘆人在變窮，沒有勢力的時候，就會知道誰是真朋友。",
+          "comment": "概略理解「一死一生，乃知交情」的含意；尚能舉例以說明作者產生此感慨的原因；闡述粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q19-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "下品",
+          "text": "常伯章在常允恭死後，並未照顧常母，而杜環的父親雖已死，仍照顧常母，作者因而感嘆人情冷暖。",
+          "comment": "概略理解「一死一生，乃知交情」的含意；舉例有欠準確；闡述粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q19-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "譚敬先和常允恭是朋友，卻未能照顧其無家可歸的母親；杜環只是一元之子，卻能照顧常母。",
+          "comment": "只舉例說明作者產生此感慨的原因，概略能知「一死一生，乃知交情」的含意；闡述粗疏。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        },
+        {
+          "id": "mark3-q19-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "下品",
+          "text": "「一死一生」是指一個人會否幫助照顧已逝世的朋友的家人。譚敬先雖和常允恭是朋友，卻不照顧其無家可歸的母親，但杜環卻對常母十分細心。",
+          "comment": "概略理解「一死一生，乃知交情」的含意，有偏差；舉例說明含混。",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 14
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "本題按品第整體評定，不能把引句、例子及感慨機械拆成固定分項相加。",
+        "第三組只有1–6分共10則原例，沒有0分例；保留零分準則，不仿作零分示例。",
+        "原分、原評語及原例的用語偏差保留，新增分析不改判原分；兩份6分例共享原評語逐則呈現。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q14": {
+      "focus": "對照原文人物、行事與語氣，核對組合中每一項。",
+      "answer": "C",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "家人換衣、奉粥、安睡及拜見都支持①②，但A漏了派侍女陪常母尋訪故人的③。",
+          "B": "③有尋訪依據；④把侍女陪行說成服從常母命令，原文沒有這層意思，B錯誤。",
+          "C": "換濕衣奉粥抱衾見①，杜環妻兒拜見見②，派侍女陪行尋友見③；C三項有據。",
+          "D": "①③有據，④沒有命令侍女服從的記述；D又漏了妻子出拜所見的恭敬，不能採用。"
+        }
+      },
+      "notices": []
+    },
+    "dse2015-q15": {
+      "focus": "對照原文人物、行事與語氣，核對組合中每一項。",
+      "answer": "D",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "吾累杜君見自傷與內疚，祝願子孫如杜君見感激；沒有羨慕他人處境的情意，A含錯項。",
+          "B": "感激及內疚都成立，但臨終自嘆連累別人亦見自傷；B漏了④，未概括完整情意。",
+          "C": "②③有依據，①羨慕沒有；祝福杜家子孫是感恩，不等於羨慕，C錯誤。",
+          "D": "祝願子孫如杜君表感激，重說吾累杜君既內疚又自傷；②③④支持D，沒有羨慕。"
+        }
+      },
+      "notices": []
+    },
+    "dse2015-q16": {
+      "focus": "對照原文人物、行事與語氣，核對組合中每一項。",
+      "answer": "B",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "常母面對困窘積極尋訪故人，臨終又謝杜環；沒有逃避現實，A不合全文形象。",
+          "B": "她憐惜杜家貧而欲另求依靠，臨終自責連累並祝福杜家子孫，突出知恩感德，B正確。",
+          "C": "文中沒有以繁密禮節刻畫常母；恭敬拜見的是杜家行事，不能移作常母拘謹守禮。",
+          "D": "她一度堅持尋訪故人，但那是困境中求依靠；全篇末尾的感恩最突出，D只及局部。"
+        }
+      },
+      "notices": []
+    },
+    "dse2015-q17": {
+      "focus": "關係1分、表現3分；表現須依時序準確，注意詳本與彙編計點差異。",
+      "answer": "①兒子的朋友。\n②得知母親下落後以路遠為由不立即探望，過了半年才往探望；見母親年邁、不良於行，竟託詞棄而不顧。",
+      "examples": {},
+      "shortAnswers": [
+        {
+          "part": "i",
+          "text": "兒子的朋友",
+          "score": 1,
+          "sourceId": "mark3-q17-i-1",
+          "sourceText": "兒子的朋友",
+          "sourceCategory": "滿分答案（1分）",
+          "sourceComment": "",
+          "analysis": "準確交代譚敬先是常母兒子的朋友，原滿分1分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "i",
+          "text": "陌生人",
+          "score": 0,
+          "sourceId": "mark3-q17-i-2",
+          "sourceText": "陌生人",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "譚敬先與常母兒子有交情，不是全無關聯的陌生人，原0分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "i",
+          "text": "丈夫的朋友",
+          "score": 0,
+          "sourceId": "mark3-q17-i-3",
+          "sourceText": "丈夫的朋友",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "把與兒子的朋友關係誤作丈夫的朋友，人物關係錯誤，原0分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "i",
+          "text": "朋友",
+          "score": 0,
+          "sourceId": "mark3-q17-i-4",
+          "sourceText": "朋友",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "只說朋友會變成常母本人的朋友，未準確交代兒子一層，原0分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "i",
+          "text": "世侄",
+          "score": 0,
+          "sourceId": "mark3-q17-i-5",
+          "sourceText": "世侄",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "原表未接受此籠統稱謂，須明確交代兒子的朋友，原0分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "i",
+          "text": "允恭的朋友",
+          "score": 0,
+          "sourceId": "mark3-q17-i-6",
+          "sourceText": "允恭的朋友",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "原表將此列0分；題目要求相對於常母的關係，須說明允恭是她兒子，不自行把原例改判1分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "知道母親的下落後，以道路遙遠為理由不立刻前往探望(1)。過了半年後才前往探望母親(1)。當見母親年邁，不良於行，竟託詞棄而不顧(1)。",
+          "score": 3,
+          "sourceId": "mark3-q17-ii-1",
+          "sourceText": "知道母親的下落後，以道路遙遠為理由不立刻前往探望(1)。過了半年後才前往探望母親(1)。當見母親年邁，不良於行，竟託詞棄而不顧(1)。",
+          "sourceCategory": "滿分答案（3分）",
+          "sourceComment": "",
+          "analysis": "第三組路遠不即往、半年後才往、見老棄母三項各1分，原3分；彙編首兩點上限2分加棄母1分亦為3分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "在遇上杜環時，杜告訴常伯章其母住在他的家中而日夜思念伯章的安危，伯章卻稱他因早已知道母親尋找自己，卻因路途遙遠而沒有探望母親(1)。遇上杜環後，直至過了很久才到杜環家探訪母親(1)。當見到母親後，看到母親年老且行動不便，竟藉口有事棄而不顧(1)。",
+          "score": 3,
+          "sourceId": "mark3-q17-ii-2",
+          "sourceText": "在遇上杜環時，杜告訴常伯章其母住在他的家中而日夜思念伯章的安危，伯章卻稱他因早已知道母親尋找自己，卻因路途遙遠而沒有探望母親(1)。遇上杜環後，直至過了很久才到杜環家探訪母親(1)。當見到母親後，看到母親年老且行動不便，竟藉口有事棄而不顧(1)。",
+          "sourceCategory": "滿分答案（3分）",
+          "sourceComment": "",
+          "analysis": "得知下落後以路遠拖延、隔很久才往及見老棄母，原三項各1分，共3分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "得知其母居住在杜環中，以道路遙遠為由沒有立刻前往探望(1)，及後探望母親時，見她年紀老邁，不良於行，竟託詞棄而不顧(1)。",
+          "score": 2,
+          "sourceId": "mark3-q17-ii-3",
+          "sourceText": "得知其母居住在杜環中，以道路遙遠為由沒有立刻前往探望(1)，及後探望母親時，見她年紀老邁，不良於行，竟託詞棄而不顧(1)。",
+          "sourceCategory": "不完備答案（1-2分）",
+          "sourceComment": "",
+          "analysis": "依第三組，路遠不即往合為1分，棄母另1分，保留原2分；彙編將理由與不即往分開，這一例依彙編可得3分，不能把兩版本混作相同計點。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "得知其母居住在杜環中，他卻無動於衷(1)；後來探望母親，見她年老又行動不便，以藉口離去，不再探望母親(1)。",
+          "score": 2,
+          "sourceId": "mark3-q17-ii-4",
+          "sourceText": "得知其母居住在杜環中，他卻無動於衷(1)；後來探望母親，見她年老又行動不便，以藉口離去，不再探望母親(1)。",
+          "sourceCategory": "不完備答案（1-2分）",
+          "sourceComment": "",
+          "analysis": "消息傳來無動於衷及探望後託詞離去各1分，沒有很久才探望的交代，原2分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "知道母親住在杜環家，並到處尋找他，他卻以路途遠，沒有接回母親(1)。",
+          "score": 1,
+          "sourceId": "mark3-q17-ii-5",
+          "sourceText": "知道母親住在杜環家，並到處尋找他，他卻以路途遠，沒有接回母親(1)。",
+          "sourceCategory": "不完備答案（1-2分）",
+          "sourceComment": "",
+          "analysis": "只有得知下落後以路遠不接回的一層，原1分；沒有後來延遲探望與見老棄母的完整情節。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "聽到母親的消息卻當聽不見。當杜環叫他去看常母，他卻借有事而不去見。",
+          "score": 0,
+          "sourceId": "mark3-q17-ii-6",
+          "sourceText": "聽到母親的消息卻當聽不見。當杜環叫他去看常母，他卻借有事而不去見。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "把後來曾探望母親誤解成一直不去見，影響整段情節，原列0分，不因前半句相近而自行補分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        },
+        {
+          "part": "ii",
+          "text": "伯章得知常母在環家亦若無所聞，在常母臨終前亦不願照顧常母，便以有他事欺騙她而辭去，不再回來。",
+          "score": 0,
+          "sourceId": "mark3-q17-ii-7",
+          "sourceText": "伯章得知常母在環家亦若無所聞，在常母臨終前亦不願照顧常母，便以有他事欺騙她而辭去，不再回來。",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "把棄母放在常母臨終前，時序與行事不準確，原0分；不能以聽聞或欺騙等關鍵字自行給分。",
+          "improve": "按相對於常母的關係作答，並依時序說明常伯章拖延探望及棄母；不要把已探望誤作從未探望。"
+        }
+      ],
+      "choices": {},
+      "notices": [
+        "第17①滿分1分、第17②滿分3分，分欄呈現，不能把3分原例放進關係欄。",
+        "第三組將路遠不即往合列1項；正式彙編把理由、不即往、半年後才往分列，三項合共最多2分，再加見老棄母1分。原ii定位3保留第三組2分，按彙編可3分，版本差異明示。",
+        "原例「居住在杜環中」照錄；原稿沒有逐則編號，定位為編者標記。"
+      ]
+    },
+    "dse2015-q18": {
+      "focus": "襯托／反襯1分、親疏與行事比較2分、重情義效果1分。",
+      "answer": "常伯章是親子卻冷淡棄母，杜環與常母無親屬關係卻奉養至死；兩者在親疏及行事上的差異，反襯杜環重情義的難能可貴。",
+      "examples": {
+        "answer-1": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "反襯1分，親疏關係及對待行事兩方面完整2分，重情義的效果1分，原4分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-2": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "襯托1分、親疏與行事比較2分；形象誤落在重孝道，未扣重情義，效果0分，原共3分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-3": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "原在反襯標1分，只有關係對比而沒有行事，該比較原0分；樂於助人亦非指定效果0分，合計1分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-4": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "映襯手法1分、只比行事1分、重義效果1分，欠親疏關係比較，原3分；原「則對悉心」語病保留。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-5": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "正襯不合原0分；有親疏比較卻只寫杜環行事，原比較1分，義氣效果1分，共2分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-6": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "對比未指出襯托作用原0分；比較籠統只1分，心地善良未準確說重情義原0分，共1分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-7": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "間接描寫標籤原0分，只寫伯章而未比較杜環原0分；有情有義效果1分，原共1分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        },
+        "answer-8": {
+          "strength": "核對手法、親疏與行事兩方面的比較，以及重情義的效果。",
+          "judgement": "雖寫反襯，卻說直接顯出而沒有真正比較及效果，原整例0分；不能見到標籤便自動加1分。",
+          "improve": "比較親子棄母與非親奉養，再扣杜環重情義的可貴；手法名稱不能代替具體分析。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "全部8則原例與原括註保留；跨PDF9–10頁的映襯例按同一原例接合，頁首重疊文字不重複作另一份例答。",
+        "原只比較關係的例子，比較分0分而反襯標籤原有1分；另有僅寫反襯但理解錯誤的整例0分，不能一律按標籤給分。"
+      ]
+    },
+    "dse2015-q19": {
+      "focus": "準確解釋生死變故才見交情，綜合全文具體行事，說明世情冷暖與杜環情義可貴。",
+      "answer": "平素許以生死並不難，遇到生死變故才看清交情。允恭死後，譚敬先拒收常母，杜環卻顧念父親與允恭的舊交，雖家貧仍奉養常母至死；作者因而感慨人情冷暖，也見情誼跨越生死的難能可貴。",
+      "examples": {
+        "answer-1": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "生前承諾與死後交情的差異解釋清楚，綜合譚敬先忘情、杜環家貧仍奉養，進一步說上一代情誼跨越生死的可貴，原6分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-2": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "從允恭死後譚敬先拒收，對照杜環顧念已故父親舊交而奉養終老，具體呈現生死考驗與冷暖，原6分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-3": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "能以譚拒杜養扣交情，闡述飽滿；原評指出用語略欠準確，不能以「交情不算怎樣／才算交情」取代更準確的深淺真假分析，原5分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-4": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "例子恰當，但把人情冷暖過度概括為大部分人只顧利益、不能與親朋共患難，理解略偏、解說一般，原4分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-5": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "以譚敬先的例子解釋生死前後承諾變化，能說感慨；闡述較一般且含意略有偏差，原4分，不能機械規定只一例最多3分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-6": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "有生前與死後的朋友考驗，譚例略簡，仍能說出感慨，原3分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-7": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "有患難識朋友的概略意思，但把常母丈夫死及親子不顧作中心，未準確綜合朋友的生死考驗，原2分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-8": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "人物及關係表達欠準確，甚至句子似指杜環父親死後仍照顧；例證粗疏，原2分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-9": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "只有譚拒杜養兩項例子，沒有解釋引句或作者感慨如何產生，原1分。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        },
+        "answer-10": {
+          "strength": "核對引句的生死考驗、全文朋友關係及人情冷暖的感慨。",
+          "judgement": "把引句縮成會否照顧亡友家人，理解片面；例子簡略，原1分，並非只提到死去朋友便完整。",
+          "improve": "解釋生前承諾須經生死變故考驗，綜合譚敬先拒收與杜環顧念舊交，扣連人情冷暖及情誼跨越生死。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "本題按品第整體評定，不能把引句、例子及感慨機械拆成固定分項相加。",
+        "第三組只有1–6分共10則原例，沒有0分例；保留零分準則，不仿作零分示例。",
+        "原分、原評語及原例的用語偏差保留，新增分析不改判原分；兩份6分例共享原評語逐則呈現。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark3.pdf": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "full.pdf": [
+        4,
+        5
+      ]
+    },
+    "sourceHashes": {
+      "mark3.pdf": "e16d492e47e0c78db5e52c2697c482b2034c29f79ab6af06a2a61147cc94db08",
+      "full.pdf": "d64073224333c87fa9e5e1cff394386d7166273400b131e032325ca7274c0b02"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；2015全年第1–19題完成。"
+  },
+  "generalPrinciplesScope": "適用範圍（編者說明）：以下「本組考題答卷的錯別字不扣分」是第一組白話文原則，不能套用至文言詞解。第三組第12題每個錯字扣1分、每分題最多扣1分、每組同一錯字只扣一次；第13題依語譯各部分及全題扣分上限評閱，詳見各題原稿。"
+}

@@ -1626,7 +1626,7 @@ root.COACH_DSE2015_CLASSICAL_DATA={
           "text": "有反襯作用，常伯章是常母的兒子，杜環與常母沒有任何關係，可見杜環樂於助人。",
           "score": 1,
           "essential": false,
-          "analysis": "1分：只有親疏關係比較；原例1分，樂於助人未扣重情義。",
+          "analysis": "1分：原括註只在反襯手法給1分；僅比較親疏而未比較行事，原比較0分，樂於助人效果0分。",
           "improvement": ""
         },
         {
