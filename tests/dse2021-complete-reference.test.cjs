@@ -40,7 +40,7 @@ test('2021 provenance records scan review rather than claiming extracted-text eq
  const a=JSON.parse(fs.readFileSync(path.join(root,'docs/marking/dse2021-complete-reference-audit.json')));assert.deepEqual(a.completedQuestions,[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22]);assert.deepEqual(a.pendingQuestions,[]);assert.equal(a.verification.sourceTextLayer,false);assert.match(a.verification.method,/visual/);assert.equal(a.verification.visuallyReviewedPages.flatMap(p=>p.pages).length,37);assert.equal(a.images,0);
  const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,a.transcript.path))).digest('hex');assert.equal(hash,a.transcript.sha256);
  assert.equal(a.verification.shortNumberedEntries,71);
- for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2021-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261203-2015-answer-batch1/);}
+ for(const f of ['index.html','dist/index.html']){const s=fs.readFileSync(path.join(root,f),'utf8');assert.ok(s.indexOf('dse2021-marking-reference.js')<s.indexOf('exam-export.js'));assert.match(s,/exam-export\.js\?v=20261203-2015-answer-batch2/);}
 });
 
 test('2021 second batch preserves all Q11 grade examples, original comments, independent scoring and objective Q12',()=>{

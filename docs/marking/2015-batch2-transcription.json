@@ -1,0 +1,1442 @@
+{
+  "questions": {
+    "dse2015-q4": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "4. 第3段寫大師聽到徒弟的話後「不禁微微一笑」，作者認為這可見名心之難除。為什麼？試略加說明。（3分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出大師「得道」／是聖人／坐禪十年／理應淡泊名利，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出「微微一笑」的含意：大師因徒弟奉承的話而喜悅，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出即使大師亦排脫不了「好名」之心，何況一般人，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "倘誤解大師「微微一笑」的含意，整題給0分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編參考答案：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "大師為得道的大和尚，應能看破浮名。然而大和尚因徒弟奉承的話而表示喜悅，見大和尚存「好名」之念。從「得道」的人亦排脫不了「好名」之心一例，可見名心之難除。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q4-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "大師為得道的大和尚，應能看破浮名。(1)然而大和尚因徒弟奉承的話而表示喜悅，見大和尚存「好名」之念。(1)從「得道」的人亦排脫不了「好名」之心一例，可見名心之難除。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark1-q4-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "大師若已擺脫浮名，在徒弟稱讚他時理應木無表情，但從其笑容可見他還放不下。(1)作者認為若得道的高僧(1)也難以放下名心，常人也難以做到。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark1-q4-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "作者認為名心難除是因為要達到不在乎別人對自己的看法及被人稱讚的心是很難做到的。作者以面壁坐禪十年之久的大師(1)依然在乎他人的稱讚(1)，可見連得道和尚也難淡此心，故可見名心難除。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark1-q4-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "大師「微微一笑」是因為滿意徒弟對他「全國第一人」的稱讚(1)，這證明即使是超凡入聖的聖人(1)亦在乎世間的名聲，可見人的名心難除。(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark1-q4-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "證明即使是「得道」的人也擺脫不了好名的心。(2)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q4-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "大師面壁坐禪，本應心無雜念，不為名利所動(1)，但聽到徒弟的話卻不禁微笑(1)，可見人是難以擺脫名利。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q4-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "大師坐禪十年來擺脫名利之心(1)，但是經過徒弟的奉承後，依然因得名聲而欣喜(1)，表示名心經過長時間修練也不能去除。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q4-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "因為大師聽到徒弟奉承他一塵不染、超凡入聖時，不禁微微一笑，可見大師因別人的讚賞而自喜(1)，依然保有名心。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q4-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "因為和尚在世人眼中，已將名利等世俗事物拋棄，與世人追求名成利就的心不同。可是大師的笑令人發現成為和尚的人依然為名利自滿(1)，可見除去名利之心的困難。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9,
+              "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+            },
+            {
+              "id": "mark1-q4-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "賢人應該通脫自喜，做到適可而止，不為名利。可是，大師卻面壁十年，仍享有盛名，從其微微一笑可見他不懂適可而止，反是為了成名才坐禪十年，可見名心之難除。",
+              "comment": "（錯誤理解「微微一笑」，整題不給分。）",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 9
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q4-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "大師為得道的大和尚，應能看破浮名。(1)然而大和尚因徒弟奉承的話而表示喜悅，見大和尚存「好名」之念。(1)從「得道」的人亦排脫不了「好名」之心一例，可見名心之難除。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark1-q4-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "大師若已擺脫浮名，在徒弟稱讚他時理應木無表情，但從其笑容可見他還放不下。(1)作者認為若得道的高僧(1)也難以放下名心，常人也難以做到。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark1-q4-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "作者認為名心難除是因為要達到不在乎別人對自己的看法及被人稱讚的心是很難做到的。作者以面壁坐禪十年之久的大師(1)依然在乎他人的稱讚(1)，可見連得道和尚也難淡此心，故可見名心難除。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark1-q4-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "大師「微微一笑」是因為滿意徒弟對他「全國第一人」的稱讚(1)，這證明即使是超凡入聖的聖人(1)亦在乎世間的名聲，可見人的名心難除。(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark1-q4-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "證明即使是「得道」的人也擺脫不了好名的心。(2)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q4-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "大師面壁坐禪，本應心無雜念，不為名利所動(1)，但聽到徒弟的話卻不禁微笑(1)，可見人是難以擺脫名利。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q4-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "大師坐禪十年來擺脫名利之心(1)，但是經過徒弟的奉承後，依然因得名聲而欣喜(1)，表示名心經過長時間修練也不能去除。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q4-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "因為大師聽到徒弟奉承他一塵不染、超凡入聖時，不禁微微一笑，可見大師因別人的讚賞而自喜(1)，依然保有名心。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q4-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "因為和尚在世人眼中，已將名利等世俗事物拋棄，與世人追求名成利就的心不同。可是大師的笑令人發現成為和尚的人依然為名利自滿(1)，可見除去名利之心的困難。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9,
+          "scoreMethod": "原稿不完備欄1–2分；分數只依已印括註合計，不自行補判未標分文字。"
+        },
+        {
+          "id": "mark1-q4-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "賢人應該通脫自喜，做到適可而止，不為名利。可是，大師卻面壁十年，仍享有盛名，從其微微一笑可見他不懂適可而止，反是為了成名才坐禪十年，可見名心之難除。",
+          "comment": "（錯誤理解「微微一笑」，整題不給分。）",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2015-q5": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "5. 作者在第4段提及的「趣」是指什麼？試在文中摘錄三個字作答。（1分）又試比較第4段和第5段提及的「趣」，其性質有何不同？（答案須是兩字詞）（3分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "5.1題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於三字，不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案非抄錄自閱讀材料，不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "「趣」是指：好奇心，給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "5.2題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案多於兩字，不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "能分別概括第4段及第5段所舉例子：前者與科學、知識有關；後者與藝術有關，每個答案得1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "兩個答案屬同一層面，能對比出兩者的性質不同，多給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "原稿分類",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "第4段的「趣」關乎",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "第5段的「趣」關乎",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "滿分答案（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "科學／科研(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "藝術(1)＋(1)對比",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "滿分答案（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "求真／求知(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "求美(1)＋(1)對比",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "滿分答案（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理性(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "感性(1)＋(1)對比",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "滿分答案（3分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "學問(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "興趣／嗜好／癖好(1)＋(1)對比",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不完備答案（1-2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "科學／科研(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "感性(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不完備答案（1-2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理性(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "興趣(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不完備答案（1-2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "學問(1)",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理性(0)",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "藝術",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "科學／科研",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "求美",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "知性",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "感性",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "理性",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "興趣／嗜好／癖好",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "學問／知識",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編參考答案：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "第4段的「趣」關乎：科學；第5段的「趣」關乎：藝術／第4段的「趣」關乎：求真；第5段的「趣」關乎：求美",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q5-i",
+              "index": "i",
+              "part": "i",
+              "score": 1,
+              "band": "滿分答案（1分）",
+              "text": "好奇心",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark1-q5-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號 · 配對定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：藝術(1)＋(1)對比",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "科學／科研(1)",
+                "right": "藝術(1)＋(1)對比"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號 · 配對定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "第4段的「趣」關乎：求真／求知(1)；第5段的「趣」關乎：求美(1)＋(1)對比",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "求真／求知(1)",
+                "right": "求美(1)＋(1)對比"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號 · 配對定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：感性(1)＋(1)對比",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "理性(1)",
+                "right": "感性(1)＋(1)對比"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號 · 配對定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：興趣／嗜好／癖好(1)＋(1)對比",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "學問(1)",
+                "right": "興趣／嗜好／癖好(1)＋(1)對比"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號 · 配對定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：感性(1)",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "科學／科研(1)",
+                "right": "感性(1)"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號 · 配對定位6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：興趣(1)",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "理性(1)",
+                "right": "興趣(1)"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號 · 配對定位7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：理性(0)",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "學問(1)",
+                "right": "理性(0)"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號 · 配對定位8",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "第4段的「趣」關乎：藝術；第5段的「趣」關乎：科學／科研",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "藝術",
+                "right": "科學／科研"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號 · 配對定位9",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "第4段的「趣」關乎：求美；第5段的「趣」關乎：知性",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "求美",
+                "right": "知性"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號 · 配對定位10",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "第4段的「趣」關乎：感性；第5段的「趣」關乎：理性",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "感性",
+                "right": "理性"
+              }
+            },
+            {
+              "id": "mark1-q5-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號 · 配對定位11",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "第4段的「趣」關乎：興趣／嗜好／癖好；第5段的「趣」關乎：學問／知識",
+              "comment": "",
+              "kind": "paired",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10,
+              "sourceRow": {
+                "left": "興趣／嗜好／癖好",
+                "right": "學問／知識"
+              }
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q5-i",
+          "index": "i",
+          "part": "i",
+          "score": 1,
+          "band": "滿分答案（1分）",
+          "text": "好奇心",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q5-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號 · 配對定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：藝術(1)＋(1)對比",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "科學／科研(1)",
+            "right": "藝術(1)＋(1)對比"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號 · 配對定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "第4段的「趣」關乎：求真／求知(1)；第5段的「趣」關乎：求美(1)＋(1)對比",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "求真／求知(1)",
+            "right": "求美(1)＋(1)對比"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號 · 配對定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：感性(1)＋(1)對比",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "理性(1)",
+            "right": "感性(1)＋(1)對比"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號 · 配對定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：興趣／嗜好／癖好(1)＋(1)對比",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "學問(1)",
+            "right": "興趣／嗜好／癖好(1)＋(1)對比"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號 · 配對定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：感性(1)",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "科學／科研(1)",
+            "right": "感性(1)"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號 · 配對定位6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：興趣(1)",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "理性(1)",
+            "right": "興趣(1)"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號 · 配對定位7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：理性(0)",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "學問(1)",
+            "right": "理性(0)"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號 · 配對定位8",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "第4段的「趣」關乎：藝術；第5段的「趣」關乎：科學／科研",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "藝術",
+            "right": "科學／科研"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號 · 配對定位9",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "第4段的「趣」關乎：求美；第5段的「趣」關乎：知性",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "求美",
+            "right": "知性"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號 · 配對定位10",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "第4段的「趣」關乎：感性；第5段的「趣」關乎：理性",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "感性",
+            "right": "理性"
+          }
+        },
+        {
+          "id": "mark1-q5-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號 · 配對定位11",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "第4段的「趣」關乎：興趣／嗜好／癖好；第5段的「趣」關乎：學問／知識",
+          "comment": "",
+          "kind": "paired",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "sourceRow": {
+            "left": "興趣／嗜好／癖好",
+            "right": "學問／知識"
+          }
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第5.2題原表雙欄按配對逐列轉寫，保留原詞組、括註及對比加分；配對例按整組顯示分數。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q4": {
+      "focus": "處境、微笑含意、由得道人推知名心難除各1分；誤解微笑含意整題0分。",
+      "answer": "得道大師理應看破浮名，卻因徒弟奉承而喜悅，仍存好名之心；連他也難排脫，一般人更難，故見名心難除。",
+      "examples": {
+        "answer-1": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "得道身分1分，因奉承喜悅仍好名1分，再由得道人推知名心難除1分，原括註合計3分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-2": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "三層俱全：從笑容見放不下、得道高僧身分及推至常人各1分。原例木無表情按原字照錄，不當作標準措辭。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-3": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "面壁十年的處境1分，仍在乎稱讚1分，連大師也難排脫的推論1分，原3分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-4": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "奉承令其滿意、超凡入聖身分及一般名心難除三點各1分，原3分；次序不同不影響得分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-5": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "原括註合共2分：有得道者仍好名及名心難除方向，卻未具體解釋微笑是因奉承喜悅，不自行補成滿分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-6": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "原括註前兩點各1分，合計2分；結尾泛說名利，未充分推論連得道者也難除名心，不另補1分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-7": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "原括註坐禪處境及因奉承欣喜各1分，共2分；末句雖有推論，原未另標分，照錄而不補判。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-8": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "因讚賞而自喜原1分；缺得道者本應淡泊的處境及由此推知一般人更難排脫的解說。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-9": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "和尚不等同已指出得道身分，原只對因名利自滿註1分；不能把一般和尚身分直接補作得道分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        },
+        "answer-10": {
+          "strength": "核對大師處境、微笑含意及名心難除的推論。",
+          "judgement": "誤把微笑解為不懂適可而止，並斷言為成名才坐禪，依原整題0分規則，即使提坐禪十年也不保留該分。",
+          "improve": "先寫大師得道而理應淡泊，再寫奉承令他欣喜仍在乎名聲，最後推知連他亦難排脫，一般人更難。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿10則示例沒有逐則編號；定位為編者檢索標記，不是原稿編號。",
+        "不完備例按已印括註合計；未替未標分文字補判。原例木無表情、難淡此心等措辭照錄；手寫旁註不作正式規則。"
+      ]
+    },
+    "dse2015-q5": {
+      "focus": "摘錄好奇心1分；比較兩字詞的本義各1分，同層面對比再1分，合共3分。",
+      "answer": "(1)好奇心。\n(2)科學／科研—藝術；求真／求知—求美；理性—感性；學問—興趣／嗜好／癖好。",
+      "examples": {},
+      "shortAnswers": [
+        {
+          "part": "i",
+          "text": "好奇心",
+          "score": 1,
+          "sourceId": "mark1-q5-i",
+          "sourceText": "好奇心",
+          "sourceCategory": "滿分答案（1分）",
+          "sourceComment": "",
+          "analysis": "好奇心是第4段原文的三字詞，符合摘錄要求，原滿分1分。",
+          "improve": "按題目從文中摘錄三個字，勿用意思相近而非原文的詞替換。"
+        }
+      ],
+      "pairedAnswers": [
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "科學／科研",
+          "right": "藝術",
+          "score": 3,
+          "sourceId": "mark1-q5-ii-1",
+          "sourceText": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：藝術(1)＋(1)對比",
+          "sourceIndex": "未編號 · 配對定位1",
+          "sourceCategory": "滿分答案（3分）",
+          "analysis": "兩邊本義各1分，領域同層面對比再1分，共3分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "求真／求知",
+          "right": "求美",
+          "score": 3,
+          "sourceId": "mark1-q5-ii-2",
+          "sourceText": "第4段的「趣」關乎：求真／求知(1)；第5段的「趣」關乎：求美(1)＋(1)對比",
+          "sourceIndex": "未編號 · 配對定位2",
+          "sourceCategory": "滿分答案（3分）",
+          "analysis": "兩邊本義各1分，以追求的目的作同層面對比再1分，共3分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "理性",
+          "right": "感性",
+          "score": 3,
+          "sourceId": "mark1-q5-ii-3",
+          "sourceText": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：感性(1)＋(1)對比",
+          "sourceIndex": "未編號 · 配對定位3",
+          "sourceCategory": "滿分答案（3分）",
+          "analysis": "兩邊本義各1分，以認知性質同層面對比再1分，共3分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "學問",
+          "right": "興趣／嗜好／癖好",
+          "score": 3,
+          "sourceId": "mark1-q5-ii-4",
+          "sourceText": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：興趣／嗜好／癖好(1)＋(1)對比",
+          "sourceIndex": "未編號 · 配對定位4",
+          "sourceCategory": "滿分答案（3分）",
+          "analysis": "兩邊本義各1分，原表明示此組可加對比1分，共3分；按原接受組合保留。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "科學／科研",
+          "right": "感性",
+          "score": 2,
+          "sourceId": "mark1-q5-ii-5",
+          "sourceText": "第4段的「趣」關乎：科學／科研(1)；第5段的「趣」關乎：感性(1)",
+          "sourceIndex": "未編號 · 配對定位5",
+          "sourceCategory": "不完備答案（1-2分）",
+          "analysis": "兩邊本義各1分，但前者是領域、後者是性質，層面不同，不加對比分，共2分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "理性",
+          "right": "興趣",
+          "score": 2,
+          "sourceId": "mark1-q5-ii-6",
+          "sourceText": "第4段的「趣」關乎：理性(1)；第5段的「趣」關乎：興趣(1)",
+          "sourceIndex": "未編號 · 配對定位6",
+          "sourceCategory": "不完備答案（1-2分）",
+          "analysis": "兩邊本義各1分，但認知性質與興趣不是同一層面的對比，不加對比分，共2分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "學問",
+          "right": "理性",
+          "score": 1,
+          "sourceId": "mark1-q5-ii-7",
+          "sourceText": "第4段的「趣」關乎：學問(1)；第5段的「趣」關乎：理性(0)",
+          "sourceIndex": "未編號 · 配對定位7",
+          "sourceCategory": "不完備答案（1-2分）",
+          "analysis": "前者學問1分，後者理性不符第5段原0分，也不能加對比分，共1分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "藝術",
+          "right": "科學／科研",
+          "score": 0,
+          "sourceId": "mark1-q5-ii-8",
+          "sourceText": "第4段的「趣」關乎：藝術；第5段的「趣」關乎：科學／科研",
+          "sourceIndex": "未編號 · 配對定位8",
+          "sourceCategory": "0分答案",
+          "analysis": "兩邊倒置，原表整組0分；不能因詞語分別在接受表中便不理前後位置。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "求美",
+          "right": "知性",
+          "score": 0,
+          "sourceId": "mark1-q5-ii-9",
+          "sourceText": "第4段的「趣」關乎：求美；第5段的「趣」關乎：知性",
+          "sourceIndex": "未編號 · 配對定位9",
+          "sourceCategory": "0分答案",
+          "analysis": "前者求美不符第4段，後者知性亦不符第5段，原表整組0分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "感性",
+          "right": "理性",
+          "score": 0,
+          "sourceId": "mark1-q5-ii-10",
+          "sourceText": "第4段的「趣」關乎：感性；第5段的「趣」關乎：理性",
+          "sourceIndex": "未編號 · 配對定位10",
+          "sourceCategory": "0分答案",
+          "analysis": "把理性與感性倒置，兩邊均不符合指定段落，原表整組0分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        },
+        {
+          "part": "ii",
+          "keys": [
+            "ii-a",
+            "ii-b"
+          ],
+          "left": "興趣／嗜好／癖好",
+          "right": "學問／知識",
+          "score": 0,
+          "sourceId": "mark1-q5-ii-11",
+          "sourceText": "第4段的「趣」關乎：興趣／嗜好／癖好；第5段的「趣」關乎：學問／知識",
+          "sourceIndex": "未編號 · 配對定位11",
+          "sourceCategory": "0分答案",
+          "analysis": "把第5段的興趣嗜好放在前者，後者寫學問知識亦不符，原表整組0分。",
+          "improve": "先核對兩詞各自對應的段落，再核對是否同一角度；科學配藝術、求真配求美、理性配感性，不把不同層面混配。",
+          "leftLabel": "第4段",
+          "rightLabel": "第5段"
+        }
+      ],
+      "choices": {},
+      "notices": [
+        "原稿第5.2題四組滿分、三組不完備、四組0分配對全部保留；配對定位為編者標記。",
+        "每組並列前後兩詞，以3分顯示整組分數；不把3分配對錯放進單一2分欄。斜線是原稿接受的替代表述，不是要求一次填多詞。",
+        "第5.1原稿沒有另列0分示例，不補造；第5.2每個作答須遵守兩字詞要求。"
+      ]
+    }
+  },
+  "verification": {
+    "scannedVisualPages": {
+      "mark1.pdf": [
+        8,
+        9,
+        10
+      ],
+      "full.pdf": [
+        1,
+        2
+      ]
+    },
+    "sourceHashes": {
+      "mark1.pdf": "d47bae5d20ec61ac5e2d9643102a8764c217ea328e7fa3aaddfc879b545013e6",
+      "full.pdf": "d64073224333c87fa9e5e1cff394386d7166273400b131e032325ca7274c0b02"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；第6–19題仍待本輪完整收錄。"
+  }
+}
