@@ -41,4 +41,10 @@
 
 ## 發佈狀態
 
-本輪程式及資料待推送；完成後補記提交及Cloudflare結果。
+已推送 main：`35cfb89aa4a9e2a4f9f5938e9a69b1f3ad52e0c4`。
+
+資料樹：`ddda060a477dc5c2a26fad3bc5dabfcf1ce26634`，與本機測試版本一致。
+
+Cloudflare Pages 檢查 `144343209783`：success，完成於2026-12-03 22:52:48（香港）。
+
+正式老師答案頁：https://readingcoach.pages.dev/#answers/2014/4 。
