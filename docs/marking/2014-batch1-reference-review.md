@@ -36,4 +36,10 @@
 
 ## 發佈狀態
 
-程式與資料待推送；實際提交及 Cloudflare 檢查結果在發佈後補記。
+已推送 main：`c23c431b08354a4feca68407edc0a7ed19d5bc80`。
+
+資料樹：`7fda0fdecb880b80a5ad539169d5988da26d3ec5`，與本機驗證版本一致。
+
+Cloudflare Pages 檢查 `144327202489`：success；完成時間 2026-12-03 22:29:50（香港）。
+
+正式網站：https://readingcoach.pages.dev/#answers/2014/1 。原頁需老師通行權限。
