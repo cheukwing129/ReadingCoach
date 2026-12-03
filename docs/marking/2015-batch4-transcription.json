@@ -1,0 +1,1699 @@
+{
+  "questions": {
+    "dse2015-q7": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文（正式彙編PDF2）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "7. ① 光芒、顏色、形狀／光芒、顏色（2分）；② 光芒、顏色（2分）；③ 光芒、形狀（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "火苗有兩組接受答案；形狀可選或不選，不能誤判為必選或錯誤項。各分題整組符合才得2分。"
+      ],
+      "objectiveAnswers": [
+        "光芒、顏色、形狀／光芒、顏色",
+        "光芒、顏色",
+        "光芒、形狀"
+      ]
+    },
+    "dse2015-q8": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文（正式彙編PDF2）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "8. A（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2015-q9": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組詳本；正式彙編交叉核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "在第3段，作者列舉「石片」、「星星」、「地球」、「魚」和「鳥」五種事物，說明什麼道理？（3分）試另擬一個可說明這道理的例子，並略加解釋。（3分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "9.1題的答案有缺漏，仍須評改9.2題，若有關答案的說明正確、清晰，仍可給3分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "9.1題的答案明顯錯誤，給0分；9.2題也不須評改，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "即使9.1題未有作答，仍須評改9.2題，若有關答案的說明正確、清晰，仍可給3分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "9.1題評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "人或事物只有在適合的(1分)環境(1分)中，才見其本色(1分)。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若抄錄原文，仍按上述原則給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "如考生除正確答案外，兼抄錄「人往往有其好心……欲以己之意，加於他物，結果往往適得其反」一段不相干內容，則按「冗餘答案」原則扣分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號 · i定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "人/事物在適合/特定/應該生存的(1)環境/位置/地方(1)中，才見其本色(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark2-q9-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號 · i定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "事物各有本性(1)，只有在特定的(1)環境(1)才可呈現。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark2-q9-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號 · i定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "世上什麼東西生存，只有到了它生存的自然之中(2)，才見其活力，見其本色(1)，見其生命，見其價值。",
+              "comment": "（抄錄原文）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark2-q9-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號 · i定位4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "世上所有東西的生存，只有到了它生存的自然之中(2)，才能見其活力(1)，見其本色，見其生命，見其價值。如果違反了自然規律，結果往往會適得其反。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號 · i定位5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "每一事物都有其最合適的(1)地方(1)，然後可在那地方把它最燦爛奪目的一面(1)呈現出來。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號 · i定位6",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "說明了生活在合適自己的(1)環境(1)才會活得有聲有色，活得精彩(1)，若要刻意改變，只會適得其反。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號 · i定位7",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "世上生存的事物只能在它所屬/原本/最初的(0)地方才可發揮它的價值(1)，人的條件才能亦各異，要在適合的(1)地方(1)才能發揮。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號 · i定位8",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "說明在充分發揮自己的條件下才能把自己的才能發揮出來，否則在不適當的地方(2)則難以發揮自己的自身的才能(1)。環境影響事物發揮其功用。",
+              "comment": "（從反面說明道理）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號 · i定位9",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "世上什麼東西生存，只有到了它生存的自然之中(2)，才見其活力，見其本色(1)，見其生命，見其價值。人往往有其好心，忽視自然規律，欲以己之意，加於他物，結果往往適得其反。",
+              "comment": "（扣1分冗文，3分-1分=2分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號 · i定位10",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "說明每一樣事物在特定的(1)地方(1)會很美麗，但當它離開後便不能發光(0)。",
+              "comment": "（美麗發光之描述未能取得具有本色的1分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-11",
+              "index": "i-11",
+              "sourceIndex": "未編號 · i定位11",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "說明萬物自身有一定的生活規律，而每當被迫遷去新的環境(1)時，便會失去原本的活力(1)意義。比如以星星在天上能發光亮，至地上是變成隕石。(不扣分冗文)暗指以己之欲而施加於物，最終會使物件失去原有的活力。",
+              "comment": "（扣1分冗文，2分-1分=1分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-12",
+              "index": "i-12",
+              "sourceIndex": "未編號 · i定位12",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "不是萬物都能夠在所有地方顯露光芒(1)，還要得到環境的幫助(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-13",
+              "index": "i-13",
+              "sourceIndex": "未編號 · i定位13",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "要順應自然規律(0)，才可見事物本色(1)。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-14",
+              "index": "i-14",
+              "sourceIndex": "未編號 · i定位14",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "每種事物都有自己獨特的長處(1)，只有充分發揮自己長處才能夠發光發亮。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-15",
+              "index": "i-15",
+              "sourceIndex": "未編號 · i定位15",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "每一件事物都要在合適的(1)地方(1)生活，若強行把其放到一個不合適的地方，只會使其失去原有的(0，語意不明)。而人總是為了自己的慾念，加於他物，結果適得其反。",
+              "comment": "（扣1分冗文，2分-1分=1分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-16",
+              "index": "i-16",
+              "sourceIndex": "未編號 · i定位16",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "人需要有環境條件的配合(1)，才可以顯示出他美妙的一面和才能(1)。從不同角度看一件事亦可有不同的啟發。",
+              "comment": "（扣1分冗文，2分-1分=1分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+            },
+            {
+              "id": "mark2-q9-i-17",
+              "index": "i-17",
+              "sourceIndex": "未編號 · i定位17",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "物體本應有其生存之道，在自然的情況下才能樂得清閒，苦中作樂。人亦是一樣，不能強迫去做一些不適合的事，否則只有有苦自己知。在適合的事上，必定更開心，更自在。",
+              "comment": "（錯誤理解文本）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark2-q9-i-18",
+              "index": "i-18",
+              "sourceIndex": "未編號 · i定位18",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "看一件事物或東西時，遠近距離會有不同的感覺和看法，一件在遠處看有多美的東西，近距離看也不是想像般美好。往往人會忽視了自然規律，欲以己之意，因而適得其反。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark2-q9-i-19",
+              "index": "i-19",
+              "sourceIndex": "未編號 · i定位19",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "通過這五件東西離開原本位置後就會黯然失色，說明事物離開或改變本質後，就不再呈現原來美麗的面貌，從中可見忽視自然規律的壞處。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-20",
+              "index": "i-20",
+              "sourceIndex": "未編號 · i定位20",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "這說明了大自然的事物必須順其自然，不能被外界例如人所影響(冗文)，才見到其本色和美麗之處，否則往往會破壞了它們的美麗之處。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-21",
+              "index": "i-21",
+              "sourceIndex": "未編號 · i定位21",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "這五種事物的例子說明了每種事物都有自己的特性(1)和美麗的地方。假如能順應事物的本性和規律，不以自己的意欲強加在他物和他人身上，才可真正看見其活力和生命的色彩。",
+              "comment": "（扣1分冗文；1分-1分=0分）",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-22",
+              "index": "i-22",
+              "sourceIndex": "未編號 · i定位22",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "說明了人類往往因好奇心，而強硬地把本應遵照著自然規律的生命拿來作商業用途，而令到這些生命因離開群體而散失了原本的光芒和顏色，帶出人類應尊重和不要破壞大自然原則的道理。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark2-q9-i-23",
+              "index": "i-23",
+              "sourceIndex": "未編號 · i定位23",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "說明每樣事物能夠充分發揮自身的光芒、突出之處是有賴身邊的事物互相配合。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 4
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "道理：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "萬物各有本性，各有特定生存環境；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "只有存活在其生存的自然中，才見其本色；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "若離開其本位，則無法發揮其本性，便沒生氣，失光。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "9.2題評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（3分）：例子能具體說明道理，事物本性的描述能體現其活力色彩，環境因素與本性改變之關係扣連緊密，闡述詳明。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（2分）：例子能說明道理，事物本性的描述能體現其活力色彩，對環境因素與本性改變之關係闡述一般。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：例子尚能說明道理，惟未說明事物本性，對環境因素與本性改變之關係闡述簡略。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品（0分）：例子不合理或環境因素與本性改變不扣成關係。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "以「石片」、「星星」、「地球」、「魚」、「鳥」為例而對本性及環境的描述與文本相同，不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "以「石片」、「星星」、「地球」、「魚」、「鳥」為例而對本性及環境的描述與文本不同，最高給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "不可以題目中五種物種的個別種類舉例，如三文魚仍屬「魚」。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "雖以不同物種為例，但所闡述的本性及環境與文本之例相同，最高給1分。如：「海蝦在水中游動自如，一派悠然，若撈到陸地上，便會掙扎亂跳。」",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "可以非自然之物為例，如飛機、輪船。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編9②評分原則（與第二組詳本措辭差異保留）：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1分）：例子尚能說明道理，但本色描述含糊，對環境與本性改變之關係闡述粗疏。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "不入品（0分）：例子不合理或闡述的道理錯誤；例子並無事物本色的呈現；例子未能呈現環境與本性改變的關係，如：死亡促成本色消失；所闡述的本性及環境與文本之例相同。如：「海蝦在水中游動自如，一派悠然，若撈到陸地上，便會掙扎亂跳。」",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "以「石片」、「星星」、「地球」、「魚」、「鳥」為例而對其本性及環境的描述與文本不同，最高給2分。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "可以非自然之物為例，如飛機、輪船。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "野外的老虎生活在叢林裏，機巧靈敏，以其威猛成為百獸之王；若老虎被困在籠裏，由人餵飼，則天賦的條件無法發揮，失其威猛、王者的本性。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "分數",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q9-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號 · ii定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "band": "3分答案",
+              "text": "野外的老虎(新物種)，生活在叢林裏(原本的環境)，機巧靈敏，以其威猛成為百獸之王(本色特點)；若老虎被困在籠裏(環境改變)，由人餵飼，則天賦的條件無法發揮，失其威猛、王者的本性。",
+              "comment": "例子能具體說明道理，本色的改變與環境因素扣連緊密合理，闡述詳明。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號 · ii定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "駱駝(新物種)在沙漠(原本的環境)中能以牠的雙峰儲水，不喝多天也能活過來，因此能夠在沙漠中堅毅地生存(本色特點)；如果把駱駝移居北極(環境改變)，牠的儲水功能便無用武之地，而且牠很快也會冷死。",
+              "comment": "駱駝雙峰在北極仍可儲水，冷死之說亦不大合理。例子對環境因素與本性改變之關係闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號 · ii定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "花兒(新物種)在泥土中生長(原本的環境)，得到養份而能吐露芬芳，嬌艷怡人(本色特點)；但若把花兒從泥土中摘下來，插在瓶中(環境改變)，過不多久它就會黯然失色，漸漸凋謝，最後枯萎。",
+              "comment": "花在水中，仍能生長，而泥土中的花兒，仍會漸漸凋謝，最後枯萎。例子對環境因素與本性改變之關係闡述一般。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號 · ii定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "龍蝦在水能隨意游動，生龍活虎，可是一旦離水，放在陸地上，就只能原地亂動，失去原有的本能。",
+              "comment": "例子雖是新物種，但本性和環境的描述與文本「魚」相同。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號 · ii定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "飛機在天上飛行，若果人們要將它放在陸地或到海裏，它根本無法將其功用發揮，甚至無法運作。可見事物都各有其位置，不宜胡亂調配。",
+              "comment": "例子雖是新物種，但本性和環境的描述與文本「鳥」相同。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號 · ii定位6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "雪花只適合在冬天和氣溫低的環境中存在，如果人們硬要把它帶到溫暖的屋內欣賞，雪花就會溶掉，失去它的活力、本色、生命和價值。",
+              "comment": "未說明物種在原本環境中的本色活力。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號 · ii定位7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "紅樹林只適合生活在河口的鹹淡水交界處，若把它種植在河流中游，便不能生長，步向死亡。",
+              "comment": "未說明物種在原本環境中的本色活力。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號 · ii定位8",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "蝴蝶在百花間飛舞，活潑靈動，色彩繽紛，令人賞心悅目，但當人們把蝴蝶製成標本後，牠不能在大自然中飛翔，靈動的翅膀便失去光彩，不再使人奪目了。",
+              "comment": "蝴蝶失去本色是因被人製成標本而死，例子並無環境因素。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號 · ii定位9",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "人如果沒有了空氣，就甚麼都不是，即使他們有聰慧的頭腦，發達的身材，沒有這環境的影響，沒有了空氣，人都會死，亦沒有了價值。",
+              "comment": "空氣是人生活的必要條件，例子並無環境因素。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q9-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號 · ii定位10",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "動物園裏的動物如獅子，要在野外的地方才能發揮其野獸的本能，而不是在動物園內給人觀賞。",
+              "comment": "獅子的本色描述含糊。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q9-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號 · ii定位11",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "太陽在天上發光發熱，照亮大地，但太陽若被射下或摘下來了，就難以照亮廣大的範圍，只能在掉下來的位置中逐漸光線變得微弱。",
+              "comment": "例子不合理：太陽若被射下或摘下來。",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q9-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "未編號 · ii定位12",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "在動物園裏，人們認為豹子在園內能輕易得到食物，又有專人照顧，便是對牠們很好。但人們忽略了豹子天性是喜歡在草原上奔跑，享受自由，被困在籠子內，反而令牠們不開心。",
+              "comment": "並非說明9.1的道理",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q9-ii-13",
+              "index": "ii-13",
+              "sourceIndex": "未編號 · ii定位13",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "當青少年喜愛運動，卻被父母逼使學習鋼琴，當然兩者都學不好，亦不能享受其中，只覺痛苦，感到不開心；相反，父母能讓他在運動場上奔跑，他或會更開心，更有成就。",
+              "comment": "並非說明9.1的道理",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q9-ii-14",
+              "index": "ii-14",
+              "sourceIndex": "未編號 · ii定位14",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "長牙象本是以其長牙為生存的工具，例如和其他動物搏鬥時的攻擊武器，可是卻有人因象牙的價值高昂而取其象牙，這些象沒有了牙，過了不長時間就會死掉。",
+              "comment": "並非說明9.1的道理",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q9-ii-15",
+              "index": "ii-15",
+              "sourceIndex": "未編號 · ii定位15",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "正所謂行行出狀元，每個人都有不同的優點和長處，只要對自己感興趣的，就會做出意想不到的收穫。",
+              "comment": "並非說明9.1的道理",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q9-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號 · i定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "人/事物在適合/特定/應該生存的(1)環境/位置/地方(1)中，才見其本色(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark2-q9-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號 · i定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "事物各有本性(1)，只有在特定的(1)環境(1)才可呈現。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark2-q9-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號 · i定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "世上什麼東西生存，只有到了它生存的自然之中(2)，才見其活力，見其本色(1)，見其生命，見其價值。",
+          "comment": "（抄錄原文）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "sourcePages": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "mark2-q9-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號 · i定位4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "世上所有東西的生存，只有到了它生存的自然之中(2)，才能見其活力(1)，見其本色，見其生命，見其價值。如果違反了自然規律，結果往往會適得其反。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號 · i定位5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "每一事物都有其最合適的(1)地方(1)，然後可在那地方把它最燦爛奪目的一面(1)呈現出來。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號 · i定位6",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "說明了生活在合適自己的(1)環境(1)才會活得有聲有色，活得精彩(1)，若要刻意改變，只會適得其反。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號 · i定位7",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "世上生存的事物只能在它所屬/原本/最初的(0)地方才可發揮它的價值(1)，人的條件才能亦各異，要在適合的(1)地方(1)才能發揮。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號 · i定位8",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "說明在充分發揮自己的條件下才能把自己的才能發揮出來，否則在不適當的地方(2)則難以發揮自己的自身的才能(1)。環境影響事物發揮其功用。",
+          "comment": "（從反面說明道理）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號 · i定位9",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "世上什麼東西生存，只有到了它生存的自然之中(2)，才見其活力，見其本色(1)，見其生命，見其價值。人往往有其好心，忽視自然規律，欲以己之意，加於他物，結果往往適得其反。",
+          "comment": "（扣1分冗文，3分-1分=2分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號 · i定位10",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "說明每一樣事物在特定的(1)地方(1)會很美麗，但當它離開後便不能發光(0)。",
+          "comment": "（美麗發光之描述未能取得具有本色的1分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。",
+          "sourcePages": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "mark2-q9-i-11",
+          "index": "i-11",
+          "sourceIndex": "未編號 · i定位11",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "說明萬物自身有一定的生活規律，而每當被迫遷去新的環境(1)時，便會失去原本的活力(1)意義。比如以星星在天上能發光亮，至地上是變成隕石。(不扣分冗文)暗指以己之欲而施加於物，最終會使物件失去原有的活力。",
+          "comment": "（扣1分冗文，2分-1分=1分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-12",
+          "index": "i-12",
+          "sourceIndex": "未編號 · i定位12",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "不是萬物都能夠在所有地方顯露光芒(1)，還要得到環境的幫助(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-13",
+          "index": "i-13",
+          "sourceIndex": "未編號 · i定位13",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "要順應自然規律(0)，才可見事物本色(1)。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-14",
+          "index": "i-14",
+          "sourceIndex": "未編號 · i定位14",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "每種事物都有自己獨特的長處(1)，只有充分發揮自己長處才能夠發光發亮。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-15",
+          "index": "i-15",
+          "sourceIndex": "未編號 · i定位15",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "每一件事物都要在合適的(1)地方(1)生活，若強行把其放到一個不合適的地方，只會使其失去原有的(0，語意不明)。而人總是為了自己的慾念，加於他物，結果適得其反。",
+          "comment": "（扣1分冗文，2分-1分=1分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-16",
+          "index": "i-16",
+          "sourceIndex": "未編號 · i定位16",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "人需要有環境條件的配合(1)，才可以顯示出他美妙的一面和才能(1)。從不同角度看一件事亦可有不同的啟發。",
+          "comment": "（扣1分冗文，2分-1分=1分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "依原括註及原扣分計算，未自行補判未標分文字。"
+        },
+        {
+          "id": "mark2-q9-i-17",
+          "index": "i-17",
+          "sourceIndex": "未編號 · i定位17",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "物體本應有其生存之道，在自然的情況下才能樂得清閒，苦中作樂。人亦是一樣，不能強迫去做一些不適合的事，否則只有有苦自己知。在適合的事上，必定更開心，更自在。",
+          "comment": "（錯誤理解文本）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark2-q9-i-18",
+          "index": "i-18",
+          "sourceIndex": "未編號 · i定位18",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "看一件事物或東西時，遠近距離會有不同的感覺和看法，一件在遠處看有多美的東西，近距離看也不是想像般美好。往往人會忽視了自然規律，欲以己之意，因而適得其反。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 3,
+          "sourcePages": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "mark2-q9-i-19",
+          "index": "i-19",
+          "sourceIndex": "未編號 · i定位19",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "通過這五件東西離開原本位置後就會黯然失色，說明事物離開或改變本質後，就不再呈現原來美麗的面貌，從中可見忽視自然規律的壞處。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-20",
+          "index": "i-20",
+          "sourceIndex": "未編號 · i定位20",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "這說明了大自然的事物必須順其自然，不能被外界例如人所影響(冗文)，才見到其本色和美麗之處，否則往往會破壞了它們的美麗之處。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-21",
+          "index": "i-21",
+          "sourceIndex": "未編號 · i定位21",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "這五種事物的例子說明了每種事物都有自己的特性(1)和美麗的地方。假如能順應事物的本性和規律，不以自己的意欲強加在他物和他人身上，才可真正看見其活力和生命的色彩。",
+          "comment": "（扣1分冗文；1分-1分=0分）",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-22",
+          "index": "i-22",
+          "sourceIndex": "未編號 · i定位22",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "說明了人類往往因好奇心，而強硬地把本應遵照著自然規律的生命拿來作商業用途，而令到這些生命因離開群體而散失了原本的光芒和顏色，帶出人類應尊重和不要破壞大自然原則的道理。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-i-23",
+          "index": "i-23",
+          "sourceIndex": "未編號 · i定位23",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "說明每樣事物能夠充分發揮自身的光芒、突出之處是有賴身邊的事物互相配合。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark2-q9-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號 · ii定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "band": "3分答案",
+          "text": "野外的老虎(新物種)，生活在叢林裏(原本的環境)，機巧靈敏，以其威猛成為百獸之王(本色特點)；若老虎被困在籠裏(環境改變)，由人餵飼，則天賦的條件無法發揮，失其威猛、王者的本性。",
+          "comment": "例子能具體說明道理，本色的改變與環境因素扣連緊密合理，闡述詳明。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號 · ii定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "駱駝(新物種)在沙漠(原本的環境)中能以牠的雙峰儲水，不喝多天也能活過來，因此能夠在沙漠中堅毅地生存(本色特點)；如果把駱駝移居北極(環境改變)，牠的儲水功能便無用武之地，而且牠很快也會冷死。",
+          "comment": "駱駝雙峰在北極仍可儲水，冷死之說亦不大合理。例子對環境因素與本性改變之關係闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號 · ii定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "花兒(新物種)在泥土中生長(原本的環境)，得到養份而能吐露芬芳，嬌艷怡人(本色特點)；但若把花兒從泥土中摘下來，插在瓶中(環境改變)，過不多久它就會黯然失色，漸漸凋謝，最後枯萎。",
+          "comment": "花在水中，仍能生長，而泥土中的花兒，仍會漸漸凋謝，最後枯萎。例子對環境因素與本性改變之關係闡述一般。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號 · ii定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "龍蝦在水能隨意游動，生龍活虎，可是一旦離水，放在陸地上，就只能原地亂動，失去原有的本能。",
+          "comment": "例子雖是新物種，但本性和環境的描述與文本「魚」相同。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號 · ii定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "飛機在天上飛行，若果人們要將它放在陸地或到海裏，它根本無法將其功用發揮，甚至無法運作。可見事物都各有其位置，不宜胡亂調配。",
+          "comment": "例子雖是新物種，但本性和環境的描述與文本「鳥」相同。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號 · ii定位6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "雪花只適合在冬天和氣溫低的環境中存在，如果人們硬要把它帶到溫暖的屋內欣賞，雪花就會溶掉，失去它的活力、本色、生命和價值。",
+          "comment": "未說明物種在原本環境中的本色活力。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號 · ii定位7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "紅樹林只適合生活在河口的鹹淡水交界處，若把它種植在河流中游，便不能生長，步向死亡。",
+          "comment": "未說明物種在原本環境中的本色活力。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號 · ii定位8",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "蝴蝶在百花間飛舞，活潑靈動，色彩繽紛，令人賞心悅目，但當人們把蝴蝶製成標本後，牠不能在大自然中飛翔，靈動的翅膀便失去光彩，不再使人奪目了。",
+          "comment": "蝴蝶失去本色是因被人製成標本而死，例子並無環境因素。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號 · ii定位9",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "人如果沒有了空氣，就甚麼都不是，即使他們有聰慧的頭腦，發達的身材，沒有這環境的影響，沒有了空氣，人都會死，亦沒有了價值。",
+          "comment": "空氣是人生活的必要條件，例子並無環境因素。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q9-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號 · ii定位10",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "動物園裏的動物如獅子，要在野外的地方才能發揮其野獸的本能，而不是在動物園內給人觀賞。",
+          "comment": "獅子的本色描述含糊。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q9-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號 · ii定位11",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "太陽在天上發光發熱，照亮大地，但太陽若被射下或摘下來了，就難以照亮廣大的範圍，只能在掉下來的位置中逐漸光線變得微弱。",
+          "comment": "例子不合理：太陽若被射下或摘下來。",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q9-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "未編號 · ii定位12",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "在動物園裏，人們認為豹子在園內能輕易得到食物，又有專人照顧，便是對牠們很好。但人們忽略了豹子天性是喜歡在草原上奔跑，享受自由，被困在籠子內，反而令牠們不開心。",
+          "comment": "並非說明9.1的道理",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q9-ii-13",
+          "index": "ii-13",
+          "sourceIndex": "未編號 · ii定位13",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "當青少年喜愛運動，卻被父母逼使學習鋼琴，當然兩者都學不好，亦不能享受其中，只覺痛苦，感到不開心；相反，父母能讓他在運動場上奔跑，他或會更開心，更有成就。",
+          "comment": "並非說明9.1的道理",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q9-ii-14",
+          "index": "ii-14",
+          "sourceIndex": "未編號 · ii定位14",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "長牙象本是以其長牙為生存的工具，例如和其他動物搏鬥時的攻擊武器，可是卻有人因象牙的價值高昂而取其象牙，這些象沒有了牙，過了不長時間就會死掉。",
+          "comment": "並非說明9.1的道理",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q9-ii-15",
+          "index": "ii-15",
+          "sourceIndex": "未編號 · ii定位15",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "正所謂行行出狀元，每個人都有不同的優點和長處，只要對自己感興趣的，就會做出意想不到的收穫。",
+          "comment": "並非說明9.1的道理",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原稿示例未編號，定位為編者檢索標記；同分多份、跨頁內容及共用原評語逐則保留。",
+        "兩個來源對新物種重複原文關係的表述有差異：第二組詳本明列最高1分，彙編把相同本性／環境列入0分；實際龍蝦及飛機原例皆列1分。本頁依第二組詳本及原例呈現，保留彙編原文供核對，不自行消除差異。",
+        "原駱駝學生例把駝峰寫作儲水，原文及原評保留；新增分析指出駝峰主要儲脂肪，勿作生物知識範例。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q7": {
+      "focus": "逐項對照原文描寫及原稿接受組合。",
+      "answer": "7. ① 光芒、顏色、形狀／光芒、顏色（2分）；② 光芒、顏色（2分）；③ 光芒、形狀（2分）。",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "i": {
+          "光芒": "火苗的閃光、飄忽光亮刻畫光芒，這項必選。",
+          "顏色": "裏圈紅、外圍白明寫顏色，這項必選。",
+          "形狀": "那麼一小朵涉及形狀；原評分同時接受含形狀或不含形狀的組合，可選亦可不選。",
+          "紋理": "幾道石紋在第2段才寫；火苗比喻沒有描繪紋理，不能選。"
+        },
+        "ii": {
+          "光芒": "珍珠跳躍無數光環刻畫光芒，這項必選。",
+          "顏色": "其中紅黃綠紫的色彩明寫顏色，這項必選。",
+          "形狀": "本段珍珠比喻着重光環色彩，沒有以圓形刻畫石片，不能凭常識加形狀。",
+          "紋理": "珍珠光環不是石紋，這項沒有構成比喻依據，不能選。"
+        },
+        "iii": {
+          "光芒": "光芒乍長乍短直接刻畫光芒，這項必選。",
+          "顏色": "星星一句沒有指出色彩；不能把珍珠一句的紅黃綠紫移過來。",
+          "形狀": "三角形、五角形明說形狀，這項必選。",
+          "紋理": "三角五角是形狀，不是表面紋理，這項不選。"
+        }
+      },
+      "notices": [
+        "火苗有兩組接受答案；形狀可選或不選，不能誤判為必選或錯誤項。各分題整組符合才得2分。"
+      ]
+    },
+    "dse2015-q8": {
+      "focus": "逐項對照原文描寫及原稿接受組合。",
+      "answer": "8. A（2分）。",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "河灘閃光、有色，手中無彩黯淡，對照的是光芒及顏色，(1)、(2)成立。",
+          "B": "第2段雖寫三角及石紋，卻沒有把兩處的形狀、紋理對照出不同。",
+          "C": "光芒、顏色有對比，形狀未有位置改變前後的差異，多了(3)。",
+          "D": "只光芒有比較；漏了顏色並加進形狀、紋理，整組不成立。"
+        }
+      },
+      "notices": []
+    },
+    "dse2015-q9": {
+      "focus": "道理3分、另擬例子3分；適合的環境如何使本色呈現，須具體扣連。",
+      "answer": "(i)人或事物只有在適合的環境中，才能呈現本色、活力或價值。\n(ii)例如老虎在叢林中機巧靈敏，能發揮威猛的本性；若困在籠中由人餵飼，天賦條件便難以發揮。",
+      "examples": {
+        "i-1": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "適合的條件、環境及呈現本色各1分，原三層齊備。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-2": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "原將本性、特定及環境各註1分；語序不同仍表達在適切環境才呈現本性。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-3": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "抄錄原文亦可，生存的自然之中原2分、本色原1分；生命價值不重複加分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-4": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "原列滿分3分；「生存的自然之中」印2分、活力印1分。末句原無冗文扣分標記，不能自行套用其他例扣分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-5": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "最合適、地方及燦爛奪目的一面，分別對應適合、環境與本色，原各1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-6": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "合適自己的環境與活得精彩相連，三項各1分；依原滿分保留，末句原未標扣分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-7": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "原本最初不等於適合，該處0分；後半明確補上適合與地方，連同價值合共3分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-8": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "從反面指出不適當的地方2分與才能難發揮1分，仍扣合環境和本色，原滿分3分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-9": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "道理三層原3分，另抄人以己意加於他物的段落，依原扣冗文1分，淨2分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-10": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "特定與地方各1分；只說美麗發光未概括活力本色，原該層0分，合計2分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-11": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "環境與原本活力各1分；星星隕石一句原標「不扣分冗文」，其後以己之欲施加於物的一句才扣冗文1分，淨1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-12": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "顯露光芒與環境幫助原各1分，未清楚點出適合的條件，原2分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-13": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "順應自然過於籠統，未能代替適合與環境，原0分；本色原1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-14": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "只有獨特長處可對應本性1分，沒有環境及其適切性，原1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-15": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "合適與地方2分，但失去原有的沒有交代失去什麼，原0分；再扣冗文1分，淨1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-16": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "環境與才能各1分；不同角度啟發偏離適切環境的道理，原扣冗文1分，淨1分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-17": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "把本色改成清閒開心自在，誤解本文道理，原整例0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-18": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "把環境與本性關係誤作觀察遠近產生的感覺差異，原0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-19": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "把環境改變混成改變本質，最後泛說忽視自然的壞處，未準確概括，原0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-20": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "只說順其自然及不能受外界影響，沒有適切環境與本色的準確關係，原列0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-21": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "本性原1分，未說明適合的環境；再以己意強加他物等冗文原扣1分，淨0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-22": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "自行加商業用途及離開群體，把道理改成保護自然，原0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "i-23": {
+          "strength": "核對適合、環境及呈現本色三層，留意冗文扣分。",
+          "judgement": "把適切環境改為各事物互相配合，欠原文強調的適合條件關係，原0分。",
+          "improve": "概括適合的環境才能呈現本色，不把道理換成開心、距離觀感或互相配合。"
+        },
+        "ii-1": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "叢林中的機巧威猛與籠中受餵飼的對照具體，環境如何限制本性說明緊密，原3分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-2": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "原指出雙峰仍可儲水及冷死推論不合理，環境與本性因果一般，原2分；生物學上駝峰主要儲脂肪，原學生措辭保留，不當作知識範例。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-3": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "花在水中仍可生長、泥土中的花亦會凋謝，未充分確立環境造成改變的因果，原2分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-4": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "雖更換物種，仍重複魚在水中活動自如、離水失能的關係，受原最高1分限制。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-5": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "非自然事物可用，但此例仍重複鳥在空中飛行的環境本性關係，原1分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-6": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "指出低溫與暖室的環境改變，卻未具體說明原本的本色活力，原1分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-7": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "只說適合的地方及移植後死亡，未描述原環境中的本色活力，原1分；與雪花原共用評語，逐則保留。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-8": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "活力消失由製成標本死亡造成，並非環境條件使本性受限，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-9": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "只說失去必要生存條件而死亡，沒有適切環境讓特定本性呈現的關係，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-10": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "泛稱野獸本能，未具體說出本性及環境怎樣改變其表現，原0分；不能見到獅子就套用老虎滿分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-11": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "環境改變的前提不合理，不能用不可能的射下摘下太陽作因果論證，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-12": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "結論只落在自由及開心，未具體說環境使本性活力不能發揮，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-13": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "以興趣、痛苦與開心為主，沒有具體交代本性與環境的關係，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-14": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "拔除身體器官而失能或死亡，不是改變環境導致本色受限，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        },
+        "ii-15": {
+          "strength": "核對新例子的本色、原有環境、環境改變及因果關係。",
+          "judgement": "只泛論長處興趣與收穫，沒有具體例子及環境條件，原0分。",
+          "improve": "具體交代事物在適切環境如何發揮本性，再說環境改變如何限制本性，避免只談開心、死亡或重複原例。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿示例未編號，定位為編者檢索標記；同分多份、跨頁內容及共用原評語逐則保留。",
+        "兩個來源對新物種重複原文關係的表述有差異：第二組詳本明列最高1分，彙編把相同本性／環境列入0分；實際龍蝦及飛機原例皆列1分。本頁依第二組詳本及原例呈現，保留彙編原文供核對，不自行消除差異。",
+        "原駱駝學生例把駝峰寫作儲水，原文及原評保留；新增分析指出駝峰主要儲脂肪，勿作生物知識範例。",
+        "道理缺漏或未答，仍評例子；道理明顯錯誤，例子也0分。",
+        "原滿分i定位4、6末句未印冗文扣分，依原分類保留；不自行對所有含「適得其反」答案一律扣分。",
+        "駝峰知識補充來源：San Diego Zoo Wildlife Alliance，https://zoo.sandiegozoo.org/animals/camel；此為新增分析，非評卷原稿。"
+      ]
+    }
+  },
+  "verification": {
+    "scannedVisualPages": {
+      "mark2.pdf": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full.pdf": [
+        2
+      ]
+    },
+    "sourceHashes": {
+      "mark2.pdf": "59b0e215eba84793a5acbc9d14f0875a27b25d54d4de5ef07797ebce7a63ba4e",
+      "full.pdf": "d64073224333c87fa9e5e1cff394386d7166273400b131e032325ca7274c0b02"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；第10–19題仍待本輪完整收錄。"
+  },
+  "sources": [
+    {
+      "file": "mark2.pdf",
+      "driveId": "13ZIO-71-1PuuC-nm2WppkheDnDT0F013",
+      "title": "第二組評卷參考",
+      "sha256": "59b0e215eba84793a5acbc9d14f0875a27b25d54d4de5ef07797ebce7a63ba4e"
+    }
+  ]
+}
