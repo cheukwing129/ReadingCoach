@@ -1,0 +1,2952 @@
+{
+  "checkedAt": "2026-12-03",
+  "source": {
+    "fileId": "1nmeaF9AGx7KiovIPQmzJ5pMzPEUNnTgk",
+    "file": "mark4-brief.docx",
+    "sha256": "415e92200765e1a9514df713b947a2d44c16dc87cfc240c53f47b9fdb931d9d9",
+    "pages": 3,
+    "role": "第四組評卷參考簡本；原文、Word自動編號及評語已對照三頁渲染圖"
+  },
+  "sourceParagraphs": [
+    {
+      "index": 9,
+      "text": "第21題",
+      "runs": [
+        {
+          "text": "第",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "21",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "題",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "評分原則：",
+      "runs": [
+        {
+          "text": "評分原則：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "關鍵字詞「利」和「鮮」錯譯或漏譯，0分。",
+      "runs": [
+        {
+          "text": "關鍵字詞「利」和「鮮」錯譯或漏譯，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "0",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "錯譯1關鍵字詞扣1分。",
+      "runs": [
+        {
+          "text": "錯譯",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "關鍵字詞扣",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "非關鍵字詞可不譯，誤譯扣1分。",
+      "runs": [
+        {
+          "text": "非關鍵字詞可不譯，誤譯扣",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "錯別字 / 文句不通扣1分",
+      "runs": [
+        {
+          "text": "錯別字",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "文句不通扣",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "關鍵字詞：",
+      "runs": [
+        {
+          "text": "關鍵字詞",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "利……者：有利 / 好處 的地方 / 情況",
+      "runs": [
+        {
+          "text": "利……者",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "：",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "有利",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "好處",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "的地方",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "情況",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "於人：對於人 / 人們 / 眾人 / 他人 / 別人 / 其他人 / 世人 / 人民 / 群眾 / 百姓 / 蒼生",
+      "runs": [
+        {
+          "text": "於人：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "對於人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "人們",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "眾人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "他人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "別人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "其他人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "世人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "人民",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "群眾",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "百姓",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "蒼生",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "鮮：很 / 非常 / 十分 / 甚 / 極 / 較 少； 少有 / 罕見 / 罕有 / 鮮少 / 鮮有 / 鮮見",
+      "runs": [
+        {
+          "text": "鮮：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "很",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "非常",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "十分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "甚",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "極",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "較",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "少",
+          "bold": true,
+          "italic": null,
+          "underline": true
+        },
+        {
+          "text": "；",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "少有",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "罕見",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "罕有",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "鮮少",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "鮮有",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "鮮見",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "滿分答案：有利於眾人的（地方 / 情況）很少；很少有利於眾人；於眾人有利的很少；對人有利的情況罕有；為人們帶來好處很少；有利於人們的很少。",
+      "runs": [
+        {
+          "text": "滿分",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "答案：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "有利於眾人的（地方 / 情況）很少；很少有利於眾人；",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "於眾人有利的很少；對人有利的情況罕有；為人們帶來好處很少；",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "有利於",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "人們的很少",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "不完備答案：鮮少對他人有好處（文句不通，扣1分）；能做到於人有利的人很少（「者」不準確，扣1分）；做出對社會有利的人鮮有（「人」不準確，扣1分）；有利於大眾的事不多（「者」、「鮮」不準確，扣2分）；去便利他人的人很少（「利」、「者」不準確，扣2分）。",
+      "runs": [
+        {
+          "text": "不完備",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "答案：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "鮮少對他人有好處（",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "文句不通，扣1分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）；能做到於人有利的人很少（",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "「者」不準確，扣1分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）；做出對社會有利的人鮮有",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "（「人」不準確，扣1分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）；有利於大眾的事不多（「",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "者」、「鮮」不準確，扣2分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）；去便利他人的人很少（",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "「利」",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "、「者」",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "不準確",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "，扣2分",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "第22題",
+      "runs": [
+        {
+          "text": "第",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "22",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "題",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "評分原則：",
+      "runs": [
+        {
+          "text": "評分原則：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "摘錄原文不解釋，0分。錯字不扣分。",
+      "runs": [
+        {
+          "text": "摘錄原文不解釋，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "0",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分。錯字不扣分。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "text": "能指出得與失的關鍵是「個人」的努力，1分；能指出「智」求便可得，1分。",
+      "runs": [
+        {
+          "text": "能指出得與失的關鍵是「個人」的努力，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分；能指出「智」求便可得，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "text": "「智」可解智慧、聰明、才能、能力。",
+      "runs": [
+        {
+          "text": "「智」可解",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "智慧、聰明、才能、能力。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "text": "滿分答案（2分）：",
+      "runs": [
+        {
+          "text": "滿分答案",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "（2分）",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "text": "富貴的關鍵在於自身能力，懂得以智慧追求便可得到。",
+      "runs": [
+        {
+          "text": "富貴的關",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "鍵",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "在於自身能力，懂",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "得",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "以智慧追求便可得到。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "text": "富與貴都是憑個人的才幹，不求便沒有，與命運無關。",
+      "runs": [
+        {
+          "text": "富與貴都是憑個人的才幹，不求便沒有，與命運無關。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "text": "能否富貴的關鍵在於個人 / 自身，以智慧追求便得到 / 不求則得不到。",
+      "runs": [
+        {
+          "text": "能否富貴的關鍵在於個人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "自身，以智慧追求便得到",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "不",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "求",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "則得不到。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "text": "第23題",
+      "runs": [
+        {
+          "text": "第",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "23",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "題",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "text": "作者的評價：",
+      "runs": [
+        {
+          "text": "作者的評價",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "：",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "text": "滿分答案（1分）：",
+      "runs": [
+        {
+          "text": "滿分答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "text": "兩者都令人趨於不善 / 惡的看法 / 說話。",
+      "runs": [
+        {
+          "text": "兩者都令人趨於不善 / 惡的看法 / 說話。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "text": "這兩種看法都不對 / 不好。",
+      "runs": [
+        {
+          "text": "這兩種看法都不對 / 不好",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "text": "作者的理由：",
+      "runs": [
+        {
+          "text": "作者的",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "理由",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "：",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "text": "滿分答案（2分）：",
+      "runs": [
+        {
+          "text": "滿分答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "2",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "text": "人們會為了財富而投機取巧。",
+      "runs": [
+        {
+          "text": "人們會為了財富而投機取巧。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "text": "為了成功，會不守法紀。",
+      "runs": [
+        {
+          "text": "為了成功，會不守法紀。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "text": "（不相信因），人們便會為求目的不擇手段 / 用詭詐的方法達成目的。",
+      "runs": [
+        {
+          "text": "（不相信因），人們便會為求目的不擇手段 / ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "用詭詐的方法達成目的",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "不完備答案（1分）：",
+      "runs": [
+        {
+          "text": "不完備",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "text": "人們會變得貪心。",
+      "runs": [
+        {
+          "text": "人們會變得貪心。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "text": "人們不相信因果報應。",
+      "runs": [
+        {
+          "text": "人們不相信因果報應。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "人們會變得不道德 / 奸詐。",
+      "runs": [
+        {
+          "text": "人們會變得不道德 / 奸詐",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "text": "例子：",
+      "runs": [
+        {
+          "text": "例子：",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "text": "滿分答案（2分）：",
+      "runs": [
+        {
+          "text": "滿分答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "2",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "text": "守株待兔，人也變得懶惰。",
+      "runs": [
+        {
+          "text": "守株待兔，人也變得懶惰。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "text": "不再耕種，等待上天眷顧。",
+      "runs": [
+        {
+          "text": "不再耕種，等待上天眷顧。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "text": "不耕種而祈望收成。",
+      "runs": [
+        {
+          "text": "不耕種而祈望收成",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "text": "不完備答案（1分）： ",
+      "runs": [
+        {
+          "text": "不完備",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "1",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": " ",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "text": "希望不勞而獲。（說明與耕種無關，但能說明希望不勞而獲）",
+      "runs": [
+        {
+          "text": "希望不勞而獲。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "（說明與耕種無關，但能說明希望不勞而獲）",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "text": "不再耕種，等待上天眷顧，人也變得貪心（冗文，扣1分）。",
+      "runs": [
+        {
+          "text": "不再耕種，等待上天眷顧，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "人也變得貪心（冗文，扣1分）",
+          "bold": null,
+          "italic": null,
+          "underline": true
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "text": "第26題",
+      "runs": [
+        {
+          "text": "第",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "26",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "題",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "text": "應怎樣評價孫叔敖的行為：",
+      "runs": [
+        {
+          "text": "應怎樣評",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "價",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "孫叔敖的行為：",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "text": "滿分答案（4分）：",
+      "runs": [
+        {
+          "text": "滿分答案（",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "4",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "分）：",
+          "bold": true,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "text": "根據《命解》一文的立場，只要行事符合道德，根本不必計較是否有命運。孫叔敖見兩頭蛇而以為自己將死，是相信命運的表現，若果孫叔敖甚麼也不做，聽天由命，當然不對。可是孫叔敖擔心再有人受害而殺了兩頭蛇，考慮的是眾人利益，並非個人得失，私於己者寡，而利於天下者多，應加以肯定。\n（準確理解行事動機；準確掌握「循其方，由其道」的意函，從兩個角度分析；準確掌握《命解》主旨；闡述清晰飽滿。）",
+      "runs": [
+        {
+          "text": "根據《命解》一文的立場，只要行事符合",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "道",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "德，根本不必計較是否有命運。孫叔敖見兩頭蛇而以",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "為",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "自己將死，是相信命運的表現，若",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "果",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "孫叔敖甚麼也不做，聽天由命，當然不對。可是孫叔敖擔心再有人受害而殺了兩頭蛇，考慮的是眾人利益，並非個人得失，私於己者寡，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "而利於天下者多，應加以肯定。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "\n",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "（準確理解行事動機；準確掌握「循其方，由其道」的意函，從兩個角度分析；準確",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "掌",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "握《命解》主旨；闡述清晰飽滿。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "）",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "text": "我認為孫叔敖能做到「循其方，由其道」。「循其方，由其道」的原則為一切行為都是按照道義行事，處事需考慮到讓行為是否有利世人。而孫叔敖出遊看見兩頭蛇。傳說又看見的人會死亡，故他埋了兩頭蛇，以免他人看見而死去。可見孫叔敖的行為是仁德之舉，他擔心別人的安危而非自己的安危，是依循道德而行之舉，而此舉亦有利於人，令他人不致看見蛇而枉死。可見孫叔敖的行為與「循其方，由其道」，完全契合。\n（準確理解行事動機；準確掌握「循其方，由其道」的意涵，從兩個角度分析；大致掌握《命解》主旨；闡述清晰飽滿。）",
+      "runs": [
+        {
+          "text": "我認為孫叔敖能做到「循其方，由其道」。「循其方，由其道」的原則為一切行為都是按照道義行事，處事需考慮到讓行為是否有利世人。而孫叔敖出遊看見",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "兩",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "頭",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "蛇",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。傳說又看見的",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "人",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "會死亡，故他埋了兩頭蛇，以免他人看見而死去。可見孫叔敖的行",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "為",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "是仁德之舉，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "他",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "擔心別人的安危而非自己的安危，是依循道德而行之舉，而此舉亦有利於人，",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "令",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "他人不致看見",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "蛇",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "而枉死。可見孫叔敖的行為與「循其方，由其道」，完全契合",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "。",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "\n",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        },
+        {
+          "text": "（準確理解行事動機；準確掌握「循其方，由其道」的意涵，從兩個角度分析；大致掌握《命解》主旨；闡述清晰飽滿。）",
+          "bold": null,
+          "italic": null,
+          "underline": null
+        }
+      ]
+    }
+  ],
+  "questions": {
+    "dse2018-q21": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第21題",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "關鍵字詞「利」和「鮮」錯譯或漏譯，0分。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯譯1關鍵字詞扣1分。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 12
+        },
+        {
+          "kind": "paragraph",
+          "text": "非關鍵字詞可不譯，誤譯扣1分。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字 / 文句不通扣1分",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 14
+        },
+        {
+          "kind": "paragraph",
+          "text": "關鍵字詞：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 15
+        },
+        {
+          "kind": "paragraph",
+          "text": "利……者：有利 / 好處 的地方 / 情況",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 16
+        },
+        {
+          "kind": "paragraph",
+          "text": "於人：對於人 / 人們 / 眾人 / 他人 / 別人 / 其他人 / 世人 / 人民 / 群眾 / 百姓 / 蒼生",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 17
+        },
+        {
+          "kind": "paragraph",
+          "text": "鮮：很 / 非常 / 十分 / 甚 / 極 / 較 少； 少有 / 罕見 / 罕有 / 鮮少 / 鮮有 / 鮮見",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 18
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q21-answer-1",
+              "index": "answer-1",
+              "sourceIndex": 1,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "有利於眾人的（地方 / 情況）很少",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-2",
+              "index": "answer-2",
+              "sourceIndex": 2,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "很少有利於眾人",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-3",
+              "index": "answer-3",
+              "sourceIndex": 3,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "於眾人有利的很少",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-4",
+              "index": "answer-4",
+              "sourceIndex": 4,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "對人有利的情況罕有",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-5",
+              "index": "answer-5",
+              "sourceIndex": 5,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "為人們帶來好處很少",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-6",
+              "index": "answer-6",
+              "sourceIndex": 6,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "有利於人們的很少。",
+              "comment": "",
+              "score": 3,
+              "band": "滿分答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 19,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+            },
+            {
+              "id": "mark4-q21-answer-7",
+              "index": "answer-7",
+              "sourceIndex": 7,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "鮮少對他人有好處",
+              "comment": "（文句不通，扣1分）",
+              "score": 2,
+              "band": "不完備答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 20,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+            },
+            {
+              "id": "mark4-q21-answer-8",
+              "index": "answer-8",
+              "sourceIndex": 8,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "能做到於人有利的人很少",
+              "comment": "（「者」不準確，扣1分）",
+              "score": 2,
+              "band": "不完備答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 20,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+            },
+            {
+              "id": "mark4-q21-answer-9",
+              "index": "answer-9",
+              "sourceIndex": 9,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "做出對社會有利的人鮮有",
+              "comment": "（「人」不準確，扣1分）",
+              "score": 2,
+              "band": "不完備答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 20,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+            },
+            {
+              "id": "mark4-q21-answer-10",
+              "index": "answer-10",
+              "sourceIndex": 10,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "有利於大眾的事不多",
+              "comment": "（「者」、「鮮」不準確，扣2分）",
+              "score": 1,
+              "band": "不完備答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 20,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "依原括註扣2分，由本題滿分3分換算為1分。"
+            },
+            {
+              "id": "mark4-q21-answer-11",
+              "index": "answer-11",
+              "sourceIndex": 11,
+              "sourceNumbered": false,
+              "part": "answer",
+              "text": "去便利他人的人很少",
+              "comment": "（「利」、「者」不準確，扣2分）。",
+              "score": 1,
+              "band": "不完備答案",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 1,
+              "sourceParagraph": 20,
+              "kind": "short",
+              "sourceScoreExplicit": false,
+              "scoreMethod": "依原括註扣2分，由本題滿分3分換算為1分。"
+            }
+          ],
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q21-answer-1",
+          "index": "answer-1",
+          "sourceIndex": 1,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "有利於眾人的（地方 / 情況）很少",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-2",
+          "index": "answer-2",
+          "sourceIndex": 2,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "很少有利於眾人",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-3",
+          "index": "answer-3",
+          "sourceIndex": 3,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "於眾人有利的很少",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-4",
+          "index": "answer-4",
+          "sourceIndex": 4,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "對人有利的情況罕有",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-5",
+          "index": "answer-5",
+          "sourceIndex": 5,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "為人們帶來好處很少",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-6",
+          "index": "answer-6",
+          "sourceIndex": 6,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "有利於人們的很少。",
+          "comment": "",
+          "score": 3,
+          "band": "滿分答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 19,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "原簡本標為滿分答案；依本題滿分3分換算。"
+        },
+        {
+          "id": "mark4-q21-answer-7",
+          "index": "answer-7",
+          "sourceIndex": 7,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "鮮少對他人有好處",
+          "comment": "（文句不通，扣1分）",
+          "score": 2,
+          "band": "不完備答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 20,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+        },
+        {
+          "id": "mark4-q21-answer-8",
+          "index": "answer-8",
+          "sourceIndex": 8,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "能做到於人有利的人很少",
+          "comment": "（「者」不準確，扣1分）",
+          "score": 2,
+          "band": "不完備答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 20,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+        },
+        {
+          "id": "mark4-q21-answer-9",
+          "index": "answer-9",
+          "sourceIndex": 9,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "做出對社會有利的人鮮有",
+          "comment": "（「人」不準確，扣1分）",
+          "score": 2,
+          "band": "不完備答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 20,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "依原括註扣1分，由本題滿分3分換算為2分。"
+        },
+        {
+          "id": "mark4-q21-answer-10",
+          "index": "answer-10",
+          "sourceIndex": 10,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "有利於大眾的事不多",
+          "comment": "（「者」、「鮮」不準確，扣2分）",
+          "score": 1,
+          "band": "不完備答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 20,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "依原括註扣2分，由本題滿分3分換算為1分。"
+        },
+        {
+          "id": "mark4-q21-answer-11",
+          "index": "answer-11",
+          "sourceIndex": 11,
+          "sourceNumbered": false,
+          "part": "answer",
+          "text": "去便利他人的人很少",
+          "comment": "（「利」、「者」不準確，扣2分）。",
+          "score": 1,
+          "band": "不完備答案",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 1,
+          "sourceParagraph": 20,
+          "kind": "short",
+          "sourceScoreExplicit": false,
+          "scoreMethod": "依原括註扣2分，由本題滿分3分換算為1分。"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "依使用者提供的第四組簡本收錄，並非已取得完整第四組定稿。未列出的分數原例不自行仿作。"
+      ],
+      "sourceLabel": "第四組評卷參考簡本原文",
+      "referenceHeading": "評分參考（第四組簡本）",
+      "sourceCompleteness": "brief-only"
+    },
+    "dse2018-q22": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第22題",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 29
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 30
+        },
+        {
+          "kind": "paragraph",
+          "text": "摘錄原文不解釋，0分。錯字不扣分。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 31
+        },
+        {
+          "kind": "paragraph",
+          "text": "能指出得與失的關鍵是「個人」的努力，1分；能指出「智」求便可得，1分。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 32
+        },
+        {
+          "kind": "paragraph",
+          "text": "「智」可解智慧、聰明、才能、能力。",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 33
+        },
+        {
+          "kind": "paragraph",
+          "text": "滿分答案（2分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 34
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q22-answer-A",
+              "index": "answer-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "answer",
+              "text": "A. 富貴的關鍵在於自身能力，懂得以智慧追求便可得到。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 35,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q22-answer-B",
+              "index": "answer-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "answer",
+              "text": "B. 富與貴都是憑個人的才幹，不求便沒有，與命運無關。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 36,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q22-answer-C",
+              "index": "answer-C",
+              "sourceIndex": "C",
+              "sourceNumbered": true,
+              "part": "answer",
+              "text": "C. 能否富貴的關鍵在於個人 / 自身，以智慧追求便得到 / 不求則得不到。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 37,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q22-answer-A",
+          "index": "answer-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "answer",
+          "text": "A. 富貴的關鍵在於自身能力，懂得以智慧追求便可得到。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 35,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q22-answer-B",
+          "index": "answer-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "answer",
+          "text": "B. 富與貴都是憑個人的才幹，不求便沒有，與命運無關。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 36,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q22-answer-C",
+          "index": "answer-C",
+          "sourceIndex": "C",
+          "sourceNumbered": true,
+          "part": "answer",
+          "text": "C. 能否富貴的關鍵在於個人 / 自身，以智慧追求便得到 / 不求則得不到。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 37,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "依使用者提供的第四組簡本收錄，並非已取得完整第四組定稿。未列出的分數原例不自行仿作。"
+      ],
+      "sourceLabel": "第四組評卷參考簡本原文",
+      "referenceHeading": "評分參考（第四組簡本）",
+      "sourceCompleteness": "brief-only"
+    },
+    "dse2018-q23": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第23題",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 40
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者的評價：",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 41
+        },
+        {
+          "kind": "paragraph",
+          "text": "滿分答案（1分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 42
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者的理由：",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 45
+        },
+        {
+          "kind": "paragraph",
+          "text": "滿分答案（2分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 46
+        },
+        {
+          "kind": "paragraph",
+          "text": "不完備答案（1分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 50
+        },
+        {
+          "kind": "paragraph",
+          "text": "例子：",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 54
+        },
+        {
+          "kind": "paragraph",
+          "text": "滿分答案（2分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 55
+        },
+        {
+          "kind": "paragraph",
+          "text": "不完備答案（1分）： ",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 59
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q23-i-full-A",
+              "index": "i-full-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "i",
+              "text": "A. 兩者都令人趨於不善 / 惡的看法 / 說話。",
+              "comment": "",
+              "score": 1,
+              "band": "滿分答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 43,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-i-full-B",
+              "index": "i-full-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "i",
+              "text": "B. 這兩種看法都不對 / 不好。",
+              "comment": "",
+              "score": 1,
+              "band": "滿分答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 44,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-full-A",
+              "index": "ii-full-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "A. 人們會為了財富而投機取巧。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 47,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-full-B",
+              "index": "ii-full-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "B. 為了成功，會不守法紀。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 48,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-full-C",
+              "index": "ii-full-C",
+              "sourceIndex": "C",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "C. （不相信因），人們便會為求目的不擇手段 / 用詭詐的方法達成目的。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 49,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-partial-A",
+              "index": "ii-partial-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "A. 人們會變得貪心。",
+              "comment": "",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 51,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-partial-B",
+              "index": "ii-partial-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "B. 人們不相信因果報應。",
+              "comment": "",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 52,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-ii-partial-C",
+              "index": "ii-partial-C",
+              "sourceIndex": "C",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "C. 人們會變得不道德 / 奸詐。",
+              "comment": "",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 53,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-iii-full-A",
+              "index": "iii-full-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "iii",
+              "text": "A. 守株待兔，人也變得懶惰。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 56,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-iii-full-B",
+              "index": "iii-full-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "iii",
+              "text": "B. 不再耕種，等待上天眷顧。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 57,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-iii-full-C",
+              "index": "iii-full-C",
+              "sourceIndex": "C",
+              "sourceNumbered": true,
+              "part": "iii",
+              "text": "C. 不耕種而祈望收成。",
+              "comment": "",
+              "score": 2,
+              "band": "滿分答案（2分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 58,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-iii-partial-A",
+              "index": "iii-partial-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "iii",
+              "text": "A. 希望不勞而獲。",
+              "comment": "（說明與耕種無關，但能說明希望不勞而獲）",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 60,
+              "kind": "short"
+            },
+            {
+              "id": "mark4-q23-iii-partial-B",
+              "index": "iii-partial-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "iii",
+              "text": "B. 不再耕種，等待上天眷顧，人也變得貪心",
+              "comment": "（冗文，扣1分）。",
+              "score": 1,
+              "band": "不完備答案（1分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 2,
+              "sourceParagraph": 61,
+              "kind": "short"
+            }
+          ],
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q23-i-full-A",
+          "index": "i-full-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "i",
+          "text": "A. 兩者都令人趨於不善 / 惡的看法 / 說話。",
+          "comment": "",
+          "score": 1,
+          "band": "滿分答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 43,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-i-full-B",
+          "index": "i-full-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "i",
+          "text": "B. 這兩種看法都不對 / 不好。",
+          "comment": "",
+          "score": 1,
+          "band": "滿分答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 44,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-full-A",
+          "index": "ii-full-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "A. 人們會為了財富而投機取巧。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 47,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-full-B",
+          "index": "ii-full-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "B. 為了成功，會不守法紀。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 48,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-full-C",
+          "index": "ii-full-C",
+          "sourceIndex": "C",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "C. （不相信因），人們便會為求目的不擇手段 / 用詭詐的方法達成目的。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 49,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-partial-A",
+          "index": "ii-partial-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "A. 人們會變得貪心。",
+          "comment": "",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 51,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-partial-B",
+          "index": "ii-partial-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "B. 人們不相信因果報應。",
+          "comment": "",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 52,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-ii-partial-C",
+          "index": "ii-partial-C",
+          "sourceIndex": "C",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "C. 人們會變得不道德 / 奸詐。",
+          "comment": "",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 53,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-iii-full-A",
+          "index": "iii-full-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "iii",
+          "text": "A. 守株待兔，人也變得懶惰。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 56,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-iii-full-B",
+          "index": "iii-full-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "iii",
+          "text": "B. 不再耕種，等待上天眷顧。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 57,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-iii-full-C",
+          "index": "iii-full-C",
+          "sourceIndex": "C",
+          "sourceNumbered": true,
+          "part": "iii",
+          "text": "C. 不耕種而祈望收成。",
+          "comment": "",
+          "score": 2,
+          "band": "滿分答案（2分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 58,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-iii-partial-A",
+          "index": "iii-partial-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "iii",
+          "text": "A. 希望不勞而獲。",
+          "comment": "（說明與耕種無關，但能說明希望不勞而獲）",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 60,
+          "kind": "short"
+        },
+        {
+          "id": "mark4-q23-iii-partial-B",
+          "index": "iii-partial-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "iii",
+          "text": "B. 不再耕種，等待上天眷顧，人也變得貪心",
+          "comment": "（冗文，扣1分）。",
+          "score": 1,
+          "band": "不完備答案（1分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 2,
+          "sourceParagraph": 61,
+          "kind": "short"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "依使用者提供的第四組簡本收錄，並非已取得完整第四組定稿。未列出的分數原例不自行仿作。"
+      ],
+      "sourceLabel": "第四組評卷參考簡本原文",
+      "referenceHeading": "評分參考（第四組簡本）",
+      "sourceCompleteness": "brief-only"
+    },
+    "dse2018-q26": {
+      "group": 4,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第26題",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3,
+          "sourceParagraph": 66
+        },
+        {
+          "kind": "paragraph",
+          "text": "應怎樣評價孫叔敖的行為：",
+          "bold": false,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3,
+          "sourceParagraph": 67
+        },
+        {
+          "kind": "paragraph",
+          "text": "滿分答案（4分）：",
+          "bold": true,
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3,
+          "sourceParagraph": 68
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第／分類",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark4-q26-ii-A",
+              "index": "ii-A",
+              "sourceIndex": "A",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "A. 根據《命解》一文的立場，只要行事符合道德，根本不必計較是否有命運。孫叔敖見兩頭蛇而以為自己將死，是相信命運的表現，若果孫叔敖甚麼也不做，聽天由命，當然不對。可是孫叔敖擔心再有人受害而殺了兩頭蛇，考慮的是眾人利益，並非個人得失，私於己者寡，而利於天下者多，應加以肯定。",
+              "comment": "（準確理解行事動機；準確掌握「循其方，由其道」的意函，從兩個角度分析；準確掌握《命解》主旨；闡述清晰飽滿。）",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 3,
+              "sourceParagraph": 69,
+              "kind": "long"
+            },
+            {
+              "id": "mark4-q26-ii-B",
+              "index": "ii-B",
+              "sourceIndex": "B",
+              "sourceNumbered": true,
+              "part": "ii",
+              "text": "B. 我認為孫叔敖能做到「循其方，由其道」。「循其方，由其道」的原則為一切行為都是按照道義行事，處事需考慮到讓行為是否有利世人。而孫叔敖出遊看見兩頭蛇。傳說又看見的人會死亡，故他埋了兩頭蛇，以免他人看見而死去。可見孫叔敖的行為是仁德之舉，他擔心別人的安危而非自己的安危，是依循道德而行之舉，而此舉亦有利於人，令他人不致看見蛇而枉死。可見孫叔敖的行為與「循其方，由其道」，完全契合。",
+              "comment": "（準確理解行事動機；準確掌握「循其方，由其道」的意涵，從兩個角度分析；大致掌握《命解》主旨；闡述清晰飽滿。）",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "sourceFile": "mark4-brief.docx",
+              "sourcePage": 3,
+              "sourceParagraph": 70,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark4-q26-ii-A",
+          "index": "ii-A",
+          "sourceIndex": "A",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "A. 根據《命解》一文的立場，只要行事符合道德，根本不必計較是否有命運。孫叔敖見兩頭蛇而以為自己將死，是相信命運的表現，若果孫叔敖甚麼也不做，聽天由命，當然不對。可是孫叔敖擔心再有人受害而殺了兩頭蛇，考慮的是眾人利益，並非個人得失，私於己者寡，而利於天下者多，應加以肯定。",
+          "comment": "（準確理解行事動機；準確掌握「循其方，由其道」的意函，從兩個角度分析；準確掌握《命解》主旨；闡述清晰飽滿。）",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3,
+          "sourceParagraph": 69,
+          "kind": "long"
+        },
+        {
+          "id": "mark4-q26-ii-B",
+          "index": "ii-B",
+          "sourceIndex": "B",
+          "sourceNumbered": true,
+          "part": "ii",
+          "text": "B. 我認為孫叔敖能做到「循其方，由其道」。「循其方，由其道」的原則為一切行為都是按照道義行事，處事需考慮到讓行為是否有利世人。而孫叔敖出遊看見兩頭蛇。傳說又看見的人會死亡，故他埋了兩頭蛇，以免他人看見而死去。可見孫叔敖的行為是仁德之舉，他擔心別人的安危而非自己的安危，是依循道德而行之舉，而此舉亦有利於人，令他人不致看見蛇而枉死。可見孫叔敖的行為與「循其方，由其道」，完全契合。",
+          "comment": "（準確理解行事動機；準確掌握「循其方，由其道」的意涵，從兩個角度分析；大致掌握《命解》主旨；闡述清晰飽滿。）",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "sourceFile": "mark4-brief.docx",
+          "sourcePage": 3,
+          "sourceParagraph": 70,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "依使用者提供的第四組簡本收錄，並非已取得完整第四組定稿。未列出的分數原例不自行仿作。"
+      ],
+      "sourceLabel": "第四組評卷參考簡本原文",
+      "referenceHeading": "評分參考（第四組簡本）",
+      "sourceCompleteness": "brief-only"
+    }
+  }
+}
