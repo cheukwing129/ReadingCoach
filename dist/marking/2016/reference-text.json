@@ -1,7 +1,7 @@
 {
   "year": 2016,
   "verifiedAt": "2026-12-03",
-  "scope": "第一篇〈紅心番薯〉第1–4題4題15分；第5–20題待整理",
+  "scope": "第一篇〈紅心番薯〉第1–7題7題31分；第8–20題待整理",
   "status": "partial",
   "sourceFormat": "text-only",
   "wordAvailable": false,
@@ -9,12 +9,12 @@
     1,
     2,
     3,
-    4
-  ],
-  "pendingQuestions": [
+    4,
     5,
     6,
-    7,
+    7
+  ],
+  "pendingQuestions": [
     8,
     9,
     10,
@@ -1432,6 +1432,1781 @@
         "正確",
         "錯誤"
       ]
+    },
+    "dse2016-q5": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "5. 根據第11至13段，試概述在不同時期，番薯對父親的意義。（6分）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出在兩個時期，與番薯有關的事件或經歷，各給1分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出有關事件或經歷呈現的意義，各給2分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出在南洋參戰時，與番薯有關的事件或經歷，給1分；指出有關事件或經歷呈現的意義，給2分。最高給3分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 與番薯有關的事件或經歷，給1分：番薯的香味（和形狀）讓父親想到家鄉／思鄉而落淚。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 呈現的意義，給2分。以下答案，每項給1分，最高給2分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "寄托／慰藉了父親對鄉土的思念",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "是父親生存的動力",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "僅抄錄原文（「溫暖了一位年輕戰士的心」、「呼喚他平安的回到家鄉」），未說明呈現的意義，不給分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q5-i-a",
+              "index": "i-a",
+              "sourceIndex": "a",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 番薯的香味讓父親思鄉而落淚（1），寄托了父親對鄉土的思念（1）和作為他生存的動力（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-i-b",
+              "index": "i-b",
+              "sourceIndex": "b",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 番薯的香氣（1）慰解父親思鄉之苦（1），提醒他平安回到溫暖的家鄉（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-i-c",
+              "index": "i-c",
+              "sourceIndex": "c",
+              "part": "i",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 烤番薯的香味勾起父親的思鄉情懷（1），番薯溫暖了父親在戰場上不安的心",
+              "comment": "（「溫暖」有「慰藉」之意，「不安的心」指「思鄉情懷」，1分），是他回鄉的動力（1）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-i-d",
+              "index": "i-d",
+              "sourceIndex": "d",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "d. 燒番薯的香味令父親想起家的溫暖（1），令他決心要好好在戰爭中生存，平安回到家鄉（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-e",
+              "index": "i-e",
+              "sourceIndex": "e",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "e. 番薯（未指出番薯的香味，不給分）令父親思鄉而落淚，也強化了父親的求生意志（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-f",
+              "index": "i-f",
+              "sourceIndex": "f",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "f. 番薯的味道（未指出番薯的香味—嗅覺，0分）勾起父親對故鄉的思念之情，讓他堅持下去，一定要平安回家（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-g",
+              "index": "i-g",
+              "sourceIndex": "g",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "g. 父親借番薯思念家鄉，並鼓勵自己要平安回到家鄉（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-h",
+              "index": "i-h",
+              "sourceIndex": "h",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "h. 番薯寄托了父親的鄉愁（1），並點燃了父親在戰場上生存的欲望（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-i",
+              "index": "i-i",
+              "sourceIndex": "i",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "i. 番薯像臺灣地圖（未指出番薯的香味，0分），引發父親思鄉之情，也溫暖當時在南洋打仗的戰士的心",
+              "comment": "（「戰士的心」指「思鄉之情」，1分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-j",
+              "index": "i-j",
+              "sourceIndex": "j",
+              "part": "i",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "j. 番薯的香味和形狀是滿滿的思鄉之情（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-i-k",
+              "index": "i-k",
+              "sourceIndex": "k",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 父親想到番薯，一張像番薯形狀的臺灣地圖就清楚的浮現，思緒接著往南方移動，再來的圖像便是溫暖的家。",
+              "comment": "（抄錄原文，未說明呈現的意義，不給分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-i-l",
+              "index": "i-l",
+              "sourceIndex": "l",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 番薯溫暖了父親這年輕戰士的心，呼喚他平安的回到家鄉。",
+              "comment": "（抄錄原文，未說明呈現的意義，不給分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-i-m",
+              "index": "i-m",
+              "sourceIndex": "m",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 番薯成為父親思鄉之源，令他能夠平安回鄉",
+              "comment": "（說明含糊，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 6,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出在戰後的家鄉，與番薯有關的事件或經歷，給1分；指出有關事件或經歷呈現的意義，給2分。最高給3分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 與番薯有關的事件或經歷，給1分：父親在家前家後種滿番薯。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 呈現的意義，給2分。以下答案，每項給1分，最高給2分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "為預防戰爭作準備／保障家人在危難中得以溫飽／居安思危",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "回憶／緬懷／銘記在南洋參戰時的鄉思／寄托對故鄉的濃情（僅抄錄原文「父親南洋夢裏的鄉思」，未說明呈現的意義，不給分。）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark1-q5-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "a. 父親在家前後種植番薯（1），以保障家人在危難中的溫飽（1），並寄托對故鄉的濃情（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "b. 父親種植（1）的白瓤番薯是避免因戰爭時缺乏糧食（1），而紅心番薯是提醒他珍惜家鄉之情（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "c. 父親在家前後種植番薯（1），白瓤番薯是為戰爭時的需要作準備（1），而紅心番薯則象徵／讓父親憶起／寄托南洋夢裏的鄉思（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "d. 白瓤番薯是用作防備戰爭（1）和懷念少年時躲防空壕和家人吃的感情。紅心番薯是用作懷念當時戰爭而思鄉的感情（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "e. 在家前家後種了番薯（1），白瓤番薯成了戰爭逃難時的儲備（1），而紅心番薯則寄托父親思鄉之情",
+              "comment": "（已回鄉，不應再思鄉，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "f. 在家種植番薯（1），為了戰時果腹之需（1）。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "g. 白瓤番薯（無指明是種植，0分）是將來戰爭的果腹品（1），紅心番薯是南洋戰時的回憶物",
+              "comment": "（欠「鄉思」之意，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "h. 白瓤番薯是父親戰時逃難的回憶，也希望能成為保護家的護身符（1）。紅番薯則是父親對南洋時的思憶",
+              "comment": "（欠「鄉思」之意，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "i. 除了預防戰爭逃難（1），更是父親南洋夢裏的鄉思（欠「寄托」之意，0分），也成為作者家的傳統",
+              "comment": "（未解釋成為傳統的意義，0分）。",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark1-q5-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 提示自己的幸福並非必然，要珍惜。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 凸顯父親對過去的眷戀。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            },
+            {
+              "id": "mark1-q5-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 番薯成了父親逃難的寶物（意思欠明確，0分）及思鄉對象。",
+              "comment": "",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q5-i-a",
+          "index": "i-a",
+          "sourceIndex": "a",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 番薯的香味讓父親思鄉而落淚（1），寄托了父親對鄉土的思念（1）和作為他生存的動力（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-i-b",
+          "index": "i-b",
+          "sourceIndex": "b",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 番薯的香氣（1）慰解父親思鄉之苦（1），提醒他平安回到溫暖的家鄉（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-i-c",
+          "index": "i-c",
+          "sourceIndex": "c",
+          "part": "i",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 烤番薯的香味勾起父親的思鄉情懷（1），番薯溫暖了父親在戰場上不安的心",
+          "comment": "（「溫暖」有「慰藉」之意，「不安的心」指「思鄉情懷」，1分），是他回鄉的動力（1）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-i-d",
+          "index": "i-d",
+          "sourceIndex": "d",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "d. 燒番薯的香味令父親想起家的溫暖（1），令他決心要好好在戰爭中生存，平安回到家鄉（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-e",
+          "index": "i-e",
+          "sourceIndex": "e",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "e. 番薯（未指出番薯的香味，不給分）令父親思鄉而落淚，也強化了父親的求生意志（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-f",
+          "index": "i-f",
+          "sourceIndex": "f",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "f. 番薯的味道（未指出番薯的香味—嗅覺，0分）勾起父親對故鄉的思念之情，讓他堅持下去，一定要平安回家（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-g",
+          "index": "i-g",
+          "sourceIndex": "g",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "g. 父親借番薯思念家鄉，並鼓勵自己要平安回到家鄉（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-h",
+          "index": "i-h",
+          "sourceIndex": "h",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "h. 番薯寄托了父親的鄉愁（1），並點燃了父親在戰場上生存的欲望（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-i",
+          "index": "i-i",
+          "sourceIndex": "i",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "i. 番薯像臺灣地圖（未指出番薯的香味，0分），引發父親思鄉之情，也溫暖當時在南洋打仗的戰士的心",
+          "comment": "（「戰士的心」指「思鄉之情」，1分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-j",
+          "index": "i-j",
+          "sourceIndex": "j",
+          "part": "i",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "j. 番薯的香味和形狀是滿滿的思鄉之情（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-i-k",
+          "index": "i-k",
+          "sourceIndex": "k",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 父親想到番薯，一張像番薯形狀的臺灣地圖就清楚的浮現，思緒接著往南方移動，再來的圖像便是溫暖的家。",
+          "comment": "（抄錄原文，未說明呈現的意義，不給分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-i-l",
+          "index": "i-l",
+          "sourceIndex": "l",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 番薯溫暖了父親這年輕戰士的心，呼喚他平安的回到家鄉。",
+          "comment": "（抄錄原文，未說明呈現的意義，不給分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-i-m",
+          "index": "i-m",
+          "sourceIndex": "m",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 番薯成為父親思鄉之源，令他能夠平安回鄉",
+          "comment": "（說明含糊，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "a. 父親在家前後種植番薯（1），以保障家人在危難中的溫飽（1），並寄托對故鄉的濃情（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "b. 父親種植（1）的白瓤番薯是避免因戰爭時缺乏糧食（1），而紅心番薯是提醒他珍惜家鄉之情（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "c. 父親在家前後種植番薯（1），白瓤番薯是為戰爭時的需要作準備（1），而紅心番薯則象徵／讓父親憶起／寄托南洋夢裏的鄉思（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "d. 白瓤番薯是用作防備戰爭（1）和懷念少年時躲防空壕和家人吃的感情。紅心番薯是用作懷念當時戰爭而思鄉的感情（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "e. 在家前家後種了番薯（1），白瓤番薯成了戰爭逃難時的儲備（1），而紅心番薯則寄托父親思鄉之情",
+          "comment": "（已回鄉，不應再思鄉，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "f. 在家種植番薯（1），為了戰時果腹之需（1）。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "g. 白瓤番薯（無指明是種植，0分）是將來戰爭的果腹品（1），紅心番薯是南洋戰時的回憶物",
+          "comment": "（欠「鄉思」之意，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "h. 白瓤番薯是父親戰時逃難的回憶，也希望能成為保護家的護身符（1）。紅番薯則是父親對南洋時的思憶",
+          "comment": "（欠「鄉思」之意，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "i. 除了預防戰爭逃難（1），更是父親南洋夢裏的鄉思（欠「寄托」之意，0分），也成為作者家的傳統",
+          "comment": "（未解釋成為傳統的意義，0分）。",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark1-q5-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 提示自己的幸福並非必然，要珍惜。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 凸顯父親對過去的眷戀。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        },
+        {
+          "id": "mark1-q5-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 番薯成了父親逃難的寶物（意思欠明確，0分）及思鄉對象。",
+          "comment": "",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q7": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（18/4/2016修訂本）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "7. 作者曾描寫葦芒花、野草和牽牛花。描寫這些植物在文中有什麼作用？試根據文意加以分析，以完成下表。（8分）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出描寫該植物的作用，給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "從植物的特點與主題的關係，說明描寫該植物如何達到這效果，給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "如未有／完全錯誤交代作用，「作用」給0分；「說明」亦不給分，即該分題得0分。如因作用欠全面／不準確，以致「作用」得0分；「說明」亦可給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "如「作用」與「植物特點」不配合，該分題不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(i)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出描寫葦芒花的作用，給2分；說明描寫葦芒花的特點如何達到這效果，給2分。最高給4分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 描寫葦芒花的作用，給2分：寫父親的年邁（1分），作者竟未能察覺／才驀然發現而生愧疚之情（1分）。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 葦芒花的特點，給1分：葦芒花是灰白／白／花白的。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 說明如何達到效果，給1分：（以難以見到葦芒叢中父親的身影，）刻畫父親的頭髮有如葦芒花。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q7-i-a",
+              "index": "i-a",
+              "sourceIndex": "a",
+              "part": "i",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "a. 以在灰白的葦芒叢（特點，1分）中難以見到父親的身影，刻畫父親頭髮的花白有如葦芒花（說明，1分），正面帶出父親的年邁（作用，1分），作者竟未能察覺，並流露作者愧疚之情（作用，1分）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-b",
+              "index": "i-b",
+              "sourceIndex": "b",
+              "part": "i",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "b. 記敘葦芒花的灰白顏色（1）與父親的灰白頭髮一樣（1），表達作者未有留神父親漸老（1）的愧疚之情（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-c",
+              "index": "i-c",
+              "sourceIndex": "c",
+              "part": "i",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "c. 以葦芒花秋天灰白的顏色（1）與父親頭髮的顏色一樣（1），抒發作者對父親開始變得愈來愈老的事實（1）感到驚訝和愧疚（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-d",
+              "index": "i-d",
+              "sourceIndex": "d",
+              "part": "i",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "d. 在河堤延伸過來的葦芒花，在微風中搖動，那些遍地蔓生的葦芒花長得有一人高，（作者突然發現父親的頭髮和秋天灰白的葦芒花（1）是同一顏色（1），從而抒發對父親日漸衰老（1）的愧疚之情",
+              "comment": "（突然發現，見驚覺之意，1分）。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-e",
+              "index": "i-e",
+              "sourceIndex": "e",
+              "part": "i",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "e. 以葦芒花秋天灰白的顏色（1），與父親的頭髮顏色相同（1），表示出作者的父親已經年老（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-f",
+              "index": "i-f",
+              "sourceIndex": "f",
+              "part": "i",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "f. 以葦芒花的顏色與父親的頭髮顏色一樣（1），兩者都是灰白的（1），襯托出父親年事已高（1），及表現對父親的愧疚之情。",
+              "comment": "（未見「驚覺父親年邁」之意，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-g",
+              "index": "i-g",
+              "sourceIndex": "g",
+              "part": "i",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "g. 以秋天灰白的葦芒花（1）和父親髮色一樣（1），襯托出父親愈漸年老（1），時光飛逝的感慨",
+              "comment": "（錯誤，0分）。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-h",
+              "index": "i-h",
+              "sourceIndex": "h",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "h. 從灰白色的葦芒花（1）在秋風中搖動至作者從遍生灰色的葦芒花的野地中找出父親一事。襯托出父親已逐漸衰老（1），起了承上啟下的作用，帶出下文",
+              "comment": "（錯誤，0分）。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-i",
+              "index": "i-i",
+              "sourceIndex": "i",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "i. 藉描寫葦芒花的顏色（未見特色，0分），凸顯父親日漸花白的頭髮（1），抒發作者對父親日漸衰老（1）而生的愧疚之情",
+              "comment": "（未見「驚覺父親年邁」之意，0分）。",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-j",
+              "index": "i-j",
+              "sourceIndex": "j",
+              "part": "i",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "j. 記述父親混在葦芒花中時作者竟然未發現，以秋天葦芒花的灰白色（1）襯托出父親頭髮的灰白（1），表達作者的愧疚之情／感慨／感情",
+              "comment": "（不準確，0分）。(作用欠全面／不準確，「作用」得0分；「說明」仍可給分。)",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-i-k",
+              "index": "i-k",
+              "sourceIndex": "k",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 葦芒花灰白的顏色與父親的髮色相同。",
+              "comment": "（欠作用，0分；說明不給分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-l",
+              "index": "i-l",
+              "sourceIndex": "l",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 記述父親混在葦芒花中時作者竟然未發現，以秋天葦芒花的灰白色襯托出父親頭髮的灰白，表達作者對父親的欣賞敬佩",
+              "comment": "（錯誤，0分）。(作用完全錯誤，「作用」0分，說明亦不給分，分題0分)",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-i-m",
+              "index": "i-m",
+              "sourceIndex": "m",
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 從葦芒花在秋風中搖動，長得有一人高，襯托出父親已逐漸衰老。",
+              "comment": "（作用與植物特點不配合，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "題(ii)評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出描寫牽牛花的作用，給2分；說明描寫牽牛花的特點如何達到這效果，給2分。最高給4分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "I. 描寫牽牛花的作用，給2分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "作用：襯托／反襯番薯花（1分），突出番薯花的樸實／卑微／平凡／謙卑【或】堅韌／生命力強／美（1分）。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "如未有交代番薯花的特質，「襯托／反襯番薯花」亦給分，得1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "如所舉番薯花的特質錯誤，「襯托／反襯」不給分。完全錯誤的例子：突出番薯花的柔弱；突出番薯花的卑微與張揚（所列作用雖有正確，但亦有矛盾的冗文）",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "II. 牽牛花的特點，給1分：牽牛花抬頭挺胸，彷彿要探知人世的風景【或】在夕陽將下之際萎落",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "III. 說明如何達到效果，給1分：帶出牽牛花的張揚【或】短暫／衰敗",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark2-q7-ii-a",
+              "index": "ii-a",
+              "sourceIndex": "a",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "a. 牽牛花抬頭挺胸，卻在夕陽將下之際萎落（特點，1分）；番薯花依著土地，卻在夕陽將下之際開得正美。作者以牽牛花的張揚而短暫（說明，1分）反襯（作用，1分）番薯花的樸實而堅韌（作用，1分）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-b",
+              "index": "ii-b",
+              "sourceIndex": "b",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "b. 牽牛花抬頭挺胸，要探知人世的風景（1），作者以牽牛花的張揚（1）反襯（1）番薯花的樸實（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-c",
+              "index": "ii-c",
+              "sourceIndex": "c",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "c. 牽牛花在夕陽將下之際萎落（1），番薯花卻在夕陽將下之際開得正美。作者以牽牛花的短暫（1）反襯（1）番薯花的堅韌（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-d",
+              "index": "ii-d",
+              "sourceIndex": "d",
+              "part": "ii",
+              "score": 4,
+              "band": "滿分答案（4分）",
+              "text": "d. 作者以牽牛花的衰敗（1），在夕陽將下之際萎落（1），反襯（1）番薯花的美（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-e",
+              "index": "ii-e",
+              "sourceIndex": "e",
+              "part": "ii",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "e. 以牽牛花在任何生長環境都抬頭挺胸（1），而番薯花則卑微地依著土地，襯托（1）番薯花的謙卑（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-ii-f",
+              "index": "ii-f",
+              "sourceIndex": "f",
+              "part": "ii",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "f. 以高調的姿態（1）襯托（1）番薯低調（1）而生生不息的生命力。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-ii-g",
+              "index": "ii-g",
+              "sourceIndex": "g",
+              "part": "ii",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "g. 以牽牛花在那裏展開花都抬起頭來的特徵和它在夕陽將下時便萎落（1），反而番薯花雖卑微的依著土地，但夕陽時卻開得很美，襯托（1）出番薯的美（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-ii-h",
+              "index": "ii-h",
+              "sourceIndex": "h",
+              "part": "ii",
+              "score": 3,
+              "band": "不完備答案（1-3分）",
+              "text": "h. 以牽牛花與番薯花作對比（比較之意），牽牛花在夕陽將下之際便會萎落（1）；而番薯花卻開得美麗，令整片土地都染滿，襯托（1）番薯花的堅忍／堅持／堅毅（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-ii-i",
+              "index": "ii-i",
+              "sourceIndex": "i",
+              "part": "ii",
+              "score": 2,
+              "band": "不完備答案（1-3分）",
+              "text": "i. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界（1），對比（錯誤，0分）番薯花的卑微（1）。",
+              "comment": "",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long",
+              "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+            },
+            {
+              "id": "mark2-q7-ii-j",
+              "index": "ii-j",
+              "sourceIndex": "j",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "j. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界，對比（錯誤，0分）番薯花只卑微的依著土地，當夕陽將下之際，卻只有番薯花開得正美。",
+              "comment": "（只抄錄原文，未提煉出番薯花的特點，0分）。(作用部分錯誤，部分欠缺，0分；說明不給分。)",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-k",
+              "index": "ii-k",
+              "sourceIndex": "k",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "k. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界，襯托番薯花的美。",
+              "comment": "（牽牛花與番薯花的特點不構成襯托，屬「作用與植物特點不配合，分題不給分」，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-l",
+              "index": "ii-l",
+              "sourceIndex": "l",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "l. 說明牽牛花與番薯花的形狀、顏色雖相似，但特性不一樣，番薯花看似卑微的依著土地，可是卻能在牽牛花萎落時堅挺著。",
+              "comment": "（考生括出作用在說明牽牛花與番薯花的「特性不一樣」，「作用完全錯誤，0分，說明不給分」。）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            },
+            {
+              "id": "mark2-q7-ii-m",
+              "index": "ii-m",
+              "sourceIndex": "m",
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "m. 牽牛花在夕陽將下之際萎落，番薯花卻在夕陽將下之際開得正美。作者以牽牛花反襯番薯花善於抓緊時機。",
+              "comment": "（牽牛花與番薯花的特點不構成襯托，屬「作用與植物特點不配合，分題不給分」，0分）",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9,
+              "kind": "long"
+            }
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q7-i-a",
+          "index": "i-a",
+          "sourceIndex": "a",
+          "part": "i",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "a. 以在灰白的葦芒叢（特點，1分）中難以見到父親的身影，刻畫父親頭髮的花白有如葦芒花（說明，1分），正面帶出父親的年邁（作用，1分），作者竟未能察覺，並流露作者愧疚之情（作用，1分）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-b",
+          "index": "i-b",
+          "sourceIndex": "b",
+          "part": "i",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "b. 記敘葦芒花的灰白顏色（1）與父親的灰白頭髮一樣（1），表達作者未有留神父親漸老（1）的愧疚之情（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-c",
+          "index": "i-c",
+          "sourceIndex": "c",
+          "part": "i",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "c. 以葦芒花秋天灰白的顏色（1）與父親頭髮的顏色一樣（1），抒發作者對父親開始變得愈來愈老的事實（1）感到驚訝和愧疚（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-d",
+          "index": "i-d",
+          "sourceIndex": "d",
+          "part": "i",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "d. 在河堤延伸過來的葦芒花，在微風中搖動，那些遍地蔓生的葦芒花長得有一人高，（作者突然發現父親的頭髮和秋天灰白的葦芒花（1）是同一顏色（1），從而抒發對父親日漸衰老（1）的愧疚之情",
+          "comment": "（突然發現，見驚覺之意，1分）。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-e",
+          "index": "i-e",
+          "sourceIndex": "e",
+          "part": "i",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "e. 以葦芒花秋天灰白的顏色（1），與父親的頭髮顏色相同（1），表示出作者的父親已經年老（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-f",
+          "index": "i-f",
+          "sourceIndex": "f",
+          "part": "i",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "f. 以葦芒花的顏色與父親的頭髮顏色一樣（1），兩者都是灰白的（1），襯托出父親年事已高（1），及表現對父親的愧疚之情。",
+          "comment": "（未見「驚覺父親年邁」之意，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-g",
+          "index": "i-g",
+          "sourceIndex": "g",
+          "part": "i",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "g. 以秋天灰白的葦芒花（1）和父親髮色一樣（1），襯托出父親愈漸年老（1），時光飛逝的感慨",
+          "comment": "（錯誤，0分）。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-h",
+          "index": "i-h",
+          "sourceIndex": "h",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "h. 從灰白色的葦芒花（1）在秋風中搖動至作者從遍生灰色的葦芒花的野地中找出父親一事。襯托出父親已逐漸衰老（1），起了承上啟下的作用，帶出下文",
+          "comment": "（錯誤，0分）。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-i",
+          "index": "i-i",
+          "sourceIndex": "i",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "i. 藉描寫葦芒花的顏色（未見特色，0分），凸顯父親日漸花白的頭髮（1），抒發作者對父親日漸衰老（1）而生的愧疚之情",
+          "comment": "（未見「驚覺父親年邁」之意，0分）。",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-j",
+          "index": "i-j",
+          "sourceIndex": "j",
+          "part": "i",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "j. 記述父親混在葦芒花中時作者竟然未發現，以秋天葦芒花的灰白色（1）襯托出父親頭髮的灰白（1），表達作者的愧疚之情／感慨／感情",
+          "comment": "（不準確，0分）。(作用欠全面／不準確，「作用」得0分；「說明」仍可給分。)",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-i-k",
+          "index": "i-k",
+          "sourceIndex": "k",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 葦芒花灰白的顏色與父親的髮色相同。",
+          "comment": "（欠作用，0分；說明不給分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-l",
+          "index": "i-l",
+          "sourceIndex": "l",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 記述父親混在葦芒花中時作者竟然未發現，以秋天葦芒花的灰白色襯托出父親頭髮的灰白，表達作者對父親的欣賞敬佩",
+          "comment": "（錯誤，0分）。(作用完全錯誤，「作用」0分，說明亦不給分，分題0分)",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-i-m",
+          "index": "i-m",
+          "sourceIndex": "m",
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 從葦芒花在秋風中搖動，長得有一人高，襯托出父親已逐漸衰老。",
+          "comment": "（作用與植物特點不配合，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-a",
+          "index": "ii-a",
+          "sourceIndex": "a",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "a. 牽牛花抬頭挺胸，卻在夕陽將下之際萎落（特點，1分）；番薯花依著土地，卻在夕陽將下之際開得正美。作者以牽牛花的張揚而短暫（說明，1分）反襯（作用，1分）番薯花的樸實而堅韌（作用，1分）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-b",
+          "index": "ii-b",
+          "sourceIndex": "b",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "b. 牽牛花抬頭挺胸，要探知人世的風景（1），作者以牽牛花的張揚（1）反襯（1）番薯花的樸實（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-c",
+          "index": "ii-c",
+          "sourceIndex": "c",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "c. 牽牛花在夕陽將下之際萎落（1），番薯花卻在夕陽將下之際開得正美。作者以牽牛花的短暫（1）反襯（1）番薯花的堅韌（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-d",
+          "index": "ii-d",
+          "sourceIndex": "d",
+          "part": "ii",
+          "score": 4,
+          "band": "滿分答案（4分）",
+          "text": "d. 作者以牽牛花的衰敗（1），在夕陽將下之際萎落（1），反襯（1）番薯花的美（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-e",
+          "index": "ii-e",
+          "sourceIndex": "e",
+          "part": "ii",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "e. 以牽牛花在任何生長環境都抬頭挺胸（1），而番薯花則卑微地依著土地，襯托（1）番薯花的謙卑（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-ii-f",
+          "index": "ii-f",
+          "sourceIndex": "f",
+          "part": "ii",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "f. 以高調的姿態（1）襯托（1）番薯低調（1）而生生不息的生命力。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-ii-g",
+          "index": "ii-g",
+          "sourceIndex": "g",
+          "part": "ii",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "g. 以牽牛花在那裏展開花都抬起頭來的特徵和它在夕陽將下時便萎落（1），反而番薯花雖卑微的依著土地，但夕陽時卻開得很美，襯托（1）出番薯的美（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-ii-h",
+          "index": "ii-h",
+          "sourceIndex": "h",
+          "part": "ii",
+          "score": 3,
+          "band": "不完備答案（1-3分）",
+          "text": "h. 以牽牛花與番薯花作對比（比較之意），牽牛花在夕陽將下之際便會萎落（1）；而番薯花卻開得美麗，令整片土地都染滿，襯托（1）番薯花的堅忍／堅持／堅毅（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-ii-i",
+          "index": "ii-i",
+          "sourceIndex": "i",
+          "part": "ii",
+          "score": 2,
+          "band": "不完備答案（1-3分）",
+          "text": "i. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界（1），對比（錯誤，0分）番薯花的卑微（1）。",
+          "comment": "",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long",
+          "scoreMethod": "原稿只列不完備分數範圍；個別分數依原括註合計。"
+        },
+        {
+          "id": "mark2-q7-ii-j",
+          "index": "ii-j",
+          "sourceIndex": "j",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "j. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界，對比（錯誤，0分）番薯花只卑微的依著土地，當夕陽將下之際，卻只有番薯花開得正美。",
+          "comment": "（只抄錄原文，未提煉出番薯花的特點，0分）。(作用部分錯誤，部分欠缺，0分；說明不給分。)",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-k",
+          "index": "ii-k",
+          "sourceIndex": "k",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "k. 以牽牛花在陰濕的溝邊，抬頭挺胸向著出面的世界，襯托番薯花的美。",
+          "comment": "（牽牛花與番薯花的特點不構成襯托，屬「作用與植物特點不配合，分題不給分」，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-l",
+          "index": "ii-l",
+          "sourceIndex": "l",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "l. 說明牽牛花與番薯花的形狀、顏色雖相似，但特性不一樣，番薯花看似卑微的依著土地，可是卻能在牽牛花萎落時堅挺著。",
+          "comment": "（考生括出作用在說明牽牛花與番薯花的「特性不一樣」，「作用完全錯誤，0分，說明不給分」。）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        },
+        {
+          "id": "mark2-q7-ii-m",
+          "index": "ii-m",
+          "sourceIndex": "m",
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "m. 牽牛花在夕陽將下之際萎落，番薯花卻在夕陽將下之際開得正美。作者以牽牛花反襯番薯花善於抓緊時機。",
+          "comment": "（牽牛花與番薯花的特點不構成襯托，屬「作用與植物特點不配合，分題不給分」，0分）",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "kind": "long"
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": []
+    },
+    "dse2016-q6": {
+      "group": "objective",
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "6. 答案：C（2分）。",
+          "bold": false,
+          "sourceFile": "full.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [],
+      "objectiveAnswers": [
+        "C"
+      ]
     }
   },
   "generalPrinciples": [
@@ -1465,18 +3240,52 @@
       "mark1.pdf": [
         2,
         3,
-        4
+        4,
+        5,
+        6,
+        7,
+        8
       ],
       "mark2.pdf": [
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9
       ],
       "full.pdf": [
-        2
+        2,
+        3
       ]
     },
-    "excluded": "獨立考生試卷樣本、原頁圖片；第5–20題尚待本輪完整收錄。"
+    "excluded": "獨立考生試卷樣本、原頁圖片；第8–20題尚待本輪完整收錄。",
+    "batch2": {
+      "scannedVisualPages": {
+        "mark1.pdf": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "mark2.pdf": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "full.pdf": [
+          3
+        ]
+      },
+      "excluded": "獨立考生試卷樣本、原頁圖片；第8–20題尚待本輪完整收錄。",
+      "sourceHashes": {
+        "mark1.pdf": "7897e9ed7a7e9aed6c27a5fec8714186c6624726cb219bd213285123ea9adfff",
+        "mark2.pdf": "3ef64cf21274f5e89835315ad009f7bf17e76a3b28b5fd27f8129c633c23d34a",
+        "full.pdf": "068eb7e79ac4d8a8e65bcfc0a5872f4ea0bcc6d99ffe8af8be90b61384a77d09"
+      }
+    }
   }
 }
