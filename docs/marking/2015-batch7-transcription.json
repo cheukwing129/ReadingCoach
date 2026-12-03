@@ -1,0 +1,3229 @@
+{
+  "questions": {
+    "dse2015-q12": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "一般原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯別字：1. 第12題錯別字扣分，每個錯字扣1分，每道分題最多扣1分。2. 閱卷員請以○標示扣分的錯別字；3. 每組同一錯別字只扣一次分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通：1. 文句不通而嚴重影響答案的準確度，可扣1分；2. 行文稍欠通順而不影響文意者，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "冗餘答案：1. 冗文與答案相矛盾，給0分；2. 除正確答案外，尚列舉其他不相干冗文，而嚴重影響答案的準確度，扣1分；3. 冗文若與答案相包容，不必扣分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "上述文句不通及冗餘答案，每道分題最多只扣1分；請以單橫線標示扣分文句。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "12. 試解釋以下文句中的粗體字，並把答案寫在橫線上。（10分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下每道分題，答對給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生答多於一個答案，而答案包含正確及錯誤答案，給0分；若答案不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個錯字扣1分，每道分題最多只扣個錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "題號",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "① 歸",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "依靠／依歸／依靠",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "依賴／投靠／歸宿",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "家／居住／住處／歸處／歸去",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "② 如",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "按照／依照／聽從／跟從／依從",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "遵從／順從／照着／跟照／聽",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "順應／信任／接納／就像／聽到",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "③ 服",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "穿上／穿着／穿著／穿／身穿",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "穿戴",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "衣服",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "④ 苟",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "假如／假若／倘若／如果／若果／若",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "很久／長久／長期／雖然／竟然／但",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "⑤ 恆",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "常常／經常／時常／常／往往",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "通常／慣常／恆常",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "一直／永遠",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q12-i-2-1",
+              "index": "i-2-1",
+              "sourceIndex": "原表① 歸 · 2分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "依靠",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-2-2",
+              "index": "i-2-2",
+              "sourceIndex": "原表① 歸 · 2分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "依歸",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-2-3",
+              "index": "i-2-3",
+              "sourceIndex": "原表① 歸 · 2分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "band": "2分答案",
+              "text": "依靠",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-1-1",
+              "index": "i-1-1",
+              "sourceIndex": "原表① 歸 · 1分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "依賴",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-1-2",
+              "index": "i-1-2",
+              "sourceIndex": "原表① 歸 · 1分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "投靠",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-1-3",
+              "index": "i-1-3",
+              "sourceIndex": "原表① 歸 · 1分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "band": "1分答案",
+              "text": "歸宿",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-0-1",
+              "index": "i-0-1",
+              "sourceIndex": "原表① 歸 · 0分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "家",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-0-2",
+              "index": "i-0-2",
+              "sourceIndex": "原表① 歸 · 0分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "居住",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-0-3",
+              "index": "i-0-3",
+              "sourceIndex": "原表① 歸 · 0分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "住處",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-0-4",
+              "index": "i-0-4",
+              "sourceIndex": "原表① 歸 · 0分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "歸處",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-i-0-5",
+              "index": "i-0-5",
+              "sourceIndex": "原表① 歸 · 0分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "band": "0分答案",
+              "text": "歸去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-2-1",
+              "index": "ii-2-1",
+              "sourceIndex": "原表② 如 · 2分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "按照",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-2-2",
+              "index": "ii-2-2",
+              "sourceIndex": "原表② 如 · 2分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "依照",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-2-3",
+              "index": "ii-2-3",
+              "sourceIndex": "原表② 如 · 2分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "聽從",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-2-4",
+              "index": "ii-2-4",
+              "sourceIndex": "原表② 如 · 2分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "跟從",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-2-5",
+              "index": "ii-2-5",
+              "sourceIndex": "原表② 如 · 2分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "依從",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-1-1",
+              "index": "ii-1-1",
+              "sourceIndex": "原表② 如 · 1分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "遵從",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-1-2",
+              "index": "ii-1-2",
+              "sourceIndex": "原表② 如 · 1分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "順從",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-1-3",
+              "index": "ii-1-3",
+              "sourceIndex": "原表② 如 · 1分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "照着",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-1-4",
+              "index": "ii-1-4",
+              "sourceIndex": "原表② 如 · 1分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "跟照",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-1-5",
+              "index": "ii-1-5",
+              "sourceIndex": "原表② 如 · 1分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "聽",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-0-1",
+              "index": "ii-0-1",
+              "sourceIndex": "原表② 如 · 0分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "順應",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-0-2",
+              "index": "ii-0-2",
+              "sourceIndex": "原表② 如 · 0分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "信任",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-0-3",
+              "index": "ii-0-3",
+              "sourceIndex": "原表② 如 · 0分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "接納",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-0-4",
+              "index": "ii-0-4",
+              "sourceIndex": "原表② 如 · 0分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "就像",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-ii-0-5",
+              "index": "ii-0-5",
+              "sourceIndex": "原表② 如 · 0分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "聽到",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-2-1",
+              "index": "iii-2-1",
+              "sourceIndex": "原表③ 服 · 2分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "穿上",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-2-2",
+              "index": "iii-2-2",
+              "sourceIndex": "原表③ 服 · 2分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "穿着",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-2-3",
+              "index": "iii-2-3",
+              "sourceIndex": "原表③ 服 · 2分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "穿著",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-2-4",
+              "index": "iii-2-4",
+              "sourceIndex": "原表③ 服 · 2分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "穿",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-2-5",
+              "index": "iii-2-5",
+              "sourceIndex": "原表③ 服 · 2分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "band": "2分答案",
+              "text": "身穿",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-1-1",
+              "index": "iii-1-1",
+              "sourceIndex": "原表③ 服 · 1分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "band": "1分答案",
+              "text": "穿戴",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iii-0-1",
+              "index": "iii-0-1",
+              "sourceIndex": "原表③ 服 · 0分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "band": "0分答案",
+              "text": "衣服",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-1",
+              "index": "iv-2-1",
+              "sourceIndex": "原表④ 苟 · 2分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "假如",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-2",
+              "index": "iv-2-2",
+              "sourceIndex": "原表④ 苟 · 2分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "假若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-3",
+              "index": "iv-2-3",
+              "sourceIndex": "原表④ 苟 · 2分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "倘若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-4",
+              "index": "iv-2-4",
+              "sourceIndex": "原表④ 苟 · 2分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "如果",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-5",
+              "index": "iv-2-5",
+              "sourceIndex": "原表④ 苟 · 2分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "若果",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-2-6",
+              "index": "iv-2-6",
+              "sourceIndex": "原表④ 苟 · 2分欄定位6",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "band": "2分答案",
+              "text": "若",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-1",
+              "index": "iv-0-1",
+              "sourceIndex": "原表④ 苟 · 0分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "很久",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-2",
+              "index": "iv-0-2",
+              "sourceIndex": "原表④ 苟 · 0分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "長久",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-3",
+              "index": "iv-0-3",
+              "sourceIndex": "原表④ 苟 · 0分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "長期",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-4",
+              "index": "iv-0-4",
+              "sourceIndex": "原表④ 苟 · 0分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "雖然",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-5",
+              "index": "iv-0-5",
+              "sourceIndex": "原表④ 苟 · 0分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "竟然",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-iv-0-6",
+              "index": "iv-0-6",
+              "sourceIndex": "原表④ 苟 · 0分欄定位6",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "band": "0分答案",
+              "text": "但",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-2-1",
+              "index": "v-2-1",
+              "sourceIndex": "原表⑤ 恆 · 2分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "2分答案",
+              "text": "常常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-2-2",
+              "index": "v-2-2",
+              "sourceIndex": "原表⑤ 恆 · 2分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "2分答案",
+              "text": "經常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-2-3",
+              "index": "v-2-3",
+              "sourceIndex": "原表⑤ 恆 · 2分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "2分答案",
+              "text": "時常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-2-4",
+              "index": "v-2-4",
+              "sourceIndex": "原表⑤ 恆 · 2分欄定位4",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "2分答案",
+              "text": "常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-2-5",
+              "index": "v-2-5",
+              "sourceIndex": "原表⑤ 恆 · 2分欄定位5",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "band": "2分答案",
+              "text": "往往",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-1-1",
+              "index": "v-1-1",
+              "sourceIndex": "原表⑤ 恆 · 1分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "band": "1分答案",
+              "text": "通常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-1-2",
+              "index": "v-1-2",
+              "sourceIndex": "原表⑤ 恆 · 1分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "band": "1分答案",
+              "text": "慣常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-1-3",
+              "index": "v-1-3",
+              "sourceIndex": "原表⑤ 恆 · 1分欄定位3",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "band": "1分答案",
+              "text": "恆常",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-0-1",
+              "index": "v-0-1",
+              "sourceIndex": "原表⑤ 恆 · 0分欄定位1",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "一直",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            },
+            {
+              "id": "mark3-q12-v-0-2",
+              "index": "v-0-2",
+              "sourceIndex": "原表⑤ 恆 · 0分欄定位2",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "band": "0分答案",
+              "text": "永遠",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 3
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q12-i-2-1",
+          "index": "i-2-1",
+          "sourceIndex": "原表① 歸 · 2分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "依靠",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-2-2",
+          "index": "i-2-2",
+          "sourceIndex": "原表① 歸 · 2分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "依歸",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-2-3",
+          "index": "i-2-3",
+          "sourceIndex": "原表① 歸 · 2分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "band": "2分答案",
+          "text": "依靠",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-1-1",
+          "index": "i-1-1",
+          "sourceIndex": "原表① 歸 · 1分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "依賴",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-1-2",
+          "index": "i-1-2",
+          "sourceIndex": "原表① 歸 · 1分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "投靠",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-1-3",
+          "index": "i-1-3",
+          "sourceIndex": "原表① 歸 · 1分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "band": "1分答案",
+          "text": "歸宿",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-0-1",
+          "index": "i-0-1",
+          "sourceIndex": "原表① 歸 · 0分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "家",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-0-2",
+          "index": "i-0-2",
+          "sourceIndex": "原表① 歸 · 0分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "居住",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-0-3",
+          "index": "i-0-3",
+          "sourceIndex": "原表① 歸 · 0分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "住處",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-0-4",
+          "index": "i-0-4",
+          "sourceIndex": "原表① 歸 · 0分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "歸處",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-i-0-5",
+          "index": "i-0-5",
+          "sourceIndex": "原表① 歸 · 0分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "band": "0分答案",
+          "text": "歸去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-2-1",
+          "index": "ii-2-1",
+          "sourceIndex": "原表② 如 · 2分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "按照",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-2-2",
+          "index": "ii-2-2",
+          "sourceIndex": "原表② 如 · 2分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "依照",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-2-3",
+          "index": "ii-2-3",
+          "sourceIndex": "原表② 如 · 2分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "聽從",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-2-4",
+          "index": "ii-2-4",
+          "sourceIndex": "原表② 如 · 2分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "跟從",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-2-5",
+          "index": "ii-2-5",
+          "sourceIndex": "原表② 如 · 2分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "依從",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-1-1",
+          "index": "ii-1-1",
+          "sourceIndex": "原表② 如 · 1分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "遵從",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-1-2",
+          "index": "ii-1-2",
+          "sourceIndex": "原表② 如 · 1分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "順從",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-1-3",
+          "index": "ii-1-3",
+          "sourceIndex": "原表② 如 · 1分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "照着",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-1-4",
+          "index": "ii-1-4",
+          "sourceIndex": "原表② 如 · 1分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "跟照",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-1-5",
+          "index": "ii-1-5",
+          "sourceIndex": "原表② 如 · 1分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "聽",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-0-1",
+          "index": "ii-0-1",
+          "sourceIndex": "原表② 如 · 0分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "順應",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-0-2",
+          "index": "ii-0-2",
+          "sourceIndex": "原表② 如 · 0分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "信任",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-0-3",
+          "index": "ii-0-3",
+          "sourceIndex": "原表② 如 · 0分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "接納",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-0-4",
+          "index": "ii-0-4",
+          "sourceIndex": "原表② 如 · 0分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "就像",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-ii-0-5",
+          "index": "ii-0-5",
+          "sourceIndex": "原表② 如 · 0分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "聽到",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-2-1",
+          "index": "iii-2-1",
+          "sourceIndex": "原表③ 服 · 2分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "穿上",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-2-2",
+          "index": "iii-2-2",
+          "sourceIndex": "原表③ 服 · 2分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "穿着",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-2-3",
+          "index": "iii-2-3",
+          "sourceIndex": "原表③ 服 · 2分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "穿著",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-2-4",
+          "index": "iii-2-4",
+          "sourceIndex": "原表③ 服 · 2分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "穿",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-2-5",
+          "index": "iii-2-5",
+          "sourceIndex": "原表③ 服 · 2分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "band": "2分答案",
+          "text": "身穿",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-1-1",
+          "index": "iii-1-1",
+          "sourceIndex": "原表③ 服 · 1分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "band": "1分答案",
+          "text": "穿戴",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iii-0-1",
+          "index": "iii-0-1",
+          "sourceIndex": "原表③ 服 · 0分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "band": "0分答案",
+          "text": "衣服",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-1",
+          "index": "iv-2-1",
+          "sourceIndex": "原表④ 苟 · 2分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "假如",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-2",
+          "index": "iv-2-2",
+          "sourceIndex": "原表④ 苟 · 2分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "假若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-3",
+          "index": "iv-2-3",
+          "sourceIndex": "原表④ 苟 · 2分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "倘若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-4",
+          "index": "iv-2-4",
+          "sourceIndex": "原表④ 苟 · 2分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "如果",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-5",
+          "index": "iv-2-5",
+          "sourceIndex": "原表④ 苟 · 2分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "若果",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-2-6",
+          "index": "iv-2-6",
+          "sourceIndex": "原表④ 苟 · 2分欄定位6",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "band": "2分答案",
+          "text": "若",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-1",
+          "index": "iv-0-1",
+          "sourceIndex": "原表④ 苟 · 0分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "很久",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-2",
+          "index": "iv-0-2",
+          "sourceIndex": "原表④ 苟 · 0分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "長久",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-3",
+          "index": "iv-0-3",
+          "sourceIndex": "原表④ 苟 · 0分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "長期",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-4",
+          "index": "iv-0-4",
+          "sourceIndex": "原表④ 苟 · 0分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "雖然",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-5",
+          "index": "iv-0-5",
+          "sourceIndex": "原表④ 苟 · 0分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "竟然",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-iv-0-6",
+          "index": "iv-0-6",
+          "sourceIndex": "原表④ 苟 · 0分欄定位6",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "band": "0分答案",
+          "text": "但",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-2-1",
+          "index": "v-2-1",
+          "sourceIndex": "原表⑤ 恆 · 2分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "2分答案",
+          "text": "常常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-2-2",
+          "index": "v-2-2",
+          "sourceIndex": "原表⑤ 恆 · 2分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "2分答案",
+          "text": "經常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-2-3",
+          "index": "v-2-3",
+          "sourceIndex": "原表⑤ 恆 · 2分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "2分答案",
+          "text": "時常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-2-4",
+          "index": "v-2-4",
+          "sourceIndex": "原表⑤ 恆 · 2分欄定位4",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "2分答案",
+          "text": "常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-2-5",
+          "index": "v-2-5",
+          "sourceIndex": "原表⑤ 恆 · 2分欄定位5",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "band": "2分答案",
+          "text": "往往",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-1-1",
+          "index": "v-1-1",
+          "sourceIndex": "原表⑤ 恆 · 1分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "band": "1分答案",
+          "text": "通常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-1-2",
+          "index": "v-1-2",
+          "sourceIndex": "原表⑤ 恆 · 1分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "band": "1分答案",
+          "text": "慣常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-1-3",
+          "index": "v-1-3",
+          "sourceIndex": "原表⑤ 恆 · 1分欄定位3",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "band": "1分答案",
+          "text": "恆常",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-0-1",
+          "index": "v-0-1",
+          "sourceIndex": "原表⑤ 恆 · 0分欄定位1",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "一直",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "id": "mark3-q12-v-0-2",
+          "index": "v-0-2",
+          "sourceIndex": "原表⑤ 恆 · 0分欄定位2",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "band": "0分答案",
+          "text": "永遠",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原表依靠在滿分欄重複印兩次；原表及逐詞紀錄照錄，位置另標示，不把重複當成新增獨立答案。",
+        "苟的1分欄原空白，沒有仿作1分示例；各分題詞解滿分2分。"
+      ]
+    },
+    "dse2015-q13": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "13. 試根據文意把以下文句譯為白話文。（3分）雖古所稱義烈之士何以過！",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "每個部分，語譯無誤，給1分，全題3分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "關鍵詞須語譯，非關鍵詞可不譯。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "語譯有以下任何一項錯誤，該部分不給分：I. 關鍵詞譯錯；II. 誤譯非關鍵詞；III. 有錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "文句不通、錯別字，最多只扣1分；如完全誤解原句文意，給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "意譯全題最高給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "部分（關鍵字詞）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "雖",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "即使是／縱然是／縱使／就算是",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "雖然",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "古所稱義烈之士",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "稱為／稱呼為／稱作／稱讚為／所指義烈之士",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "稱讚他（杜環）／稱杜環為",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "何以過",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "也比不上（他）／不能超越（他）／不能較他（杜環）優勝",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "有何過錯／有缺失／有什麼過份／有什麼問題／沒有不適合",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q13-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號 · 定位1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "即使(1)是古代所稱為忠義剛烈的人(1)也比不上（他）(1)！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號 · 定位2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "滿分答案（3分）",
+              "text": "即使(1)是古代被稱為有仁義的烈士(1)也不比杜環好呢(1)！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號 · 定位3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "就算是(1)自古以來的那些所謂正義忠烈的人也不比杜環正義忠烈(1)！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號 · 定位4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "杜環的行為是超越古代被稱為義烈的人！",
+              "comment": "（意譯，1分）",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號 · 定位5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "古代所稱作義烈的人(1)憑什麼勝過(1)杜環的行為！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號 · 定位6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "雖然古代所稱為的有義有勇的人(1)也沒有杜環這樣這做的的行為！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號 · 定位7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "古人所稱頌的義烈之士(1)也不給杜環有仁有義！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號 · 定位8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "因此古時所稱讚為有義氣的人(1)也不足為過！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號 · 定位9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "即使(1)這樣以前所稱的義烈的人(1)有什麼過失！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號 · 定位10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "即使(1)在古時被稱為義烈之士(1)也非常合理！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號 · 定位11",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "即使(1)稱呼杜環為古時的仗義忠烈之士也不過份。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號 · 定位12",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "雖然古代所稱為義烈之士(1)何以過錯！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號 · 定位13",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "不完備答案（1-2分）",
+              "text": "古代所指的忠義烈士(1)有誰能及能上杜環？(1)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號 · 定位14",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "不完備答案（1-2分）",
+              "text": "即使(1)古人稱讚她為有義氣、剛烈的人，又有何過錯！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+            },
+            {
+              "id": "mark3-q13-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號 · 定位15",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "雖然古代所稱呼義烈之士",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-16",
+              "index": "answer-16",
+              "sourceIndex": "未編號 · 定位16",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "雖古昔但稱他為義烈之士又有何不可！",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-17",
+              "index": "answer-17",
+              "sourceIndex": "未編號 · 定位17",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "雖古人常說忠義、義烈的人並無過失",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark3-q13-answer-18",
+              "index": "answer-18",
+              "sourceIndex": "未編號 · 定位18",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "稱杜環為古代的忠義剛烈的士人又有何過分？",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 5
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q13-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號 · 定位1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "即使(1)是古代所稱為忠義剛烈的人(1)也比不上（他）(1)！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號 · 定位2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "滿分答案（3分）",
+          "text": "即使(1)是古代被稱為有仁義的烈士(1)也不比杜環好呢(1)！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號 · 定位3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "就算是(1)自古以來的那些所謂正義忠烈的人也不比杜環正義忠烈(1)！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號 · 定位4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "杜環的行為是超越古代被稱為義烈的人！",
+          "comment": "（意譯，1分）",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號 · 定位5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "古代所稱作義烈的人(1)憑什麼勝過(1)杜環的行為！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號 · 定位6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "雖然古代所稱為的有義有勇的人(1)也沒有杜環這樣這做的的行為！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號 · 定位7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "古人所稱頌的義烈之士(1)也不給杜環有仁有義！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號 · 定位8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "因此古時所稱讚為有義氣的人(1)也不足為過！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號 · 定位9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "即使(1)這樣以前所稱的義烈的人(1)有什麼過失！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號 · 定位10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "即使(1)在古時被稱為義烈之士(1)也非常合理！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號 · 定位11",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "即使(1)稱呼杜環為古時的仗義忠烈之士也不過份。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號 · 定位12",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "雖然古代所稱為義烈之士(1)何以過錯！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號 · 定位13",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "不完備答案（1-2分）",
+          "text": "古代所指的忠義烈士(1)有誰能及能上杜環？(1)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號 · 定位14",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "不完備答案（1-2分）",
+          "text": "即使(1)古人稱讚她為有義氣、剛烈的人，又有何過錯！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "scoreMethod": "原稿不完備欄1–2分，分數依已印括註合計，未自行補判。"
+        },
+        {
+          "id": "mark3-q13-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號 · 定位15",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "雖然古代所稱呼義烈之士",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-16",
+          "index": "answer-16",
+          "sourceIndex": "未編號 · 定位16",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "雖古昔但稱他為義烈之士又有何不可！",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-17",
+          "index": "answer-17",
+          "sourceIndex": "未編號 · 定位17",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "雖古人常說忠義、義烈的人並無過失",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark3-q13-answer-18",
+          "index": "answer-18",
+          "sourceIndex": "未編號 · 定位18",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "稱杜環為古代的忠義剛烈的士人又有何過分？",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "原稿18則語譯原例全部保留，未編號定位為編者檢索標記；末兩則不完備例見PDF6。",
+        "每部分1分，全題3分；三部分合計不等於每個字逐一給分。意譯原例最高1分，原例語病與錯字照錄。"
+      ]
+    }
+  },
+  "analyses": {
+    "dse2015-q12": {
+      "focus": "五個詞解各2分；留意詞性、語境、近義詞原分類及多答混入錯誤的規則。",
+      "answer": "①依靠／依歸；②按照／依照／聽從／跟從／依從；③穿上／穿着／穿著／穿／身穿；④假如／假若／倘若／如果／若果／若；⑤常常／經常／時常／常／往往。",
+      "examples": {},
+      "shortAnswers": [
+        {
+          "part": "i",
+          "text": "依靠",
+          "score": 2,
+          "sourceId": "mark3-q12-i-2-1",
+          "sourceText": "依靠",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「依靠」：此處是老人無所依靠，解為依靠或依歸符合語境，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "依歸",
+          "score": 2,
+          "sourceId": "mark3-q12-i-2-2",
+          "sourceText": "依歸",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「依歸」：此處是老人無所依靠，解為依靠或依歸符合語境，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "依靠",
+          "score": 2,
+          "sourceId": "mark3-q12-i-2-3",
+          "sourceText": "依靠",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「依靠」：此處是老人無所依靠，解為依靠或依歸符合語境，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "依賴",
+          "score": 1,
+          "sourceId": "mark3-q12-i-1-1",
+          "sourceText": "依賴",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「依賴」：原表列不完備1分；雖接近尋求依靠或歸屬，仍未準確表達此處的依靠義。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "投靠",
+          "score": 1,
+          "sourceId": "mark3-q12-i-1-2",
+          "sourceText": "投靠",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「投靠」：原表列不完備1分；雖接近尋求依靠或歸屬，仍未準確表達此處的依靠義。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "歸宿",
+          "score": 1,
+          "sourceId": "mark3-q12-i-1-3",
+          "sourceText": "歸宿",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「歸宿」：原表列不完備1分；雖接近尋求依靠或歸屬，仍未準確表達此處的依靠義。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "家",
+          "score": 0,
+          "sourceId": "mark3-q12-i-0-1",
+          "sourceText": "家",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「家」：只解成家、居住處所或返回的動作，未解出依靠之義，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "居住",
+          "score": 0,
+          "sourceId": "mark3-q12-i-0-2",
+          "sourceText": "居住",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「居住」：只解成家、居住處所或返回的動作，未解出依靠之義，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "住處",
+          "score": 0,
+          "sourceId": "mark3-q12-i-0-3",
+          "sourceText": "住處",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「住處」：只解成家、居住處所或返回的動作，未解出依靠之義，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "歸處",
+          "score": 0,
+          "sourceId": "mark3-q12-i-0-4",
+          "sourceText": "歸處",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「歸處」：只解成家、居住處所或返回的動作，未解出依靠之義，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "i",
+          "text": "歸去",
+          "score": 0,
+          "sourceId": "mark3-q12-i-0-5",
+          "sourceText": "歸去",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「歸去」：只解成家、居住處所或返回的動作，未解出依靠之義，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "按照",
+          "score": 2,
+          "sourceId": "mark3-q12-ii-2-1",
+          "sourceText": "按照",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「按照」：指依照對方的話行事，具體表達照着做或聽從，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "依照",
+          "score": 2,
+          "sourceId": "mark3-q12-ii-2-2",
+          "sourceText": "依照",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「依照」：指依照對方的話行事，具體表達照着做或聽從，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "聽從",
+          "score": 2,
+          "sourceId": "mark3-q12-ii-2-3",
+          "sourceText": "聽從",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「聽從」：指依照對方的話行事，具體表達照着做或聽從，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "跟從",
+          "score": 2,
+          "sourceId": "mark3-q12-ii-2-4",
+          "sourceText": "跟從",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「跟從」：指依照對方的話行事，具體表達照着做或聽從，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "依從",
+          "score": 2,
+          "sourceId": "mark3-q12-ii-2-5",
+          "sourceText": "依從",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「依從」：指依照對方的話行事，具體表達照着做或聽從，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "遵從",
+          "score": 1,
+          "sourceId": "mark3-q12-ii-1-1",
+          "sourceText": "遵從",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「遵從」：原表列不完備1分；與聽從或照辦相近，但原稿未把這個詞列入完整表述，不自行改判。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "順從",
+          "score": 1,
+          "sourceId": "mark3-q12-ii-1-2",
+          "sourceText": "順從",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「順從」：原表列不完備1分；與聽從或照辦相近，但原稿未把這個詞列入完整表述，不自行改判。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "照着",
+          "score": 1,
+          "sourceId": "mark3-q12-ii-1-3",
+          "sourceText": "照着",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「照着」：原表列不完備1分；與聽從或照辦相近，但原稿未把這個詞列入完整表述，不自行改判。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "跟照",
+          "score": 1,
+          "sourceId": "mark3-q12-ii-1-4",
+          "sourceText": "跟照",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「跟照」：原表列不完備1分；與聽從或照辦相近，但原稿未把這個詞列入完整表述，不自行改判。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "聽",
+          "score": 1,
+          "sourceId": "mark3-q12-ii-1-5",
+          "sourceText": "聽",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「聽」：原表列不完備1分；與聽從或照辦相近，但原稿未把這個詞列入完整表述，不自行改判。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "順應",
+          "score": 0,
+          "sourceId": "mark3-q12-ii-0-1",
+          "sourceText": "順應",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「順應」：此處是依照話語行事，不是順應形勢、信任、接納、相像或只聽到聲音，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "信任",
+          "score": 0,
+          "sourceId": "mark3-q12-ii-0-2",
+          "sourceText": "信任",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「信任」：此處是依照話語行事，不是順應形勢、信任、接納、相像或只聽到聲音，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "接納",
+          "score": 0,
+          "sourceId": "mark3-q12-ii-0-3",
+          "sourceText": "接納",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「接納」：此處是依照話語行事，不是順應形勢、信任、接納、相像或只聽到聲音，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "就像",
+          "score": 0,
+          "sourceId": "mark3-q12-ii-0-4",
+          "sourceText": "就像",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「就像」：此處是依照話語行事，不是順應形勢、信任、接納、相像或只聽到聲音，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "ii",
+          "text": "聽到",
+          "score": 0,
+          "sourceId": "mark3-q12-ii-0-5",
+          "sourceText": "聽到",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「聽到」：此處是依照話語行事，不是順應形勢、信任、接納、相像或只聽到聲音，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "穿上",
+          "score": 2,
+          "sourceId": "mark3-q12-iii-2-1",
+          "sourceText": "穿上",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「穿上」：服在此是穿着破衣的動詞，原表所列穿上、穿着等表述均滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "穿着",
+          "score": 2,
+          "sourceId": "mark3-q12-iii-2-2",
+          "sourceText": "穿着",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「穿着」：服在此是穿着破衣的動詞，原表所列穿上、穿着等表述均滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "穿著",
+          "score": 2,
+          "sourceId": "mark3-q12-iii-2-3",
+          "sourceText": "穿著",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「穿著」：服在此是穿着破衣的動詞，原表所列穿上、穿着等表述均滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "穿",
+          "score": 2,
+          "sourceId": "mark3-q12-iii-2-4",
+          "sourceText": "穿",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「穿」：服在此是穿着破衣的動詞，原表所列穿上、穿着等表述均滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "身穿",
+          "score": 2,
+          "sourceId": "mark3-q12-iii-2-5",
+          "sourceText": "身穿",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「身穿」：服在此是穿着破衣的動詞，原表所列穿上、穿着等表述均滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "穿戴",
+          "score": 1,
+          "sourceId": "mark3-q12-iii-1-1",
+          "sourceText": "穿戴",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「穿戴」：穿戴涉及較廣的服飾配戴，原表只列不完備1分，照原分類保留。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iii",
+          "text": "衣服",
+          "score": 0,
+          "sourceId": "mark3-q12-iii-0-1",
+          "sourceText": "衣服",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「衣服」：衣服是名詞，未能解出穿着的動作，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "假如",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-1",
+          "sourceText": "假如",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「假如」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "假若",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-2",
+          "sourceText": "假若",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「假若」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "倘若",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-3",
+          "sourceText": "倘若",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「倘若」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "如果",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-4",
+          "sourceText": "如果",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「如果」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "若果",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-5",
+          "sourceText": "若果",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「若果」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "若",
+          "score": 2,
+          "sourceId": "mark3-q12-iv-2-6",
+          "sourceText": "若",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「若」：苟引出無人侍奉母親的假設條件，譯作假如等假設連詞，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "很久",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-1",
+          "sourceText": "很久",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「很久」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "長久",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-2",
+          "sourceText": "長久",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「長久」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "長期",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-3",
+          "sourceText": "長期",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「長期」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "雖然",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-4",
+          "sourceText": "雖然",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「雖然」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "竟然",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-5",
+          "sourceText": "竟然",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「竟然」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "iv",
+          "text": "但",
+          "score": 0,
+          "sourceId": "mark3-q12-iv-0-6",
+          "sourceText": "但",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「但」：苟在此不是長時間、轉折或驚訝語氣，這個表述不合假設條件，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "常常",
+          "score": 2,
+          "sourceId": "mark3-q12-v-2-1",
+          "sourceText": "常常",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「常常」：恆謂是經常說，表示反覆出現的頻率，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "經常",
+          "score": 2,
+          "sourceId": "mark3-q12-v-2-2",
+          "sourceText": "經常",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「經常」：恆謂是經常說，表示反覆出現的頻率，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "時常",
+          "score": 2,
+          "sourceId": "mark3-q12-v-2-3",
+          "sourceText": "時常",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「時常」：恆謂是經常說，表示反覆出現的頻率，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "常",
+          "score": 2,
+          "sourceId": "mark3-q12-v-2-4",
+          "sourceText": "常",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「常」：恆謂是經常說，表示反覆出現的頻率，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "往往",
+          "score": 2,
+          "sourceId": "mark3-q12-v-2-5",
+          "sourceText": "往往",
+          "sourceCategory": "2分答案",
+          "sourceComment": "",
+          "analysis": "「往往」：恆謂是經常說，表示反覆出現的頻率，原表列滿分2分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "通常",
+          "score": 1,
+          "sourceId": "mark3-q12-v-1-1",
+          "sourceText": "通常",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「通常」：原表列不完備1分；與經常義相近，但不能擅自與滿分接受表合併。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "慣常",
+          "score": 1,
+          "sourceId": "mark3-q12-v-1-2",
+          "sourceText": "慣常",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「慣常」：原表列不完備1分；與經常義相近，但不能擅自與滿分接受表合併。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "恆常",
+          "score": 1,
+          "sourceId": "mark3-q12-v-1-3",
+          "sourceText": "恆常",
+          "sourceCategory": "1分答案",
+          "sourceComment": "",
+          "analysis": "「恆常」：原表列不完備1分；與經常義相近，但不能擅自與滿分接受表合併。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "一直",
+          "score": 0,
+          "sourceId": "mark3-q12-v-0-1",
+          "sourceText": "一直",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「一直」：一直或永遠偏向持續或永久，未準確解出此處經常說的頻率，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        },
+        {
+          "part": "v",
+          "text": "永遠",
+          "score": 0,
+          "sourceId": "mark3-q12-v-0-2",
+          "sourceText": "永遠",
+          "sourceCategory": "0分答案",
+          "sourceComment": "",
+          "analysis": "「永遠」：一直或永遠偏向持續或永久，未準確解出此處經常說的頻率，原表列0分。",
+          "improve": "按文句語境解出指定字的詞性與意思；多答時不要混入錯誤答案。"
+        }
+      ],
+      "choices": {},
+      "notices": [
+        "原表依靠在滿分欄重複印兩次；原表及逐詞紀錄照錄，位置另標示，不把重複當成新增獨立答案。",
+        "苟的1分欄原空白，沒有仿作1分示例；各分題詞解滿分2分。"
+      ]
+    },
+    "dse2015-q13": {
+      "focus": "假設讓步、古代被稱為義士的人、不能勝過杜環三部分各1分。",
+      "answer": "即使是古代所稱為忠義剛烈的人，也比不上他（杜環）！",
+      "examples": {
+        "answer-1": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "三部分即使、古代所稱的忠義剛烈之人及不能勝過杜環，各1分，原3分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-2": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "讓步假設、古代被稱為義士及與杜環比較三部分完整，原各1分，共3分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-3": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "就算與不能勝過杜環各1分；古所稱譯成自古以來所謂，未準確表達古代被稱為的關係，原2分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-4": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "只概括杜環勝過古人的整句意思，沒有逐部分對應原句，依原意譯最高1分，不能按三項補分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-5": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "古所稱與比較反問各1分；漏譯雖的假設讓步，原2分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-6": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "雖錯作雖然，末部分語意不準且不通；原只在古代所稱之人註1分，語病照錄不改原分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-7": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "漏譯雖，末部分不通；原只對古所稱註1分。「不給」等原措辭保留，不自行替換後補判。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-8": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "雖誤作因此，何以過誤作不足為過；中間部分原1分，共1分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-9": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "即使與古所稱各1分；何以過是不能勝過杜環，不是過失，原2分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-10": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "假設讓步與古所稱各1分；非常合理沒有譯出比較，原2分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-11": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "即使原1分；其餘誤作把杜環稱為古人及稱呼不過分，兩部分不給分，共1分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-12": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "雖然不合雖的假設，過錯不合勝過；原只在古所稱部分註1分，共1分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-13": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "古所稱及不能勝過杜環兩部分原各1分，漏雖所以2分；原句及能上照錄。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-14": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "即使原1分；古所稱誤作古人稱讚她，何以過又誤作過錯，原1分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-15": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "雖然誤譯假設，句子殘缺，原列0分；不因見到部分原文字便自行補分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-16": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "未準確譯出雖，把古所稱及何以過誤作稱呼是否可以，原0分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-17": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "沒有譯出即使，並把比較改成沒有過失，整體誤解原意，原0分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        },
+        "answer-18": {
+          "strength": "核對假設讓步、古代所稱的義士及不能勝過杜環三部分。",
+          "judgement": "把古所稱誤作稱杜環為古人，何以過誤作過分，又漏假設讓步，原0分。",
+          "improve": "先譯即使，再指古代被稱為義士的人，最後譯不能勝過杜環；不要把過解成過失、過分或合理與否。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "原稿18則語譯原例全部保留，未編號定位為編者檢索標記；末兩則不完備例見PDF6。",
+        "每部分1分，全題3分；三部分合計不等於每個字逐一給分。意譯原例最高1分，原例語病與錯字照錄。"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "file": "mark3.pdf",
+      "driveId": "1L67g3XTA4mCLp3bIhrIAi3N6OkeweoeZ",
+      "title": "第三組評卷參考",
+      "sha256": "e16d492e47e0c78db5e52c2697c482b2034c29f79ab6af06a2a61147cc94db08"
+    }
+  ],
+  "verification": {
+    "scannedVisualPages": {
+      "mark3.pdf": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "sourceHashes": {
+      "mark3.pdf": "e16d492e47e0c78db5e52c2697c482b2034c29f79ab6af06a2a61147cc94db08"
+    },
+    "excluded": "獨立考生試卷樣本、原頁圖片及手寫旁註；第14–19題仍待本輪完整收錄。"
+  }
+}
