@@ -47,3 +47,17 @@
 本地完成並通過測試，內容提交 `33c9bea`。
 
 嘗試推送公開儲存庫main時，自動審批拒絕：認為本次訊息沒有明確授權這批內容的公開發布。沒有改用其他途徑發布。正式網站未更新，待取得本批發布授權後，先重新核對遠端main、整合任何新提交，再正常推送並驗證部署。
+
+
+## 批准後發布（最新狀態）
+
+用戶本對話回覆「批准」，授權發布上述2013成果。遠端未有新增修改，命令列推送因沒有GitHub登入憑證失敗，其後使用已連接GitHub發布。
+
+- 公開main提交：`c417ffb698386c3a7305fb65d51c66699f1e4d09`。
+- 發布tree：`ccfb73afbaf61fcd23e2110c6cb19ef1ce341f13`，與本地609項測試通過的版本完全相同；11個檔案blob SHA逐一相符。
+- 分支更新帶預期舊SHA `29a66b52f5fc4f2912da7af9b8111121be875df1`，非強制更新。
+- Cloudflare Pages檢查 `144846657605`：completed／success，Deployed successfully；完成於2026-12-04 13:35:57（香港）。
+- 正式網站入口已載入本批`20261204-2013-answer-batch5`資料版本；`dist/dse2013-marking-reference.js`、`dist/dse2013-answer-analysis.js`及`dist/marking/2013/reference-text.json`均已從正式網站重新下載，與本地逐位元組相符（complete、19題、92分、337項）。
+- 正式老師頁：https://readingcoach.pages.dev/#answers/2013/16 。
+
+前節為當時被拒的歷史狀態，以本節為最新發布結果。下一步仍為2012原稿盤點及年份接入；Word排版延後。
