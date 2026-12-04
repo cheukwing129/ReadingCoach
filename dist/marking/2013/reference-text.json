@@ -4,7 +4,7 @@
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "verifiedAt": "2026-12-04",
-  "scope": "白話文第1–12題12題59分已完整整理；文言第13–19題7題33分待核對（全年19題92分）",
+  "scope": "第1–15題15題76分已完整整理（白話文59分、文言已收17分）；文言第16–19題4題16分待核對（全年19題92分）",
   "completedQuestions": [
     1,
     2,
@@ -17,12 +17,12 @@
     9,
     10,
     11,
-    12
-  ],
-  "pendingQuestions": [
+    12,
     13,
     14,
-    15,
+    15
+  ],
+  "pendingQuestions": [
     16,
     17,
     18,
@@ -46,6 +46,18 @@
       "driveId": "1lRIBd6G1J-PO8KlhBE5Rk1Ov_CCchZuP",
       "title": "2013-DSE_中國語文(試卷一)_選擇題答案.pdf",
       "sha256": "41811423a891b78992a12b107419e54864d29b35f5ecd49c5e0753b5ac77e3d0"
+    },
+    {
+      "file": "mark3.pdf",
+      "driveId": "1elEhtXs0RyyzG3W1K3Mt3V31fUd1mZlb",
+      "title": "第三組評卷參考修訂版（未印修訂日期）",
+      "sha256": "4fe9e873216b5892f34f25f5ec9d927e7bdaac0cfdd7fdbc6d72dc0e84958b01"
+    },
+    {
+      "file": "official-full.pdf",
+      "url": "https://dsepp.com/wp-content/uploads/2018/12/2013-DSE-CH-LANG-1-MS.pdf",
+      "title": "正式評卷參考掃描彙編（公開鏡像）",
+      "sha256": "54aac9cfb9f92e5396f5f5dd7592af8d8c83af19737ea0e851a677b9d2ef6ab4"
     }
   ],
   "generalPrinciples": [],
@@ -7028,6 +7040,20 @@
               "sourcePage": 9
             }
           ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編補充參考答案（PDF第6頁；原段未逐例標分）：",
+          "bold": true,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者引用古今中外的事例，諷刺／感慨世人／政客隨意立誓卻又不守信諾，並提醒我們不要輕易相信他們的誓言。同時，作者亦忠告人們當謹言慎行，不要隨便許下信誓。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
         }
       ],
       "examples": [
@@ -7396,16 +7422,4251 @@
       "meetingPages": [],
       "teacherPages": [],
       "notes": [
-        "以下24則均為單項目的的原例，分三組各按滿分2／1／2分展示；原稿沒有整題3–5分示例，未拼接成新原例。上方參考答案列整體方向。",
+        "第二組修訂版以下24則均為單項目的原例，分三組各按滿分2／1／2分展示。正式彙編另載完整參考段落，未逐例標分，另按原文保存，不自行定作原稿5分示例。",
         "不要輕信不等於不要相信；不要隨便發誓不等於不應發誓。原修訂版紅字及不同分數表述全部保留。",
         "錯誤目的或無關陳述按冗文扣分，全題最多扣1分；只概述內容或摘錄原文說明大意不給分，也不視作冗文。混淆內容與目的者仍按原稿可就表達酌量給分，不以關鍵詞機械判斷。",
         "原表「諷刺／嘲笑／責備／感慨人們不守誓言」合為一個完整替代表述，沒有把動詞單獨列成滿分原例。"
       ]
+    },
+    "dse2013-q13": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第13題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4或5個錯別字扣2分，6個或以上錯別字扣3分，最多扣3分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第13題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生答多於一個答案，而答案包含正確及錯誤答案，給0分；若答案不包含錯誤答案，則選取得分較高的答案。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "paragraph",
+          "text": "每道分題最多只扣一個錯別字。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "題號",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案（2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不完備答案（1分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "① 說",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "仰慕／敬重／佩服／欣賞／悅服／拜服",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "喜歡／喜愛／讚美／悅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說話／游說／說明／取悅／符合",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "② 遺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "送(給)／給(予)／贈送／餽贈",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "留給／派送／賞賜／捐贈",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "遺失／遺忘／遺棄／遺下／遺漏／送走／分發／分給／遣送／遺留",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "③ 造",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "拜訪／造訪／探訪／到訪／到達／至／到／去到",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "前往／前去／至到",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "製造／建造",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "④ 去",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "離開／離去",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "前往／過去／死亡／出國／失去",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "⑤ 之",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "這件事／此消息／北郭騷自殺為晏子伸冤一事／北郭騷自殺一事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "北郭騷為晏子伸冤一事／北郭騷死亡一事／自刎一事／那件事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "北郭騷／這／此／這番話／自刎／死訊／事件／消息",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-i-1",
+              "index": "i-1",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "仰慕",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-2",
+              "index": "i-2",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "敬重",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-3",
+              "index": "i-3",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "佩服",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-4",
+              "index": "i-4",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "欣賞",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-5",
+              "index": "i-5",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "悅服",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-6",
+              "index": "i-6",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "拜服",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-7",
+              "index": "i-7",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "喜歡",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-8",
+              "index": "i-8",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "喜愛",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-9",
+              "index": "i-9",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "讚美",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-10",
+              "index": "i-10",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "悅",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-11",
+              "index": "i-11",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "說話",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-12",
+              "index": "i-12",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "游說",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-13",
+              "index": "i-13",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "說明",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-14",
+              "index": "i-14",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "取悅",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-i-15",
+              "index": "i-15",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "符合",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "送",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2,
+              "sourceText": "送(給)",
+              "sourceVariantExpanded": true
+            },
+            {
+              "id": "mark3-q13-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "送給",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2,
+              "sourceText": "送(給)",
+              "sourceVariantExpanded": true
+            },
+            {
+              "id": "mark3-q13-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "給",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2,
+              "sourceText": "給(予)",
+              "sourceVariantExpanded": true
+            },
+            {
+              "id": "mark3-q13-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "給予",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2,
+              "sourceText": "給(予)",
+              "sourceVariantExpanded": true
+            },
+            {
+              "id": "mark3-q13-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "贈送",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "餽贈",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "留給",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "派送",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "賞賜",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "捐贈",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺失",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺忘",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-13",
+              "index": "ii-13",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺棄",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-14",
+              "index": "ii-14",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺下",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-15",
+              "index": "ii-15",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺漏",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-16",
+              "index": "ii-16",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "送走",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-17",
+              "index": "ii-17",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "分發",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-18",
+              "index": "ii-18",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "分給",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-19",
+              "index": "ii-19",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遣送",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-ii-20",
+              "index": "ii-20",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "遺留",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-iii-1",
+              "index": "iii-1",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "拜訪",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-2",
+              "index": "iii-2",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "造訪",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-3",
+              "index": "iii-3",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "探訪",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-4",
+              "index": "iii-4",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "到訪",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-5",
+              "index": "iii-5",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "到達",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-6",
+              "index": "iii-6",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "至",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-7",
+              "index": "iii-7",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "到",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-8",
+              "index": "iii-8",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "去到",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-9",
+              "index": "iii-9",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "前往",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-10",
+              "index": "iii-10",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "前去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-11",
+              "index": "iii-11",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "至到",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-12",
+              "index": "iii-12",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "製造",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iii-13",
+              "index": "iii-13",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "建造",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-iv-1",
+              "index": "iv-1",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "離開",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-2",
+              "index": "iv-2",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "離去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-3",
+              "index": "iv-3",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "前往",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-4",
+              "index": "iv-4",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "過去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-5",
+              "index": "iv-5",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "死亡",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-6",
+              "index": "iv-6",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "出國",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-iv-7",
+              "index": "iv-7",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "iv",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "失去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "examples": [
+            {
+              "id": "mark3-q13-v-1",
+              "index": "v-1",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "這件事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-2",
+              "index": "v-2",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "此消息",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-3",
+              "index": "v-3",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "北郭騷自殺為晏子伸冤一事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-4",
+              "index": "v-4",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "北郭騷自殺一事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-5",
+              "index": "v-5",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "北郭騷為晏子伸冤一事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-6",
+              "index": "v-6",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "北郭騷死亡一事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-7",
+              "index": "v-7",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "自刎一事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-8",
+              "index": "v-8",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "那件事",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-9",
+              "index": "v-9",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "北郭騷",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-10",
+              "index": "v-10",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "這",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-11",
+              "index": "v-11",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "此",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-12",
+              "index": "v-12",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "這番話",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-13",
+              "index": "v-13",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "自刎",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-14",
+              "index": "v-14",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "死訊",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-15",
+              "index": "v-15",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "事件",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            },
+            {
+              "id": "mark3-q13-v-16",
+              "index": "v-16",
+              "sourceIndex": "原表逐項展開",
+              "sourceIndexGenerated": true,
+              "part": "v",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "消息",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 2
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第13題：每題2分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "分題",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "滿分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "0分答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "①",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "仰慕／敬重",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說話／游說／說明／取悅",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "②",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "送（給）／給（予）／贈送",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "遺失／遺忘／遺下",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "③",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "到達／到／拜訪／造訪",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "製造／建造",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "④",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "離開／離去",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "前往／過去／死亡／失去",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "⑤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "這件事／北郭騷自殺一事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "北郭騷／這／自刎／死訊／事件／消息",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q13-i-1",
+          "index": "i-1",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "仰慕",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-2",
+          "index": "i-2",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "敬重",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-3",
+          "index": "i-3",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "佩服",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-4",
+          "index": "i-4",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "欣賞",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-5",
+          "index": "i-5",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "悅服",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-6",
+          "index": "i-6",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "拜服",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-7",
+          "index": "i-7",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "喜歡",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-8",
+          "index": "i-8",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "喜愛",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-9",
+          "index": "i-9",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "讚美",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-10",
+          "index": "i-10",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "悅",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-11",
+          "index": "i-11",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "說話",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-12",
+          "index": "i-12",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "游說",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-13",
+          "index": "i-13",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "說明",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-14",
+          "index": "i-14",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "取悅",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-i-15",
+          "index": "i-15",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "符合",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "送",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "sourceText": "送(給)",
+          "sourceVariantExpanded": true
+        },
+        {
+          "id": "mark3-q13-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "送給",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "sourceText": "送(給)",
+          "sourceVariantExpanded": true
+        },
+        {
+          "id": "mark3-q13-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "給",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "sourceText": "給(予)",
+          "sourceVariantExpanded": true
+        },
+        {
+          "id": "mark3-q13-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "給予",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2,
+          "sourceText": "給(予)",
+          "sourceVariantExpanded": true
+        },
+        {
+          "id": "mark3-q13-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "贈送",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "餽贈",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "留給",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "派送",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "賞賜",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "捐贈",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺失",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺忘",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-13",
+          "index": "ii-13",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺棄",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-14",
+          "index": "ii-14",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺下",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-15",
+          "index": "ii-15",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺漏",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-16",
+          "index": "ii-16",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "送走",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-17",
+          "index": "ii-17",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "分發",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-18",
+          "index": "ii-18",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "分給",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-19",
+          "index": "ii-19",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遣送",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-ii-20",
+          "index": "ii-20",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "遺留",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-1",
+          "index": "iii-1",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "拜訪",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-2",
+          "index": "iii-2",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "造訪",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-3",
+          "index": "iii-3",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "探訪",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-4",
+          "index": "iii-4",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "到訪",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-5",
+          "index": "iii-5",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "到達",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-6",
+          "index": "iii-6",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "至",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-7",
+          "index": "iii-7",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "到",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-8",
+          "index": "iii-8",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "去到",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-9",
+          "index": "iii-9",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "前往",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-10",
+          "index": "iii-10",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "前去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-11",
+          "index": "iii-11",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "至到",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-12",
+          "index": "iii-12",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "製造",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iii-13",
+          "index": "iii-13",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "建造",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-1",
+          "index": "iv-1",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "離開",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-2",
+          "index": "iv-2",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "離去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-3",
+          "index": "iv-3",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "前往",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-4",
+          "index": "iv-4",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "過去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-5",
+          "index": "iv-5",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "死亡",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-6",
+          "index": "iv-6",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "出國",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-iv-7",
+          "index": "iv-7",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "iv",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "失去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-1",
+          "index": "v-1",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "這件事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-2",
+          "index": "v-2",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "此消息",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-3",
+          "index": "v-3",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "北郭騷自殺為晏子伸冤一事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-4",
+          "index": "v-4",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "北郭騷自殺一事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-5",
+          "index": "v-5",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "北郭騷為晏子伸冤一事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-6",
+          "index": "v-6",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "北郭騷死亡一事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-7",
+          "index": "v-7",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "自刎一事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-8",
+          "index": "v-8",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "那件事",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-9",
+          "index": "v-9",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "北郭騷",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-10",
+          "index": "v-10",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "這",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-11",
+          "index": "v-11",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "此",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-12",
+          "index": "v-12",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "這番話",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-13",
+          "index": "v-13",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "自刎",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-14",
+          "index": "v-14",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "死訊",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-15",
+          "index": "v-15",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "事件",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        },
+        {
+          "id": "mark3-q13-v-16",
+          "index": "v-16",
+          "sourceIndex": "原表逐項展開",
+          "sourceIndexGenerated": true,
+          "part": "v",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "消息",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 2
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第三組修訂版共71項完整詞解表述；送（給）、給（予）展開為四個可接受詞，原表括號形式亦保留，不是新增評分詞。",
+        "「去」原表沒有1分例，未補造。「去到」2分／「至到」1分、「給予」2分／「分給」0分、「此消息」2分／「消息」0分均按原表保存。",
+        "正式彙編是較簡的兩欄表；完整三欄分類依第三組修訂版，兩表分開標來源。",
+        "本題錯別字合計按1個不扣、2–3個扣1、4–5個扣2、6個以上扣3，最多3分；每分題最多扣一個錯別字、同組同錯只計一次、0分答案不再扣錯字。不要改成每錯字一律扣1分。",
+        "多答含錯誤整項0分；沒有錯誤則取較高分。短卡分數為原表基本分，尚須套用適用的錯別字及表達規則。"
+      ]
+    },
+    "dse2013-q14": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第14題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第14題評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "本題須扣錯別字分，最多扣2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "請以o標示扣分的錯別字，系統將自動扣分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "假若答案為0分，句內錯別字不扣分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "假若欠標點，請當別字處理，請以o標示在句末；欠標點最多只扣1次。14.1：晏子見疑於齊君。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案須是被動句式，晏子須為主語，整句語譯正確，方可給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "如主語為齊君，最高只給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "只作意譯，或用詞不精確，或有語病，最高只給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "文意不通、語意錯誤，可給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "paragraph",
+          "text": "14.2：夫子將焉適？",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "語譯準確，用詞恰當，給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "能準確把「適」字譯作「前往」，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "須把「夫子」字譯作「先生」、「老師」；譯作「你」、「您」、「晏子」、「夫子」，不給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "須把「將」字譯作「打算」、「計劃」、「即將」、「將要」。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確譯出「適」字，可給1分；「夫子」和「將」兩字只須準確譯出一字即可給另1分。如準確譯出「夫子」和「將」兩字，也只可給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "paragraph",
+          "text": "文意不通、語意錯誤，可給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10,
+          "examples": [
+            {
+              "id": "mark2-q14-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號·第10頁·i-1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "晏子被齊君懷疑。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號·第10頁·i-2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "晏子受到齊君懷疑。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號·第10頁·i-3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "齊王懷疑晏子。",
+              "comment": "主語為齊君",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號·第10頁·i-4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "晏子懷疑於齊君。",
+              "comment": "文句不通",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號·第10頁·i-5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "晏子被齊君質疑。",
+              "comment": "用詞欠準確",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號·第10頁·i-6",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "晏子知道齊君對自己有所懷疑。",
+              "comment": "誤解「見字」，大意不失",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號·第10頁·i-7",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "晏子知道齊君懷疑自己。",
+              "comment": "大意不失",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號·第10頁·i-8",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "晏子認為齊君有可疑之處。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號·第10頁·i-9",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "晏子看見齊君有不妥的地方。",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark2-q14-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號·第10頁·i-10",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "晏子看見齊君十分煩惱。",
+              "comment": "理解錯誤",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 10
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11,
+          "examples": [
+            {
+              "id": "mark2-q14-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號·第11頁·ii-1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "先生打算前往哪裏？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號·第11頁·ii-2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "老師計畫前往什麼地方？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號·第11頁·ii-3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "晏子你將會到哪處呢？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號·第11頁·ii-4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "夫子打算前往什麼地方？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號·第11頁·ii-5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "先生去什麼地方呢？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號·第11頁·ii-6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "你前往哪裏？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號·第11頁·ii-7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "晏子往哪裏去？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號·第11頁·ii-8",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "老師將如何處理？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號·第11頁·ii-9",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "那你適應嗎？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號·第11頁·ii-10",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "你可有不適？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號·第11頁·ii-11",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "晏嬰是否適合？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark2-q14-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "未編號·第11頁·ii-12",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "先生你近日好嗎？",
+              "comment": "理解錯誤",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 11
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第14題：①晏子被齊君懷疑。（2分）②先生／夫子打算前往哪裏？（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6,
+          "examples": [
+            {
+              "id": "official-full-q14-ii-variant",
+              "index": "ii-formal-variant",
+              "sourceIndex": "正式彙編斜線替代稱謂展開",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "正式彙編滿分譯法（2分）",
+              "text": "夫子打算前往哪裏？",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "official-full.pdf",
+              "sourcePage": 6,
+              "sourceText": "先生／夫子打算前往哪裏？",
+              "sourceVariantExpanded": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q14-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號·第10頁·i-1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "晏子被齊君懷疑。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號·第10頁·i-2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "晏子受到齊君懷疑。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號·第10頁·i-3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "齊王懷疑晏子。",
+          "comment": "主語為齊君",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號·第10頁·i-4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "晏子懷疑於齊君。",
+          "comment": "文句不通",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號·第10頁·i-5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "晏子被齊君質疑。",
+          "comment": "用詞欠準確",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號·第10頁·i-6",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "晏子知道齊君對自己有所懷疑。",
+          "comment": "誤解「見字」，大意不失",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號·第10頁·i-7",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "晏子知道齊君懷疑自己。",
+          "comment": "大意不失",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號·第10頁·i-8",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "晏子認為齊君有可疑之處。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號·第10頁·i-9",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "晏子看見齊君有不妥的地方。",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號·第10頁·i-10",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "晏子看見齊君十分煩惱。",
+          "comment": "理解錯誤",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark2-q14-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號·第11頁·ii-1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "先生打算前往哪裏？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號·第11頁·ii-2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "老師計畫前往什麼地方？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號·第11頁·ii-3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "晏子你將會到哪處呢？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號·第11頁·ii-4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "夫子打算前往什麼地方？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號·第11頁·ii-5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "先生去什麼地方呢？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號·第11頁·ii-6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "你前往哪裏？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號·第11頁·ii-7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "晏子往哪裏去？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號·第11頁·ii-8",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "老師將如何處理？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號·第11頁·ii-9",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "那你適應嗎？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號·第11頁·ii-10",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "你可有不適？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號·第11頁·ii-11",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "晏嬰是否適合？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark2-q14-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "未編號·第11頁·ii-12",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "先生你近日好嗎？",
+          "comment": "理解錯誤",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "official-full-q14-ii-variant",
+          "index": "ii-formal-variant",
+          "sourceIndex": "正式彙編斜線替代稱謂展開",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "正式彙編滿分譯法（2分）",
+          "text": "夫子打算前往哪裏？",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 6,
+          "sourceText": "先生／夫子打算前往哪裏？",
+          "sourceVariantExpanded": true
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "完整第二組修訂版第10–11頁共22則0–2分原例；另保留正式彙編的一則不同措辭滿分譯法，共23則。此前僅據彙編稱沒有低分例的說明已更正。",
+        "①須晏子為主語的被動句才2分，齊王懷疑晏子原列1分。②適的去向1分；夫子或將譯對其一另1分，兩字皆對仍只另1分，不是三字各1分。",
+        "夫子譯成你／您／晏子／夫子，該字不給分；但將與適皆對仍可2分。先生去什麼地方呢也可藉稱謂與適2分，未譯將不等於不能滿分。",
+        "第14題適用第二組錯別字規則：1個不扣、2–3個扣1、4個以上扣2，最多2分；0分答案句內錯字不扣。欠標點按別字處理，全題欠標點最多只扣1次。",
+        "原稿「系統將自動扣分」是當年閱卷指示，照錄作來源；本網站沒有據此啟用自由語譯的自動錯字扣分，未知表述仍須人工核對。"
+      ]
+    },
+    "dse2013-q15": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第13題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4或5個錯別字扣2分，6個或以上錯別字扣3分，最多扣3分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第15題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生準確指出北郭騷「於利不苟取」的事例，解釋完備，最高可給3分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生準確指出北郭騷「於利不苟取」的事例，解釋略欠完備，最高可給2分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生準確指出北郭騷「於利不苟取」的事例，但欠解釋，最高可給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "若考生錯選事例或未有舉事例，則全題給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "據文意，「利」指的是「貨財」，而「不苟取」指的是「取之有道」，可與《論語》：「富與貴是人之所欲也，不以其道得之，不處也」互相印證。若考生錯解「於利不苟取」的意思，則全題給0分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "事例：(1分)",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷只取去(晏子)所贈的糧食(粟)而退還其所贈之金錢(金)。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "解釋：(2分)",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生的答案需說明：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "奉養母親的基本條件：糧食而非金錢",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷的行事原則（扣緊「於利不苟取」）：不貪心／不貪便宜／無功不受祿／不取非份之賞",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "完備解釋：（舉例）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "粟是生活(奉養母親)基本所需而金不是，所以北郭騷不貪心／不貪便宜／無功不受祿，只取奉養母親所必需的（糧食）。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "粟是生活基本(奉養母親)所需，所以北郭騷不貪心／不貪便宜，只取奉養母親所必需的（糧食）。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "金不是生活(奉養母親)所必需，所以北郭騷不貪心／不貪便宜／無功不受祿，只取奉養母親所必需的（糧食）。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "examples": [
+            {
+              "id": "mark3-q15-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第4頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "北郭騷為了養活母親才求助於晏子，晏子送給他糧食和金錢。古者無功不受祿，有了糧食便足以供養母親，故他只收下糧食而謝絕了金錢，可見他不會見利忘義，屬於利不苟取。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第4頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "晏子送給他糧食和金錢，但他只收下奉母所需的糧食而謝絕了金錢，可見他不貪心，屬於利不苟取。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第4頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "晏子送給他糧食和金錢，但他只收下奉母所需的糧食而謝絕了金錢，可見他於利不苟取。",
+              "comment": "解釋欠完備",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第4頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "北郭騷無力奉養母親而求助於晏子，但他只收下晏子所送糧食而謝絕了金錢，可見他並不貪心／不貪便宜，屬於利不苟取。",
+              "comment": "解釋欠完備",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第4頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "他只收下晏子所送糧食而謝絕了金錢，可見他並不貪心，屬於利不苟取。",
+              "comment": "解釋欠完備",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第4頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "北郭騷為養母親，他收下糧食而謝絕金錢，可見他於利不苟取。",
+              "comment": "解釋欠完備",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第4頁·第7例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "北郭騷收下粟糧，退回黃金，可見他於利不苟取。",
+              "comment": "欠解釋",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第4頁·第8例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "晏子贈北郭騷黃金及糧食奉母，而北郭騷只收下糧食而謝絕了金錢。及後北郭騷為救晏子而自刎，這份超越個人利害的精神，屬於利不苟取。",
+              "comment": "解釋欠完備2分，冗文不相干扣1分",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4,
+              "scoreMethod": "原註解釋欠完備2分，冗文不相干扣1分：2−1＝1分"
+            },
+            {
+              "id": "mark3-q15-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第4頁·第9例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "北郭騷無力奉養母親而求助於晏子，可是他並不貪心金錢／不侵別人利益，屬於利不苟取。",
+              "comment": "欠事例",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第4頁·第10例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "古者無功不受祿，故北郭騷不是見利忘義，屬於利不苟取。",
+              "comment": "欠事例",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第4頁·第11例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "北郭騷為救晏子而自刎，這份捨己為人精神證明他於利不苟取。",
+              "comment": "錯誤事例",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            },
+            {
+              "id": "mark3-q15-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第4頁·第12例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "北郭騷收下黃金，退回粟糧，可見他於利不苟取。",
+              "comment": "事例與原文不符",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 4
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第15題補充（PDF第7頁）：",
+          "bold": true,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "「利」指「財貨」，「不苟取」指「取之有道」，可與《論語》「富與貴是人之所欲也，不以其道得之，不處也」互相印證。若考生錯解「於利不苟取」，給0分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出事例：北郭騷收下糧食（粟）但退還金錢（金）。（1分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "解釋：（2分）求助只為了奉養母親；北郭騷的行事原則：多取為不義／無功不受祿／不取非份之賞。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出北郭騷「於利不苟取」的事例，解釋完備，最高可給3分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出北郭騷「於利不苟取」的事例，解釋略欠完備，最高可給2分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "準確指出北郭騷「於利不苟取」的事例，但欠解釋，最高可給1分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷為奉養母親才求助晏子，晏子給他糧食和金錢。由於無功不受祿，有了糧食便足以養母，故他只收下糧食而謝絕金錢，由此可見北郭騷見利思義，於利不苟取。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q15-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第4頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "北郭騷為了養活母親才求助於晏子，晏子送給他糧食和金錢。古者無功不受祿，有了糧食便足以供養母親，故他只收下糧食而謝絕了金錢，可見他不會見利忘義，屬於利不苟取。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第4頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "晏子送給他糧食和金錢，但他只收下奉母所需的糧食而謝絕了金錢，可見他不貪心，屬於利不苟取。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第4頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "晏子送給他糧食和金錢，但他只收下奉母所需的糧食而謝絕了金錢，可見他於利不苟取。",
+          "comment": "解釋欠完備",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第4頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "北郭騷無力奉養母親而求助於晏子，但他只收下晏子所送糧食而謝絕了金錢，可見他並不貪心／不貪便宜，屬於利不苟取。",
+          "comment": "解釋欠完備",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第4頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "他只收下晏子所送糧食而謝絕了金錢，可見他並不貪心，屬於利不苟取。",
+          "comment": "解釋欠完備",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第4頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "北郭騷為養母親，他收下糧食而謝絕金錢，可見他於利不苟取。",
+          "comment": "解釋欠完備",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第4頁·第7例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "北郭騷收下粟糧，退回黃金，可見他於利不苟取。",
+          "comment": "欠解釋",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第4頁·第8例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "晏子贈北郭騷黃金及糧食奉母，而北郭騷只收下糧食而謝絕了金錢。及後北郭騷為救晏子而自刎，這份超越個人利害的精神，屬於利不苟取。",
+          "comment": "解釋欠完備2分，冗文不相干扣1分",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4,
+          "scoreMethod": "原註解釋欠完備2分，冗文不相干扣1分：2−1＝1分"
+        },
+        {
+          "id": "mark3-q15-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第4頁·第9例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "北郭騷無力奉養母親而求助於晏子，可是他並不貪心金錢／不侵別人利益，屬於利不苟取。",
+          "comment": "欠事例",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第4頁·第10例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "古者無功不受祿，故北郭騷不是見利忘義，屬於利不苟取。",
+          "comment": "欠事例",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第4頁·第11例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "北郭騷為救晏子而自刎，這份捨己為人精神證明他於利不苟取。",
+          "comment": "錯誤事例",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        },
+        {
+          "id": "mark3-q15-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第4頁·第12例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "北郭騷收下黃金，退回粟糧，可見他於利不苟取。",
+          "comment": "事例與原文不符",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 4
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第三組12則原例依次3、3、2、2、2、2、1、1、0、0、0、0；原評語照錄，內文不貪心／不貪便宜保持在同一原例，不拆拼新例。",
+        "原第8例是解釋欠完備2分，再扣不相干冗文1分，實得1分；原第11例只用自刎的錯誤事例則0分，兩者不可混判。",
+        "正式彙編第7頁另列評分原則及完整參考答案，與第三組修訂版分開標來源；沒有把未逐例標分的參考段落另定作原稿新示例。"
+      ]
     }
   },
   "verification": {
-    "completedMarks": 59,
-    "pendingMarks": 33,
+    "completedMarks": 76,
+    "pendingMarks": 16,
     "scannedVisualPages": {
       "mark1.pdf": [
         1,
@@ -7429,13 +11690,25 @@
         6,
         7,
         8,
-        9
+        9,
+        10,
+        11
       ],
       "objective.pdf": [
         1
+      ],
+      "mark3.pdf": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "official-full.pdf": [
+        6,
+        7
       ]
     },
-    "sourceRecords": 186,
+    "sourceRecords": 292,
     "excluded": [
       "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
     ],
@@ -7478,6 +11751,32 @@
       "completedVernacular": true,
       "excluded": [
         "不收獨立考生腳本或原頁影像；第12題不拼造整題示例。"
+      ]
+    },
+    "batch4": {
+      "scannedVisualPages": {
+        "mark3.pdf": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "official-full.pdf": [
+          6,
+          7
+        ],
+        "mark2.pdf": [
+          1,
+          10,
+          11
+        ]
+      },
+      "newSourceRecords": 106,
+      "sourceCorrectionQuestions": [
+        12
+      ],
+      "excluded": [
+        "不收獨立考生腳本或原頁影像；正式彙編未逐例標分的段落不擅定分。"
       ]
     },
     "completedVernacular": true
