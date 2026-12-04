@@ -41,5 +41,5 @@ test('all 497 original source paragraphs and table cells survive formatted HTML,
 });
 test('both public entries load 2022 dependencies and unsupported/student routes disclose no examples',()=>{
  for(const file of ['index.html','dist/index.html']){const html=fs.readFileSync(path.join(root,file),'utf8');assert.ok(html.indexOf('dse2022-marking-reference.js')<html.indexOf('dse2022-answer-analysis.js'));assert.ok(html.indexOf('dse2022-answer-analysis.js')<html.indexOf('teacher-answer-page.js'));}
- assert.equal(T.hasYear(2022),true);assert.equal(T.hasYear(2013),false);assert.doesNotMatch(T.pageHTML(D,2022,10),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2022,10),/只供老師/);assert.match(T.pageHTML(D,2013,9,{teacher:true}),/找不到/);assert.doesNotMatch(render(23),/2022.*\.docx/);
+ assert.equal(T.hasYear(2022),true);assert.equal(T.hasYear(2012),false);assert.doesNotMatch(T.pageHTML(D,2022,10),/data-answer-example|可取之處/);assert.match(T.pageHTML(D,2022,10),/只供老師/);assert.match(T.pageHTML(D,2012,9,{teacher:true}),/找不到/);assert.doesNotMatch(render(23),/2022.*\.docx/);
 });
