@@ -1,0 +1,3023 @@
+{
+  "questions": {
+    "dse2013-q16": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "16.　B　（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [],
+      "objectiveAnswers": [
+        "B"
+      ]
+    },
+    "dse2013-q17": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "17.　C　（2分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "examples": [],
+      "objectiveAnswers": [
+        "C"
+      ]
+    },
+    "dse2013-q18": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第13題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4或5個錯別字扣2分，6個或以上錯別字扣3分，最多扣3分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第18題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "18.1題，如考生的解釋的答案為「失望」，最高給3分；「無奈」，最高給2分；「徬徨」和「自責」，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "18.2題，如考生解釋的答案為「自責」，最高給3分；「無奈」、「徬徨」和「失望」，不給分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "18.1：道別後",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出晏子失望心情＋說明事件（只須選其一，最高得3分）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子感到失望，他的心情可從兩個方向理解：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "對北郭騷感失望；",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "對自己感失望。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子失望原因，可從兩種情況說明：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "道別時，北郭騷表現冷淡，似忘卻晏子的恩惠，說明晏子於道別後對北郭騷感失望。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "道別時，北郭騷表現冷淡，似見晏子失勢而遠之，說明晏子現在才知道自己不能辨賢愚而感失望。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "分析晏子感到無奈的原因：道別時，北郭騷表現冷淡，似忘卻晏子的恩惠，所以晏子於道別後對北郭騷感失望。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "解說合理給2分，解說合理卻過於簡略給1分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 5
+        },
+        {
+          "kind": "paragraph",
+          "text": "18.2：回來後",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子自責的原因有二：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子知道北郭騷為了洗白自己的冤情而犧牲性命，感到自責。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子現在才明白早前（離開齊國時）錯怪了北郭騷，將賢士當不肖，感到自責。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "以上兩點，只要能說明其中一點，最高得2分；能交代兩個原因者，最高得3分。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q18-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號·第6頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "maxScore": 3,
+              "band": "3分答案",
+              "text": "晏子曾濟其奉母之急，自己出走前亦親往道別，可是北郭騷卻表現冷淡，所以他認為北郭騷是因他失勢之故，是個趨炎附勢之徒／不重情義的人，故對自己不能明辨賢愚而失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "43afa36d842d733169dc70b5cd203d7cb7c728d8c2e702a9b05a8be325e9ec8d"
+            },
+            {
+              "id": "mark3-q18-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號·第6頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 3,
+              "maxScore": 3,
+              "band": "3分答案",
+              "text": "晏子曾經以食物救濟貧困中的北郭騷和其母親，於北郭騷有恩，如今自己有難要逃離齊國，北郭騷卻只敷衍應對，不知恩圖報，對北郭騷的無情無義感到失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "5ad20f8751e9fa57ddd82bd2250b375a837d917eceada8f905a429e8c4aa12e4"
+            },
+            {
+              "id": "mark3-q18-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號·第6頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子以為北郭騷趨炎附勢／不重情義，覺得自己看錯了他而感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "9466d982952c2f73d4f8f8640ffa913386081694dba9f949a30a8613ee808217"
+            },
+            {
+              "id": "mark3-q18-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號·第6頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子因北郭騷不念舊情／曾濟其奉母之情，對他感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "c49822cc3da6037a942b0636e93114d3997a6f8a636f1b32e5d781ac26c36f92"
+            },
+            {
+              "id": "mark3-q18-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號·第6頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子因北郭騷對恩人表現冷淡，對他感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "9bed3bdb5e9e0c542072e3b1790bd535eda493fac606d224bebc9d634e8388e1"
+            },
+            {
+              "id": "mark3-q18-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號·第6頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "晏子因北郭騷所為／表現而感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "7e7d55bf682990cc6e9ba187895eb344dd7d3586ee3263b6b5189858eda994ec"
+            },
+            {
+              "id": "mark3-q18-i-7",
+              "index": "i-7",
+              "sourceIndex": "未編號·第6頁·第7例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "因北郭騷不了解自己而失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "4ed5ab8e40ecc2715dd8920d60e18a12eaa695db6adf5f2179d4dad303b20973"
+            },
+            {
+              "id": "mark3-q18-i-8",
+              "index": "i-8",
+              "sourceIndex": "未編號·第6頁·第8例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "因北郭騷勸自己不要離開而失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "77652176d719c55d9e0f2cfccc7b560166fcd772d57e95df69f6568f06483e4e"
+            },
+            {
+              "id": "mark3-q18-i-9",
+              "index": "i-9",
+              "sourceIndex": "未編號·第6頁·第9例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "因北郭騷不肯跟自己一起出走而感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "4634d7ebc78c1f336dae96baca32a5f9109cbafaf4ffdf85c66085691656a631"
+            },
+            {
+              "id": "mark3-q18-i-10",
+              "index": "i-10",
+              "sourceIndex": "未編號·第6頁·第10例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "因君主對自己不信任而感失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "437151167947abf445222852f481246b29c1fa9cdb54bc882324e56c58ddb7a9"
+            },
+            {
+              "id": "mark3-q18-i-11",
+              "index": "i-11",
+              "sourceIndex": "未編號·第6頁·第11例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "覺得自己非走不可感到無奈。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "6193629737903b7322daea57839e6e14d420393efe60f64bcd5959d53f685f34"
+            },
+            {
+              "id": "mark3-q18-i-12",
+              "index": "i-12",
+              "sourceIndex": "未編號·第6頁·第12例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "因不知自己能否成功離開而徬徨。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "72203263c0ee4a92ce79308fdeeff99b384e511e6212424d6b15d7537250295d"
+            },
+            {
+              "id": "mark3-q18-i-13",
+              "index": "i-13",
+              "sourceIndex": "未編號·第6頁·第13例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "自覺前路茫茫而徬徨。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "267fa0b9a4219811afa246fa5e5d39f5310a71d42ce96038390d0a84ca62829e"
+            },
+            {
+              "id": "mark3-q18-i-14",
+              "index": "i-14",
+              "sourceIndex": "未編號·第6頁·第14例",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "晏子擔憂國家安危而自責。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 6,
+              "sourceTextSha256": "b260d246fee9b7393c675fba92f76091385b84ab4b2d871a6059d5f32970057a"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q18-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號·第7頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 3,
+              "maxScore": 3,
+              "band": "3分答案",
+              "text": "回國後，晏子知道北郭騷犧牲生命是為了替他洗白冤情／為了百姓(國家)的安危，這才明白早前錯怪北郭騷。同時，又自責自己不知人，而令北郭騷為他犧牲了生命。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "027b729457ea45e2230c3b27b673f4258dd93b176b007caa3ecd00a6c89b3179"
+            },
+            {
+              "id": "mark3-q18-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號·第7頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子知道北郭騷為證明自己清白而死，感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "6e86f6ff9f35d48d528b97bb366a757eece9a658a76e4fe9ee620fbe7dc3a90c"
+            },
+            {
+              "id": "mark3-q18-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號·第7頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "北郭騷為免齊國失去賢臣／為百姓(國家)安危而犧牲自己性命，令晏子感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "3ad2c70e9cb8ce7261cae574f40bcaa5c081baa38b3355aa166a5399b53842c8"
+            },
+            {
+              "id": "mark3-q18-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號·第7頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子知道北郭騷因為自己而死，感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "7a8e5898990a6afdf55dc9a87de13b8d86e9cf234ed8e07a75739741a29cf673"
+            },
+            {
+              "id": "mark3-q18-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號·第7頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子覺得自己害死了北郭騷，感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "f45adda15d14b5160478b227dce0ad5701ce4edd3474cf0e93a7e68cbd3be8ba"
+            },
+            {
+              "id": "mark3-q18-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號·第7頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 3,
+              "band": "2分答案",
+              "text": "晏子知道北郭騷之死與自己有關，感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "98facdefbd92e65ca706da401f78eac1fd2b332be16b2c838d1176c4fa2c3e82"
+            },
+            {
+              "id": "mark3-q18-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號·第7頁·第7例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 3,
+              "band": "1分答案",
+              "text": "晏子知道有一賢士因重義而犧牲性命，感到自責／內疚。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "5aaa2cf6f73eeba4070537573f98279baa892af4f96ab636e1c610ac0ea9f9f7"
+            },
+            {
+              "id": "mark3-q18-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號·第7頁·第8例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 3,
+              "band": "1分答案",
+              "text": "晏子自知自己的衝動而引致禍害的發生，令北郭騷因重義而死，而感到自責／內疚。",
+              "comment": "因冗文扣1分",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "6e46b20e898b73580e4257f5a90c8dfc2cd155cf5fa0005bf3d76688ed5a6ddc"
+            },
+            {
+              "id": "mark3-q18-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號·第7頁·第9例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "北郭騷也懂得以死殉賢士，而齊君卻不懂得重用自己，晏子感到非常失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "c74b7b7b9bd8e2c1158112a7261d0eef3effabe264da57ed2388661fa586adf4"
+            },
+            {
+              "id": "mark3-q18-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號·第7頁·第10例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "晏子知道北郭騷竟以死證自己清白而棄奉母之孝道，甚為失望。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "7d77812b2ebfda6ede26584eb65306a59191d980e74e9c92b79f11f9385f8725"
+            },
+            {
+              "id": "mark3-q18-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號·第7頁·第11例",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 3,
+              "band": "0分答案",
+              "text": "晏子後悔自己竟衝動離開齊國而害死了北郭騷，感到非常自責。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 7,
+              "sourceTextSha256": "b79476a02091152bf2069ecb56616ebe0cc541b77be1219cf0eb3bd19c8be153"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第18題①：道別後（3分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子感到失望，他的心情可從兩方面理解：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "對北郭騷感到失望，因為道別時，北郭騷表現冷淡，似忘卻晏子的恩情。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "對自己感到失望，因為道別時，北郭騷表現冷淡，似見晏子失勢而遠之，晏子對自己不能辨賢愚而感到失望。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "評分重點：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子對北郭騷有恩；",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子以為北郭騷對自己冷淡，是因為自己失勢；",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "以為北郭騷是個趨炎附勢之徒／不重情義的人。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子曾濟北郭騷奉母之急，出走時向北郭騷道別，可是北郭騷表現冷淡，晏子推想這是因為自己失勢，故以為北郭騷是個趨炎附勢之徒／不重情義的人，因而十分失望。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第18題②：回來後（3分）",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下兩點，只要能說明其中一點，最高得2分；能交代兩個原因最高得3分。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子知道北郭騷為他犧牲性命，故感到自責。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子知道自己早前錯怪了北郭騷，以為他忘恩負義，故感到自責。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "晏子自責是因為知道北郭騷犧牲生命是為了替他洗白冤情，同時又自責早前錯怪北郭騷是忘恩勢利之人。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q18-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號·第6頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "maxScore": 3,
+          "band": "3分答案",
+          "text": "晏子曾濟其奉母之急，自己出走前亦親往道別，可是北郭騷卻表現冷淡，所以他認為北郭騷是因他失勢之故，是個趨炎附勢之徒／不重情義的人，故對自己不能明辨賢愚而失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "43afa36d842d733169dc70b5cd203d7cb7c728d8c2e702a9b05a8be325e9ec8d"
+        },
+        {
+          "id": "mark3-q18-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號·第6頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 3,
+          "maxScore": 3,
+          "band": "3分答案",
+          "text": "晏子曾經以食物救濟貧困中的北郭騷和其母親，於北郭騷有恩，如今自己有難要逃離齊國，北郭騷卻只敷衍應對，不知恩圖報，對北郭騷的無情無義感到失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "5ad20f8751e9fa57ddd82bd2250b375a837d917eceada8f905a429e8c4aa12e4"
+        },
+        {
+          "id": "mark3-q18-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號·第6頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子以為北郭騷趨炎附勢／不重情義，覺得自己看錯了他而感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "9466d982952c2f73d4f8f8640ffa913386081694dba9f949a30a8613ee808217"
+        },
+        {
+          "id": "mark3-q18-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號·第6頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子因北郭騷不念舊情／曾濟其奉母之情，對他感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "c49822cc3da6037a942b0636e93114d3997a6f8a636f1b32e5d781ac26c36f92"
+        },
+        {
+          "id": "mark3-q18-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號·第6頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子因北郭騷對恩人表現冷淡，對他感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "9bed3bdb5e9e0c542072e3b1790bd535eda493fac606d224bebc9d634e8388e1"
+        },
+        {
+          "id": "mark3-q18-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號·第6頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "晏子因北郭騷所為／表現而感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "7e7d55bf682990cc6e9ba187895eb344dd7d3586ee3263b6b5189858eda994ec"
+        },
+        {
+          "id": "mark3-q18-i-7",
+          "index": "i-7",
+          "sourceIndex": "未編號·第6頁·第7例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "因北郭騷不了解自己而失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "4ed5ab8e40ecc2715dd8920d60e18a12eaa695db6adf5f2179d4dad303b20973"
+        },
+        {
+          "id": "mark3-q18-i-8",
+          "index": "i-8",
+          "sourceIndex": "未編號·第6頁·第8例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "因北郭騷勸自己不要離開而失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "77652176d719c55d9e0f2cfccc7b560166fcd772d57e95df69f6568f06483e4e"
+        },
+        {
+          "id": "mark3-q18-i-9",
+          "index": "i-9",
+          "sourceIndex": "未編號·第6頁·第9例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "因北郭騷不肯跟自己一起出走而感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "4634d7ebc78c1f336dae96baca32a5f9109cbafaf4ffdf85c66085691656a631"
+        },
+        {
+          "id": "mark3-q18-i-10",
+          "index": "i-10",
+          "sourceIndex": "未編號·第6頁·第10例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "因君主對自己不信任而感失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "437151167947abf445222852f481246b29c1fa9cdb54bc882324e56c58ddb7a9"
+        },
+        {
+          "id": "mark3-q18-i-11",
+          "index": "i-11",
+          "sourceIndex": "未編號·第6頁·第11例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "覺得自己非走不可感到無奈。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "6193629737903b7322daea57839e6e14d420393efe60f64bcd5959d53f685f34"
+        },
+        {
+          "id": "mark3-q18-i-12",
+          "index": "i-12",
+          "sourceIndex": "未編號·第6頁·第12例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "因不知自己能否成功離開而徬徨。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "72203263c0ee4a92ce79308fdeeff99b384e511e6212424d6b15d7537250295d"
+        },
+        {
+          "id": "mark3-q18-i-13",
+          "index": "i-13",
+          "sourceIndex": "未編號·第6頁·第13例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "自覺前路茫茫而徬徨。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "267fa0b9a4219811afa246fa5e5d39f5310a71d42ce96038390d0a84ca62829e"
+        },
+        {
+          "id": "mark3-q18-i-14",
+          "index": "i-14",
+          "sourceIndex": "未編號·第6頁·第14例",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "晏子擔憂國家安危而自責。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 6,
+          "sourceTextSha256": "b260d246fee9b7393c675fba92f76091385b84ab4b2d871a6059d5f32970057a"
+        },
+        {
+          "id": "mark3-q18-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號·第7頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 3,
+          "maxScore": 3,
+          "band": "3分答案",
+          "text": "回國後，晏子知道北郭騷犧牲生命是為了替他洗白冤情／為了百姓(國家)的安危，這才明白早前錯怪北郭騷。同時，又自責自己不知人，而令北郭騷為他犧牲了生命。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "027b729457ea45e2230c3b27b673f4258dd93b176b007caa3ecd00a6c89b3179"
+        },
+        {
+          "id": "mark3-q18-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號·第7頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子知道北郭騷為證明自己清白而死，感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "6e86f6ff9f35d48d528b97bb366a757eece9a658a76e4fe9ee620fbe7dc3a90c"
+        },
+        {
+          "id": "mark3-q18-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號·第7頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "北郭騷為免齊國失去賢臣／為百姓(國家)安危而犧牲自己性命，令晏子感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "3ad2c70e9cb8ce7261cae574f40bcaa5c081baa38b3355aa166a5399b53842c8"
+        },
+        {
+          "id": "mark3-q18-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號·第7頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子知道北郭騷因為自己而死，感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "7a8e5898990a6afdf55dc9a87de13b8d86e9cf234ed8e07a75739741a29cf673"
+        },
+        {
+          "id": "mark3-q18-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號·第7頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子覺得自己害死了北郭騷，感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "f45adda15d14b5160478b227dce0ad5701ce4edd3474cf0e93a7e68cbd3be8ba"
+        },
+        {
+          "id": "mark3-q18-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號·第7頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 3,
+          "band": "2分答案",
+          "text": "晏子知道北郭騷之死與自己有關，感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "98facdefbd92e65ca706da401f78eac1fd2b332be16b2c838d1176c4fa2c3e82"
+        },
+        {
+          "id": "mark3-q18-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號·第7頁·第7例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 3,
+          "band": "1分答案",
+          "text": "晏子知道有一賢士因重義而犧牲性命，感到自責／內疚。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "5aaa2cf6f73eeba4070537573f98279baa892af4f96ab636e1c610ac0ea9f9f7"
+        },
+        {
+          "id": "mark3-q18-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號·第7頁·第8例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 3,
+          "band": "1分答案",
+          "text": "晏子自知自己的衝動而引致禍害的發生，令北郭騷因重義而死，而感到自責／內疚。",
+          "comment": "因冗文扣1分",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "6e46b20e898b73580e4257f5a90c8dfc2cd155cf5fa0005bf3d76688ed5a6ddc"
+        },
+        {
+          "id": "mark3-q18-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號·第7頁·第9例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "北郭騷也懂得以死殉賢士，而齊君卻不懂得重用自己，晏子感到非常失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "c74b7b7b9bd8e2c1158112a7261d0eef3effabe264da57ed2388661fa586adf4"
+        },
+        {
+          "id": "mark3-q18-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號·第7頁·第10例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "晏子知道北郭騷竟以死證自己清白而棄奉母之孝道，甚為失望。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "7d77812b2ebfda6ede26584eb65306a59191d980e74e9c92b79f11f9385f8725"
+        },
+        {
+          "id": "mark3-q18-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號·第7頁·第11例",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 3,
+          "band": "0分答案",
+          "text": "晏子後悔自己竟衝動離開齊國而害死了北郭騷，感到非常自責。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 7,
+          "sourceTextSha256": "b79476a02091152bf2069ecb56616ebe0cc541b77be1219cf0eb3bd19c8be153"
+        }
+      ]
+    },
+    "dse2013-q19": {
+      "group": 3,
+      "sourceLabel": "評卷參考原文（第三組修訂版；正式彙編核對）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第13題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4或5個錯別字扣2分，6個或以上錯別字扣3分，最多扣3分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第19題評分原則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "以（甲）理解概念、（乙）選取事例、（丙）比較分析三方面判斷考生的答案能否達至題目要求。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "甲、理解概念：對題幹中乙段提及儒家的「義」有準確的理解（包括「超越個人的利害得失」及「以正當的方式去實踐仁心」兩項），並以此分析北郭騷及聶政的行事。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "乙、選取事例：必須從閱讀材料及題幹提供的材料中，選取北郭騷及聶政與「為他人捨棄生命」相關之事。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "丙、比較分析：按甲與乙對北郭騷及聶政的行事，作出比較。有下列幾種可能出現的作答方向。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "認為北郭騷的行事較聶政的行事合乎儒家的「義」。（最高可得上品）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "認為北郭騷及聶政的行事皆不合乎儒家的「義」。（最高可得中品）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "認為北郭騷及聶政的行事皆合乎儒家的「義」。（最高可得中品）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "認為聶政的行事較北郭騷的行事合乎儒家的「義」。（最高只給下品）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "欠缺比較，最高只給下品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "定品準則：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5-6分）：能根據儒家「義」的意義比較並評論二人「為他人捨棄生命」、「殺人」的行徑和動機是否符合儒家的「義」。對「義」的理解準確，闡述詳明。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3-4分）：雖有比較意識，惟只分析二人「為他人捨棄生命」或「殺人」的行徑是否符合儒家的「義」，或只分析二人的動機是否符合儒家的「義」，未能兼備。對「義」的理解大致五確，析述一般。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1-2分）：僅能評論其中一人「為他人捨棄生命」的行徑或動機是否符合儒家的「義」，對「義」的概念理解準確，闡述恰當。／或雖有比較並評論二人「為他人捨棄生命」的行徑或動機是否符合儒家的「義」，惟對「義」的理解粗疏，析述又極為單薄和混亂。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品補充說明：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "若能從「超越個人利害」及「正當性」兩項正確分析二人之行為和動機是否符合儒家的「義」，闡釋完備，最高可為上品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "若能從「正當性」一項正確分析二人之行為和動機是否符合儒家的「義」，雖不及「超越個人利害」，但闡釋完備，最高可為上品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "若僅從「超越個人利害」一項正確分析二人之行為是否符合儒家的「義」，但不及「正當性」，雖闡釋完備，最高可為中品。",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "儒家「義」之義理分析：",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "超越個人利害：（若僅從行為分析兩者之異同，並未論及動機的正當性，最高只給中品；若論及行為及動機的正當性，可給上品。）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷：不顧個人生死，為齊國安危而捨身以洗晏子清白。【合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "聶政：不顧個人生死，為知己嚴仲子刺殺韓相俠累而死。【行為表面看似合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "超越個人利害：（若僅從動機分析，指出二人所為是否合儒家之義，而未論及兩人自殺和殺人的行為是否正當，最高可給中品。）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷：不顧個人生死，其目的非為報晏子知遇之恩，而是為了齊國安危（為公），為齊國百姓捨身勸諫齊王，屬大義。【合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "聶政：雖能夠不顧個人生死，行為看似符合儒家超越個人利害之精神，但其目的僅因為嚴仲子視他為知己，「士為知己者死」，故他為嚴仲子報仇刺殺韓相俠累而死，這只是出自個人愛惡（為私），仍未超越個人利害。【不合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "正當性：（須兼論二人的動機和行為是否正當，才可給上品；若只分析動機，未論及兩人的行為，最高只給中品，反之亦然。）",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷：他選擇犧牲自己性命以洗晏子清白，為保齊國百姓安危，雖然其行為看似過激，但卻符合儒家「捨生取義」的究極精神。【合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "聶政：他選擇犧牲自己性命刺殺韓相俠累，為知己嚴仲子解決私怨。可是俠累與聶政本無恩怨，但聶政卻犧牲別人性命以成就自己的義名，其動機及行為皆不正當。【不合儒者之義】",
+          "bold": false,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表",
+          "bold": true,
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比較意識",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對「義」之理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "動機的分析比較",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "行為的分析比較",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "引用事例說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品（5-6分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "北郭騷的行事較聶政合乎「義」",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出二人為國家百姓（公）為個人情誼（私）之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出捨生取義和殺人報恩之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例恰當\n說明清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中品（3-4分）",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "北郭騷和聶政的行事皆合乎／不合乎「義」",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚明確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "大致準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "指出二人為公為私之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例大致恰當\n說明一般",
+                "rowSpan": 2,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出捨生取義／殺人報恩／自殺之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品（1-2分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "聶政的行事較北郭騷合乎「義」",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "極不明確／欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤／不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例不恰當\n說明粗疏浮泛",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不及品（0分）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "極不明確／欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "完全錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例不相干\n說明混亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 10
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第11頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "maxScore": 6,
+              "band": "6分答案",
+              "text": "北郭騷於個人生死與齊國存亡之中，選擇自我犧牲為晏子洗冤，他的「先公後私」正符合第一個條件。此外，他捨生以救賢臣，沒有傷及無辜，行為正當，故此他的行為符合儒家之「義」。聶政為報嚴仲子之恩而刺韓相而自我犧牲，這雖然符合第一個條件，但他跟俠累本無仇怨，殺一不辜根本不是「正當行為」，故此他的行為並不符合儒家之「義」。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 11,
+              "sourceTextSha256": "ef1611b87b911c73b118368a28777c48f4769b9d6c38bea56bfd51fb5a969344"
+            },
+            {
+              "id": "mark3-q19-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第11頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "maxScore": 6,
+              "band": "5分答案",
+              "text": "我認為北郭騷的行事較合乎「義」。北郭騷自刎的原因為了不想賢人晏子離開齊國，而聶政自屠的原因是因為刺殺韓相俠累後內疚。北郭騷只傷及自己，沒有不當；聶政卻刺傷別人後才自殺，算不上正當。而且，北郭騷所為的目的是國家利益，聶政只為了個人之私，因此北郭騷較合乎「義」的精神。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 11,
+              "sourceTextSha256": "cfcb552812d422c2267175ba5da096ecdf0f501860a4466c02e251b623ac56ac"
+            },
+            {
+              "id": "mark3-q19-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第11頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "maxScore": 6,
+              "band": "5分答案",
+              "text": "北郭騷的行事較合乎儒家的「義」。因為北郭騷為他人捨棄生命是為了齊國國家利益着想，亦沒有以傷害他人的手法去實行。相反，聶政只是盲目重義。嚴仲子與俠累之間有私人恩怨，但是聶政卻為了知己的私利而殺了俠累，這未免是盲目為朋友犧牲，並不值得，而且也不合仁義。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 11,
+              "sourceTextSha256": "073d2c29fa78a480b86107b3d9f03b42364595de981f1ae3793159f5c6bc6933"
+            },
+            {
+              "id": "mark3-q19-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第11頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "maxScore": 6,
+              "band": "4分答案",
+              "text": "北郭騷的行事較合乎儒家的「義」。因為北郭騷為他人捨棄生命是為了齊國國家利益着想，亦沒有以傷害他人的手法去實行。相反，聶政只是盲目重義。嚴仲子與俠累有私人恩怨，聶政雖為了知己犧牲，這雖報了知遇之恩，卻未免太盲目，並不值得。",
+              "comment": "欠分析聶政殺人這行為之不義",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 11,
+              "sourceTextSha256": "eec0516c65225688b73483df05819cd18e0f192087352599c58550debcd6877f"
+            },
+            {
+              "id": "mark3-q19-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第11頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "maxScore": 6,
+              "band": "4分答案",
+              "text": "北郭騷的行事較合乎儒家的「義」，因為北郭騷願意犧牲自己的生命來換取晏子留在齊國，避免國家被侵略，這代表北郭騷愛國。但聶政只是協助嚴仲子殺人，以除去眼中釘。這並不是用正確的方法去實踐仁心，而是令仇恨繼續。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 11,
+              "sourceTextSha256": "51d887b63173f991f5a88a00c5bd01e65ee59851fddcf513ecaa3b02e7ea1899"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第12頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "maxScore": 6,
+              "band": "3分答案",
+              "text": "北郭騷和聶政的行事皆不合乎儒家的「義」。北郭騷為了阻止賢者晏子離開齊國，免令齊國日後陷入被別國侵略的危險，以死來還晏子清白。他捨身為國，超越個人利害得失；但自殺的行為不能算得上正當。而聶政只知俠累是知己嚴仲子的仇人，便為他暗殺俠累，雖然不計個人得失利害，但有欠光明正大，亦只是解決私仇，實在算不得是正當的行為。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "fe5d85833e473cf4b8f52bf6348991bdaf55305757a3941ddccb4cf85939012a"
+            },
+            {
+              "id": "mark3-q19-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第12頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "maxScore": 6,
+              "band": "2分答案",
+              "text": "北郭騷與聶政的行為均合乎儒家的「義」。北郭騷自殺捨身，希望令晏子留在齊國，不是為了個人私慾，又沒有使用不正當的方法。而聶政為好友嚴仲子殺人，也不是為自己。他雖不應該殺人，但他後來也因此畏罪自殺，以一命還一命，也不能算是不正當。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "51e0250def4b16da47227fb54dc458d10ff8cd00d71cb0f1ce34e4dd80663ec9"
+            },
+            {
+              "id": "mark3-q19-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第12頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "maxScore": 6,
+              "band": "2分答案",
+              "text": "我認為北郭騷的行事較合乎儒家的「義」。他自刎的方式，是希望感動晏子重返齊國，協助齊君，因他明白晏子一旦離開，齊國必被入侵。他的行事超越個人利害得失，去換取國家安危，而且做法正當，又只是犧牲小我，沒有連累他人。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "ba7b5e63d195a09a339c07e134d1f046eaaf55fcecec98738800f7729c01f548"
+            },
+            {
+              "id": "mark3-q19-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第12頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "maxScore": 6,
+              "band": "2分答案",
+              "text": "北郭騷比聶政較合乎儒家的「義」，因他是為國家設想而自刎，以求晏子留下，對國家忠心。但聶政的「義」只關於個人情仇。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "3187b42f7a647445396506e1f502ef5f3d9a896c8f831d5bd0b8719512ff3fce"
+            },
+            {
+              "id": "mark3-q19-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第12頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "maxScore": 6,
+              "band": "2分答案",
+              "text": "北郭騷。因為聶政殺人，雖不是為個人，而是為了朋友，似乎合於儒家的「義」；但他以殺人的方式來幫朋友，實在不正當。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "d6b589752366181fe3cd2dba0ce6cf72f0df532b912143795af9711395b2e284"
+            },
+            {
+              "id": "mark3-q19-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第12頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "maxScore": 6,
+              "band": "1分答案",
+              "text": "北郭騷的行事較合乎儒家的「義」。儒家認為義是要超越個人的利害得失。北郭騷的死是要為齊國保全大局，但聶政捨棄生命卻因自責照顧嚴仲子的母親未周，引致其死。由此可見，北郭騷的行事是為了國家利害而非如聶政般純為自己。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "c4abdf44c6accca2d38e86924e0b1e8066e19ec5e157067d821b89807c32b7af"
+            },
+            {
+              "id": "mark3-q19-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第12頁·第7例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "maxScore": 6,
+              "band": "1分答案",
+              "text": "北郭騷較聶政合乎儒家的「義」，因為北郭騷比較不計較個人的利益，而聶政較為自己著想。我認為北郭騷是以正當方式去實踐仁心，雖然聶政是有義，但他的行為較殘暴。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 12,
+              "sourceTextSha256": "a6c3efdbe17687b55d7efc55290e86caa6c9e191ec1fc6be0010b13658856ec7"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "examples": [
+            {
+              "id": "mark3-q19-answer-13",
+              "index": "answer-13",
+              "sourceIndex": "未編號·第13頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "聶政較合乎儒家的「義」。因為仲子本來是要將黃金給他，但他並沒有接受，反而與之成為朋友，為他而捨命。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "a433d75f29e775203345a20c2406ab38c5e3b0fc0ef3b37617fc909006b56cf2"
+            },
+            {
+              "id": "mark3-q19-answer-14",
+              "index": "answer-14",
+              "sourceIndex": "未編號·第13頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "聶政更合乎儒家的「義」，因他向嚴仲子問清原委，並在母親死後才為他捨棄生命，這表示他在行義之時，同時也有負起孝子的職責；而北郭騷則為了行義而自殺，而沒有考慮自己的母親在自己死後的情況，所以他的行為較不正當。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "652eb9994035c325ee152432b76d2f671c7201cdc0dd7b2c66068192397ca398"
+            },
+            {
+              "id": "mark3-q19-answer-15",
+              "index": "answer-15",
+              "sourceIndex": "未編號·第13頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "北郭騷較不合乎儒家的「義」，雖然他已知事態嚴重，但為保晏子的安全而留守，妄自失去性命。但相比之下，聶政是因母親辭世後才為義捐軀，在孝義上也合符儒家的思想。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "fa228021a63a2d0b1d68bdf5938599ef77c612d17bae518a01ed378a6f72e31e"
+            },
+            {
+              "id": "mark3-q19-answer-16",
+              "index": "answer-16",
+              "sourceIndex": "未編號·第13頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "聶政的行事較符合儒家的「義」。雖然聶政基於母親仍需他的照顧才不答應嚴仲子的請求，但他在母親離世之後，立刻實行仲子的要求，最後才自刎以示自己不是求黃金百鎰，而是基於信義而行，是「義」的實踐。但北郭騷只因晏子到了他家一趟，便心生疑惑，更假手於人，要朋友操刀殺他以示清白，不單只不值，更可能會連累友人。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "7f27e5498479d0b60e3f768764bb1cfd9a81683b57f116d00c30a4166c4d8470"
+            },
+            {
+              "id": "mark3-q19-answer-17",
+              "index": "answer-17",
+              "sourceIndex": "未編號·第13頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "所謂「羞惡之心，義之端也」。因此，聶政較合乎「義」。他並非為了自己而刺殺俠累，而是為了嚴仲子。再者，殺人之後，他感到羞愧，認為自己做錯了事而自殺。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "18bee665708021a2195b3ae2b27791bb5d3fdfa5cf4d92e35e2cca6b196c4598"
+            },
+            {
+              "id": "mark3-q19-answer-18",
+              "index": "answer-18",
+              "sourceIndex": "未編號·第13頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "儒家的「義」在於自己對自己所做錯的事感到羞惡，這便是所謂「羞惡之心」。因此，北郭騷較合乎「義」，因為他為了阻止不了晏子因而死去，他的死是以國家為目的。這遠比聶政只在乎個人的禍患而行義更乎合儒家的義。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "9f7389caee09517661584659e975f318cb3f67ebd55f178654e0cd73bd5982fd"
+            },
+            {
+              "id": "mark3-q19-answer-19",
+              "index": "answer-19",
+              "sourceIndex": "未編號·第13頁·第7例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "北郭騷較合乎儒家的「義」。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "99da7c90ac0e15a94247f7e4fa4b2653b1f5a273fb359080d884bf322933202a"
+            },
+            {
+              "id": "mark3-q19-answer-20",
+              "index": "answer-20",
+              "sourceIndex": "未編號·第13頁·第8例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 6,
+              "band": "0分答案",
+              "text": "聶政較合乎儒家的「義」。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark3.pdf",
+              "sourcePage": 13,
+              "sourceTextSha256": "e7ee565ecb219f1b41eb061225b0c1626717f8e9a50f98d65661b01fc60bd417"
+            }
+          ],
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13
+        },
+        {
+          "kind": "paragraph",
+          "text": "正式彙編第19題評分原則：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "評品時須從以下三方面分析考生的答案：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "是否依據儒家的「義」，即「超越個人的利害得失」和「以正當的方式去實踐仁心」，以評價北郭騷和聶政的行事和動機。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "選取的事例是否恰當。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "論述和說明是否恰當。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品原則：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5-6分）：能根據儒家「義」的意義比較並評論二人的行事和動機是否符合儒家的「義」；對「義」的理解準確；闡述詳明。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3-4分）：雖有比較意識，惟只就行事或動機單方面分析二人是否符合儒家的「義」；對「義」的理解大致正確；闡述一般。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1-2分）：僅能評論一人的行事或動機是否符合「義」；對「義」的理解粗疏；闡述欠佳。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "入品表：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "立場須是北郭騷較聶政合乎「義」，才可給上品；",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "立場如是聶政較北郭騷合乎「義」，最高只給下品。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "立場",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比較意識",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "對「義」的理解",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比較動機",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "比較行事",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "上品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "準確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出為國家百姓（公）和為個人情誼（私）之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出捨生取義和殺人報恩之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例恰當\n說明清晰",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "中品",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "明確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "尚明確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "大致準確",
+                "rowSpan": 2,
+                "colSpan": 1
+              },
+              {
+                "text": "指出二人公私之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例大致恰當\n說明一般",
+                "rowSpan": 2,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "欠缺",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "指出捨生取義和殺人報恩之別",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "下品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "尚明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例不恰當\n說明粗疏",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "不及品",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "極不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "極不明確",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "欠缺／錯誤",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "事例不相干\n說明混亂",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "以下答案，僅供參考：",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "北郭騷為了齊國存亡而自刎，以公忘私，不單超越個人私利，也是仁心的表現，何況他捨生取義，並沒有傷及無辜，故較合乎「義」。聶政為報嚴仲子之恩刺殺韓相，然後自刎，雖可說是超越個人生死，但其動機是為了私情，非出於仁心，他跟俠累本無仇怨，殺害無辜並不合理，故他的行事並不合乎「義」。",
+          "bold": false,
+          "sourceFile": "official-full.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark3-q19-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第11頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "maxScore": 6,
+          "band": "6分答案",
+          "text": "北郭騷於個人生死與齊國存亡之中，選擇自我犧牲為晏子洗冤，他的「先公後私」正符合第一個條件。此外，他捨生以救賢臣，沒有傷及無辜，行為正當，故此他的行為符合儒家之「義」。聶政為報嚴仲子之恩而刺韓相而自我犧牲，這雖然符合第一個條件，但他跟俠累本無仇怨，殺一不辜根本不是「正當行為」，故此他的行為並不符合儒家之「義」。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11,
+          "sourceTextSha256": "ef1611b87b911c73b118368a28777c48f4769b9d6c38bea56bfd51fb5a969344"
+        },
+        {
+          "id": "mark3-q19-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第11頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "maxScore": 6,
+          "band": "5分答案",
+          "text": "我認為北郭騷的行事較合乎「義」。北郭騷自刎的原因為了不想賢人晏子離開齊國，而聶政自屠的原因是因為刺殺韓相俠累後內疚。北郭騷只傷及自己，沒有不當；聶政卻刺傷別人後才自殺，算不上正當。而且，北郭騷所為的目的是國家利益，聶政只為了個人之私，因此北郭騷較合乎「義」的精神。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11,
+          "sourceTextSha256": "cfcb552812d422c2267175ba5da096ecdf0f501860a4466c02e251b623ac56ac"
+        },
+        {
+          "id": "mark3-q19-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第11頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "maxScore": 6,
+          "band": "5分答案",
+          "text": "北郭騷的行事較合乎儒家的「義」。因為北郭騷為他人捨棄生命是為了齊國國家利益着想，亦沒有以傷害他人的手法去實行。相反，聶政只是盲目重義。嚴仲子與俠累之間有私人恩怨，但是聶政卻為了知己的私利而殺了俠累，這未免是盲目為朋友犧牲，並不值得，而且也不合仁義。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11,
+          "sourceTextSha256": "073d2c29fa78a480b86107b3d9f03b42364595de981f1ae3793159f5c6bc6933"
+        },
+        {
+          "id": "mark3-q19-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第11頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "maxScore": 6,
+          "band": "4分答案",
+          "text": "北郭騷的行事較合乎儒家的「義」。因為北郭騷為他人捨棄生命是為了齊國國家利益着想，亦沒有以傷害他人的手法去實行。相反，聶政只是盲目重義。嚴仲子與俠累有私人恩怨，聶政雖為了知己犧牲，這雖報了知遇之恩，卻未免太盲目，並不值得。",
+          "comment": "欠分析聶政殺人這行為之不義",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11,
+          "sourceTextSha256": "eec0516c65225688b73483df05819cd18e0f192087352599c58550debcd6877f"
+        },
+        {
+          "id": "mark3-q19-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第11頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "maxScore": 6,
+          "band": "4分答案",
+          "text": "北郭騷的行事較合乎儒家的「義」，因為北郭騷願意犧牲自己的生命來換取晏子留在齊國，避免國家被侵略，這代表北郭騷愛國。但聶政只是協助嚴仲子殺人，以除去眼中釘。這並不是用正確的方法去實踐仁心，而是令仇恨繼續。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 11,
+          "sourceTextSha256": "51d887b63173f991f5a88a00c5bd01e65ee59851fddcf513ecaa3b02e7ea1899"
+        },
+        {
+          "id": "mark3-q19-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第12頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "maxScore": 6,
+          "band": "3分答案",
+          "text": "北郭騷和聶政的行事皆不合乎儒家的「義」。北郭騷為了阻止賢者晏子離開齊國，免令齊國日後陷入被別國侵略的危險，以死來還晏子清白。他捨身為國，超越個人利害得失；但自殺的行為不能算得上正當。而聶政只知俠累是知己嚴仲子的仇人，便為他暗殺俠累，雖然不計個人得失利害，但有欠光明正大，亦只是解決私仇，實在算不得是正當的行為。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "fe5d85833e473cf4b8f52bf6348991bdaf55305757a3941ddccb4cf85939012a"
+        },
+        {
+          "id": "mark3-q19-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第12頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "maxScore": 6,
+          "band": "2分答案",
+          "text": "北郭騷與聶政的行為均合乎儒家的「義」。北郭騷自殺捨身，希望令晏子留在齊國，不是為了個人私慾，又沒有使用不正當的方法。而聶政為好友嚴仲子殺人，也不是為自己。他雖不應該殺人，但他後來也因此畏罪自殺，以一命還一命，也不能算是不正當。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "51e0250def4b16da47227fb54dc458d10ff8cd00d71cb0f1ce34e4dd80663ec9"
+        },
+        {
+          "id": "mark3-q19-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第12頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "maxScore": 6,
+          "band": "2分答案",
+          "text": "我認為北郭騷的行事較合乎儒家的「義」。他自刎的方式，是希望感動晏子重返齊國，協助齊君，因他明白晏子一旦離開，齊國必被入侵。他的行事超越個人利害得失，去換取國家安危，而且做法正當，又只是犧牲小我，沒有連累他人。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "ba7b5e63d195a09a339c07e134d1f046eaaf55fcecec98738800f7729c01f548"
+        },
+        {
+          "id": "mark3-q19-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第12頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "maxScore": 6,
+          "band": "2分答案",
+          "text": "北郭騷比聶政較合乎儒家的「義」，因他是為國家設想而自刎，以求晏子留下，對國家忠心。但聶政的「義」只關於個人情仇。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "3187b42f7a647445396506e1f502ef5f3d9a896c8f831d5bd0b8719512ff3fce"
+        },
+        {
+          "id": "mark3-q19-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第12頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "maxScore": 6,
+          "band": "2分答案",
+          "text": "北郭騷。因為聶政殺人，雖不是為個人，而是為了朋友，似乎合於儒家的「義」；但他以殺人的方式來幫朋友，實在不正當。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "d6b589752366181fe3cd2dba0ce6cf72f0df532b912143795af9711395b2e284"
+        },
+        {
+          "id": "mark3-q19-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第12頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "maxScore": 6,
+          "band": "1分答案",
+          "text": "北郭騷的行事較合乎儒家的「義」。儒家認為義是要超越個人的利害得失。北郭騷的死是要為齊國保全大局，但聶政捨棄生命卻因自責照顧嚴仲子的母親未周，引致其死。由此可見，北郭騷的行事是為了國家利害而非如聶政般純為自己。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "c4abdf44c6accca2d38e86924e0b1e8066e19ec5e157067d821b89807c32b7af"
+        },
+        {
+          "id": "mark3-q19-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第12頁·第7例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "maxScore": 6,
+          "band": "1分答案",
+          "text": "北郭騷較聶政合乎儒家的「義」，因為北郭騷比較不計較個人的利益，而聶政較為自己著想。我認為北郭騷是以正當方式去實踐仁心，雖然聶政是有義，但他的行為較殘暴。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 12,
+          "sourceTextSha256": "a6c3efdbe17687b55d7efc55290e86caa6c9e191ec1fc6be0010b13658856ec7"
+        },
+        {
+          "id": "mark3-q19-answer-13",
+          "index": "answer-13",
+          "sourceIndex": "未編號·第13頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "聶政較合乎儒家的「義」。因為仲子本來是要將黃金給他，但他並沒有接受，反而與之成為朋友，為他而捨命。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "a433d75f29e775203345a20c2406ab38c5e3b0fc0ef3b37617fc909006b56cf2"
+        },
+        {
+          "id": "mark3-q19-answer-14",
+          "index": "answer-14",
+          "sourceIndex": "未編號·第13頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "聶政更合乎儒家的「義」，因他向嚴仲子問清原委，並在母親死後才為他捨棄生命，這表示他在行義之時，同時也有負起孝子的職責；而北郭騷則為了行義而自殺，而沒有考慮自己的母親在自己死後的情況，所以他的行為較不正當。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "652eb9994035c325ee152432b76d2f671c7201cdc0dd7b2c66068192397ca398"
+        },
+        {
+          "id": "mark3-q19-answer-15",
+          "index": "answer-15",
+          "sourceIndex": "未編號·第13頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "北郭騷較不合乎儒家的「義」，雖然他已知事態嚴重，但為保晏子的安全而留守，妄自失去性命。但相比之下，聶政是因母親辭世後才為義捐軀，在孝義上也合符儒家的思想。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "fa228021a63a2d0b1d68bdf5938599ef77c612d17bae518a01ed378a6f72e31e"
+        },
+        {
+          "id": "mark3-q19-answer-16",
+          "index": "answer-16",
+          "sourceIndex": "未編號·第13頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "聶政的行事較符合儒家的「義」。雖然聶政基於母親仍需他的照顧才不答應嚴仲子的請求，但他在母親離世之後，立刻實行仲子的要求，最後才自刎以示自己不是求黃金百鎰，而是基於信義而行，是「義」的實踐。但北郭騷只因晏子到了他家一趟，便心生疑惑，更假手於人，要朋友操刀殺他以示清白，不單只不值，更可能會連累友人。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "7f27e5498479d0b60e3f768764bb1cfd9a81683b57f116d00c30a4166c4d8470"
+        },
+        {
+          "id": "mark3-q19-answer-17",
+          "index": "answer-17",
+          "sourceIndex": "未編號·第13頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "所謂「羞惡之心，義之端也」。因此，聶政較合乎「義」。他並非為了自己而刺殺俠累，而是為了嚴仲子。再者，殺人之後，他感到羞愧，認為自己做錯了事而自殺。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "18bee665708021a2195b3ae2b27791bb5d3fdfa5cf4d92e35e2cca6b196c4598"
+        },
+        {
+          "id": "mark3-q19-answer-18",
+          "index": "answer-18",
+          "sourceIndex": "未編號·第13頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "儒家的「義」在於自己對自己所做錯的事感到羞惡，這便是所謂「羞惡之心」。因此，北郭騷較合乎「義」，因為他為了阻止不了晏子因而死去，他的死是以國家為目的。這遠比聶政只在乎個人的禍患而行義更乎合儒家的義。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "9f7389caee09517661584659e975f318cb3f67ebd55f178654e0cd73bd5982fd"
+        },
+        {
+          "id": "mark3-q19-answer-19",
+          "index": "answer-19",
+          "sourceIndex": "未編號·第13頁·第7例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "北郭騷較合乎儒家的「義」。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "99da7c90ac0e15a94247f7e4fa4b2653b1f5a273fb359080d884bf322933202a"
+        },
+        {
+          "id": "mark3-q19-answer-20",
+          "index": "answer-20",
+          "sourceIndex": "未編號·第13頁·第8例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 6,
+          "band": "0分答案",
+          "text": "聶政較合乎儒家的「義」。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark3.pdf",
+          "sourcePage": 13,
+          "sourceTextSha256": "e7ee565ecb219f1b41eb061225b0c1626717f8e9a50f98d65661b01fc60bd417"
+        }
+      ]
+    }
+  },
+  "analyses": {
+    "dse2013-q16": {
+      "focus": "道別後尚未知道北郭騷的犧牲，要按晏子當時誤以為受冷待的認知判斷。",
+      "answer": "B：十分失望",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "道別時晏子已決定出奔，重點是以為北郭騷冷淡忘恩，不是前途未定的傍徨。",
+          "B": "他以為受過自己恩惠的北郭騷在失勢時疏遠，對北郭騷忘恩或自己不識人感到失望。",
+          "C": "此時尚不知道北郭騷將以死申冤，不能把回來後因錯怪和犧牲而自責的情境提前。",
+          "D": "原第18題容許合理說明無奈最高2分，但本選擇題問最能描述，原核定答案仍是失望。"
+        }
+      },
+      "notices": [
+        "正式彙編第7頁確認答案；逐項選項解說為編寫分析，與原答案分開呈現。第18題無奈在合理解釋下可部分得分，不代表本選擇題可另選D。"
+      ]
+    },
+    "dse2013-q17": {
+      "focus": "回國得知真相後，晏子認清早前誤會及賢士為己而死，心情轉為自責。",
+      "answer": "C：十分自責",
+      "examples": {},
+      "shortAnswers": [],
+      "choices": {
+        "answer": {
+          "A": "得知北郭騷以死申冤後，晏子已明白真相，重點是自責，並非不知往哪裏去的傍徨。",
+          "B": "北郭騷的行動證明他重義，晏子並非再對他失望；不能把道別後錯覺套到回來後。",
+          "C": "晏子知道賢士為自己犧牲，又明白早前錯怪了他，因此對不知人和賢士因己而死感到自責。",
+          "D": "回國後已有國君追回的結果，語句所重是認錯和賢士犧牲，不是對離國無可奈何的無奈。"
+        }
+      },
+      "notices": [
+        "正式彙編第7頁確認答案；逐項選項解說為編寫分析，與原答案分開呈現。同一句式因時點及新消息而改變含意，不能直接沿用第16題的失望。"
+      ]
+    },
+    "dse2013-q18": {
+      "focus": "①失望：說清對北郭騷或對自己的一個方向已可3分；②自責：須兼說賢士為己犧牲及早前錯怪，才可3分。",
+      "answer": "①道別後：晏子曾救濟北郭騷奉母，卻在失勢出走時受冷淡，以為他忘恩負義，因而對他失望；或對自己不能辨賢愚失望。\n②回來後：晏子知道北郭騷為他申冤犧牲，且認清早前錯怪賢士，因此自責。",
+      "examples": {
+        "i-1": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "以奉母之恩及出走前親訪交代背景，再以冷淡推論趨炎附勢，扣自己不辨賢愚的失望，因果完整，原列3分；不要求再寫對北郭騷失望才滿分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-2": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "把施恩與有難時受敷衍連起，扣晏子當時以為北郭騷忘恩的判斷，完整說明對人的失望，原列3分；忘恩是當時誤會，不是全文定論。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-3": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "點出趨炎附勢與看錯人的失望方向，但未展開施恩、失勢與道別冷淡的事實關係，原例列2分，不因含失望兩字便判滿分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-4": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "念舊情或奉母之情方向正確，但冷淡表現及晏子如何由此判斷忘恩未完整展開，原列2分；斜線兩說保持同一原例。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-5": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "恩人受冷淡已交代失望對象及基本原因，但施恩背景和對不重情義的判斷較簡略，原列2分，不自行補足為滿分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-6": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "只有北郭騷所為或表現而失望，未說甚麼表現、如何與恩情矛盾，原因空泛，原列0分；不是有正確心情詞便至少1分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-7": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "把不了解人的方向倒置：晏子嘆的是自己不識士，不是北郭騷不了解自己，失望原因失準，原列0分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-8": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "北郭騷沒有勸晏子留下；以不存在的勸阻作失望原因，與道別情境不符，原列0分，不能把後文保國意圖提前。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-9": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "原文沒有拒絕同行的情節，晏子也不是因缺同行者而失望，原因錯誤，原列0分；應扣冷淡與忘恩的誤會。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-10": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "齊君見疑是出奔背景，這句不知士所指的失望卻在北郭騷的冷淡及自己識人失誤；只寫君主不信任偏離所問，原列0分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-11": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "只說非走不可的無奈，沒有解釋北郭騷的冷淡或不知士，原列0分；無奈最高2分是有合理解說的上限，並非選這個詞就給分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-12": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "把心情誤作能否離境的徬徨，沒有原文依據，也未扣道別冷淡的失望，原列0分；本小題徬徨的解釋不給分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-13": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "前路茫茫只是泛想前途，並非這句不知士的原因；徬徨也不符當時最主要心情，原列0分。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "i-14": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "擔憂國家安危沒有說出當時因冷淡而失望的原因；以自責作解釋亦不合18.1，原列0分，勿混入回國後時點。",
+          "improve": "交代受恩與冷淡，再說晏子當時以為忘恩或自己識人失誤；勿把後來真相提前。"
+        },
+        "ii-1": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "申冤或保國犧牲與早前錯怪兩個原因兼備，並扣自己不知人的自責，原列3分；斜線的兩種犧牲目的保持同一例。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-2": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "準確說出北郭騷為自己洗冤而死所引發的自責，這一原因完整，但欠早前錯怪，按一點最高2分，原列2分。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-3": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "由保住賢臣、保障國家百姓說明北郭騷的犧牲，能解晏子內疚，但欠先前誤會這另一原因，原列2分，不要求只用洗白冤情一種說法。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-4": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "因自己而死交代犧牲與晏子的直接關係，足以解一個自責原因，原列2分；未說早前錯怪賢士，不能滿3分。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-5": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "害死了表達晏子對賢士因己而亡的自責，原例接受為2分；不應把這種心情表述當成晏子直接殺人的史實。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-6": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "北郭騷之死與己有關已交代自責關係，原列2分；沒有再說當初誤認其忘恩，不把同一死亡原因重複計成兩點。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-7": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "只說有一賢士重義而死，沒有具體交代替晏子申冤或因己犧牲的關係，解釋較泛，原列1分；不是一提犧牲便固定2分。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-8": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "原稿列1分並註因冗文扣1分：衝動引禍不是原文原因。保留原實得1分，不在顯示的1分上再次扣分，也不將此例與全句誤解的0分例混判。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-9": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "轉而抱怨齊君不重用、感到失望，未解晏子對賢士犧牲及錯怪的自責，原列0分；同有殉賢士字眼仍不能替代正確因果。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-10": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "把感慨誤作責怪北郭騷棄母、對他失望，與晏子得知真相後責己不識人的方向相反，原列0分。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        },
+        "ii-11": {
+          "strength": "按原稿保留此時點的心情、因果及原分數；判分分析另列，錯誤表述不當作事實。",
+          "judgement": "整句把出奔解為晏子衝動而害死北郭騷，偏離被齊君懷疑及其後申冤的事實，原列0分；有自責字眼也不能救回錯誤因果。",
+          "improve": "分開寫因己犧牲和先前錯怪兩層自責；先核準因果，不能只靠自責或內疚字眼給分。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "①只有3、2、0分原例；無奈合理最高2分、過簡略1分是評分原則，原稿未列完整1分例，不補造。②原例有3、2、1、0分。",
+        "①不是一定要寫兩種失望才滿分；②只說因己犧牲或早前錯怪一點最高2分，兩題規則不可互換。",
+        "②原第8例實得1分並註冗文扣1分，與第11例整體因果誤解0分分開處理。",
+        "原第5頁無奈補充句末仍印感失望，照錄保留，分析按開首的無奈上限與解說合理要求理解。",
+        "正式彙編第7–8頁參考段落另附，未另給單例分數，不增造原例。"
+      ]
+    },
+    "dse2013-q19": {
+      "focus": "依資料乙同一判準比較兩人：動機為公或為私、做法是否正當、能否實踐仁心。須有具體事例及雙方分析，按原稿整體入品。",
+      "answer": "北郭騷較合乎儒家的義：他為保住賢臣、維護齊國百姓而捨生申冤，超越私利，且沒有傷害無辜。聶政雖肯為他人犧牲，動機卻是替知己解私怨，並殺害與己無怨的俠累，既為私情，行為亦欠正當，故較不合義。",
+      "examples": {
+        "answer-1": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "有兩人的犧牲及為公為私背景，並以保賢不傷無辜對照替知己殺不辜，動機與行為的正當性比較完整，原列6分。原例雖說聶政符合第一個條件，須配合第9頁補充理解：表面不顧生死不等於私仇動機已超越個人利害。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-2": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "比較了保國與個人私情、只傷自己與殺人，已達上品，原列5分。聶政刺相後內疚在資料甲沒有依據，照錄不當作事實；原稿未附扣分評語，不宣稱5分必然就是此句扣1分。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-3": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "保國而不傷他人，對照為知己私利殺俠累，兼及動機與方式，原列5分上品；應以這些具體比較支撐結論，而非只說盲目或不值得。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-4": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "兩人的公私動機有比較，也寫北郭騷不傷他人，但只說聶政報知遇之恩太盲目，未分析殺人本身不義。原評明註欠分析聶政殺人這行為之不義，原列4分中品。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-5": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "能比較保國救賢與為人殺敵，也指出不以正確方法實踐仁心，方向正確；對雙方行為及動機的對應仍未充分展開，原列4分，分析不虛構原稿未列的逐點扣分。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-6": {
+          "strength": "能以兩人的動機及做法作比較；原分數保留，具體優點與限制如下。",
+          "judgement": "有比較國家利益、私仇和行為正當性，但把北郭騷捨生一概否定為不正當，選兩者皆不合義，按原立場上限最多中品，原列3分；不是所有有比較的長答都可上品。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-7": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "選兩者皆合義，又以聶政一命還一命辯護殺人，混淆替朋友行事與超越私利、以及事後自殺與行為正當，概念粗疏，原列2分，立場上限並非保證分數。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-8": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "北郭騷的保國、犧牲與不傷他人說明較充分，卻完全未分析聶政，只有選人結論不算兩人比較，受欠缺比較最高下品限制，原列2分。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-9": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "已提保國與個人情仇，但論聶政只一句，未具體分析其刺相、報恩與正當性，比較單薄，原列2分；有公私關鍵字並不自動入中品。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-10": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "點名北郭騷，實際只分析聶政為朋友而殺人的不正當，沒有交代北郭騷的動機和方式，欠真正比較，原列2分；單寫人名不能補足另一方。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-11": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "北郭騷保全國家方向尚可，但誤寫聶政因照顧嚴仲子的母親不周而自責身亡，人物關係及死因失實，使比較失準，原列1分。資料甲說的是聶政自己的母親。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-12": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "雖有較合義的立場及公私、正當、殘暴等判斷詞，卻沒有具體事例支持兩人的動機及行為分析，論述空泛而且稱聶政有義含混，原列1分。",
+          "improve": "以北郭騷保國不傷無辜對照聶政為知己報私仇殺人，逐一說明動機與行為的正當性；避免只作價值標籤。"
+        },
+        "answer-13": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "以拒金結交知己及捨命推聶政較合義，未按題目比較兩人的動機與殺人正當性，也未分析北郭騷，原列0分；聶政立場最高下品不代表自動有1分。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-14": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "比較重心轉成是否盡孝及母親身後安排，未以乙段義的定義比較捨命行事及動機，原列0分；孝心不能直接替代本題的正當性判準。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-15": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "把北郭騷的犧牲稱妄自失命，以聶政待母去世作主要優點，仍停留孝義而欠按乙段比較；又誤述北郭騷留守的作用，原列0分。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-16": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "以報恩盡孝判聶政較合義，並誤把北郭騷自刎寫成要朋友操刀殺他，情節和義的判準都失準，原列0分。原文是朋友持劍奉笥隨行，北郭騷自行刎頸。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-17": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "引羞惡之心取代乙段定義，又無據說聶政殺人後羞愧而自殺，未比較雙方行事的正當性，原列0分；引經據典不能補救誤解材料。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-18": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "雖選北郭騷，卻把義縮為對錯事羞惡，並錯解死亡緣由，沒有準確比較兩人的動機和做法，原列0分；選對人物不等於答對論證。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-19": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "只有北郭騷較合義的結論，沒有事例或比較說明，原列0分；本題沒有單獨的選人立場分。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        },
+        "answer-20": {
+          "strength": "原例保留作判分對照；即使提出立場或用了義的字眼，仍須檢查概念、事例與比較。",
+          "judgement": "只有聶政較合義的結論，沒有事例或比較說明，原列0分；下品上限不是只選此人即可得分。",
+          "improve": "先依資料乙界定義，再各舉一個捨命相關事例，對照為公為私及行為正當性；不要以孝、拒金或羞惡代替比較。"
+        }
+      },
+      "shortAnswers": [],
+      "choices": {},
+      "notices": [
+        "第三組第11–13頁全部20則原例，分數依次6、5、5、4、4、3、2、2、2、2、1、1、0、0、0、0、0、0、0、0。原稿未編號，定位碼為編者所加。",
+        "入品上限：北郭騷較合義可上品；兩者皆合／皆不合最多中品；聶政較合最多下品；欠缺比較最多下品。上限不等於保證分數。",
+        "補充第9頁明訂：只從正當性，但完整比較兩人動機及行為，仍可上品；只談超越私利而不及正當性，或只談動機／只談行為，最多中品。應合讀入品表，不把表格當成逐格加分。",
+        "原6分例聶政符合第一個條件的說法照錄；按補充準則，這只宜理解為表面不顧個人生死，其報私仇動機仍未超越個人利害。",
+        "原5分例的聶政內疚及0分例的畏罪、朋友代殺、照顧嚴仲子母親等說法均照錄，分析指出與資料不符，不當作正確史實。",
+        "第三組定品段大致五確為原印字樣，表格作大致準確；保留來源差異。正式彙編另有不同措辭準則、入品表及完整參考段落，一併另附。"
+      ]
+    }
+  },
+  "sources": [],
+  "verification": {
+    "scannedVisualPages": {
+      "mark3.pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "official-full.pdf": [
+        7,
+        8,
+        9
+      ]
+    },
+    "newSourceRecords": 45,
+    "objectiveOptionAnalyses": 8,
+    "excluded": [
+      "不收獨立考生腳本或原頁影像；不補造原稿沒有的1分例。"
+    ]
+  }
+}
