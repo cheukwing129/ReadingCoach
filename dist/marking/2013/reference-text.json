@@ -4,7 +4,7 @@
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "verifiedAt": "2026-12-04",
-  "scope": "第1–7題7題40分已完整整理；第8–19題12題52分待核對（全年19題92分）",
+  "scope": "白話文第1–12題12題59分已完整整理；文言第13–19題7題33分待核對（全年19題92分）",
   "completedQuestions": [
     1,
     2,
@@ -12,14 +12,14 @@
     4,
     5,
     6,
-    7
-  ],
-  "pendingQuestions": [
+    7,
     8,
     9,
     10,
     11,
-    12,
+    12
+  ],
+  "pendingQuestions": [
     13,
     14,
     15,
@@ -4173,11 +4173,3239 @@
         "第9頁下品補充括語原稿沒有右括號，照錄文字，沒有擅自補作原文。",
         "「最後一天」表達愛護時間有限的急切，不是作者真的只剩一天生命；愛子未及也不等於兒子長大後不再可愛。"
       ]
+    },
+    "dse2013-q8": {
+      "group": 2,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第8題：D（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "正確選項依客觀題答案原稿核對；分段理由為編者分析。結構判斷着重寫作目的，不能只按段數平均分配。"
+      ],
+      "objectiveAnswers": [
+        "D"
+      ]
+    },
+    "dse2013-q9": {
+      "group": 2,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第9題：A（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第9題只有A聯想為正確選項；第10題承接評分另有規則，選B呼應仍須評閱解說，不能直接把本題0分搬過去。"
+      ],
+      "objectiveAnswers": [
+        "A"
+      ]
+    },
+    "dse2013-q10": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組修訂版）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第14題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第10題評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "由於本題承第9題說明有關的寫作手法，而第9題「聯想」是最準確的答題，「呼應」已欠準確，而「層遞」和「對比」明顯錯誤，故第9題答「聯想」和「呼應」的，須評改本題；第9題答「層遞」和「對比」的，而本題以這兩種手法來說明面者的扣連，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "假若考生以兩種或以上的手法說明兩者之扣連，最高給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "假若考生所說明的手法非其第9題的答案，最高給2分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "兩者的扣連：作者以聯想／呼應手法把兩者扣連起來。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "兩段描寫的對象是「轉軑者」：凡人(政客)和「千乘萬騎」(馬車)。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "能指出兩者扣連之處給1分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "由方向盤聯想到《離騷》馬車的玉軑或",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "以《離騷》馬車急轉彎的氣勢呼應轉軑者突然扭轉方向盤的情景",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "解說最高給3分，分三品給分：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品(3分)：能明確說明兩者轉軑的表現及有何相似之處，並能說明如何扣連。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品(2分)：能簡略說明兩者轉軑的表現及有何相似之處，並能簡略說明如何扣連。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品(1分)：能說明兩者轉軑的表現，而未能說明兩者如何扣連。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "未能說明兩者轉軑的表現及有何相似之處，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5,
+          "examples": [
+            {
+              "id": "mark2-q10-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第5頁·answer-1",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "maxScore": 4,
+              "band": "4分答案",
+              "text": "作者由方向盤聯想到《離騷》中馬車的玉軑。(1分)凡人(政客)信誓旦旦，豪情壯語，慷慨激昂後，突然違背之前誓言，改變主意，轉變之快如急速扭轉方向盤。作者從方向盤聯想到馬車的玉軑，千乘萬騎，並駕齊驅，以賓虛的氣勢轉彎，見浩浩蕩蕩、場面偉大之勢。兩者轉軑前的情況十分相似，均見激昂之態。(3分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第5頁·answer-2",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "maxScore": 4,
+              "band": "4分答案",
+              "text": "作者以《離騷》馬車急轉彎的氣勢呼應轉軑者突然扭轉方向盤的情景。(1分)作者以第三段馬車的玉軑，千乘萬騎，並駕齊驅，以賓虛的氣勢轉軑，來呼應第二段政客轉軑前言之鑿鑿，慷慨激昂，氣勢不凡，豪情地立下信誓，然後急速扭轉方向盤，違背之前誓言。兩者轉軑前的情況十分相似，均見激昂之態。(3分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第5頁·answer-3",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "maxScore": 4,
+              "band": "3分答案",
+              "text": "作者由方向盤聯想到《離騷》中馬車的玉軑。(1分)轉軑者滿有豪情起誓，摩拳擦掌，扼腕搥胸，後突然改變主意，以感嘆現實中不會有人一直堅守誓言；作者由方向盤聯想到馬車的軑，以賓虛的氣勢，浩浩蕩蕩地轉彎，意指違背之前的誓言。(2分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第5頁·answer-4",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "maxScore": 4,
+              "band": "3分答案",
+              "text": "作者以第三段馬車轉軑的賓虛氣勢，千乘萬騎，來呼應第二段政客激情起誓，摩拳擦掌，扼腕搥胸，突然轉軑的情況。作者以馬車轉軑的偉大場面呼應政客轉軑前信誓旦旦的情況。(3分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第5頁·answer-5",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "maxScore": 4,
+              "band": "2分答案",
+              "text": "作者先寫政客信誓旦旦，豪情壯語，然後違背之前的誓言，此行為好比行車時把方向盤扭轉，而方向盤然令作者聯想到《離騷》「齊玉軑而並馳」，賓虛的氣勢，作者遂用車軑作扣連。(2分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第5頁·answer-6",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "maxScore": 4,
+              "band": "1分答案",
+              "text": "作者以方向盤比喻人許下誓言後，輕易改變主意；而第三段中以方向盤想起「軑」一字，來諷刺不守承諾的人。(1分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第5頁·answer-7",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "maxScore": 4,
+              "band": "1分答案",
+              "text": "作者在第二段提及「信誓旦旦」，再在第三段中引用《離騷》「齊玉軑而並馳」，以表達人在發誓時總會愛發重誓，場面偉大動人，但最後也沒有實踐誓言中之承諾。這使兩段結構扣連緊密。(1分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第5頁·answer-8",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "maxScore": 4,
+              "band": "1分答案",
+              "text": "作者說明現今的人很快違背誓言，容易改變主意，引《離騷》「轉軑」一詞的意思作聯想。(1分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第5頁·answer-9",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 4,
+              "band": "0分答案",
+              "text": "作者在第二段提及「信誓旦旦」，形容人反悔的自信；再在第三段中引用《離騷》「齊玉軑而並馳」，形容人反悔時場面偉大。兩者言行誇張，氣氛一層比一層緊張激昂。作者使用了層遞手法使兩段結構扣連緊密。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            },
+            {
+              "id": "mark2-q10-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第5頁·answer-10",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "maxScore": 4,
+              "band": "0分答案",
+              "text": "作者把「信誓旦旦」和「齊玉軑而並馳」作對比，以凸顯後者比前者更快「轉軑」，違背誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 5
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q10-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第5頁·answer-1",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "maxScore": 4,
+          "band": "4分答案",
+          "text": "作者由方向盤聯想到《離騷》中馬車的玉軑。(1分)凡人(政客)信誓旦旦，豪情壯語，慷慨激昂後，突然違背之前誓言，改變主意，轉變之快如急速扭轉方向盤。作者從方向盤聯想到馬車的玉軑，千乘萬騎，並駕齊驅，以賓虛的氣勢轉彎，見浩浩蕩蕩、場面偉大之勢。兩者轉軑前的情況十分相似，均見激昂之態。(3分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第5頁·answer-2",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "maxScore": 4,
+          "band": "4分答案",
+          "text": "作者以《離騷》馬車急轉彎的氣勢呼應轉軑者突然扭轉方向盤的情景。(1分)作者以第三段馬車的玉軑，千乘萬騎，並駕齊驅，以賓虛的氣勢轉軑，來呼應第二段政客轉軑前言之鑿鑿，慷慨激昂，氣勢不凡，豪情地立下信誓，然後急速扭轉方向盤，違背之前誓言。兩者轉軑前的情況十分相似，均見激昂之態。(3分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第5頁·answer-3",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "maxScore": 4,
+          "band": "3分答案",
+          "text": "作者由方向盤聯想到《離騷》中馬車的玉軑。(1分)轉軑者滿有豪情起誓，摩拳擦掌，扼腕搥胸，後突然改變主意，以感嘆現實中不會有人一直堅守誓言；作者由方向盤聯想到馬車的軑，以賓虛的氣勢，浩浩蕩蕩地轉彎，意指違背之前的誓言。(2分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第5頁·answer-4",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "maxScore": 4,
+          "band": "3分答案",
+          "text": "作者以第三段馬車轉軑的賓虛氣勢，千乘萬騎，來呼應第二段政客激情起誓，摩拳擦掌，扼腕搥胸，突然轉軑的情況。作者以馬車轉軑的偉大場面呼應政客轉軑前信誓旦旦的情況。(3分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第5頁·answer-5",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "maxScore": 4,
+          "band": "2分答案",
+          "text": "作者先寫政客信誓旦旦，豪情壯語，然後違背之前的誓言，此行為好比行車時把方向盤扭轉，而方向盤然令作者聯想到《離騷》「齊玉軑而並馳」，賓虛的氣勢，作者遂用車軑作扣連。(2分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第5頁·answer-6",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "maxScore": 4,
+          "band": "1分答案",
+          "text": "作者以方向盤比喻人許下誓言後，輕易改變主意；而第三段中以方向盤想起「軑」一字，來諷刺不守承諾的人。(1分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第5頁·answer-7",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "maxScore": 4,
+          "band": "1分答案",
+          "text": "作者在第二段提及「信誓旦旦」，再在第三段中引用《離騷》「齊玉軑而並馳」，以表達人在發誓時總會愛發重誓，場面偉大動人，但最後也沒有實踐誓言中之承諾。這使兩段結構扣連緊密。(1分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第5頁·answer-8",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "maxScore": 4,
+          "band": "1分答案",
+          "text": "作者說明現今的人很快違背誓言，容易改變主意，引《離騷》「轉軑」一詞的意思作聯想。(1分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第5頁·answer-9",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 4,
+          "band": "0分答案",
+          "text": "作者在第二段提及「信誓旦旦」，形容人反悔的自信；再在第三段中引用《離騷》「齊玉軑而並馳」，形容人反悔時場面偉大。兩者言行誇張，氣氛一層比一層緊張激昂。作者使用了層遞手法使兩段結構扣連緊密。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        },
+        {
+          "id": "mark2-q10-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第5頁·answer-10",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "maxScore": 4,
+          "band": "0分答案",
+          "text": "作者把「信誓旦旦」和「齊玉軑而並馳」作對比，以凸顯後者比前者更快「轉軑」，違背誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 5
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "第9題答聯想或呼應均須評改本題；若前題選層遞／對比，本題又以該錯誤手法解說，0分。不同於前題手法或用了兩種以上手法，最高2分。",
+        "原例分數是在相應承接規則下的本題評分；例如呼應解說原列4分，不代表前題選聯想、本題改說呼應仍可4分。第9題漏答的處理原稿未明訂，未另造自動0分規則。",
+        "10則原例依次4、4、3、3、2、1、1、1、0、0；原例括註照錄，沒有逐例另印評語者保留空欄。",
+        "原例中的絕對化說法、誤稱《離騷》有轉軑詞義及原字「方向盤然令」照錄，分析另指出限制。"
+      ]
+    },
+    "dse2013-q11": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組修訂版）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第14題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第11題評分原則：11.1：凡夫的特質",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須就「金屬的特質」為「易冷易熱」一點說明，「易熱」指凡夫因一時衝動而輕許誓言；「易冷」指凡夫因形勢改變或熱情退減而中途放棄，臨陣退縮，違背諾言。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "能說明凡夫「易熱」的特性給1分，能說明「易冷」的特性給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "答案未有扣緊凡夫對誓言的態度，最高只給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "11.2：金屬的特質",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須指出金屬「堅硬」這種特質，以配對英雄的特質：堅守諾言，即使面對困難或環境改變，也不會輕易背信。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "除了答案正確外，另加上其他不相干的金屬特質，或添加冗文，最高只給1分；",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "除了正確答案外，另加上其他非金屬的特質作答，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如以金屬的其他特質，或與金屬無關其他事物的特質作答，給0分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "11.3：英雄的特質",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "指出英雄「守諾」給1分；指出英雄不會因為困難而改變(外在環境)，或指出英雄意志堅定／不屈不撓(個人內在的特性或品性)，給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "paragraph",
+          "text": "如答案未有扣緊英雄對誓言的態度，最高只給1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6,
+          "examples": [
+            {
+              "id": "mark2-q11-i-1",
+              "index": "i-1",
+              "sourceIndex": "未編號·第6頁·i-1",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "說明凡夫在立誓時，只是因一時熱鬧，有三分鐘熱度，當熱情減弱，誓言便會隨之消失及轉軑，特質為輕易立誓也輕易放棄其誓。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q11-i-2",
+              "index": "i-2",
+              "sourceIndex": "未編號·第6頁·i-2",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "凡夫會逞一時之快發誓，遇到困難便臨陣退縮，中途轉軑。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q11-i-3",
+              "index": "i-3",
+              "sourceIndex": "未編號·第6頁·i-3",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "會因一時的衝動，而發豪情壯語，輕許誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q11-i-4",
+              "index": "i-4",
+              "sourceIndex": "未編號·第6頁·i-4",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "行事衝動，容易因外在影響而熱情起來，可是也容易因環境改變而冷卻，以以今日的我否定昨日的我。",
+              "comment": "未扣「許諾」",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q11-i-5",
+              "index": "i-5",
+              "sourceIndex": "未編號·第6頁·i-5",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "趨炎附勢，跟風。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            },
+            {
+              "id": "mark2-q11-i-6",
+              "index": "i-6",
+              "sourceIndex": "未編號·第6頁·i-6",
+              "sourceIndexGenerated": true,
+              "part": "i",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "容易受人三言兩語而接受事實。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 6
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark2-q11-iii-1",
+              "index": "iii-1",
+              "sourceIndex": "未編號·第7頁·iii-1",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "英雄堅守信諾，即使環境改變，面對困難仿仍不會屈服。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-2",
+              "index": "iii-2",
+              "sourceIndex": "未編號·第7頁·iii-2",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "重視諾言，堅持着熱誠，言出必行。",
+              "comment": "闡述欠佳，但仍指出英雄堅毅的特質",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-3",
+              "index": "iii-3",
+              "sourceIndex": "未編號·第7頁·iii-3",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "守諾，不會改變。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-4",
+              "index": "iii-4",
+              "sourceIndex": "未編號·第7頁·iii-4",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "英雄不會因為環境改變或形勢不利而改變初衷。",
+              "comment": "未扣「許諾」",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-5",
+              "index": "iii-5",
+              "sourceIndex": "未編號·第7頁·iii-5",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "和自己過不去，以行動證明自己的誓言和發誓。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-6",
+              "index": "iii-6",
+              "sourceIndex": "未編號·第7頁·iii-6",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "不會改變自己。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-7",
+              "index": "iii-7",
+              "sourceIndex": "未編號·第7頁·iii-7",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "真正的誓死。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-8",
+              "index": "iii-8",
+              "sourceIndex": "未編號·第7頁·iii-8",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "凡事三思，不會高估自己。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-9",
+              "index": "iii-9",
+              "sourceIndex": "未編號·第7頁·iii-9",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "只以豪言壯語來令他人信服，最終也沒有做到。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-iii-10",
+              "index": "iii-10",
+              "sourceIndex": "未編號·第7頁·iii-10",
+              "sourceIndexGenerated": true,
+              "part": "iii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "受人擁戴並會發光發亮，將誓言說到做到。",
+              "comment": "冗文扣分",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark2-q11-ii-1",
+              "index": "ii-1",
+              "sourceIndex": "未編號·第7頁·ii-1",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "堅硬",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-2",
+              "index": "ii-2",
+              "sourceIndex": "未編號·第7頁·ii-2",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "堅",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-3",
+              "index": "ii-3",
+              "sourceIndex": "未編號·第7頁·ii-3",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "硬",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-4",
+              "index": "ii-4",
+              "sourceIndex": "未編號·第7頁·ii-4",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "堅固",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-5",
+              "index": "ii-5",
+              "sourceIndex": "未編號·第7頁·ii-5",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "堅固不改",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-6",
+              "index": "ii-6",
+              "sourceIndex": "未編號·第7頁·ii-6",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "堅硬不變形",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-7",
+              "index": "ii-7",
+              "sourceIndex": "未編號·第7頁·ii-7",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 2,
+              "maxScore": 2,
+              "band": "2分答案",
+              "text": "內外堅固",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark2-q11-ii-8",
+              "index": "ii-8",
+              "sourceIndex": "未編號·第7頁·ii-8",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "穩固難變",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-9",
+              "index": "ii-9",
+              "sourceIndex": "未編號·第7頁·ii-9",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "耐熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-10",
+              "index": "ii-10",
+              "sourceIndex": "未編號·第7頁·ii-10",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "耐冷耐熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-11",
+              "index": "ii-11",
+              "sourceIndex": "未編號·第7頁·ii-11",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "不易扭曲",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-12",
+              "index": "ii-12",
+              "sourceIndex": "未編號·第7頁·ii-12",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "可承受重打敲擊",
+              "comment": "欠準確",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-13",
+              "index": "ii-13",
+              "sourceIndex": "未編號·第7頁·ii-13",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "慢熱堅固",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-14",
+              "index": "ii-14",
+              "sourceIndex": "未編號·第7頁·ii-14",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "熱而堅硬",
+              "comment": "冗文",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-15",
+              "index": "ii-15",
+              "sourceIndex": "未編號·第7頁·ii-15",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 1,
+              "maxScore": 2,
+              "band": "1分答案",
+              "text": "像鐵一樣堅",
+              "comment": "以金屬來表述金屬",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark2-q11-ii-16",
+              "index": "ii-16",
+              "sourceIndex": "未編號·第7頁·ii-16",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "固",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-17",
+              "index": "ii-17",
+              "sourceIndex": "未編號·第7頁·ii-17",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "外鑠之熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-18",
+              "index": "ii-18",
+              "sourceIndex": "未編號·第7頁·ii-18",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "易熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-19",
+              "index": "ii-19",
+              "sourceIndex": "未編號·第7頁·ii-19",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "易冷",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-20",
+              "index": "ii-20",
+              "sourceIndex": "未編號·第7頁·ii-20",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "耐冷",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-21",
+              "index": "ii-21",
+              "sourceIndex": "未編號·第7頁·ii-21",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "不易受熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-22",
+              "index": "ii-22",
+              "sourceIndex": "未編號·第7頁·ii-22",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "溫度平穩",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-23",
+              "index": "ii-23",
+              "sourceIndex": "未編號·第7頁·ii-23",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "不易冷易熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-24",
+              "index": "ii-24",
+              "sourceIndex": "未編號·第7頁·ii-24",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "愈打化熱",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-25",
+              "index": "ii-25",
+              "sourceIndex": "未編號·第7頁·ii-25",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "可靠的",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-26",
+              "index": "ii-26",
+              "sourceIndex": "未編號·第7頁·ii-26",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "不變質",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-27",
+              "index": "ii-27",
+              "sourceIndex": "未編號·第7頁·ii-27",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "閃閃亮亮",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-28",
+              "index": "ii-28",
+              "sourceIndex": "未編號·第7頁·ii-28",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "荊軻打造",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-29",
+              "index": "ii-29",
+              "sourceIndex": "未編號·第7頁·ii-29",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "寒易水",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-30",
+              "index": "ii-30",
+              "sourceIndex": "未編號·第7頁·ii-30",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "和自己過不去",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark2-q11-ii-31",
+              "index": "ii-31",
+              "sourceIndex": "未編號·第7頁·ii-31",
+              "sourceIndexGenerated": true,
+              "part": "ii",
+              "score": 0,
+              "maxScore": 2,
+              "band": "0分答案",
+              "text": "荊軻",
+              "comment": "",
+              "kind": "short",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 7
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q11-i-1",
+          "index": "i-1",
+          "sourceIndex": "未編號·第6頁·i-1",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "說明凡夫在立誓時，只是因一時熱鬧，有三分鐘熱度，當熱情減弱，誓言便會隨之消失及轉軑，特質為輕易立誓也輕易放棄其誓。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-i-2",
+          "index": "i-2",
+          "sourceIndex": "未編號·第6頁·i-2",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "凡夫會逞一時之快發誓，遇到困難便臨陣退縮，中途轉軑。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-i-3",
+          "index": "i-3",
+          "sourceIndex": "未編號·第6頁·i-3",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "會因一時的衝動，而發豪情壯語，輕許誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-i-4",
+          "index": "i-4",
+          "sourceIndex": "未編號·第6頁·i-4",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "行事衝動，容易因外在影響而熱情起來，可是也容易因環境改變而冷卻，以以今日的我否定昨日的我。",
+          "comment": "未扣「許諾」",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-i-5",
+          "index": "i-5",
+          "sourceIndex": "未編號·第6頁·i-5",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "趨炎附勢，跟風。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-i-6",
+          "index": "i-6",
+          "sourceIndex": "未編號·第6頁·i-6",
+          "sourceIndexGenerated": true,
+          "part": "i",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "容易受人三言兩語而接受事實。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 6
+        },
+        {
+          "id": "mark2-q11-iii-1",
+          "index": "iii-1",
+          "sourceIndex": "未編號·第7頁·iii-1",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "英雄堅守信諾，即使環境改變，面對困難仿仍不會屈服。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-2",
+          "index": "iii-2",
+          "sourceIndex": "未編號·第7頁·iii-2",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "重視諾言，堅持着熱誠，言出必行。",
+          "comment": "闡述欠佳，但仍指出英雄堅毅的特質",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-3",
+          "index": "iii-3",
+          "sourceIndex": "未編號·第7頁·iii-3",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "守諾，不會改變。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-4",
+          "index": "iii-4",
+          "sourceIndex": "未編號·第7頁·iii-4",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "英雄不會因為環境改變或形勢不利而改變初衷。",
+          "comment": "未扣「許諾」",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-5",
+          "index": "iii-5",
+          "sourceIndex": "未編號·第7頁·iii-5",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "和自己過不去，以行動證明自己的誓言和發誓。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-6",
+          "index": "iii-6",
+          "sourceIndex": "未編號·第7頁·iii-6",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "不會改變自己。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-7",
+          "index": "iii-7",
+          "sourceIndex": "未編號·第7頁·iii-7",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "真正的誓死。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-8",
+          "index": "iii-8",
+          "sourceIndex": "未編號·第7頁·iii-8",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "凡事三思，不會高估自己。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-9",
+          "index": "iii-9",
+          "sourceIndex": "未編號·第7頁·iii-9",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "只以豪言壯語來令他人信服，最終也沒有做到。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-iii-10",
+          "index": "iii-10",
+          "sourceIndex": "未編號·第7頁·iii-10",
+          "sourceIndexGenerated": true,
+          "part": "iii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "受人擁戴並會發光發亮，將誓言說到做到。",
+          "comment": "冗文扣分",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-1",
+          "index": "ii-1",
+          "sourceIndex": "未編號·第7頁·ii-1",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "堅硬",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-2",
+          "index": "ii-2",
+          "sourceIndex": "未編號·第7頁·ii-2",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "堅",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-3",
+          "index": "ii-3",
+          "sourceIndex": "未編號·第7頁·ii-3",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "硬",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-4",
+          "index": "ii-4",
+          "sourceIndex": "未編號·第7頁·ii-4",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "堅固",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-5",
+          "index": "ii-5",
+          "sourceIndex": "未編號·第7頁·ii-5",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "堅固不改",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-6",
+          "index": "ii-6",
+          "sourceIndex": "未編號·第7頁·ii-6",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "堅硬不變形",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-7",
+          "index": "ii-7",
+          "sourceIndex": "未編號·第7頁·ii-7",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 2,
+          "maxScore": 2,
+          "band": "2分答案",
+          "text": "內外堅固",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-8",
+          "index": "ii-8",
+          "sourceIndex": "未編號·第7頁·ii-8",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "穩固難變",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-9",
+          "index": "ii-9",
+          "sourceIndex": "未編號·第7頁·ii-9",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "耐熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-10",
+          "index": "ii-10",
+          "sourceIndex": "未編號·第7頁·ii-10",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "耐冷耐熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-11",
+          "index": "ii-11",
+          "sourceIndex": "未編號·第7頁·ii-11",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "不易扭曲",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-12",
+          "index": "ii-12",
+          "sourceIndex": "未編號·第7頁·ii-12",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "可承受重打敲擊",
+          "comment": "欠準確",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-13",
+          "index": "ii-13",
+          "sourceIndex": "未編號·第7頁·ii-13",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "慢熱堅固",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-14",
+          "index": "ii-14",
+          "sourceIndex": "未編號·第7頁·ii-14",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "熱而堅硬",
+          "comment": "冗文",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-15",
+          "index": "ii-15",
+          "sourceIndex": "未編號·第7頁·ii-15",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 1,
+          "maxScore": 2,
+          "band": "1分答案",
+          "text": "像鐵一樣堅",
+          "comment": "以金屬來表述金屬",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-16",
+          "index": "ii-16",
+          "sourceIndex": "未編號·第7頁·ii-16",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "固",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-17",
+          "index": "ii-17",
+          "sourceIndex": "未編號·第7頁·ii-17",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "外鑠之熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-18",
+          "index": "ii-18",
+          "sourceIndex": "未編號·第7頁·ii-18",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "易熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-19",
+          "index": "ii-19",
+          "sourceIndex": "未編號·第7頁·ii-19",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "易冷",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-20",
+          "index": "ii-20",
+          "sourceIndex": "未編號·第7頁·ii-20",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "耐冷",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-21",
+          "index": "ii-21",
+          "sourceIndex": "未編號·第7頁·ii-21",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "不易受熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-22",
+          "index": "ii-22",
+          "sourceIndex": "未編號·第7頁·ii-22",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "溫度平穩",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-23",
+          "index": "ii-23",
+          "sourceIndex": "未編號·第7頁·ii-23",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "不易冷易熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-24",
+          "index": "ii-24",
+          "sourceIndex": "未編號·第7頁·ii-24",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "愈打化熱",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-25",
+          "index": "ii-25",
+          "sourceIndex": "未編號·第7頁·ii-25",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "可靠的",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-26",
+          "index": "ii-26",
+          "sourceIndex": "未編號·第7頁·ii-26",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "不變質",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-27",
+          "index": "ii-27",
+          "sourceIndex": "未編號·第7頁·ii-27",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "閃閃亮亮",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-28",
+          "index": "ii-28",
+          "sourceIndex": "未編號·第7頁·ii-28",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "荊軻打造",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-29",
+          "index": "ii-29",
+          "sourceIndex": "未編號·第7頁·ii-29",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "寒易水",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-30",
+          "index": "ii-30",
+          "sourceIndex": "未編號·第7頁·ii-30",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "和自己過不去",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark2-q11-ii-31",
+          "index": "ii-31",
+          "sourceIndex": "未編號·第7頁·ii-31",
+          "sourceIndexGenerated": true,
+          "part": "ii",
+          "score": 0,
+          "maxScore": 2,
+          "band": "0分答案",
+          "text": "荊軻",
+          "comment": "",
+          "kind": "short",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 7
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "三分題滿分各2分，不把單項原例顯作整題6分。凡夫6則、金屬31項、英雄10則，共47項。",
+        "金屬正確答案另加不相干金屬特質／冗文最高1分；另加非金屬特質0分。沒有自行補造原稿未列的混合示例。",
+        "英雄「重視諾言，堅持着熱誠，言出必行」雖原評闡述欠佳仍2分，保留原判。原字「以以」「難仿仍」照錄。",
+        "原表末尾括語依原附着位置保存，沒有另印評語者留空；金屬原題沒有兩字詞限制。"
+      ]
+    },
+    "dse2013-q12": {
+      "group": 2,
+      "sourceLabel": "評卷參考原文（第二組修訂版）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（只適用於第14題）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第12題評分原則：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須指出作者寫作本文的三項目的(段旨)：",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺隨意立誓／利用立誓謀利而又不守信誓的人。(2分)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "提醒人們不要輕信他人的誓言。(1分)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "提醒人們當具自知之明，謹言慎行，不要輕許信誓。(2分)",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤的段旨當冗文處理，扣1分；概述內容或摘錄原文句子說明內容大意不給分，也不視作冗文。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "雜錄與主旨無關的陳述當冗文處理，扣1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "全題冗文最多扣1分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "就混淆內容大意與寫作目的者，可就其表達酌量給分。",
+          "bold": false,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "paragraph",
+          "text": "諷刺人們不守信誓",
+          "bold": true,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8,
+          "examples": [
+            {
+              "id": "mark2-q12-purpose1-1",
+              "index": "purpose1-1",
+              "sourceIndex": "未編號·第8頁·purpose1-1",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 2,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+              "text": "諷刺／嘲笑／責備／感慨人們不守誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-2",
+              "index": "purpose1-2",
+              "sourceIndex": "未編號·第8頁·purpose1-2",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 2,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+              "text": "諷刺那些隨意立誓卻又不守信諾的人，尤其是政客。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-3",
+              "index": "purpose1-3",
+              "sourceIndex": "未編號·第8頁·purpose1-3",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 2,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+              "text": "諷刺議員、政客、報人、文人、學者等常以豪言壯語起誓，卻多不守信諾。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-4",
+              "index": "purpose1-4",
+              "sourceIndex": "未編號·第8頁·purpose1-4",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 2,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+              "text": "感慨人們多隨意起誓，卻不能信守誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-5",
+              "index": "purpose1-5",
+              "sourceIndex": "未編號·第8頁·purpose1-5",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 2,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+              "text": "抒發對人們隨意起誓又輕易轉軑的不屑。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-6",
+              "index": "purpose1-6",
+              "sourceIndex": "未編號·第8頁·purpose1-6",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 1,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+              "text": "指出今天的人愛隨意起誓，多不守信諾。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-7",
+              "index": "purpose1-7",
+              "sourceIndex": "未編號·第8頁·purpose1-7",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 1,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+              "text": "諷刺誓言在今日的世界已不再可靠。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-8",
+              "index": "purpose1-8",
+              "sourceIndex": "未編號·第8頁·purpose1-8",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 1,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+              "text": "（指出）誓言在今日的世界已不再可靠。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark2-q12-purpose1-9",
+              "index": "purpose1-9",
+              "sourceIndex": "未編號·第8頁·purpose1-9",
+              "sourceIndexGenerated": true,
+              "part": "purpose1",
+              "score": 0,
+              "maxScore": 2,
+              "band": "諷刺人們不守信誓 · 0分答案（單項滿分2分）",
+              "text": "揭示發誓在今天已經失去意義。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 8
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "提醒人們不要輕信他人的誓言",
+          "bold": true,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "examples": [
+            {
+              "id": "mark2-q12-purpose2-1",
+              "index": "purpose2-1",
+              "sourceIndex": "未編號·第9頁·purpose2-1",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 1,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+              "text": "提醒我們不要輕易相信他人的誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose2-2",
+              "index": "purpose2-2",
+              "sourceIndex": "未編號·第9頁·purpose2-2",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 1,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+              "text": "指出完全相信別人的誓言，是大錯特錯的事。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose2-3",
+              "index": "purpose2-3",
+              "sourceIndex": "未編號·第9頁·purpose2-3",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 1,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+              "text": "提醒我們不要立即相信別人的誓言，要待他日誓言被兌現，才付出我們的欽敬；要收回欽敬，是十分難為情的。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose2-4",
+              "index": "purpose2-4",
+              "sourceIndex": "未編號·第9頁·purpose2-4",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 1,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+              "text": "提出「美言不信，巧言鮮仁」的道理。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose2-5",
+              "index": "purpose2-5",
+              "sourceIndex": "未編號·第9頁·purpose2-5",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 0,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 0分答案（單項滿分1分）",
+              "text": "提醒我們不要相信他人的誓言。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose2-6",
+              "index": "purpose2-6",
+              "sourceIndex": "未編號·第9頁·purpose2-6",
+              "sourceIndexGenerated": true,
+              "part": "purpose2",
+              "score": 0,
+              "maxScore": 1,
+              "band": "提醒人們不要輕信他人的誓言 · 0分答案（單項滿分1分）",
+              "text": "我們不須為不實的誓言詫異。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "提醒人們當具自知之明，謹言慎行，不要輕許信誓",
+          "bold": true,
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9,
+          "examples": [
+            {
+              "id": "mark2-q12-purpose3-1",
+              "index": "purpose3-1",
+              "sourceIndex": "未編號·第9頁·purpose3-1",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 2,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+              "text": "提醒人們當謹言慎行，不要隨便許下信誓。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-2",
+              "index": "purpose3-2",
+              "sourceIndex": "未編號·第9頁·purpose3-2",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 2,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+              "text": "寄語一般人不要高估自己以免違背信諾。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-3",
+              "index": "purpose3-3",
+              "sourceIndex": "未編號·第9頁·purpose3-3",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 2,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+              "text": "警惕人們不要隨便發誓以騙取別人的欽敬。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-4",
+              "index": "purpose3-4",
+              "sourceIndex": "未編號·第9頁·purpose3-4",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 2,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+              "text": "(提醒)人們不要隨便發誓。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-5",
+              "index": "purpose3-5",
+              "sourceIndex": "未編號·第9頁·purpose3-5",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 2,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+              "text": "(提醒)人們不要隨便發誓；一旦發誓，就要承擔責任，以免背信棄義。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-6",
+              "index": "purpose3-6",
+              "sourceIndex": "未編號·第9頁·purpose3-6",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 1,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+              "text": "提醒人們不要隨便發誓，因為日後要收回是十分難為情的。",
+              "comment": "冗文",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-7",
+              "index": "purpose3-7",
+              "sourceIndex": "未編號·第9頁·purpose3-7",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 1,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+              "text": "希望人們發誓時問問自己的良心。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-8",
+              "index": "purpose3-8",
+              "sourceIndex": "未編號·第9頁·purpose3-8",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 1,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+              "text": "人們應當謹言慎行。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            },
+            {
+              "id": "mark2-q12-purpose3-9",
+              "index": "purpose3-9",
+              "sourceIndex": "未編號·第9頁·purpose3-9",
+              "sourceIndexGenerated": true,
+              "part": "purpose3",
+              "score": 0,
+              "maxScore": 2,
+              "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 0分答案（單項滿分2分）",
+              "text": "提醒人們不應發誓。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark2.pdf",
+              "sourcePage": 9
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark2-q12-purpose1-1",
+          "index": "purpose1-1",
+          "sourceIndex": "未編號·第8頁·purpose1-1",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 2,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+          "text": "諷刺／嘲笑／責備／感慨人們不守誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-2",
+          "index": "purpose1-2",
+          "sourceIndex": "未編號·第8頁·purpose1-2",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 2,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+          "text": "諷刺那些隨意立誓卻又不守信諾的人，尤其是政客。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-3",
+          "index": "purpose1-3",
+          "sourceIndex": "未編號·第8頁·purpose1-3",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 2,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+          "text": "諷刺議員、政客、報人、文人、學者等常以豪言壯語起誓，卻多不守信諾。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-4",
+          "index": "purpose1-4",
+          "sourceIndex": "未編號·第8頁·purpose1-4",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 2,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+          "text": "感慨人們多隨意起誓，卻不能信守誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-5",
+          "index": "purpose1-5",
+          "sourceIndex": "未編號·第8頁·purpose1-5",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 2,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 2分答案（單項滿分2分）",
+          "text": "抒發對人們隨意起誓又輕易轉軑的不屑。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-6",
+          "index": "purpose1-6",
+          "sourceIndex": "未編號·第8頁·purpose1-6",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 1,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+          "text": "指出今天的人愛隨意起誓，多不守信諾。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-7",
+          "index": "purpose1-7",
+          "sourceIndex": "未編號·第8頁·purpose1-7",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 1,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+          "text": "諷刺誓言在今日的世界已不再可靠。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-8",
+          "index": "purpose1-8",
+          "sourceIndex": "未編號·第8頁·purpose1-8",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 1,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 1分答案（單項滿分2分）",
+          "text": "（指出）誓言在今日的世界已不再可靠。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose1-9",
+          "index": "purpose1-9",
+          "sourceIndex": "未編號·第8頁·purpose1-9",
+          "sourceIndexGenerated": true,
+          "part": "purpose1",
+          "score": 0,
+          "maxScore": 2,
+          "band": "諷刺人們不守信誓 · 0分答案（單項滿分2分）",
+          "text": "揭示發誓在今天已經失去意義。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark2-q12-purpose2-1",
+          "index": "purpose2-1",
+          "sourceIndex": "未編號·第9頁·purpose2-1",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 1,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+          "text": "提醒我們不要輕易相信他人的誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose2-2",
+          "index": "purpose2-2",
+          "sourceIndex": "未編號·第9頁·purpose2-2",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 1,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+          "text": "指出完全相信別人的誓言，是大錯特錯的事。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose2-3",
+          "index": "purpose2-3",
+          "sourceIndex": "未編號·第9頁·purpose2-3",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 1,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+          "text": "提醒我們不要立即相信別人的誓言，要待他日誓言被兌現，才付出我們的欽敬；要收回欽敬，是十分難為情的。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose2-4",
+          "index": "purpose2-4",
+          "sourceIndex": "未編號·第9頁·purpose2-4",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 1,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 1分答案（單項滿分1分）",
+          "text": "提出「美言不信，巧言鮮仁」的道理。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose2-5",
+          "index": "purpose2-5",
+          "sourceIndex": "未編號·第9頁·purpose2-5",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 0,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 0分答案（單項滿分1分）",
+          "text": "提醒我們不要相信他人的誓言。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose2-6",
+          "index": "purpose2-6",
+          "sourceIndex": "未編號·第9頁·purpose2-6",
+          "sourceIndexGenerated": true,
+          "part": "purpose2",
+          "score": 0,
+          "maxScore": 1,
+          "band": "提醒人們不要輕信他人的誓言 · 0分答案（單項滿分1分）",
+          "text": "我們不須為不實的誓言詫異。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-1",
+          "index": "purpose3-1",
+          "sourceIndex": "未編號·第9頁·purpose3-1",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 2,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+          "text": "提醒人們當謹言慎行，不要隨便許下信誓。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-2",
+          "index": "purpose3-2",
+          "sourceIndex": "未編號·第9頁·purpose3-2",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 2,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+          "text": "寄語一般人不要高估自己以免違背信諾。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-3",
+          "index": "purpose3-3",
+          "sourceIndex": "未編號·第9頁·purpose3-3",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 2,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+          "text": "警惕人們不要隨便發誓以騙取別人的欽敬。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-4",
+          "index": "purpose3-4",
+          "sourceIndex": "未編號·第9頁·purpose3-4",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 2,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+          "text": "(提醒)人們不要隨便發誓。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-5",
+          "index": "purpose3-5",
+          "sourceIndex": "未編號·第9頁·purpose3-5",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 2,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 2分答案（單項滿分2分）",
+          "text": "(提醒)人們不要隨便發誓；一旦發誓，就要承擔責任，以免背信棄義。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-6",
+          "index": "purpose3-6",
+          "sourceIndex": "未編號·第9頁·purpose3-6",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 1,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+          "text": "提醒人們不要隨便發誓，因為日後要收回是十分難為情的。",
+          "comment": "冗文",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-7",
+          "index": "purpose3-7",
+          "sourceIndex": "未編號·第9頁·purpose3-7",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 1,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+          "text": "希望人們發誓時問問自己的良心。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-8",
+          "index": "purpose3-8",
+          "sourceIndex": "未編號·第9頁·purpose3-8",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 1,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 1分答案（單項滿分2分）",
+          "text": "人們應當謹言慎行。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        },
+        {
+          "id": "mark2-q12-purpose3-9",
+          "index": "purpose3-9",
+          "sourceIndex": "未編號·第9頁·purpose3-9",
+          "sourceIndexGenerated": true,
+          "part": "purpose3",
+          "score": 0,
+          "maxScore": 2,
+          "band": "提醒人們當具自知之明，謹言慎行，不要輕許信誓 · 0分答案（單項滿分2分）",
+          "text": "提醒人們不應發誓。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark2.pdf",
+          "sourcePage": 9
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "以下24則均為單項目的的原例，分三組各按滿分2／1／2分展示；原稿沒有整題3–5分示例，未拼接成新原例。上方參考答案列整體方向。",
+        "不要輕信不等於不要相信；不要隨便發誓不等於不應發誓。原修訂版紅字及不同分數表述全部保留。",
+        "錯誤目的或無關陳述按冗文扣分，全題最多扣1分；只概述內容或摘錄原文說明大意不給分，也不視作冗文。混淆內容與目的者仍按原稿可就表達酌量給分，不以關鍵詞機械判斷。",
+        "原表「諷刺／嘲笑／責備／感慨人們不守誓言」合為一個完整替代表述，沒有把動詞單獨列成滿分原例。"
+      ]
     }
   },
   "verification": {
-    "completedMarks": 40,
-    "pendingMarks": 52,
+    "completedMarks": 59,
+    "pendingMarks": 33,
     "scannedVisualPages": {
       "mark1.pdf": [
         1,
@@ -4195,13 +7423,19 @@
       "mark2.pdf": [
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ],
       "objective.pdf": [
         1
       ]
     },
-    "sourceRecords": 105,
+    "sourceRecords": 186,
     "excluded": [
       "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
     ],
@@ -4224,6 +7458,28 @@
       "excluded": [
         "只收評卷參考中的原例；不收獨立考生腳本或原頁影像。"
       ]
-    }
+    },
+    "batch3": {
+      "scannedVisualPages": {
+        "mark2.pdf": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "objective.pdf": [
+          1
+        ]
+      },
+      "newSourceRecords": 81,
+      "objectiveOptionAnalyses": 8,
+      "completedVernacular": true,
+      "excluded": [
+        "不收獨立考生腳本或原頁影像；第12題不拼造整題示例。"
+      ]
+    },
+    "completedVernacular": true
   }
 }
