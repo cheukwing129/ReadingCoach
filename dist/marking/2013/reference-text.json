@@ -4,17 +4,17 @@
   "sourceFormat": "text-only",
   "wordAvailable": false,
   "verifiedAt": "2026-12-04",
-  "scope": "第1–3題3題20分已完整整理；第4–19題16題72分待核對（全年19題92分）",
+  "scope": "第1–7題7題40分已完整整理；第8–19題12題52分待核對（全年19題92分）",
   "completedQuestions": [
     1,
     2,
-    3
-  ],
-  "pendingQuestions": [
+    3,
     4,
     5,
     6,
-    7,
+    7
+  ],
+  "pendingQuestions": [
     8,
     9,
     10,
@@ -3018,18 +3018,1179 @@
         "B",
         "D"
       ]
+    },
+    "dse2013-q4": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（本組不適用）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第4題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "考生須就第6段段旨的表達（甲），分析比較原文與改寫句的分別（乙），以說明改寫句是否更為理想。（丙）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "第6段段旨：作者就兒子的成長向社會和教育制度提出質問／抒發作為母親，對兒子成長（能否成為一個正直善良的人）的擔憂。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "原句特點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "一：強調以「母親」的身分和責任提出控訴。因為母親的天職是保護子女成長，強調這點令質問的語調更為沉重；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "二：停頓較多，節奏較緩慢；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "三：以感歎號收結、語調較沉重。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "改寫句特點：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "一：並未有強調以母親的身分和責任提出質疑；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "二：句子少了停頓，節奏顯得平穩；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "三：以問號收結，雖表達了作者的疑惑，語調較為平和。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "定品準則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5–6分）：能扣緊段旨分析，具比較意識，必須正確指出兩句的用字（母親身分），以及在節奏、語調兩項其中一項的不同和優劣，以說明哪句對於段旨的表達更為理想。分析合理，闡述清晰。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3–4分）：能就段旨說明哪句更為理想，具比較意識，能分析兩句在節奏、語調或用字其中一項的不同和優劣，惟角度單一；分析恰當，闡述一般。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1–2分）：未有扣緊段旨說明兩句優劣；或對段旨掌握欠準確；或對兩句節奏、語調和用字的分析欠佳；完全沒有比較意識。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "paragraph",
+          "text": "0分：沒有表明立場、誤解段旨或完全誤解兩句的意思、節奏、語調等。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 6
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7,
+          "examples": [
+            {
+              "id": "mark1-q4-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第7頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "6分答案",
+              "text": "原句較佳。原句以母親的身分提出質疑，凸顯母親保護子女的天職，而「我，一個母親」一句中的停頓，使節奏較為緩慢，較能表現母親沉重的心情；以感歎號收結，也加強質問語氣，表露母親對社會的不滿和擔憂。改寫句少了停頓，節奏較為舒緩，情感沒有原句那麼沉重；以問號收結，語調雖帶疑惑，卻沒那麼鄭重和堅決。(6分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark1-q4-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第7頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "6分答案",
+              "text": "原文的句子更為理想，原文句子有「我，一個母親」，強調了自己的身分，更清晰表達出自己作為母親對兒子未來的擔心，而上述句子則較為平淡。在整段中，作者一直以各種問句以第一人稱對世界提出對孩子未來的關心，因此原文更能表達母親那份急切和苦心，而最後的感歎句更能表達其急切的心情，相反上述句子以問句結尾較平淡，沒能帶出第五段較平靜與第六段較激動的情感轉變。(6分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark1-q4-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第7頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "5分答案",
+              "text": "對段旨的表達不會更為理想。改寫句雖同樣表達出作者對小孩將來接觸社會的擔憂和疑惑，但原句加入「一個母親」更能體現父母愛子心切和對自己兒女的百般憂心。再者，作者於原句運用感嘆號，更能加重語氣，表達她對社會的疑慮。(5分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark1-q4-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第7頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "4分答案",
+              "text": "我認為不是，修改後的結語少了「我，一個母親」這對於文章的表達有影響，該段主旨為帶出母親對孩子成長、在社會上學習的事情感到擔憂。若刪去「我，一個母親」這一句將未能有效地表達母親對孩子的擔憂的感受，文字表達出來的情感較不濃烈，因此我認為修改後較不理想。(4分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark1-q4-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第7頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "不會更理想，在第六段所表達的情感並非與第五段相同，第六段主要想表達心中的擔憂及要求世界不要把她的孩子教壞，並非疑問，所以以感嘆號替代問號更能表達出作者強烈的憂慮和期待。(3分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            },
+            {
+              "id": "mark1-q4-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第7頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "我認為以上句子較不合適，因為第六段末句中有「我，一個母親…」一語，能加強表達出作者作為母親，把一直呵護的孩子交給學校，使讀者更能體會出作者作為母親那種擔心。相反，以上句子則平穩表達，較不能突出作者那份愛子之情。(3分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 7
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8,
+          "examples": [
+            {
+              "id": "mark1-q4-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第8頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "把第六段末句改寫為這句不會更為理想。原文的那一句的語氣較為沉重和帶有一種無奈的感歎，如果改為以上的一句，就只能帶出原文的表面訊息，而沒有了感情色彩。(1分)",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark1-q4-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第8頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "這不會更合理。因為作者想表達他對交出兒子的不捨，所以在第六段末句的文字可表達他的難捨難離，害怕兒子學壞，語氣比較沉重。但如果改成以上比較平靜的文字，則無能充分表達他的情感，作者的感歎。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark1-q4-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第8頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "假若把第六段的末句改寫為上句，不會令段旨的表達更為理想。因為以問號收結會予人一種期待的感覺，但原句運用感嘆號，能令讀者感到作者在抒發自己把兒子交給社會的感覺。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark1-q4-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第8頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "我認為不是更理想，因為以上句子中的「可愛」未能突顯出男孩的性格，只是在母親心目中的「可愛」孩子。而原句的「歡欣誠實又穎悟」既能夠突顯男孩的性格，在母親心目中是一個那麼好的孩子。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark1-q4-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第8頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "對段旨的表達而言，是更理想。利用反問令讀者能夠反思和有更大的想像空間，雖然少了「一個母親」這句，但反問反而更能感受到母親的擔憂和無奈。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            },
+            {
+              "id": "mark1-q4-answer-12",
+              "index": "answer-12",
+              "sourceIndex": "未編號·第8頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "不是。因為原文很想表達作者是一個母親的身分。",
+              "comment": "",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 8
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q4-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第7頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "6分答案",
+          "text": "原句較佳。原句以母親的身分提出質疑，凸顯母親保護子女的天職，而「我，一個母親」一句中的停頓，使節奏較為緩慢，較能表現母親沉重的心情；以感歎號收結，也加強質問語氣，表露母親對社會的不滿和擔憂。改寫句少了停頓，節奏較為舒緩，情感沒有原句那麼沉重；以問號收結，語調雖帶疑惑，卻沒那麼鄭重和堅決。(6分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第7頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "6分答案",
+          "text": "原文的句子更為理想，原文句子有「我，一個母親」，強調了自己的身分，更清晰表達出自己作為母親對兒子未來的擔心，而上述句子則較為平淡。在整段中，作者一直以各種問句以第一人稱對世界提出對孩子未來的關心，因此原文更能表達母親那份急切和苦心，而最後的感歎句更能表達其急切的心情，相反上述句子以問句結尾較平淡，沒能帶出第五段較平靜與第六段較激動的情感轉變。(6分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第7頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "5分答案",
+          "text": "對段旨的表達不會更為理想。改寫句雖同樣表達出作者對小孩將來接觸社會的擔憂和疑惑，但原句加入「一個母親」更能體現父母愛子心切和對自己兒女的百般憂心。再者，作者於原句運用感嘆號，更能加重語氣，表達她對社會的疑慮。(5分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第7頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "4分答案",
+          "text": "我認為不是，修改後的結語少了「我，一個母親」這對於文章的表達有影響，該段主旨為帶出母親對孩子成長、在社會上學習的事情感到擔憂。若刪去「我，一個母親」這一句將未能有效地表達母親對孩子的擔憂的感受，文字表達出來的情感較不濃烈，因此我認為修改後較不理想。(4分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第7頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "不會更理想，在第六段所表達的情感並非與第五段相同，第六段主要想表達心中的擔憂及要求世界不要把她的孩子教壞，並非疑問，所以以感嘆號替代問號更能表達出作者強烈的憂慮和期待。(3分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第7頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "我認為以上句子較不合適，因為第六段末句中有「我，一個母親…」一語，能加強表達出作者作為母親，把一直呵護的孩子交給學校，使讀者更能體會出作者作為母親那種擔心。相反，以上句子則平穩表達，較不能突出作者那份愛子之情。(3分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 7
+        },
+        {
+          "id": "mark1-q4-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第8頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "把第六段末句改寫為這句不會更為理想。原文的那一句的語氣較為沉重和帶有一種無奈的感歎，如果改為以上的一句，就只能帶出原文的表面訊息，而沒有了感情色彩。(1分)",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark1-q4-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第8頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "這不會更合理。因為作者想表達他對交出兒子的不捨，所以在第六段末句的文字可表達他的難捨難離，害怕兒子學壞，語氣比較沉重。但如果改成以上比較平靜的文字，則無能充分表達他的情感，作者的感歎。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark1-q4-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第8頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "假若把第六段的末句改寫為上句，不會令段旨的表達更為理想。因為以問號收結會予人一種期待的感覺，但原句運用感嘆號，能令讀者感到作者在抒發自己把兒子交給社會的感覺。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark1-q4-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第8頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "我認為不是更理想，因為以上句子中的「可愛」未能突顯出男孩的性格，只是在母親心目中的「可愛」孩子。而原句的「歡欣誠實又穎悟」既能夠突顯男孩的性格，在母親心目中是一個那麼好的孩子。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark1-q4-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第8頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "對段旨的表達而言，是更理想。利用反問令讀者能夠反思和有更大的想像空間，雖然少了「一個母親」這句，但反問反而更能感受到母親的擔憂和無奈。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        },
+        {
+          "id": "mark1-q4-answer-12",
+          "index": "answer-12",
+          "sourceIndex": "未編號·第8頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "不是。因為原文很想表達作者是一個母親的身分。",
+          "comment": "",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 8
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "本題12則原例，原分數依次6、6、5、4、3、3、1、0、0、0、0、0；雖有1–2分評級，原稿沒有2分示例，未補造。",
+        "第7–8頁沒有逐例另印評語，原評語欄保留空白；原例內的分數括註及誤述照錄，分析另列。",
+        "原第3則0分例誤把第5段「歡欣誠實又穎悟」當第6段原句；不得把原例中的錯引當作正確原文。",
+        "提到母親身分、感歎號或沉重並非各自獨立給分點；須扣段旨比較效果。第4則0分例的關鍵是誤解反問及效果，不是只因採取肯定立場。"
+      ]
+    },
+    "dse2013-q5": {
+      "group": 1,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第5題：①D（2分）；②E（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "D／E據客觀題答案原稿核對；各選項說明為編者分析。兩段都寫兒童，仍須按指定文字的主要形象分辨。"
+      ],
+      "objectiveAnswers": [
+        "D",
+        "E"
+      ]
+    },
+    "dse2013-q6": {
+      "group": 1,
+      "sourceLabel": "客觀題答案原文",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "第6題：①正確（2分）；②正確（2分）。",
+          "bold": false,
+          "sourceFile": "objective.pdf",
+          "sourcePage": 1
+        }
+      ],
+      "examples": [],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "兩項均正確據客觀題答案原稿核對；各選項說明為編者分析。",
+        "重視童真勝於成績不等於否定知識學習或所有考試；本題只按指定文字呈現的價值取捨判斷。"
+      ],
+      "objectiveAnswers": [
+        "正確",
+        "正確"
+      ]
+    },
+    "dse2013-q7": {
+      "group": 1,
+      "sourceLabel": "評卷參考原文（第一組修訂版）",
+      "blocks": [
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "項目",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "原則及適用範圍",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "錯別字（本組不適用）",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 只有1個錯別字不扣分，2或3個錯別字扣1分，4個或以上錯別字扣2分，最多扣2分；\n2. 閱卷員請以O標示扣分的錯別字；\n3. 每組同一錯別字只扣一次分；\n4. 假若答案為0分，不必扣該分題的錯字分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "文句不通",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 文句不通，而嚴重影響答案的準確度，扣1分，每分題最多只扣1分，以雙橫線標示扣分文句；\n2. 行文稍欠流暢而不影響文意者，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "冗餘答案",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "1. 冗文與答案相矛盾，該答案0分；\n2. 除正確答案外，尚列舉其他不相干答案，而嚴重影響答案的準確度時，扣1分；\n3. 若冗文與答案相包容，不必扣分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ],
+            [
+              {
+                "text": "合共上限",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "上述文句不通及冗餘答案，每道分題合共最多只扣1分。",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 1
+        },
+        {
+          "kind": "paragraph",
+          "text": "第7題評分原則：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "作答要求：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "作者為什麼不同意今天是「第一天」；",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "為什麼作者要說今天是「最後一天」。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "格言的意思：提醒人們，只要珍惜餘下的日子，今天可以是個新的開始。（語調樂觀、積極、充滿希望……）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "分三品評分：",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "上品（5–6分）：能比較「第一天」和「最後一天」語意的差異，藉此說明作者不同意的原因，在於前者未能凸顯作者愛惜子女的深情，愛猶不及，惟恐失之。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "中品（3–4分）：雖能說明作者不同意的原因，可是未能扣緊「第一天」和「最後一天」的差異以說明。（以「來不及」這點為申述重心以說明愛子之切。）",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "下品（1–2分）：雖能勉強說明作者不同意的原因，可是分析和說明過於浮泛。（泛說作者愛子之情，沒有扣「第一天」和「最後一天」說明，也沒有以「來不及」申述愛子之情。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "paragraph",
+          "text": "錯誤理解或提出與之無關的論述，給0分。",
+          "bold": false,
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 9
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10,
+          "examples": [
+            {
+              "id": "mark1-q7-answer-1",
+              "index": "answer-1",
+              "sourceIndex": "未編號·第10頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 6,
+              "band": "6分答案",
+              "text": "「今天，是你生命餘年中的第一日。」一句格言，提醒人們，只要珍惜餘下的日子，今天可以是個新的開始，作者不同意這句格言並說「今天，是我有生之年的最後一天。」因為作者感到時間不足讓她好好珍惜兒子，愛護兒子，和盡母親的責任，心裏充滿焦急和無奈。只有說「最後一天」，才足以說明她對子女的愛是那麼深刻和沉重，她不同意那格言，因為「第一天」一語過於樂觀，不足以表明母親的心情和對子女無盡的愛意。",
+              "comment": "能比較「第一天」和「最後一天」語意的差異，準確說明作者的心情，適切圓足。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark1-q7-answer-2",
+              "index": "answer-2",
+              "sourceIndex": "未編號·第10頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 5,
+              "band": "5分答案",
+              "text": "作者認為若把「今天」看作生命餘年的第一天，就意味着「來日方長」，尚有漫長日子可愛護兒子，但兒子已長大，已沒有太多時間讓她愛護兒子，所以「今天」就像生命餘年的最後一天。",
+              "comment": "具比較意識，能就「第一天」和「最後一天」的分別說明作者的心情。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark1-q7-answer-3",
+              "index": "answer-3",
+              "sourceIndex": "未編號·第10頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 4,
+              "band": "4分答案",
+              "text": "作者驚覺時光飛逝，兒子日漸長大了，作者感到已來不及盡母親的責任去愛兒子，「今天，是我有生之年的最後一天。」這句話正好表達了作者急切和無奈的心情。",
+              "comment": "能說明作者的心情，指出「最後一天」的含意，說明尚算具體，但未有論及「第一天」。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark1-q7-answer-4",
+              "index": "answer-4",
+              "sourceIndex": "未編號·第10頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "「第一日」有新開始之意，且尚有漫長日子，但作者感到人生有很多事情是來不及的，每一天就像「最後一天」。",
+              "comment": "見比較意識，尚見能掌握作者的心情，但說明簡略。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            },
+            {
+              "id": "mark1-q7-answer-5",
+              "index": "answer-5",
+              "sourceIndex": "未編號·第10頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 3,
+              "band": "3分答案",
+              "text": "兒子日漸長大了，作者感到已來不及盡母親的責任去愛兒子。",
+              "comment": "能指出作者的心情，但沒有扣緊「第一天」和「最後一天」作說明。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 10
+            }
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              {
+                "text": "品第",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "答案舉隅",
+                "rowSpan": 1,
+                "colSpan": 1
+              },
+              {
+                "text": "說明",
+                "rowSpan": 1,
+                "colSpan": 1
+              }
+            ]
+          ],
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "examples": [
+            {
+              "id": "mark1-q7-answer-6",
+              "index": "answer-6",
+              "sourceIndex": "未編號·第11頁·第1例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 2,
+              "band": "2分答案",
+              "text": "兒子不斷成長，作者要視每一天為「最後一天」，好好愛護兒子。",
+              "comment": "能觸及作者的心情，但未能指出「來不及」的情懷。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q7-answer-7",
+              "index": "answer-7",
+              "sourceIndex": "未編號·第11頁·第2例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 1,
+              "band": "1分答案",
+              "text": "因為作者對兒子有來不及的愛和來不及的期許，她想好好珍惜兒子。",
+              "comment": "略點出作者的心情，但只抄錄原文，完全沒有闡述。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11
+            },
+            {
+              "id": "mark1-q7-answer-8",
+              "index": "answer-8",
+              "sourceIndex": "未編號·第11頁·第3例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "作者認為第一天及不上最後一天。",
+              "comment": "理解錯誤或提出與之無關的論述。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark1-q7-answer-9",
+              "index": "answer-9",
+              "sourceIndex": "未編號·第11頁·第4例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "作者第一天見到的小男孩是天真可愛的，但今天的小男孩已經長大了，不再可愛，所以作者不同意「今天，是你生命餘年中的第一日。」這句格言。",
+              "comment": "理解錯誤或提出與之無關的論述。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark1-q7-answer-10",
+              "index": "answer-10",
+              "sourceIndex": "未編號·第11頁·第5例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "因為作者十分懷念過去與兒子的日子，若「今天」是她有生之年的最後一天，她就會永遠記得兒子是個穎悟又可愛的小男孩。",
+              "comment": "理解錯誤或提出與之無關的論述。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "sourceCommentShared": true
+            },
+            {
+              "id": "mark1-q7-answer-11",
+              "index": "answer-11",
+              "sourceIndex": "未編號·第11頁·第6例",
+              "sourceIndexGenerated": true,
+              "part": "answer",
+              "score": 0,
+              "band": "0分答案",
+              "text": "因為兒子即使長大了，但在作者心中仍然是小孩，所以作者認為每天都是兒子一生一世裏最幼小的一天。",
+              "comment": "理解錯誤或提出與之無關的論述。",
+              "kind": "long",
+              "sourceFile": "mark1.pdf",
+              "sourcePage": 11,
+              "sourceCommentShared": true
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "id": "mark1-q7-answer-1",
+          "index": "answer-1",
+          "sourceIndex": "未編號·第10頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 6,
+          "band": "6分答案",
+          "text": "「今天，是你生命餘年中的第一日。」一句格言，提醒人們，只要珍惜餘下的日子，今天可以是個新的開始，作者不同意這句格言並說「今天，是我有生之年的最後一天。」因為作者感到時間不足讓她好好珍惜兒子，愛護兒子，和盡母親的責任，心裏充滿焦急和無奈。只有說「最後一天」，才足以說明她對子女的愛是那麼深刻和沉重，她不同意那格言，因為「第一天」一語過於樂觀，不足以表明母親的心情和對子女無盡的愛意。",
+          "comment": "能比較「第一天」和「最後一天」語意的差異，準確說明作者的心情，適切圓足。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q7-answer-2",
+          "index": "answer-2",
+          "sourceIndex": "未編號·第10頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 5,
+          "band": "5分答案",
+          "text": "作者認為若把「今天」看作生命餘年的第一天，就意味着「來日方長」，尚有漫長日子可愛護兒子，但兒子已長大，已沒有太多時間讓她愛護兒子，所以「今天」就像生命餘年的最後一天。",
+          "comment": "具比較意識，能就「第一天」和「最後一天」的分別說明作者的心情。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q7-answer-3",
+          "index": "answer-3",
+          "sourceIndex": "未編號·第10頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 4,
+          "band": "4分答案",
+          "text": "作者驚覺時光飛逝，兒子日漸長大了，作者感到已來不及盡母親的責任去愛兒子，「今天，是我有生之年的最後一天。」這句話正好表達了作者急切和無奈的心情。",
+          "comment": "能說明作者的心情，指出「最後一天」的含意，說明尚算具體，但未有論及「第一天」。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q7-answer-4",
+          "index": "answer-4",
+          "sourceIndex": "未編號·第10頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "「第一日」有新開始之意，且尚有漫長日子，但作者感到人生有很多事情是來不及的，每一天就像「最後一天」。",
+          "comment": "見比較意識，尚見能掌握作者的心情，但說明簡略。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q7-answer-5",
+          "index": "answer-5",
+          "sourceIndex": "未編號·第10頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 3,
+          "band": "3分答案",
+          "text": "兒子日漸長大了，作者感到已來不及盡母親的責任去愛兒子。",
+          "comment": "能指出作者的心情，但沒有扣緊「第一天」和「最後一天」作說明。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 10
+        },
+        {
+          "id": "mark1-q7-answer-6",
+          "index": "answer-6",
+          "sourceIndex": "未編號·第11頁·第1例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 2,
+          "band": "2分答案",
+          "text": "兒子不斷成長，作者要視每一天為「最後一天」，好好愛護兒子。",
+          "comment": "能觸及作者的心情，但未能指出「來不及」的情懷。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q7-answer-7",
+          "index": "answer-7",
+          "sourceIndex": "未編號·第11頁·第2例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 1,
+          "band": "1分答案",
+          "text": "因為作者對兒子有來不及的愛和來不及的期許，她想好好珍惜兒子。",
+          "comment": "略點出作者的心情，但只抄錄原文，完全沒有闡述。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11
+        },
+        {
+          "id": "mark1-q7-answer-8",
+          "index": "answer-8",
+          "sourceIndex": "未編號·第11頁·第3例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "作者認為第一天及不上最後一天。",
+          "comment": "理解錯誤或提出與之無關的論述。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q7-answer-9",
+          "index": "answer-9",
+          "sourceIndex": "未編號·第11頁·第4例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "作者第一天見到的小男孩是天真可愛的，但今天的小男孩已經長大了，不再可愛，所以作者不同意「今天，是你生命餘年中的第一日。」這句格言。",
+          "comment": "理解錯誤或提出與之無關的論述。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q7-answer-10",
+          "index": "answer-10",
+          "sourceIndex": "未編號·第11頁·第5例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "因為作者十分懷念過去與兒子的日子，若「今天」是她有生之年的最後一天，她就會永遠記得兒子是個穎悟又可愛的小男孩。",
+          "comment": "理解錯誤或提出與之無關的論述。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "sourceCommentShared": true
+        },
+        {
+          "id": "mark1-q7-answer-11",
+          "index": "answer-11",
+          "sourceIndex": "未編號·第11頁·第6例",
+          "sourceIndexGenerated": true,
+          "part": "answer",
+          "score": 0,
+          "band": "0分答案",
+          "text": "因為兒子即使長大了，但在作者心中仍然是小孩，所以作者認為每天都是兒子一生一世裏最幼小的一天。",
+          "comment": "理解錯誤或提出與之無關的論述。",
+          "kind": "long",
+          "sourceFile": "mark1.pdf",
+          "sourcePage": 11,
+          "sourceCommentShared": true
+        }
+      ],
+      "originalPages": [],
+      "meetingPages": [],
+      "teacherPages": [],
+      "notes": [
+        "本題11則原例，分數6、5、4、3、3、2、1、0、0、0、0；四個0分替代表述逐項列出，共用原評語仍按來源保存。",
+        "兩個3分原例不同：一例有比較但說明簡略；另一例能說來不及愛子卻沒有扣兩句解釋，不能把中品機械概括成完全沒有比較。",
+        "第9頁下品補充括語原稿沒有右括號，照錄文字，沒有擅自補作原文。",
+        "「最後一天」表達愛護時間有限的急切，不是作者真的只剩一天生命；愛子未及也不等於兒子長大後不再可愛。"
+      ]
     }
   },
   "verification": {
-    "completedMarks": 20,
-    "pendingMarks": 72,
+    "completedMarks": 40,
+    "pendingMarks": 52,
     "scannedVisualPages": {
       "mark1.pdf": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "mark2.pdf": [
         1,
@@ -3040,9 +4201,29 @@
         1
       ]
     },
-    "sourceRecords": 82,
+    "sourceRecords": 105,
     "excluded": [
       "不收錄獨立考生答卷或原頁影像；只留可重建文字。"
-    ]
+    ],
+    "batch2": {
+      "scannedVisualPages": {
+        "mark1.pdf": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "objective.pdf": [
+          1
+        ]
+      },
+      "newSourceRecords": 23,
+      "objectiveOptionAnalyses": 16,
+      "excluded": [
+        "只收評卷參考中的原例；不收獨立考生腳本或原頁影像。"
+      ]
+    }
   }
 }
